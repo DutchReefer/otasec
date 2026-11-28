@@ -1,5 +1,61 @@
 [
  {
+  "id": "acff590ed227",
+  "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+  "title": "College Board confirms data breach after unauthorized password changes",
+  "excerpt": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-28T17:45:59Z",
+  "fetched": "2026-11-28T20:57:39Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "College Board confirmed a data breach after students reported unexpected password changes, with threat actors reportedly gaining access to account registration and financial aid systems.",
+    "nl": "College Board heeft een datalek bevestigd nadat studenten onverwachte wachtwoordwijzigingen meldden, waarbij dreigingsactoren toegang zouden hebben gekregen tot registratie- en financiële aanvraagsystemen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-11-28T20:57:45Z"
+  }
+ },
+ {
+  "id": "51941945c4da",
+  "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+  "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+  "excerpt": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-28T15:32:49Z",
+  "fetched": "2026-11-28T20:57:39Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware.",
+    "nl": "Officiële distributiekanalen van de Windows-hulpprogramma's Q-Dir en DesktopOK zijn gecompromitteerd om trojaanse installers met Python-gebaseerde remote access malware te verspreiden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-11-28T20:57:45Z"
+  }
+ },
+ {
   "id": "ed56aac972a3",
   "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
   "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
