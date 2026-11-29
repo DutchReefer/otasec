@@ -1,5 +1,61 @@
 [
  {
+  "id": "799fd92f1938",
+  "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+  "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+  "excerpt": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-29T15:16:42Z",
+  "fetched": "2026-11-29T19:17:39Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "New Balance Japan disclosed a third-party data breach that exposed 3.74 million online store customer records.",
+    "nl": "New Balance Japan meldde een datalek bij een externe partij waarbij 3,74 miljoen klantgegevens uit de online winkel zijn blootgesteld."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-11-29T19:17:44Z"
+  }
+ },
+ {
+  "id": "488c7ec38e58",
+  "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+  "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+  "excerpt": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-29T14:20:29Z",
+  "fetched": "2026-11-29T19:17:39Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 3,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Webz.io launched self-service dark web APIs for security teams, with free monthly credits and pay-as-you-go pricing.",
+    "nl": "Webz.io heeft zelfbedieningsAPI's voor het dark web gelanceerd voor beveiligingsteams, met gratis maandelijks tegoed en betalen naar gebruik."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-11-29T19:17:44Z"
+  }
+ },
+ {
   "id": "413ecc8c3fea",
   "url": "https://www.helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised/",
   "title": "Week in review: Exploited Microsoft Entra Connect Health flaw, GL.iNet cloud compromised",
@@ -50804,6 +50860,72 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-10-22T15:22:10Z"
+  }
+ },
+ {
+  "id": "7084d83fc127",
+  "url": "https://certvde.com/en/advisories/VDE-2026-094/",
+  "title": "CODESYS Gateway Client - Uncontrolled Memory Allocation",
+  "excerpt": "[Advisory2026-11_VDE-2026-094] The CODESYS Gateway Client (CmpGwClient) is used by various CODESYS products to establish PLC communication via the CODESYS Gateway. Due to missing limits on memory allocations derived from a size field in a gateway response, a malicious gateway can cause excessive memory consumption in the client, resulting in a denial-of-service condition. The vulnerability can be exploited when an affected product connects to an attacker-controlled gateway.",
+  "source_id": "certvde",
+  "source": "CERT@VDE Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-10-22T10:00:00Z",
+  "fetched": "2026-11-29T19:17:40Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 70,
+   "category": "advisory",
+   "sectors": [
+    "manufacturing",
+    "cross_sector"
+   ],
+   "vendors": [
+    "CODESYS"
+   ],
+   "summary": {
+    "en": "CERT@VDE advisory VDE-2026-094 describes a CODESYS Gateway Client flaw where a malicious gateway can cause memory exhaustion and denial of service.",
+    "nl": "CERT@VDE-advisory VDE-2026-094 beschrijft een CODESYS Gateway Client-kwetsbaarheid waarbij een kwaadwillende gateway geheugenuitputting en denial of service kan veroorzaken."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-11-29T19:17:44Z"
+  }
+ },
+ {
+  "id": "023994d25220",
+  "url": "https://certvde.com/en/advisories/VDE-2026-097/",
+  "title": "CODESYS Control Runtime - Improper Synchronization in Monitoring",
+  "excerpt": "[Advisory2026-12_VDE-2026-097] The monitoring functionality of affected CODESYS Control runtime systems processes read and write requests to PLC application data sent by the CODESYS Development System and other clients such as HMIs. Due to improper synchronization in the CmpMonitor2 component when processing concurrent requests from multiple clients, incorrect data may be read or written, potentially resulting in unexpected behavior of the affected product. PLCs based on the CODESYS Runtime Toolkit or CODESYS Safety SIL2 are affected if they allow simultaneous access by two or more clients…",
+  "source_id": "certvde",
+  "source": "CERT@VDE Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-10-22T10:00:00Z",
+  "fetched": "2026-11-29T19:17:40Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 65,
+   "category": "advisory",
+   "sectors": [
+    "manufacturing",
+    "cross_sector"
+   ],
+   "vendors": [
+    "CODESYS"
+   ],
+   "summary": {
+    "en": "CERT@VDE advisory VDE-2026-097 describes improper synchronization in CODESYS Control runtime monitoring that can cause incorrect PLC data reads or writes.",
+    "nl": "CERT@VDE-advisory VDE-2026-097 beschrijft een onjuiste synchronisatie in de monitoring van CODESYS Control runtime waardoor PLC-data onjuist gelezen of geschreven kan worden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-11-29T19:17:44Z"
   }
  },
  {
