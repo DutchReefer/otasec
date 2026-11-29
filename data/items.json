@@ -1,5 +1,33 @@
 [
  {
+  "id": "413ecc8c3fea",
+  "url": "https://www.helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised/",
+  "title": "Week in review: Exploited Microsoft Entra Connect Health flaw, GL.iNet cloud compromised",
+  "excerpt": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Xalgorix: Open-source AI penetration testing tool Xalgorix, an open-source AI penetration testing tool, checks its work before it reports anything. When its main agent finds a bug, a second agent has to exploit that bug again. If the second agent can’t prove the bug is real or rule it out, Xalgorix keeps the finding and flags it for a person … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-29T09:00:10Z",
+  "fetched": "2026-11-29T10:29:11Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 8,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Help Net Security published a weekly roundup covering general IT security items, including an exploited Microsoft Entra Connect Health flaw and a GL.iNet cloud compromise.",
+    "nl": "Help Net Security publiceerde een wekelijks overzicht van algemene IT-beveiligingsnieuws, waaronder een actief misbruikte kwetsbaarheid in Microsoft Entra Connect Health en een gecompromitteerde GL.iNet-cloud."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-11-29T10:29:15Z"
+  }
+ },
+ {
   "id": "acff590ed227",
   "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
   "title": "College Board confirms data breach after unauthorized password changes",
@@ -23304,7 +23332,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-11T15:17:56Z"
-  }
+  },
+  "title_nl": "Frankrijk en de VS verdenken Iran van cyberaanvallen op koelingscontrollers bij 700 supermarkten in Europa"
  },
  {
   "id": "3641ea354795",
@@ -23332,7 +23361,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-11T15:17:56Z"
-  }
+  },
+  "title_nl": "NIST presenteert taxonomie voor adversarial machine learning om aanvallen op agentische superintelligentiesystemen aan te pakken"
  },
  {
   "id": "cd6455aacef5",
@@ -24048,7 +24078,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-10T23:26:22Z"
-  }
+  },
+  "title_nl": "Drie door China gelinkte spionagecampagnes verbonden via het Sparrow-malware-ecosysteem"
  },
  {
   "id": "0974c37f25c4",
@@ -24171,7 +24202,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-11T15:17:56Z"
-  }
+  },
+  "title_nl": "TrueConf Server (Linux): onjuiste standaardrechten"
  },
  {
   "id": "0eb55bf1598e",
@@ -24645,7 +24677,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-11T15:17:56Z"
-  }
+  },
+  "title_nl": "Inside: cyberrisico van derden"
  },
  {
   "id": "633b52d3362d",
@@ -24703,7 +24736,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-11T15:17:56Z"
-  }
+  },
+  "title_nl": "Inside: de aanvallen op supermarktkoelingen"
  },
  {
   "id": "db59080fa52f",
@@ -25180,7 +25214,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-10T17:54:03Z"
-  }
+  },
+  "title_nl": "Bender EDGE500IP-kwetsbaarheden - Linux-kernel (TLS en AF_ALG)"
  },
  {
   "id": "c980915f819b",
@@ -25212,7 +25247,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-11T06:31:17Z"
-  }
+  },
+  "title_nl": "MB connect line: meerdere kwetsbaarheden in mbCONNECT24/mymbCONNECT24"
  },
  {
   "id": "291e5047dfaa",
@@ -25275,7 +25311,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-10T09:55:23Z"
-  }
+  },
+  "title_nl": "Weidmueller: beveiligingsrouters IE-SR-4TX en IE-SR-4GT getroffen door PHP-kwetsbaarheid"
  },
  {
   "id": "3c29fb20b95c",
@@ -25307,7 +25344,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-10T09:55:23Z"
-  }
+  },
+  "title_nl": "Helmholz: meerdere kwetsbaarheden in myREX24V2/myREX24V2.virtual"
  },
  {
   "id": "d2c6ba4d4179",
@@ -25341,7 +25379,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-10T09:55:23Z"
-  }
+  },
+  "title_nl": "ads-tec Industrial IT: PHP-kwetsbaarheid in ADS-TEC IRF-producten en webterminals"
  },
  {
   "id": "e8d2f333a2e5",
@@ -25373,7 +25412,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-10T09:55:23Z"
-  }
+  },
+  "title_nl": "Helmholz: php2shell in myREX24V2/myREX24V2.virtual"
  },
  {
   "id": "f8f68e2ff358",
@@ -25405,7 +25445,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-10T09:55:23Z"
-  }
+  },
+  "title_nl": "MB connect line: php2shell in mbCONNECT24/mymbCONNECT24"
  },
  {
   "id": "c7b27596c3bf",
@@ -25463,7 +25504,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-10T09:55:23Z"
-  }
+  },
+  "title_nl": "Frankrijk wijst Iran aan voor sabotage van koelingscontrollers bij ongeveer 700 retailvestigingen"
  },
  {
   "id": "7233549737fa",
@@ -25643,7 +25685,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-24T21:16:18Z"
-  }
+  },
+  "title_nl": "ICSA-26-328-02: Schneider Electric EcoStruxure Power Build Rapsody-software"
  },
  {
   "id": "e5b8dc1ed311",
@@ -25701,7 +25744,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-10T09:55:23Z"
-  }
+  },
+  "title_nl": "Project Watershed 250 zet cyberbeveiliging van waterbedrijven onder de loep, maar langetermijnfinanciering blijft onzeker"
  },
  {
   "id": "23afc3bbfba0",
@@ -25817,7 +25861,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-10T09:55:23Z"
-  }
+  },
+  "title_nl": "CISA's Installed Base Program helpt OEM's om internetblootgestelde OT-assets in kritieke infrastructuur te identificeren en te beveiligen"
  },
  {
   "id": "20c000a16e03",
@@ -25847,7 +25892,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-10T09:55:23Z"
-  }
+  },
+  "title_nl": "CISA past formulier voor cyberincidentmeldingen aan om dreigingsinformatieanalyse en nationale cyberverdediging te verbeteren"
  },
  {
   "id": "b579a343e6b6",
@@ -25907,7 +25953,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-10T09:55:31Z"
-  }
+  },
+  "title_nl": "Nozomi Vantage for Government behaalt FedRAMP Moderate-certificering voor OT- en IoT-monitoring bij de overheid"
  },
  {
   "id": "f525bbcbe013",
@@ -26024,7 +26071,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-10T17:54:03Z"
-  }
+  },
+  "title_nl": "SSA-979641 V1.0: kwetsbaarheid voor impliciete uitvoering van actieve inhoud bij het openen van bestanden in SIMATIC WinCC Graphics Designer"
  },
  {
   "id": "5241fa3ceed8",
@@ -26059,7 +26107,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-10T17:54:03Z"
-  }
+  },
+  "title_nl": "SSA-970803 V1.0: onveilige gebruikersauthenticatie in SIMATIC SCADA- en PCS 7-systemen"
  },
  {
   "id": "bf1c6046bd7b",
@@ -26092,7 +26141,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-10T17:54:03Z"
-  }
+  },
+  "title_nl": "SSA-904646 V1.2 (laatste update: 2026-11-10): kwetsbaarheid voor blootstelling van gevoelige gegevens in SIPROTEC 5-apparaten"
  },
  {
   "id": "7c7baca726a5",
@@ -26125,7 +26175,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-10T17:54:03Z"
-  }
+  },
+  "title_nl": "SSA-724261 V1.0: command injection-kwetsbaarheid in meta-iot2050"
  },
  {
   "id": "68ee6ca643bb",
@@ -26158,7 +26209,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-10T17:54:13Z"
-  }
+  },
+  "title_nl": "SSA-710379 V1.0: meerdere kwetsbaarheden in de MCP-server van Mendix Studio Pro"
  },
  {
   "id": "f0fa770d0dd2",
@@ -26193,7 +26245,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-10T17:54:13Z"
-  }
+  },
+  "title_nl": "SSA-678870 V1.0: Node2Shell/Broccoli2Shell-kwetsbaarheden in Siemens-softwareproducten"
  },
  {
   "id": "146f839e774a",
@@ -26227,7 +26280,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-10T17:54:13Z"
-  }
+  },
+  "title_nl": "SSA-651988 V1.0: double free-kwetsbaarheid in Fortigate NGFW vóór V7.6.9 op RUGGEDCOM APE1808-apparaten"
  },
  {
   "id": "c87889d6e673",
@@ -26260,7 +26314,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-10T17:54:13Z"
-  }
+  },
+  "title_nl": "SSA-435267 V1.0: code injection-kwetsbaarheid in ROS# vóór 2.3.1"
  },
  {
   "id": "568d0634f42d",
@@ -26292,7 +26347,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-10T17:54:13Z"
-  }
+  },
+  "title_nl": "SSA-392349 V1.3 (laatste update: 2026-11-10): denial-of-service-kwetsbaarheid in industriële apparaten"
  },
  {
   "id": "9e89959c9b49",
@@ -26327,7 +26383,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-10T17:54:13Z"
-  }
+  },
+  "title_nl": "SSA-242944 V1.0: Node2Shell-kwetsbaarheid in Siemens-industriële producten"
  },
  {
   "id": "52181a15b723",
@@ -26360,7 +26417,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-10T17:54:13Z"
-  }
+  },
+  "title_nl": "SSA-105852 V1.0: out-of-bounds read-kwetsbaarheid in Simcenter Femap"
  },
  {
   "id": "56d2396cdac6",
@@ -26395,7 +26453,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-17T22:55:21Z"
-  }
+  },
+  "title_nl": "ICSA-26-321-11: Siemens meta-iot2050"
  },
  {
   "id": "f2b95b080e90",
@@ -26429,7 +26488,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-17T22:55:21Z"
-  }
+  },
+  "title_nl": "ICSA-26-321-10: Siemens Simcenter Femap"
  },
  {
   "id": "ff8fc4c3e1db",
@@ -26464,7 +26524,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-17T22:55:28Z"
-  }
+  },
+  "title_nl": "ICSA-26-321-09: Siemens SIMATIC WinCC"
  },
  {
   "id": "1747ae55a5ee",
@@ -26499,7 +26560,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-17T22:55:28Z"
-  }
+  },
+  "title_nl": "ICSA-26-321-08: Siemens SIMATIC"
  },
  {
   "id": "de6d2c1203bd",
@@ -26536,7 +26598,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-17T22:55:28Z"
-  }
+  },
+  "title_nl": "ICSA-26-321-07: Siemens RUGGEDCOM APE1808"
  },
  {
   "id": "b585f9b9e246",
@@ -26571,7 +26634,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-17T22:55:28Z"
-  }
+  },
+  "title_nl": "ICSA-26-321-06: Siemens ROS#"
  },
  {
   "id": "2adc6ea7346e",
@@ -26608,7 +26672,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-17T22:55:28Z"
-  }
+  },
+  "title_nl": "ICSA-26-321-05: Siemens Mendix Studio Pro"
  },
  {
   "id": "2e102f30dae7",
@@ -26643,7 +26708,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-17T22:55:28Z"
-  }
+  },
+  "title_nl": "ICSA-26-321-04: Siemens Industrial Software-producten"
  },
  {
   "id": "74c20d0610b9",
@@ -26678,7 +26744,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-17T22:55:28Z"
-  }
+  },
+  "title_nl": "ICSA-26-321-03: Siemens Industrial Automation-softwareproducten"
  },
  {
   "id": "6e1eca169247",
@@ -26850,7 +26917,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-10T01:36:09Z"
-  }
+  },
+  "title_nl": "Frankrijk wijst Iran aan voor cyberaanvallen op koelkasten, sommige zouden branden hebben veroorzaakt"
  },
  {
   "id": "5fc80cbf0f59",
@@ -26880,7 +26948,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-10T01:36:09Z"
-  }
+  },
+  "title_nl": "Frankrijk wijt supermarktaanvallen die branden veroorzaakten aan Iraanse hackers"
  },
  {
   "id": "2fdab4abb5f3",
@@ -27164,7 +27233,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-09T17:34:24Z"
-  }
+  },
+  "title_nl": "Hackers misbruiken koelingscontrollers om spam te verzenden en proxyverkeer door te sluizen"
  },
  {
   "id": "ff603438f5bd",
@@ -27560,7 +27630,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-09T17:34:24Z"
-  }
+  },
+  "title_nl": "CISA en de FBI waarschuwen voor aanvallen op industriële koelingscontrollers"
  },
  {
   "id": "0c70aa430930",
@@ -27678,7 +27749,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-09T17:34:54Z"
-  }
+  },
+  "title_nl": "Actief misbruikte SonicWall SSL-VPN-kwetsbaarheid stelt aanvallers in staat SAML-afgedwongen MFA te omzeilen (CVE-2026-19868)"
  },
  {
   "id": "20e1b9ac063e",
@@ -27945,7 +28017,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-09T17:34:54Z"
-  }
+  },
+  "title_nl": "Het Indiase CERT-In brengt richtlijnen voor AI-beveiligingsaudits uit, gericht op model poisoning, prompt injection en agentische AI-dreigingen"
  },
  {
   "id": "98f6f644b145",
@@ -27975,7 +28048,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-09T17:34:54Z"
-  }
+  },
+  "title_nl": "CISA, NSA en Australische cyberautoriteiten roepen leveranciers op tijdig voorbereid te zijn op de PQC-overgang in kritieke systemen"
  },
  {
   "id": "5cc0936c5dc3",
@@ -28005,7 +28079,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-09T17:34:54Z"
-  }
+  },
+  "title_nl": "CISA stelt voor de CASM-database voor landelijke planning en coördinatie van noodcommunicatie voort te zetten"
  },
  {
   "id": "4bf2063b1245",
@@ -28035,7 +28110,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-09T17:34:54Z"
-  }
+  },
+  "title_nl": "ISA en PHM Society werken samen aan de ontwikkeling van standaarden voor industriële automatisering en prognostiek"
  },
  {
   "id": "59e30204e53a",
@@ -28121,7 +28197,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-09T17:34:54Z"
-  }
+  },
+  "title_nl": "Amerikaanse instanties waarschuwen dat aanvallen op koelingscontrollers branden en voorraadverliezen kunnen veroorzaken"
  },
  {
   "id": "3d5dfb277e1d",
@@ -28155,7 +28232,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-09T06:40:56Z"
-  }
+  },
+  "title_nl": "CISA signaleert MFA-omzeilingskwetsbaarheid in SonicWall SonicOS na meldingen van mogelijk misbruik"
  },
  {
   "id": "61841355e22c",
@@ -28269,7 +28347,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-08T19:45:55Z"
-  }
+  },
+  "title_nl": "Hall of Fame - Industriële cyberbeveiligingsexpert en community builder Mike Holcomb"
  },
  {
   "id": "4f1cb43783a3",
@@ -29097,7 +29176,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-06T18:01:16Z"
-  }
+  },
+  "title_nl": "D-Link waarschuwt voor meerdere zero-days in DGS-3130-serie switches"
  },
  {
   "id": "41d161578e3c",
@@ -29297,7 +29377,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-06T10:58:42Z"
-  }
+  },
+  "title_nl": "Bridewell meldt stijging van 80% in wereldwijde ransomware-slachtoffers, met de maakindustrie als belangrijkste doelwit in Q3 2026"
  },
  {
   "id": "509214834e54",
@@ -29327,7 +29408,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-06T10:58:42Z"
-  }
+  },
+  "title_nl": "CISA en federale partners signaleren blootgestelde OT-controllers nu cyberaanvallen de koelsystemen van supermarkten in heel Europa verstoren"
  },
  {
   "id": "0a36cfe63c0d",
@@ -29357,7 +29439,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-06T10:58:42Z"
-  }
+  },
+  "title_nl": "Australische risicoanalyse 2026 ziet AI als groeiende dreigingsversterker voor de beveiliging van kritieke infrastructuur"
  },
  {
   "id": "0dc24437cfa3",
@@ -29415,7 +29498,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-06T10:58:42Z"
-  }
+  },
+  "title_nl": "Brian Mazanec neemt waarnemend de rol van CISA-functionaris voor infrastructuurbeveiliging over, met ervaring in cyberincidentrespons en weerbaarheid"
  },
  {
   "id": "05a371093f4e",
@@ -29443,7 +29527,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-06T10:58:42Z"
-  }
+  },
+  "title_nl": "IonQ rondt overname van Elisity af om zero trust-beveiliging te combineren met post-quantumcryptografie en quantumsleuteldistributie"
  },
  {
   "id": "49b2ce788c2b",
@@ -29473,7 +29558,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-06T10:58:42Z"
-  }
+  },
+  "title_nl": "Abbott Risk Consulting treedt toe tot het ISASecure-programma van ISA om OT-cyberbeveiligingsadvies op basis van ISA/IEC 62443 uit te breiden"
  },
  {
   "id": "092890ea30ce",
@@ -29672,7 +29758,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-06T10:58:42Z"
-  }
+  },
+  "title_nl": "Amerikaanse instanties waarschuwen dat aanvallers koelsystemen die voedsel en medicijnen beschermen als doelwit nemen"
  },
  {
   "id": "fb80012b42c3",
@@ -30046,7 +30133,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-06T02:30:08Z"
-  }
+  },
+  "title_nl": "FBI en CISA waarschuwen voor cyberaanvallen op koelsystemen"
  },
  {
   "id": "0da6cf00fb54",
@@ -30273,7 +30361,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-05T22:02:19Z"
-  }
+  },
+  "title_nl": "Versterk koelsystemen nu, waarschuwen federale instanties kritieke infrastructuur-operators te midden van aanvallen"
  },
  {
   "id": "5977cc9f965b",
@@ -30985,7 +31074,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-05T15:31:32Z"
-  }
+  },
+  "title_nl": "VAPOR PANDA-hackers gebruiken multi-agent AI om overheids-, farmaceutische, halfgeleider- en defensie-organisaties aan te vallen"
  },
  {
   "id": "fdf82900c347",
@@ -31020,7 +31110,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-05T15:31:32Z"
-  }
+  },
+  "title_nl": "Gepatchte Zyxel GS1900-switches bleven open voor exploitatie in het wild (CVE-2026-107441)"
  },
  {
   "id": "076cfb0d59cc",
@@ -31050,7 +31141,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-05T15:31:32Z"
-  }
+  },
+  "title_nl": "OT-ISAC beschrijft cyberbeveiligingsrisico's in de luchtvaart rond passagiersreserveringssystemen, OT op luchthavens en communicatieprotocollen"
  },
  {
   "id": "618228a10065",
@@ -31080,7 +31172,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-05T15:31:32Z"
-  }
+  },
+  "title_nl": "OTCC wijst op AI-gedreven misbruik van kwetsbaarheden bij pleidooi voor een verlenging van de CISA 2015-wet met 10 jaar"
  },
  {
   "id": "5856d92a4ca6",
@@ -31110,7 +31203,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-05T15:31:46Z"
-  }
+  },
+  "title_nl": "Dragos benoemt SANS-veteraan Rob T. Lee tot eerste chief AI officer om de OT-cyberbeveiligingsstrategie te begeleiden"
  },
  {
   "id": "f3893c1774b0",
@@ -31373,7 +31467,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-05T15:31:46Z"
-  }
+  },
+  "title_nl": "Supply chain-aanval: BO Team in de infrastructuur van een softwareontwikkelaar"
  },
  {
   "id": "4f9bb7c1ff8e",
@@ -31889,7 +31984,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-04T23:42:54Z"
-  }
+  },
+  "title_nl": "Cyberaanval verstoort koelsystemen voor bloedopslag in Frankrijk"
  },
  {
   "id": "3632eace057e",
@@ -32453,7 +32549,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-04T18:00:36Z"
-  }
+  },
+  "title_nl": "Franse bloeddienst getroffen door Europese cyberaanvallen op koeling"
  },
  {
   "id": "afa392daaeea",
@@ -32483,7 +32580,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-04T18:00:55Z"
-  }
+  },
+  "title_nl": "Cyberaanval treft Franse bloedbanken"
  },
  {
   "id": "91da536348eb",
@@ -32571,7 +32669,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-04T18:00:55Z"
-  }
+  },
+  "title_nl": "WAGO: ongeautoriseerde accounttoegang via het herstelproces van inloggegevens"
  },
  {
   "id": "7885870b6407",
@@ -32886,7 +32985,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-04T18:00:55Z"
-  }
+  },
+  "title_nl": "NCSC Annual Review 2026 waarschuwt dat AI-aangedreven malware tegen 2028 kritieke infrastructuur in het Verenigd Koninkrijk zou kunnen treffen"
  },
  {
   "id": "2b8bde73c7b5",
@@ -33156,7 +33256,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-04T09:20:30Z"
-  }
+  },
+  "title_nl": "Phoenix Contact: beveiligingskwetsbaarheden in CodeMeter Runtime bij licentievalidatie in de PLCnext-firmware"
  },
  {
   "id": "b8310ecdbf5e",
@@ -33191,7 +33292,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-04T09:20:30Z"
-  }
+  },
+  "title_nl": "Phoenix Contact: beveiligingskwetsbaarheden in CodeMeter Runtime bij licentievalidatie voor SW-tools"
  },
  {
   "id": "0b18df8e4a80",
@@ -33225,7 +33327,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-04T09:20:30Z"
-  }
+  },
+  "title_nl": "Phoenix Contact: GSDX SignatureValue-verificatie, omzeiling van validatie van ondertekende plug-ins en path traversal-kwetsbaarheden in PLCnext Engineer-programmeersoftware"
  },
  {
   "id": "5236db77bd24",
@@ -33255,7 +33358,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-04T09:20:30Z"
-  }
+  },
+  "title_nl": "Australische CISC verscherpt richtlijnen voor risico's bij kritieke infrastructuur en roept op tot sterkere cyber- en supply chain-maatregelen"
  },
  {
   "id": "3353afa90ea5",
@@ -33344,7 +33448,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-04T09:20:30Z"
-  }
+  },
+  "title_nl": "ESET onthult Gorbag-cyberspionagecampagne gericht op Oekraïense overheidsinstanties, defensiesector en een transportknooppunt"
  },
  {
   "id": "1c830698b90e",
@@ -33403,7 +33508,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-04T09:20:30Z"
-  }
+  },
+  "title_nl": "Crytica Security werkt samen met Carahsoft om OT-dreigingsdetectie op apparaatniveau uit te breiden naar de Amerikaanse publieke sector"
  },
  {
   "id": "147cc0b2a5aa",
@@ -33435,7 +33541,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-04T09:20:30Z"
-  }
+  },
+  "title_nl": "Dispel sluit zich aan bij het door het Witte Huis gesteunde Project Lifeline 250 om externe toegang in plattelandsziekenhuizen te beveiligen"
  },
  {
   "id": "47b79b8218ef",
@@ -33465,7 +33572,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-04T09:20:30Z"
-  }
+  },
+  "title_nl": "IEC 62443 op de IT/OT-grens"
  },
  {
   "id": "bff677ae7782",
@@ -69127,70 +69235,6 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-10-19T09:38:40Z"
-  }
- },
- {
-  "id": "7084d83fc127",
-  "url": "https://certvde.com/en/advisories/VDE-2026-094/",
-  "title": "CODESYS Gateway Client - Uncontrolled Memory Allocation",
-  "excerpt": "[Advisory2026-11_VDE-2026-094] The CODESYS Gateway Client (CmpGatewayClient) is used by various CODESYS products to establish PLC communication via the CODESYS Gateway. Due to missing limits on memory allocations derived from a size field in a gateway response, a malicious gateway can cause excessive memory consumption in the client, resulting in a denial-of-service condition. The vulnerability can be exploited when an affected product connects to an attacker-controlled gateway.",
-  "source_id": "certvde",
-  "source": "CERT@VDE Advisories",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-09-30T10:00:00Z",
-  "fetched": "2026-10-19T09:38:19Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 60,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "CODESYS"
-   ],
-   "summary": {
-    "en": "CERT@VDE reports that the CODESYS Gateway Client can suffer denial of service via a malicious gateway response with an unlimited memory allocation size field.",
-    "nl": "CERT@VDE meldt dat de CODESYS Gateway Client denial of service kan ondervinden door een kwaadwillende gateway-respons met een onbeperkt geheugenallocatieveld."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-19T09:38:57Z"
-  }
- },
- {
-  "id": "023994d25220",
-  "url": "https://certvde.com/en/advisories/VDE-2026-097/",
-  "title": "CODESYS Control Runtime - Improper Synchronization in Monitoring",
-  "excerpt": "[Advisory2026-12_VDE-2026-097] The monitoring functionality of affected CODESYS Control runtime systems processes read and write requests to PLC application data sent by the CODESYS Development System and other clients such as HMIs. Due to improper synchronization in the CmpMonitor2 component when processing concurrent requests from multiple clients, incorrect data may be read or written, potentially resulting in unexpected behavior of the affected product. PLCs based on the CODESYS Runtime Toolkit or CODESYS Safety SIL2 are affected if they allow simultaneous access by two or more clients…",
-  "source_id": "certvde",
-  "source": "CERT@VDE Advisories",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-09-30T10:00:00Z",
-  "fetched": "2026-10-19T09:38:19Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 55,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "CODESYS"
-   ],
-   "summary": {
-    "en": "CERT@VDE reports improper synchronization in the CODESYS Control runtime monitoring component, which can cause incorrect data reads or writes when multiple clients send concurrent requests.",
-    "nl": "CERT@VDE meldt een onjuiste synchronisatie in de monitoringcomponent van de CODESYS Control runtime, waardoor onjuiste gegevens gelezen of geschreven kunnen worden bij gelijktijdige verzoeken."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-19T09:38:57Z"
   }
  }
 ]
