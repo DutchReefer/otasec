@@ -69192,37 +69192,5 @@
    "model": "claude-haiku-5-5",
    "at": "2026-10-19T09:38:57Z"
   }
- },
- {
-  "id": "74dec6ea4251",
-  "url": "https://ics-cert.kaspersky.com/advisories/2026/09/30/rockwell-automation-factorytalk-activation-manager-privilege-escalation/",
-  "title": "Rockwell Automation FactoryTalk Activation Manager. Privilege escalation",
-  "excerpt": "",
-  "source_id": "kaspersky-ics-cert",
-  "source": "Kaspersky ICS CERT",
-  "lang": "en",
-  "kind": "research",
-  "focus": "ot",
-  "published": "2026-09-29T21:00:00Z",
-  "fetched": "2026-10-19T09:38:18Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 50,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Rockwell Automation"
-   ],
-   "summary": {
-    "en": "Kaspersky ICS CERT reports a privilege escalation vulnerability in Rockwell Automation FactoryTalk Activation Manager.",
-    "nl": "Kaspersky ICS CERT meldt een privilege escalatie kwetsbaarheid in Rockwell Automation FactoryTalk Activation Manager."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-19T09:38:57Z"
-  }
  }
 ]
