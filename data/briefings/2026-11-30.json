@@ -1,0 +1,106 @@
+{
+ "date": "2026-11-30",
+ "published": "2026-11-30T11:43:04Z",
+ "model": "claude-sonnet-5-5",
+ "item_count": 8,
+ "i18n": {
+  "en": {
+   "title": "",
+   "intro": "A quiet Monday dominated by CERT@VDE advisories, led by a trio of CODESYS Control vulnerability notices affecting PLC runtimes. No active exploitation is reported in today's items."
+  },
+  "nl": {
+   "title": "",
+   "intro": "Een rustige maandag met vooral CERT@VDE-advisories, aangevoerd door drie CODESYS Control-meldingen over kwetsbaarheden in PLC-runtimes. In de items van vandaag wordt geen actief misbruik gemeld."
+  }
+ },
+ "stories": [
+  {
+   "sources": [
+    {
+     "id": "85738bea1a67",
+     "name": "CERT@VDE Advisories",
+     "url": "https://certvde.com/en/advisories/VDE-2026-169/",
+     "title": "CODESYS Control - multiple vulnerabilities"
+    },
+    {
+     "id": "02f808f54e0b",
+     "name": "CERT@VDE Advisories",
+     "url": "https://certvde.com/en/advisories/VDE-2026-170/",
+     "title": "CODESYS Control - multiple vulnerabilities in Linux/QNX platform adaptation layer"
+    },
+    {
+     "id": "e7bb57fa1914",
+     "name": "CERT@VDE Advisories",
+     "url": "https://certvde.com/en/advisories/VDE-2026-171/",
+     "title": "CODESYS Control RTE - multiple vulnerabilities"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "CODESYS Control advisories: remote code execution and denial-of-service flaws",
+     "summary": "CERT@VDE published three CODESYS advisories. Vulnerabilities in CODESYS Control allow an unauthenticated remote attacker to execute arbitrary code via crafted online service requests over the CODESYS online protocol, and authenticated attackers to probe for files or modify redundancy settings. Flaws in the Linux/QNX platform adaptation layer allow code execution on the PLC by an authenticated high-privileged attacker, and the network stack of CODESYS Control RTE can be crashed by an unauthenticated attacker with crafted TCP or UDP packets.",
+     "takeaway": "Inventory which PLCs and controllers run CODESYS Control, apply the vendor or supplier updates, and ensure the CODESYS protocol ports are not reachable from untrusted networks."
+    },
+    "nl": {
+     "heading": "CODESYS Control-advisories: kwetsbaarheden voor remote code execution en denial-of-service",
+     "summary": "CERT@VDE publiceerde drie CODESYS-advisories. Kwetsbaarheden in CODESYS Control laten een niet-geauthenticeerde aanvaller op afstand willekeurige code uitvoeren via speciaal samengestelde online service-verzoeken over het CODESYS-protocol, en geauthenticeerde aanvallers bestanden opsporen of redundantie-instellingen wijzigen. Fouten in de Linux/QNX platform adaptation layer maken code-uitvoering op de PLC mogelijk voor een geauthenticeerde aanvaller met hoge rechten, en de netwerkstack van CODESYS Control RTE kan door een niet-geauthenticeerde aanvaller met speciaal samengestelde TCP- of UDP-pakketten worden platgelegd.",
+     "takeaway": "Breng in kaart welke PLC's en controllers CODESYS Control draaien, installeer de updates van de leverancier en zorg dat de CODESYS-protocolpoorten niet vanaf onbetrouwbare netwerken bereikbaar zijn."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "ae9dd2890eab",
+     "name": "CERT@VDE Advisories",
+     "url": "https://certvde.com/en/advisories/VDE-2026-189/",
+     "title": "Welotec: nginx HTTP/2 Vulnerabilities in SMART EMS and SCEP"
+    },
+    {
+     "id": "ec5012a794c2",
+     "name": "CERT@VDE Advisories",
+     "url": "https://certvde.com/en/advisories/VDE-2026-130/",
+     "title": "MBS: Multiple security vulnerabilities in the UBR"
+    },
+    {
+     "id": "a84cd8c1918e",
+     "name": "CERT@VDE Advisories",
+     "url": "https://certvde.com/en/advisories/VDE-2026-177/",
+     "title": "Pilz: Multiple Products affected by Vulnerabilities in Wibu CodeMeter Runtime"
+    },
+    {
+     "id": "0c36eff22f96",
+     "name": "CERT@VDE Advisories",
+     "url": "https://certvde.com/en/advisories/VDE-2026-162/",
+     "title": "Lenze: EASY UI Designer including ASP.NET Core"
+    },
+    {
+     "id": "79c45d8431c2",
+     "name": "CERT@VDE Advisories",
+     "url": "https://certvde.com/en/advisories/VDE-2026-111/",
+     "title": "METTLER TOLEDO: Multiple Vulnerabilities in LabX Standard and Enterprise"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [
+    "CVE-2025-55315"
+   ],
+   "i18n": {
+    "en": {
+     "heading": "Other advisories: Welotec, MBS, Pilz, Lenze and METTLER TOLEDO",
+     "summary": "Welotec SMART EMS and SCEP bundle an nginx HTTP/2 implementation with two flaws that could allow memory corruption, service disruption or code execution if a HTTP/2 listener is reachable. The MBS Router connecting BACnet networks has firmware flaws before version 6.1.0.5 that allow authorized attackers to fully compromise the system. Pilz products are affected by vulnerabilities in the bundled Wibu CodeMeter Runtime, Lenze EASY UI Designer 1.9.0 ships ASP.NET Core Runtime 8.0.16 affected by CVE-2025-55315, and METTLER TOLEDO LabX Standard 21.3.22 to 21.4.25 has multiple flaws, with 21.5.26 addressing a number of them.",
+     "takeaway": "Check whether these products are in your environment, prioritise updates such as MBS firmware 6.1.0.5 or later and LabX 21.5.26, and note that some LabX flaws currently have no remediation."
+    },
+    "nl": {
+     "heading": "Overige advisories: Welotec, MBS, Pilz, Lenze en METTLER TOLEDO",
+     "summary": "Welotec SMART EMS en SCEP bevatten een nginx HTTP/2-implementatie met twee kwetsbaarheden die geheugencorruptie, verstoring van diensten of code-uitvoering kunnen mogelijk maken als een HTTP/2-listener bereikbaar is. De MBS Router voor BACnet-netwerken heeft firmwarefouten vóór versie 6.1.0.5 waarmee geautoriseerde aanvallers het systeem volledig kunnen overnemen. Pilz-producten worden geraakt door kwetsbaarheden in de meegeleverde Wibu CodeMeter Runtime, Lenze EASY UI Designer 1.9.0 levert ASP.NET Core Runtime 8.0.16 mee met CVE-2025-55315, en METTLER TOLEDO LabX Standard 21.3.22 tot 21.4.25 heeft meerdere kwetsbaarheden, waarvan een aantal is verholpen in 21.5.26.",
+     "takeaway": "Controleer of deze producten in uw omgeving staan, geef voorrang aan updates zoals MBS-firmware 6.1.0.5 of nieuwer en LabX 21.5.26, en houd er rekening mee dat voor sommige LabX-kwetsbaarheden nog geen oplossing beschikbaar is."
+    }
+   }
+  }
+ ]
+}

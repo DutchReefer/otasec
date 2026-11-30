@@ -1,5 +1,852 @@
 [
  {
+  "id": "d00aedf700b4",
+  "url": "https://www.security.nl/posting/963636/Ransomwaregroep+claimt+grote+datadiefstal+bij+Wolters+Kluwer?channel=rss",
+  "title": "Ransomwaregroep claimt grote datadiefstal bij Wolters Kluwer",
+  "excerpt": "Een ransomwaregroep claimt dat het terabytes aan data bij het Nederlandse softwarebedrijf Wolters Kluwer heeft gestolen. ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T11:37:21Z",
+  "fetched": "2026-11-30T11:41:36Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A ransomware group claims to have stolen terabytes of data from Dutch software company Wolters Kluwer.",
+    "nl": "Een ransomwaregroep claimt terabytes aan data te hebben gestolen bij het Nederlandse softwarebedrijf Wolters Kluwer."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-11-30T11:41:53Z"
+  }
+ },
+ {
+  "id": "33025494d86d",
+  "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+  "title": "Com group leader gets 14.5 years for blackmailing young girls",
+  "excerpt": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T11:24:10Z",
+  "fetched": "2026-11-30T11:41:35Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A leader of The Com cybercrime collective was sentenced to 14.5 years in prison for blackmailing young girls.",
+    "nl": "Een leider van het cybercrimecollectief The Com is veroordeeld tot 14,5 jaar gevangenisstraf voor afpersing van jonge meisjes."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-11-30T11:41:53Z"
+  }
+ },
+ {
+  "id": "ff794f200091",
+  "url": "https://www.security.nl/posting/963619/NCSC%3A+we+staan+op+kantelpunt+in+geschiedenis+van+cybersecurity?channel=rss",
+  "title": "NCSC: we staan op kantelpunt in geschiedenis van cybersecurity",
+  "excerpt": "Door de grote hoeveelheid legacycode in applicaties en de snelheid waarmee AI kwetsbaarheden in dit soort software weet te ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T11:08:02Z",
+  "fetched": "2026-11-30T11:41:36Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The Dutch NCSC warns that legacy code and fast AI vulnerability discovery put cybersecurity at a turning point.",
+    "nl": "Het Nederlandse NCSC waarschuwt dat legacycode en snelle AI-kwetsbaarheidsvinding cybersecurity op een kantelpunt brengen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-11-30T11:41:53Z"
+  }
+ },
+ {
+  "id": "ae9dd2890eab",
+  "url": "https://certvde.com/en/advisories/VDE-2026-189/",
+  "title": "Welotec: nginx HTTP/2 Vulnerabilities in SMART EMS and SCEP",
+  "excerpt": "[VDE-2026-189] Two vulnerabilities in the nginx HTTP/2 implementation bundled with SMART EMS and SCEP may allow an unauthenticated remote attacker to corrupt worker memory, disrupt services, or execute arbitrary code. Exploitation requires a reachable HTTP/2 listener. Code execution is possible if Address Space Layout Randomization (ASLR) is disabled or bypassed.",
+  "source_id": "certvde",
+  "source": "CERT@VDE Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-11-30T11:00:00Z",
+  "fetched": "2026-11-30T11:41:36Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 70,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Welotec"
+   ],
+   "summary": {
+    "en": "VDE advisory VDE-2026-189 reports two nginx HTTP/2 vulnerabilities in Welotec SMART EMS and SCEP that may allow unauthenticated remote attackers to disrupt services or execute code.",
+    "nl": "VDE-advies VDE-2026-189 meldt twee nginx HTTP/2-kwetsbaarheden in Welotec SMART EMS en SCEP waardoor onbevoegde aanvallers diensten kunnen verstoren of code kunnen uitvoeren."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-11-30T11:41:53Z"
+  }
+ },
+ {
+  "id": "ec5012a794c2",
+  "url": "https://certvde.com/en/advisories/VDE-2026-130/",
+  "title": "MBS: Multiple security vulnerabilities in the UBR",
+  "excerpt": "[VDE-2026-130] The MBS Router connect BACnet Networks. Several security vulnerabilities have been identified in the underlying firmware, affecting version before 6.1.0.5 Among other things, a CGI method is affected by insufficient input validation. These flaws allow authorized attackers to fully compromise the system",
+  "source_id": "certvde",
+  "source": "CERT@VDE Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-11-30T11:00:00Z",
+  "fetched": "2026-11-30T11:41:36Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 70,
+   "category": "advisory",
+   "sectors": [
+    "building"
+   ],
+   "vendors": [
+    "MBS"
+   ],
+   "summary": {
+    "en": "VDE advisory VDE-2026-130 reports multiple vulnerabilities in MBS UBR router firmware before 6.1.0.5 that allow attackers to fully compromise the BACnet gateway.",
+    "nl": "VDE-advies VDE-2026-130 meldt meerdere kwetsbaarheden in de firmware van de MBS UBR-router vóór 6.1.0.5 waarmee aanvallers het BACnet-systeem volledig kunnen overnemen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-11-30T11:41:53Z"
+  }
+ },
+ {
+  "id": "d0d9e6c69208",
+  "url": "https://www.helpnetsecurity.com/2026/11/30/runescape-disruption-data-breach/",
+  "title": "RuneScape maker Jagex confirms breach, resets authentication tokens",
+  "excerpt": "Jagex, the studio behind the popular fantasy multiplayer game RuneScape and the Old School RuneScape version, confirmed that users’ account information may have been accessed by attackers. More specifically, the potentially accessed information includes email addresses, hashed passwords, and authenticator token information (for those who use it for multi-factor authentication). “Our initial investigations indicate that no game information, payment details or other sensitive data has been exposed,” the company said on Saturday, but did not … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T10:58:13Z",
+  "fetched": "2026-11-30T11:41:35Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Jagex confirms attackers may have accessed RuneScape account data including emails, hashed passwords and authenticator tokens.",
+    "nl": "Jagex bevestigt dat aanvallers mogelijk toegang hebben gehad tot accountgegevens van RuneScape, waaronder e-mailadressen en gehashte wachtwoorden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-11-30T11:41:53Z"
+  }
+ },
+ {
+  "id": "19913dd9e82e",
+  "url": "https://www.helpnetsecurity.com/2026/11/30/linux-kernels-security-bug-reporting-guide/",
+  "title": "Linux kernel rewrites its security bug reporting rules",
+  "excerpt": "Linus Torvalds merged an update to the Linux kernel’s security bug reporting guide ahead of Linux 7.4-rc5. The update explains where to send reports, when to follow up, and why fixes for bugs found with AI tools are handled publicly. Willy Tarreau, who prepared the update, wrote that earlier revisions had left “certain topics being discussed in a somewhat inconsistent way at different places in the document.” The revised guide brings those instructions together. Which … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T10:57:11Z",
+  "fetched": "2026-11-30T11:41:35Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "guidance",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The Linux kernel security bug reporting guide was updated to consolidate instructions on reporting and handling AI-found bugs.",
+    "nl": "De beveiligingsrichtlijn voor het melden van bugs in de Linux-kernel is bijgewerkt en bundelt de instructies, ook voor door AI gevonden bugs."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-11-30T11:41:53Z"
+  }
+ },
+ {
+  "id": "1a7aa26c3e91",
+  "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+  "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+  "excerpt": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local testing, the registry's maintainers chained the flaw with a memory corruption bug in Ruby's regexp compiler and reached remote code execution, they said in an",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T10:43:14Z",
+  "fetched": "2026-11-30T11:41:34Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "RubyGems.org fixed a critical flaw that could let gem publishers feed malicious regular expressions and reach remote code execution.",
+    "nl": "RubyGems.org heeft een kritieke fout verholpen waardoor gempublicerders mogelijk remote code execution konden bereiken."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-11-30T11:41:53Z"
+  }
+ },
+ {
+  "id": "106670db2e43",
+  "url": "https://www.security.nl/posting/963615/Verkoop+van+priv%C3%A9chats+miljoenen+gebruikers+failliete+AI-dienst+dreigt+in+VS?channel=rss",
+  "title": "Verkoop van privéchats miljoenen gebruikers failliete AI-dienst dreigt in VS",
+  "excerpt": "De privéchats van miljoenen gebruikers van het failliete AI-bedrijf Character.ai dreigen in de Verenigde Staten bij opbod te ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T10:39:38Z",
+  "fetched": "2026-11-30T11:41:36Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Private chats of millions of users of bankrupt AI company Character.ai may be sold in the United States.",
+    "nl": "Privéchats van miljoenen gebruikers van het failliete AI-bedrijf Character.ai dreigen in de Verenigde Staten verkocht te worden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-11-30T11:41:53Z"
+  }
+ },
+ {
+  "id": "306b10c817d6",
+  "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+  "title": "RuneScape dev discloses breach, warns players to change passwords",
+  "excerpt": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T10:10:14Z",
+  "fetched": "2026-11-30T11:41:35Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Jagex discloses that attackers stole player data from RuneScape systems and advises players to change passwords.",
+    "nl": "Jagex meldt dat aanvallers spelersgegevens uit de RuneScape-systemen hebben gestolen en adviseert spelers hun wachtwoorden te wijzigen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-11-30T11:41:53Z"
+  }
+ },
+ {
+  "id": "ed6ff398477f",
+  "url": "https://www.security.nl/posting/963597/Toezichthouders%3A+chatbot+mag+geen+obstakel+zijn%2C+maar+moet+mensen+helpen?channel=rss",
+  "title": "Toezichthouders: chatbot mag geen obstakel zijn, maar moet mensen helpen",
+  "excerpt": "Chatbots die door bedrijven en overheidsorganisaties worden ingezet mogen geen obstakel zijn, maar moeten mensen echt helpen. ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T10:02:41Z",
+  "fetched": "2026-11-30T11:41:36Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "regulation",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Regulators state that chatbots used by companies and governments must help people rather than block them.",
+    "nl": "Toezichthouders stellen dat chatbots van bedrijven en overheden mensen moeten helpen in plaats van een obstakel vormen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-11-30T11:41:53Z"
+  }
+ },
+ {
+  "id": "85738bea1a67",
+  "url": "https://certvde.com/en/advisories/VDE-2026-169/",
+  "title": "CODESYS Control - multiple vulnerabilities",
+  "excerpt": "[Advisory2026-17_VDE-2026-169] Multiple vulnerabilities in the affected products allow an unauthenticated remote attacker to execute arbitrary code by sending specially crafted online service requests via the CODESYS online protocol. Additional vulnerabilities allow authenticated remote attackers to disclose whether selected files exist on the system, modify redundancy configuration settings or debug-related data, or cause denial-of-service conditions. Note: Within the CODESYS Development System V3, the simulation runtime is affected.",
+  "source_id": "certvde",
+  "source": "CERT@VDE Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-11-30T10:00:00Z",
+  "fetched": "2026-11-30T11:41:36Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 85,
+   "category": "advisory",
+   "sectors": [
+    "manufacturing"
+   ],
+   "vendors": [
+    "CODESYS"
+   ],
+   "summary": {
+    "en": "VDE advisory 2026-17 reports multiple CODESYS Control vulnerabilities allowing unauthenticated remote code execution via the online protocol.",
+    "nl": "VDE-advies 2026-17 meldt meerdere CODESYS Control-kwetsbaarheden waarmee onbevoegde externe aanvallers via het online protocol code kunnen uitvoeren."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-11-30T11:41:53Z"
+  }
+ },
+ {
+  "id": "0c36eff22f96",
+  "url": "https://certvde.com/en/advisories/VDE-2026-162/",
+  "title": "Lenze: EASY UI Designer including ASP.NET Core",
+  "excerpt": "[VDE-2026-162] Lenze-specific installation packages for EASY UI Designer 1.9.0 deploy ASP.NET Core Runtime 8.0.16. This runtime version is affected by CVE-2025-55315, a critical ASP.NET Core vulnerability. The affected component is used by the local web server required for simulation functionality within EASY UI Designer.",
+  "source_id": "certvde",
+  "source": "CERT@VDE Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-11-30T10:00:00Z",
+  "fetched": "2026-11-30T11:41:36Z",
+  "cves": [
+   "CVE-2025-55315"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 55,
+   "category": "advisory",
+   "sectors": [
+    "manufacturing"
+   ],
+   "vendors": [
+    "Lenze"
+   ],
+   "summary": {
+    "en": "VDE-2026-162 reports that Lenze EASY UI Designer 1.9.0 ships ASP.NET Core Runtime 8.0.16 affected by critical CVE-2025-55315.",
+    "nl": "VDE-2026-162 meldt dat Lenze EASY UI Designer 1.9.0 ASP.NET Core Runtime 8.0.16 bevat, getroffen door de kritieke CVE-2025-55315."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-11-30T11:41:53Z"
+  }
+ },
+ {
+  "id": "e7bb57fa1914",
+  "url": "https://certvde.com/en/advisories/VDE-2026-171/",
+  "title": "CODESYS Control RTE - multiple vulnerabilities",
+  "excerpt": "[Advisory2026-19_VDE-2026-171] Multiple vulnerabilities in the network stack of the CODESYS Control RTE allow an unauthenticated remote attacker to cause denial-of-service conditions by sending specially crafted TCP or UDP packets.",
+  "source_id": "certvde",
+  "source": "CERT@VDE Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-11-30T10:00:00Z",
+  "fetched": "2026-11-30T11:41:36Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 65,
+   "category": "advisory",
+   "sectors": [
+    "manufacturing"
+   ],
+   "vendors": [
+    "CODESYS"
+   ],
+   "summary": {
+    "en": "Advisory 2026-19 reports network stack vulnerabilities in CODESYS Control RTE that let unauthenticated attackers cause denial of service.",
+    "nl": "Advies 2026-19 meldt kwetsbaarheden in de netwerkstack van CODESYS Control RTE waarmee onbevoegde aanvallers denial of service kunnen veroorzaken."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-11-30T11:41:53Z"
+  }
+ },
+ {
+  "id": "02f808f54e0b",
+  "url": "https://certvde.com/en/advisories/VDE-2026-170/",
+  "title": "CODESYS Control - multiple vulnerabilities in Linux/QNX platform adaptation layer",
+  "excerpt": "[Advisory2026-18_VDE-2026-170] Multiple vulnerabilities exist in the Linux/QNX platform adaptation layer of the CODESYS Control Runtime System. An authenticated, high-privileged remote attacker may exploit these vulnerabilities by sending specially crafted requests via the CODESYS protocol to execute arbitrary code on the affected PLC. Additionally, an authenticated, low-privileged remote attacker could disclose some memory information from a log file. Note: All platforms other than Linux and QNX are not affected.",
+  "source_id": "certvde",
+  "source": "CERT@VDE Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-11-30T10:00:00Z",
+  "fetched": "2026-11-30T11:41:36Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 70,
+   "category": "advisory",
+   "sectors": [
+    "manufacturing"
+   ],
+   "vendors": [
+    "CODESYS"
+   ],
+   "summary": {
+    "en": "Advisory 2026-18 reports Linux/QNX platform layer vulnerabilities in CODESYS Control that let high-privileged authenticated attackers execute code on PLCs.",
+    "nl": "Advies 2026-18 meldt kwetsbaarheden in de Linux/QNX-platformlaag van CODESYS Control waarmee hoog bevoegde geauthenticeerde aanvallers code op PLC's kunnen uitvoeren."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-11-30T11:41:53Z"
+  }
+ },
+ {
+  "id": "1326f47b83d9",
+  "url": "https://www.helpnetsecurity.com/2026/11/30/madape-phishing-kit-microsoft-365-device-code/",
+  "title": "MadApe phishing kit steals Microsoft 365 access without ever asking for a password",
+  "excerpt": "A previously undocumented phishing kit called MadApe is giving its operators access to Microsoft 365 accounts without collecting a password on any of its phishing pages, Group-IB’s threat intelligence team has revealed. The kit abuses Microsoft’s Device Code authentication. If the sign-in completes and access controls allow it, the operators can receive an access token and, where supported, a refresh token, opening a path to the victim’s mailbox and files. Group-IB researchers Mansour Alhmoud and … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T09:52:24Z",
+  "fetched": "2026-11-30T11:41:35Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Group-IB reports the MadApe phishing kit abuses Microsoft 365 Device Code authentication to obtain access tokens without passwords.",
+    "nl": "Group-IB meldt dat de MadApe-phishingkit Microsoft 365 Device Code-authenticatie misbruikt om toegangstokens te verkrijgen zonder wachtwoorden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-11-30T11:41:53Z"
+  }
+ },
+ {
+  "id": "94b50173f11f",
+  "url": "https://www.security.nl/posting/963590/Kamervragen+over+hackbevoegdheid+van+Openbaar+Ministerie?channel=rss",
+  "title": "Kamervragen over hackbevoegdheid van Openbaar Ministerie",
+  "excerpt": "In de Tweede Kamer zijn vragen gesteld aan minister Van Weel van Justitie en Veiligheid over de hackbevoegdheid van het ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T09:41:10Z",
+  "fetched": "2026-11-30T11:41:36Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "regulation",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Dutch parliamentary questions were raised to the Minister of Justice about the hacking powers of the Public Prosecution Service.",
+    "nl": "In de Tweede Kamer zijn vragen gesteld aan de minister van Justitie over de hackbevoegdheid van het Openbaar Ministerie."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-11-30T11:41:53Z"
+  }
+ },
+ {
+  "id": "1fbaf34efd86",
+  "url": "https://www.security.nl/posting/963586/Wachtwoordmanager+pCloud+lekt+e-mailadressen+van+gebruikers?channel=rss",
+  "title": "Wachtwoordmanager pCloud lekt e-mailadressen van gebruikers",
+  "excerpt": "Softwarebedrijf pCloud is getroffen door een cyberaanval, waarbij aanvallers toegang hebben gekregen tot e-mailadressen van ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T09:18:18Z",
+  "fetched": "2026-11-30T11:41:36Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Cloud storage provider pCloud was hit by a cyberattack in which attackers accessed user email addresses.",
+    "nl": "Clouddienst pCloud is getroffen door een cyberaanval waarbij aanvallers toegang kregen tot e-mailadressen van gebruikers."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-11-30T11:41:53Z"
+  }
+ },
+ {
+  "id": "79c45d8431c2",
+  "url": "https://certvde.com/en/advisories/VDE-2026-111/",
+  "title": "METTLER TOLEDO: Multiple Vulnerabilities in LabX Standard and Enterprise",
+  "excerpt": "[VDE-2026-111] Multiple vulnerabilities have been identified in LabX Standard versions 21.3.22 to 21.4.25 that could affect the availability and reliability of the application. LabX Standard 21.5.26 addresses a number of the identified vulnerabilities, and customers are recommended to update to this version. Please note that for some of the identified vulnerabilities, no remediation is currently available. These vulnerabilities affect LabX Standard 21.5.26 and LabX Enterprise versions 21.4.25 through 21.5.26, and fixes will be provided in future releases.",
+  "source_id": "certvde",
+  "source": "CERT@VDE Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-11-30T09:00:00Z",
+  "fetched": "2026-11-30T11:41:36Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 45,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "METTLER TOLEDO"
+   ],
+   "summary": {
+    "en": "VDE-2026-111 reports multiple vulnerabilities in METTLER TOLEDO LabX Standard 21.3.22 to 21.4.25, with some lacking available fixes.",
+    "nl": "VDE-2026-111 meldt meerdere kwetsbaarheden in METTLER TOLEDO LabX Standard 21.3.22 tot 21.4.25, waarvoor voor sommige nog geen oplossing beschikbaar is."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-11-30T11:41:53Z"
+  }
+ },
+ {
+  "id": "a84cd8c1918e",
+  "url": "https://certvde.com/en/advisories/VDE-2026-177/",
+  "title": "Pilz: Multiple Products affected by Vulnerabilities in Wibu CodeMeter Runtime",
+  "excerpt": "[PPSA-2026-006] Several Pilz products include the third-party component Wibu CodeMeter Runtime, which is affected by multiple vulnerabilities.",
+  "source_id": "certvde",
+  "source": "CERT@VDE Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-11-30T09:00:00Z",
+  "fetched": "2026-11-30T11:41:36Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 60,
+   "category": "advisory",
+   "sectors": [
+    "manufacturing"
+   ],
+   "vendors": [
+    "Pilz",
+    "Wibu-Systems"
+   ],
+   "summary": {
+    "en": "Pilz advisory PPSA-2026-006 reports that several Pilz products include Wibu CodeMeter Runtime, which is affected by multiple vulnerabilities.",
+    "nl": "Pilz-advies PPSA-2026-006 meldt dat meerdere Pilz-producten Wibu CodeMeter Runtime bevatten, die door meerdere kwetsbaarheden is getroffen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-11-30T11:41:53Z"
+  }
+ },
+ {
+  "id": "3c050bdd70ef",
+  "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+  "title": "easyDNS data breach exposes customer personal info, AWS keys",
+  "excerpt": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T08:53:56Z",
+  "fetched": "2026-11-30T11:41:35Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Domain registrar easyDNS reports attackers stole some customer personal data and AWS keys after breaching its AWS account.",
+    "nl": "Domeinregistrar easyDNS meldt dat aanvallers persoonsgegevens van klanten en AWS-sleutels hebben gestolen na een inbraak in zijn AWS-account."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-11-30T11:42:01Z"
+  }
+ },
+ {
+  "id": "96cdaf4a86b7",
+  "url": "https://www.security.nl/posting/963583/Stichting+eist+van+Odido+minimaal+500+euro+voor+elk+slachtoffer+van+datalek?channel=rss",
+  "title": "Stichting eist van Odido minimaal 500 euro voor elk slachtoffer van datalek",
+  "excerpt": "Odido moet elk slachtoffer van het grote datalek minstens een schadevergoeding van 500 euro betalen, zo eist stichting CUIC ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T08:53:56Z",
+  "fetched": "2026-11-30T11:41:36Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Foundation CUIC demands at least 500 euro compensation from Odido for each victim of its large data breach.",
+    "nl": "Stichting CUIC eist van Odido minimaal 500 euro schadevergoeding voor elk slachtoffer van het grote datalek."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-11-30T11:42:01Z"
+  }
+ },
+ {
+  "id": "53c93a9854fb",
+  "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+  "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+  "excerpt": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T08:51:11Z",
+  "fetched": "2026-11-30T11:41:34Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 8,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "CloudSEK reports Godfather Tech, a commercial Android banking malware impersonating 182 banks and 38 crypto and payment platforms.",
+    "nl": "CloudSEK meldt Godfather Tech, commerciële Android-bankingmalware die zich voordoet als 182 banken en 38 crypto- en betaalplatformen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-11-30T11:42:01Z"
+  }
+ },
+ {
+  "id": "effc65e36fca",
+  "url": "https://www.security.nl/posting/963579/CSR%3A+het+kabinet+moet+internet+voor+alle+burgers+veiliger+maken?channel=rss",
+  "title": "CSR: het kabinet moet internet voor alle burgers veiliger maken",
+  "excerpt": "Het kabinet moet het internet voor alle burgers veiliger maken en digitale burgers niet aan hun lot overlaten. Dat stelt de ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T08:30:27Z",
+  "fetched": "2026-11-30T11:41:36Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The CSR calls on the Dutch cabinet to make the internet safer for all citizens.",
+    "nl": "De CSR roept het kabinet op het internet veiliger te maken voor alle burgers."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-11-30T11:42:01Z"
+  }
+ },
+ {
+  "id": "87e6fde4923c",
+  "url": "https://www.helpnetsecurity.com/2026/11/30/rene-christian-gehlen-city-of-zurich-cybersecurity/",
+  "title": "Zurich’s CISO on Microsoft 365, rogue AI projects and 3 a.m. incidents",
+  "excerpt": "In this Help Net Security interview, René Christian Gehlen, CISO for the City of Zürich, explains how a city whose security team works with police, hospitals and public transport decides where security money goes. He talks about risk-based budgeting, plans to test an open-source alternative to Microsoft 365, and how incentives draw project teams, including AI projects, toward the security team. He also covers incident reporting under Switzerland’s 24-hour rule and how the city competes … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T07:31:22Z",
+  "fetched": "2026-11-30T11:41:35Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 4,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "An interview with Zurich's CISO on risk-based budgeting, open-source alternatives to Microsoft 365 and incident reporting.",
+    "nl": "Een interview met de CISO van Zürich over risicogebaseerd budgetteren, open-source alternatieven voor Microsoft 365 en incidentmelding."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-11-30T11:42:01Z"
+  }
+ },
+ {
+  "id": "9b81ece8cf31",
+  "url": "https://www.helpnetsecurity.com/2026/11/30/ciso-cybersecurity-strategy-opportunity/",
+  "title": "Why the current security turmoil is CISOs’ best opportunity in years",
+  "excerpt": "Looking at recent headlines and news coverage, it is no wonder that many CISOs are feeling under pressure. Faced with the current tsunami of security breaches, supply chain issues, AI hacking tools, and the seemingly endless critical vulnerabilities, those of us working in cybersecurity have the following options open to us: 1) We can despair and question our choice of career and why we didn’t pick something less stressful like lion taming, or 2) We … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T06:00:43Z",
+  "fetched": "2026-11-30T11:41:35Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 3,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "An opinion piece argues that current breaches, supply chain issues and AI hacking tools give CISOs an opportunity.",
+    "nl": "Een opiniestuk stelt dat huidige datalekken, supply chain-problemen en AI-hackertools CISO's een kans bieden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-11-30T11:42:01Z"
+  }
+ },
+ {
+  "id": "3d5994da4325",
+  "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+  "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+  "excerpt": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0. \"An Erlang/OTP TLS client configured with full server authentication completes a",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T05:46:07Z",
+  "fetched": "2026-11-30T11:41:34Z",
+  "cves": [
+   "CVE-2026-124286"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Erlang/OTP"
+   ],
+   "summary": {
+    "en": "CVE-2026-124286, a critical flaw in the Erlang/OTP TLS client, could let attackers impersonate servers and intercept traffic.",
+    "nl": "CVE-2026-124286, een kritieke fout in de TLS-client van Erlang/OTP, kan aanvallers in staat stellen servers na te doen en verkeer te onderscheppen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-11-30T11:42:01Z"
+  }
+ },
+ {
+  "id": "302ca28daccd",
+  "url": "https://www.helpnetsecurity.com/2026/11/30/soc-team-retention-video/",
+  "title": "Building a SOC team that stays means giving analysts a career path",
+  "excerpt": "In this Help Net Security video, Doron Davidson, General Manager of CyberProof, explains how to build a SOC team people stay on. He says retention is not mainly an HR problem. Analysts leave when they stop learning, stop growing, or lose trust in management. Davidson describes three stages. First, in traditional SOCs, give people a career path with routes into threat hunting, detection engineering, DFIR, and consulting. CyberProof sees attrition of 8% to 16%, and … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T05:30:22Z",
+  "fetched": "2026-11-30T11:41:35Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 2,
+   "category": "guidance",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A video interview with CyberProof's general manager on retaining SOC analysts through career paths.",
+    "nl": "Een videointerview met de algemeen directeur van CyberProof over het behouden van SOC-analisten met loopbaanperspectief."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-11-30T11:42:01Z"
+  }
+ },
+ {
+  "id": "d36509afe3ca",
+  "url": "https://www.helpnetsecurity.com/2026/11/30/hottest-cybersecurity-open-source-tools-of-the-month-november-2026/",
+  "title": "Hottest cybersecurity open-source tools of the month: November 2026",
+  "excerpt": "Presented here is a curated selection of noteworthy open-source cybersecurity solutions that have drawn recognition for their ability to enhance security postures across diverse settings. Fireperf: Open-source network testing tool for firewalls and routers The IPFire project has released fireperf, an open-source measurement tool that opens connections at a fixed rate and reports what the device in the middle did with each one. It is free software aimed at administrators, developers and testers who evaluate … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T05:00:04Z",
+  "fetched": "2026-11-30T11:41:35Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 3,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A monthly roundup of open-source cybersecurity tools, including the fireperf firewall and router testing tool from IPFire.",
+    "nl": "Een maandelijks overzicht van open-source cybersecuritytools, waaronder het firewall- en routertestprogramma fireperf van IPFire."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-11-30T11:42:01Z"
+  }
+ },
+ {
   "id": "799fd92f1938",
   "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
   "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
@@ -69289,71 +70136,6 @@
    "summary": {
     "en": "VDE-2026-048: VEGAPULS Bluetooth products expose hashed credentials via an unsecured configuration interface, letting low-privilege users impersonate authorized users.",
     "nl": "VDE-2026-048: VEGAPULS Bluetooth-producten tonen gehashte inloggegevens via een onbeveiligde configuratie-interface, waardoor gebruikers met weinig rechten zich kunnen voordoen als bevoegde gebruikers."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-19T09:38:40Z"
-  }
- },
- {
-  "id": "578b06f12c73",
-  "url": "https://certvde.com/en/advisories/VDE-2025-081/",
-  "title": "WAGO: Multiple PLCs and Communication Components are Affected by multiple Vulnerabilities leading to RCE",
-  "excerpt": "[VDE-2025-081] Multiple WAGO devices are affected by CODESYS Control vulnerabilities. The affected WAGO firmware versions are <4.10.0 (FW32) and <4.10.0 (70).",
-  "source_id": "certvde",
-  "source": "CERT@VDE Advisories",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-01T10:00:00Z",
-  "fetched": "2026-10-19T09:38:19Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 75,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "WAGO",
-    "CODESYS"
-   ],
-   "summary": {
-    "en": "VDE-2025-081: Multiple WAGO PLCs and communication components are affected by CODESYS Control vulnerabilities leading to remote code execution; firmware below 4.10.0 is affected.",
-    "nl": "VDE-2025-081: Meerdere WAGO PLC's en communicatiecomponenten zijn getroffen door CODESYS Control-kwetsbaarheden die leiden tot remote code execution; firmware lager dan 4.10.0 is getroffen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-19T09:38:40Z"
-  }
- },
- {
-  "id": "1670323b6d09",
-  "url": "https://certvde.com/en/advisories/VDE-2025-102/",
-  "title": "WAGO: Multiple Devices are affected by a Vulnerability in BACnet IP Stack",
-  "excerpt": "[VDE-2025-102] Multiple WAGO devices are affected by a vulnerability in the dynamic creation of BACnet File Objects. The object name is used as a file path without sufficient validation and is not restricted to the intended directory, so relative paths can be used to reach files elsewhere in the file system.",
-  "source_id": "certvde",
-  "source": "CERT@VDE Advisories",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-01T10:00:00Z",
-  "fetched": "2026-10-19T09:38:19Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 55,
-   "category": "advisory",
-   "sectors": [
-    "building"
-   ],
-   "vendors": [
-    "WAGO"
-   ],
-   "summary": {
-    "en": "VDE-2025-102: Multiple WAGO devices have a BACnet IP stack flaw where unvalidated object names allow relative paths to reach files elsewhere in the file system.",
-    "nl": "VDE-2025-102: Meerdere WAGO-apparaten hebben een BACnet IP-stackfout waarbij niet-gevalideerde objectnamen relatieve paden toestaan naar bestanden elders in het bestandssysteem."
    },
    "model": "claude-haiku-5-5",
    "at": "2026-10-19T09:38:40Z"
