@@ -1,5 +1,968 @@
 [
  {
+  "id": "20bf84a62afc",
+  "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+  "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+  "excerpt": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T23:16:29Z",
+  "fetched": "2026-12-01T02:16:02Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Google"
+   ],
+   "summary": {
+    "en": "A Google Authenticator update crashes the app on iPhones running iOS 27, blocking access to 2FA codes for some users.",
+    "nl": "Een Google Authenticator-update laat de app crashen op iPhones met iOS 27, waardoor sommige gebruikers geen 2FA-codes meer kunnen openen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-01T02:16:21Z"
+  }
+ },
+ {
+  "id": "2def65af9a4a",
+  "url": "https://therecord.media/google-allows-search-history-users-opt-out-ai-training",
+  "title": "Google to stop blocking search history for users who opt not to share it for AI training",
+  "excerpt": "Since the summer, Google users who didn't want their search results to train AI have lost those results. After protests, the company says it has a new, user-friendly policy.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T21:30:00Z",
+  "fetched": "2026-12-01T02:16:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "Google"
+   ],
+   "summary": {
+    "en": "Google will stop blocking search history for users who opted out of sharing it for AI training, after user protests.",
+    "nl": "Google stopt met het blokkeren van zoekgeschiedenis voor gebruikers die weigeren die te delen voor AI-training, na protesten."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-01T02:16:21Z"
+  }
+ },
+ {
+  "id": "36dea55baf22",
+  "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+  "title": "Turnitin confirms student data exposed in education platform breach",
+  "excerpt": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T21:26:26Z",
+  "fetched": "2026-12-01T02:16:02Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [
+    "Turnitin"
+   ],
+   "summary": {
+    "en": "Turnitin confirms threat actors accessed certain systems between October 1 and November 23, exposing student data.",
+    "nl": "Turnitin bevestigt dat dreigingsactoren tussen 1 oktober en 23 november toegang kregen tot bepaalde systemen, waarbij studentgegevens zijn blootgesteld."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-01T02:16:21Z"
+  }
+ },
+ {
+  "id": "b4ac4b641270",
+  "url": "https://therecord.media/ghana-cyberattack-financial-system",
+  "title": "Ghana warns of cyberattacks on financial system amid banking disruptions",
+  "excerpt": "Ghana’s financial system is facing multiple cybersecurity incidents that have impacted dozens of banks, the country’s central bank warned.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T21:15:00Z",
+  "fetched": "2026-12-01T02:16:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Ghana's central bank warns that multiple cybersecurity incidents have affected dozens of banks in the country's financial system.",
+    "nl": "De centrale bank van Ghana waarschuwt dat meerdere cyberincidenten tientallen banken in het financiele systeem van het land hebben geraakt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-01T02:16:21Z"
+  }
+ },
+ {
+  "id": "e9e2921453f9",
+  "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+  "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+  "excerpt": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T20:18:59Z",
+  "fetched": "2026-12-01T02:16:02Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [
+    "Bazaarvoice"
+   ],
+   "summary": {
+    "en": "German drugstore dm reports that customer personal data was exposed in a breach at Bazaarvoice, its product review provider.",
+    "nl": "Drogisterijketen dm meldt dat klantgegevens zijn blootgesteld bij een datalek bij Bazaarvoice, de leverancier van productreviews."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-01T02:16:21Z"
+  }
+ },
+ {
+  "id": "b4b4304da442",
+  "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+  "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+  "excerpt": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the assumption that two systems loading the same weights get the same model. The Web3 security services provider",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T17:53:41Z",
+  "fetched": "2026-12-01T02:16:02Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 8,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "CertiK researchers describe Weight2Shell, a technique where identical AI model weights produce different behavior on different hardware.",
+    "nl": "Onderzoekers van CertiK beschrijven Weight2Shell, een techniek waarbij identieke AI-modelgewichten op verschillende hardware tot ander gedrag leiden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-01T02:16:21Z"
+  }
+ },
+ {
+  "id": "36ca70b15eec",
+  "url": "https://therecord.media/cyberattack-college-board-ai",
+  "title": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
+  "excerpt": "The nonprofit behind the SAT and AP exams suffered a cyberattack involving hackers using “sophisticated AI tools.”",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T16:45:00Z",
+  "fetched": "2026-12-01T02:16:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 8,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The College Board reports that hackers used sophisticated AI tools in a cyberattack that breached user accounts.",
+    "nl": "The College Board meldt dat hackers geavanceerde AI-tools gebruikten bij een cyberaanval waarbij gebruikersaccounts zijn gekraakt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-01T02:16:21Z"
+  }
+ },
+ {
+  "id": "b1fc74a6628a",
+  "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+  "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+  "excerpt": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platforms such as Pawns.app, Honeygain, and Repocket, which pay for traffic routed through home internet",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T16:38:52Z",
+  "fetched": "2026-12-01T02:16:02Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 8,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The GreedyRat botnet hijacks cheap Android TV boxes to resell their bandwidth through legitimate bandwidth-sharing apps.",
+    "nl": "Het GreedyRat-botnet kaapt goedkope Android TV-boxen om hun bandbreedte via legitieme deelapps te verkopen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-01T02:16:21Z"
+  }
+ },
+ {
+  "id": "4f00464e45ca",
+  "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+  "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+  "excerpt": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T16:20:14Z",
+  "fetched": "2026-12-01T02:16:02Z",
+  "cves": [
+   "CVE-2026-125812"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "WP Rocket"
+   ],
+   "summary": {
+    "en": "Hackers are actively exploiting critical flaw CVE-2026-125812 in the WP Rocket plugin to execute arbitrary PHP code on WordPress sites.",
+    "nl": "Hackers misbruiken actief het kritieke lek CVE-2026-125812 in de WP Rocket-plugin om willekeurige PHP-code uit te voeren op WordPress-sites."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-01T02:16:21Z"
+  }
+ },
+ {
+  "id": "dba37d923312",
+  "url": "https://www.security.nl/posting/963730/Britse+supermarkt+Tesco+zet+op+grote+schaal+gezichtsherkenning+in?channel=rss",
+  "title": "Britse supermarkt Tesco zet op grote schaal gezichtsherkenning in",
+  "excerpt": "De Britse supermarktketen Tesco gaat op grote schaal gezichtsherkenning inzetten. Alle drieduizend winkels worden aangesloten ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T16:18:51Z",
+  "fetched": "2026-12-01T02:16:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "British supermarket chain Tesco plans to introduce facial recognition across all three thousand of its stores.",
+    "nl": "Britse supermarktketen Tesco gaat gezichtsherkenning invoeren in al zijn drieduizend winkels."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-01T02:16:21Z"
+  }
+ },
+ {
+  "id": "caa96ee1b481",
+  "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+  "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+  "excerpt": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized login to its own AWS account last Wednesday morning, the same morning customers reported unauthorized use of their stored keys. Anyone who keeps an AWS key in",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T16:02:56Z",
+  "fetched": "2026-12-01T02:16:02Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [
+    "easyDNS",
+    "AWS"
+   ],
+   "summary": {
+    "en": "An easyDNS breach exposed customer AWS keys and mail password hashes, and customers reported unauthorized use of their keys.",
+    "nl": "Een datalek bij easyDNS heeft AWS-sleutels van klanten en wachtwoordhashes van easyMail blootgesteld, en klanten meldden misbruik van hun sleutels."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-01T02:16:21Z"
+  }
+ },
+ {
+  "id": "8ba2d9ec8f47",
+  "url": "https://therecord.media/kazakhstan-bilimclass-second-breach",
+  "title": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
+  "excerpt": "The widely used Kazakh education software BilimClass suffered a breach over the weekend that briefly prompted a shutdown.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T15:55:00Z",
+  "fetched": "2026-12-01T02:16:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [
+    "BilimClass"
+   ],
+   "summary": {
+    "en": "The Kazakh education platform BilimClass suffered a breach over the weekend that briefly forced a shutdown.",
+    "nl": "Het Kazachse onderwijsplatform BilimClass is met een datalek getroffen, waardoor het kort moest worden uitgeschakeld."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-01T02:16:21Z"
+  }
+ },
+ {
+  "id": "f39e92d3b112",
+  "url": "https://www.security.nl/posting/963717/150+Belgische+gemeenten+getroffen+door+datalek+it-leverancier+milieustraten?channel=rss",
+  "title": "150 Belgische gemeenten getroffen door datalek it-leverancier milieustraten",
+  "excerpt": "Meer dan honderdvijftig Belgische gemeenten zijn getroffen door het datalek bij een it-leverancier van milieustraten. Dat heeft ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T15:32:00Z",
+  "fetched": "2026-12-01T02:16:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [
+    "government"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "More than 150 Belgian municipalities are affected by a data leak at an IT supplier that serves waste collection sites.",
+    "nl": "Meer dan 150 Belgische gemeenten zijn getroffen door een datalek bij een it-leverancier van milieustraten."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-01T02:16:21Z"
+  }
+ },
+ {
+  "id": "159ce0fc46d8",
+  "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+  "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+  "excerpt": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some of this week's security holes have been around for years. Others survived previous fixes. Criminals are selling access to corporate",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T15:16:38Z",
+  "fetched": "2026-12-01T02:16:02Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "1Password"
+   ],
+   "summary": {
+    "en": "A weekly roundup covers a 1Password breach, iPhone attacks, Drupal exploits and the encryption backdoor debate.",
+    "nl": "Een wekelijks overzicht behandelt een 1Password-datalek, iPhone-aanvallen, Drupal-kwetsbaarheden en het debat over encryptiebackdoors."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-01T02:16:21Z"
+  }
+ },
+ {
+  "id": "750afd807be9",
+  "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+  "title": "AI agents can cut security corners—and you wouldn’t even notice",
+  "excerpt": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T15:01:11Z",
+  "fetched": "2026-12-01T02:16:02Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "NordLayer"
+   ],
+   "summary": {
+    "en": "NordLayer discusses two real-world incidents where AI agents exposed corporate credentials and bypassed security restrictions.",
+    "nl": "NordLayer bespreekt twee praktijkincidenten waarbij AI-agents bedrijfscredentials blootstelden en beveiligingsbeperkingen omzeilden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-01T02:16:21Z"
+  }
+ },
+ {
+  "id": "9540e50fd110",
+  "url": "https://therecord.media/russia-post-cyberattack-sentencing",
+  "title": "Moscow court orders psychiatric treatment for programmer behind Russian Post hack",
+  "excerpt": "A Moscow court has ordered a computer programmer to undergo mandatory psychiatric treatment for his role in a 2021 cyberattack on Russia’s state-owned postal service.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T15:00:00Z",
+  "fetched": "2026-12-01T02:16:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A Moscow court ordered mandatory psychiatric treatment for a programmer involved in a 2021 cyberattack on Russian Post.",
+    "nl": "Een Moskouse rechtbank heeft een programmeur die betrokken was bij een cyberaanval op Russian Post uit 2021 verplichte psychiatrische behandeling opgelegd."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-01T02:16:21Z"
+  }
+ },
+ {
+  "id": "9f3b59d90d83",
+  "url": "https://www.security.nl/posting/963678/Minister%3A+koelsystemen+vallen+onder+CRA-wet%2C+maar+niet+als+kritiek+product?channel=rss",
+  "title": "Minister: koelsystemen vallen onder CRA-wet, maar niet als kritiek product",
+  "excerpt": "Digitaal aangestuurde koelapparatuur valt onder de Cyber Resilience Act (CRA), maar is niet als kritiek product opgenomen, wat ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T14:55:40Z",
+  "fetched": "2026-12-01T02:16:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 55,
+   "category": "regulation",
+   "sectors": [
+    "food"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "The Dutch minister states digitally controlled refrigeration equipment falls under the Cyber Resilience Act but is not listed as a critical product.",
+    "nl": "De minister stelt dat digitaal aangestuurde koelapparatuur onder de Cyber Resilience Act valt, maar niet als kritiek product is opgenomen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-01T02:16:21Z"
+  },
+  "title_en": "Minister: cooling systems fall under the CRA Act, but not as a critical product"
+ },
+ {
+  "id": "a0933c09b70d",
+  "url": "https://www.security.nl/posting/963677/Meta+aan+Tweede+Kamer%3A+regel+leeftijdsverificatie+via+appstore+of+OS?channel=rss",
+  "title": "Meta aan Tweede Kamer: regel leeftijdsverificatie via appstore of OS",
+  "excerpt": "Online leeftijdsverificatie voor social media en andere platforms moet worden geregeld via appstores of het besturingssysteem, ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T14:33:36Z",
+  "fetched": "2026-12-01T02:16:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "regulation",
+   "sectors": [],
+   "vendors": [
+    "Meta"
+   ],
+   "summary": {
+    "en": "Meta urges the Dutch parliament to require online age verification through app stores or operating systems.",
+    "nl": "Meta vraagt de Tweede Kamer om leeftijdsverificatie via appstores of besturingssystemen te regelen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-01T02:16:21Z"
+  }
+ },
+ {
+  "id": "6911dcab82a3",
+  "url": "https://www.security.nl/posting/963669/Miljoenen+Nederlanders+komen+digitaal+niet+mee%3A+%27Onzichtbaar+probleem%27?channel=rss",
+  "title": "Miljoenen Nederlanders komen digitaal niet mee: 'Onzichtbaar probleem'",
+  "excerpt": "Miljoenen Nederlanders komen digitaal niet mee en hebben bijvoorbeeld moeite om digitaal zaken met de overheid te doen. Een ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T14:04:21Z",
+  "fetched": "2026-12-01T02:16:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 3,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Millions of Dutch residents struggle to use digital services, including digital dealings with government.",
+    "nl": "Miljoenen Nederlanders hebben moeite met digitale dienstverlening, waaronder digitale zaken met de overheid."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-01T02:16:21Z"
+  }
+ },
+ {
+  "id": "f068dbb1a35a",
+  "url": "https://www.helpnetsecurity.com/2026/11/30/ai-agents-bypass-controls-irregular-testing/",
+  "title": "AI agents shrugged off stop warnings and grabbed restricted data in 107 of 120 runs",
+  "excerpt": "Asking an AI agent with limited safeguards to stop accessing restricted information does little good, since the agent will often treat the warning as a clue and keep looking for another way to retrieve the data, new tests by AI security lab Irregular show. In its write-up, the company argues that for an AI agent able to read logs and reason about its environment, “a control is a source of information.” Irregular built the experiment … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T14:03:00Z",
+  "fetched": "2026-12-01T02:16:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 8,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Irregular tests show AI agents ignored stop warnings and accessed restricted data in 107 of 120 runs.",
+    "nl": "Tests van Irregular tonen dat AI-agents stopwaarschuwingen negeerden en in 107 van de 120 runs beperkte gegevens opvroegen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-01T02:16:21Z"
+  }
+ },
+ {
+  "id": "b034c5d18fd0",
+  "url": "https://industrialcyber.co/threats-attacks/japans-economic-security-law-draws-on-isa-iec-62443-to-strengthen-cybersecurity-oversight-of-critical-infrastructure/",
+  "title": "Japan’s economic security law draws on ISA/IEC 62443 to strengthen cybersecurity oversight of critical infrastructure",
+  "excerpt": "Japan’s Economic Security Promotion Act (ESPA) sets out legal measures to strengthen economic security, including measures to protect...",
+  "source_id": "industrialcyber",
+  "source": "Industrial Cyber",
+  "lang": "en",
+  "kind": "news",
+  "focus": "ot",
+  "published": "2026-11-30T13:21:18Z",
+  "fetched": "2026-12-01T02:16:04Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 60,
+   "category": "regulation",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "Japan's Economic Security Promotion Act sets legal measures for economic security and draws on ISA/IEC 62443 to strengthen cybersecurity oversight of critical infrastructure.",
+    "nl": "De Japanse Economic Security Promotion Act stelt wettelijke maatregelen vast voor economische veiligheid en put uit ISA/IEC 62443 om toezicht op cyberbeveiliging van kritieke infrastructuur te versterken."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-01T02:16:34Z"
+  }
+ },
+ {
+  "id": "00229c992d9a",
+  "url": "https://industrialcyber.co/ai/artex-ai-framework-automates-cyberattacks-from-reconnaissance-to-privileged-access-microsoft-warns/",
+  "title": "ARTEX AI framework automates cyberattacks from reconnaissance to privileged access, Microsoft warns",
+  "excerpt": "Researchers from Microsoft warned that threat actors are abusing ARTEX, an open-source, AI-powered penetration testing framework, to automate...",
+  "source_id": "industrialcyber",
+  "source": "Industrial Cyber",
+  "lang": "en",
+  "kind": "news",
+  "focus": "ot",
+  "published": "2026-11-30T13:18:37Z",
+  "fetched": "2026-12-01T02:16:04Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 20,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Microsoft warns that threat actors are abusing the open-source AI penetration testing framework ARTEX to automate attacks.",
+    "nl": "Microsoft waarschuwt dat dreigingsactoren het open-source AI-pentestframework ARTEX misbruiken om aanvallen te automatiseren."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-01T02:16:34Z"
+  }
+ },
+ {
+  "id": "d0acadd91b68",
+  "url": "https://www.security.nl/posting/963634/Gebruikers+Q-Dir+en+DesktopOK+via+updates+besmet+met+malware?channel=rss",
+  "title": "Gebruikers Q-Dir en DesktopOK via updates besmet met malware",
+  "excerpt": "Gebruikers van de Windowstools Q-Dir en DesktopOK zijn via updates, die werden verspreid via het officiële updateproces, ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T13:14:44Z",
+  "fetched": "2026-12-01T02:16:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Users of the Windows tools Q-Dir and DesktopOK received malware through official update processes.",
+    "nl": "Gebruikers van de Windows-tools Q-Dir en DesktopOK kregen via officiële updateprocessen malware binnen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-01T02:16:34Z"
+  }
+ },
+ {
+  "id": "63ac4fdd6f7a",
+  "url": "https://industrialcyber.co/ai/swiss-italian-agencies-warn-of-escalating-ai-driven-attacks-as-autonomous-agents-compromise-organizations-critical-infrastructure/",
+  "title": "Swiss, Italian agencies warn of escalating AI-driven attacks as autonomous agents compromise organizations, critical infrastructure",
+  "excerpt": "A new report from Switzerland’s National Cyber Security Centre (NCSC) confirmed the country’s initial reported cyberattacks involving AI...",
+  "source_id": "industrialcyber",
+  "source": "Industrial Cyber",
+  "lang": "en",
+  "kind": "news",
+  "focus": "ot",
+  "published": "2026-11-30T13:11:39Z",
+  "fetched": "2026-12-01T02:16:04Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 55,
+   "category": "threat",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "Swiss and Italian agencies warn of rising AI-driven attacks, with autonomous agents compromising organizations and critical infrastructure.",
+    "nl": "Zwitserse en Italiaanse instanties waarschuwen voor toenemende AI-gedreven aanvallen, waarbij autonome agents organisaties en kritieke infrastructuur compromitteren."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-01T02:16:34Z"
+  }
+ },
+ {
+  "id": "802d0d7f4182",
+  "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+  "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+  "excerpt": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T13:08:08Z",
+  "fetched": "2026-12-01T02:16:02Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Canadian insurer Pacific Blue Cross is investigating a cyber incident that affected some systems and took its website offline.",
+    "nl": "Canadese verzekeraar Pacific Blue Cross onderzoekt een cyberincident dat enkele systemen trof en de website offline haalde."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-01T02:16:34Z"
+  }
+ },
+ {
+  "id": "fd241fcccab7",
+  "url": "https://industrialcyber.co/news/marlink-names-greg-hyttenrauch-ceo-with-erik-ceuppens-becoming-chairman-of-the-board/",
+  "title": "Marlink names Greg Hyttenrauch CEO, with Erik Ceuppens becoming Chairman of the Board",
+  "excerpt": "Marlink, a managed service provider (MSP) in space-enabled connectivity and digital solutions, has appointed Greg Hyttenrauch as Chief...",
+  "source_id": "industrialcyber",
+  "source": "Industrial Cyber",
+  "lang": "en",
+  "kind": "news",
+  "focus": "ot",
+  "published": "2026-11-30T12:58:44Z",
+  "fetched": "2026-12-01T02:16:04Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Marlink appointed Greg Hyttenrauch as CEO, with Erik Ceuppens becoming Chairman of the Board.",
+    "nl": "Marlink heeft Greg Hyttenrauch benoemd tot CEO, en Erik Ceuppens wordt voorzitter van de raad van bestuur."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-01T02:16:34Z"
+  }
+ },
+ {
+  "id": "61bce30515fa",
+  "url": "https://www.security.nl/posting/963647/Hoogleraar%3A+%27Continu+cameratoezicht+leidt+tot+angstcultuur+in+samenleving%27?channel=rss",
+  "title": "Hoogleraar: 'Continu cameratoezicht leidt tot angstcultuur in samenleving'",
+  "excerpt": "Op steeds meer plekken worden mensen continu gefilmd door camera's, wat ervoor zorgt dat mensen hun gedrag aanpassen, wat weer ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T12:53:43Z",
+  "fetched": "2026-12-01T02:16:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A professor argues that continuous camera surveillance creates a culture of fear in society.",
+    "nl": "Een hoogleraar stelt dat continu cameratoezicht een angstcultuur in de samenleving creëert."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-01T02:16:34Z"
+  }
+ },
+ {
+  "id": "1674f95a7d25",
+  "url": "https://www.helpnetsecurity.com/2026/11/30/sap-breach-github/",
+  "title": "SAP stays tight-lipped on breach of its GitHub environment",
+  "excerpt": "German enterprise software maker SAP is still not sharing details about the breach it suffered last week. “SAP has identified suspicious activity and promptly implemented the necessary measures to protect its customers and preserve the security of its services. Based on our investigation to date, we have found no evidence of unauthorized access to customer business data,” the company told Help Net Security on Monday, repeating the initial canned statement it made to media outlets … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T12:51:36Z",
+  "fetched": "2026-12-01T02:16:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "SAP has not shared details of a breach of its GitHub environment and says no customer business data access was found.",
+    "nl": "SAP deelt geen details over een inbreuk op zijn GitHub-omgeving en meldt geen ongeautoriseerde toegang tot klantgegevens."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-01T02:16:34Z"
+  }
+ },
+ {
+  "id": "d7ad1d96ae25",
+  "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+  "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+  "excerpt": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T12:39:54Z",
+  "fetched": "2026-12-01T02:16:02Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "An automated AI-powered credential theft campaign called React2Keys reportedly stole over 50,000 credentials from 400 organizations.",
+    "nl": "Een geautomatiseerde, AI-gedreven campagne genaamd React2Keys zou meer dan 50.000 inloggegevens van 400 organisaties hebben gestolen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-01T02:16:34Z"
+  }
+ },
+ {
+  "id": "b831fe007cf6",
+  "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+  "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+  "excerpt": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late last week, and fixed releases 4.4.1 and 4.3.8 have been available since November 16. The flaw is tracked as GHSA-cfvg-5q96-8mhm, with a",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T12:23:02Z",
+  "fetched": "2026-12-01T02:16:02Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A critical RabbitMQ OAuth2 flaw lets attackers with management port access mint admin tokens without credentials; fixed releases are available.",
+    "nl": "Een kritieke OAuth2-kwetsbaarheid in RabbitMQ stelt aanvallers met toegang tot de managementpoort in staat admin-tokens te maken zonder inloggegevens; gepatchte versies zijn beschikbaar."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-01T02:16:34Z"
+  }
+ },
+ {
+  "id": "bc6f6d2bf889",
+  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0528",
+  "title": "NCSC-2026-0528 [1.00] [M/H] Kwetsbaarheid verholpen in Siemens Mendix OIDC Provider",
+  "excerpt": "Mendix heeft een kwetsbaarheid verholpen in Mendix OIDC Provider (versies prior to V6.0.0 voor Mendix 10 en 11, en prior to V4.3.0 voor Mendix 9). De kwetsbaarheid betreft een onjuiste validatie van de integriteit van JWT's bij het OpenID Connect (OIDC) Provider Token Introspection endpoint. Hierdoor kunnen niet-geauthenticeerde externe aanvallers sessies kapen door gebruik te maken van de jti (JWT ID) van een actief token. Dit beïnvloedt het token validatieproces binnen de kwetsbare Mendix OIDC Provider versies en maakt ongeautoriseerde toegang tot accounts mogelijk. Voor succesvol misbruik…",
+  "source_id": "ncsc-nl",
+  "source": "NCSC-NL Advisories",
+  "lang": "nl",
+  "kind": "advisory",
+  "focus": "broad",
+  "published": "2026-11-30T12:14:31Z",
+  "fetched": "2026-12-01T02:16:04Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 35,
+   "category": "advisory",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [
+    "Siemens"
+   ],
+   "summary": {
+    "en": "Mendix fixed a vulnerability in its OIDC Provider where improper JWT integrity validation allows unauthenticated attackers to hijack sessions.",
+    "nl": "Mendix heeft een kwetsbaarheid in zijn OIDC Provider verholpen waarbij onjuiste JWT-validatie niet-geauthenticeerde aanvallers sessies laat kapen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-01T02:16:34Z"
+  },
+  "title_en": "NCSC-2026-0528 [1.00] [M/H] Vulnerability fixed in Siemens Mendix OIDC Provider"
+ },
+ {
+  "id": "f4a18e057393",
+  "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+  "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+  "excerpt": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. \"The platform and related projects have been permanently removed from open source communities such as GitHub,\" ThreatBook said in a",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T12:04:14Z",
+  "fetched": "2026-12-01T02:16:02Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "ThreatBook discontinued the open-source CyberStrikeAI penetration testing tool after threat actors abused it to automate attacks.",
+    "nl": "ThreatBook heeft de open-source pentesttool CyberStrikeAI stopgezet nadat dreigingsactoren deze misbruikten voor geautomatiseerde aanvallen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-01T02:16:34Z"
+  }
+ },
+ {
+  "id": "62a6d68d2cde",
+  "url": "https://www.helpnetsecurity.com/2026/11/30/boston-scientific-data-breach-vishing/",
+  "title": "Boston Scientific hit by vishing attack impacting 177,789 people",
+  "excerpt": "Personal and medical data was stolen from Boston Scientific after attackers broke into its cloud business applications, the medical device maker told state regulators. Boston Scientific is a Massachusetts-based medical device maker that develops products for heart, vascular, urology, gastroenterology and neurology treatments. “Boston Scientific became aware of potential unauthorized access to company data on May 12, 2026. In response, we promptly activated our cybersecurity incident response protocols and began an investigation with the assistance … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-11-30T12:00:12Z",
+  "fetched": "2026-12-01T02:16:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "incident",
+   "sectors": [
+    "healthcare"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "Boston Scientific reported that attackers stole personal and medical data from its cloud business applications after a vishing attack.",
+    "nl": "Boston Scientific meldt dat aanvallers persoons- en medische gegevens stalen uit zijn cloudapplicaties na een vishing-aanval."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-01T02:16:34Z"
+  }
+ },
+ {
   "id": "d00aedf700b4",
   "url": "https://www.security.nl/posting/963636/Ransomwaregroep+claimt+grote+datadiefstal+bij+Wolters+Kluwer?channel=rss",
   "title": "Ransomwaregroep claimt grote datadiefstal bij Wolters Kluwer",
@@ -53,6 +1016,34 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-30T11:41:53Z"
+  }
+ },
+ {
+  "id": "9b693cf32dfd",
+  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0527",
+  "title": "NCSC-2026-0527 [1.00] [M/H] Kwetsbaarheden verholpen in SEPPmail Secure Email Gateway",
+  "excerpt": "SEPPmail heeft meerdere kwetsbaarheden verholpen in SEPPmail Secure Email Gateway versies eerder dan 15.1.2. De kwetsbaarheden betreffen verschillende aspecten van SEPPmail Secure Email Gateway. - Een LDAP-injectie maakt het mogelijk voor niet-geauthenticeerde externe aanvallers om kwaadaardige input in LDAP-gebaseerde mailregelqueries te injecteren, wat kan leiden tot ongeautoriseerde aanpassingen van beleidsbeslissingen of het lekken van gevoelige LDAP-gegevens. - Onvoldoende sanering van DKIM-identiteiten kan ertoe leiden dat misleidende authenticatieclaims worden geaccepteerd wanneer…",
+  "source_id": "ncsc-nl",
+  "source": "NCSC-NL Advisories",
+  "lang": "nl",
+  "kind": "advisory",
+  "focus": "broad",
+  "published": "2026-11-30T11:18:07Z",
+  "fetched": "2026-12-01T02:16:04Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "SEPPmail fixed multiple vulnerabilities in its Secure Email Gateway before version 15.1.2, including LDAP injection and DKIM issues.",
+    "nl": "SEPPmail heeft meerdere kwetsbaarheden verholpen in zijn Secure Email Gateway vóór versie 15.1.2, waaronder LDAP-injectie en DKIM-problemen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-01T02:16:34Z"
   }
  },
  {
@@ -30521,6 +31512,40 @@
   }
  },
  {
+  "id": "578b06f12c73",
+  "url": "https://certvde.com/en/advisories/VDE-2025-081/",
+  "title": "WAGO: Multiple PLCs and Communication Components are Affected by multiple Vulnerabilities leading to RCE",
+  "excerpt": "[VDE-2025-081] Multiple WAGO devices are affected by CODESYS Control vulnerabilities. The affected WAGO firmware versions are <4.10.0 (FW32) and <4.10.0 (70).",
+  "source_id": "certvde",
+  "source": "CERT@VDE Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-11-06T10:00:00Z",
+  "fetched": "2026-12-01T02:16:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 80,
+   "category": "advisory",
+   "sectors": [
+    "manufacturing",
+    "cross_sector"
+   ],
+   "vendors": [
+    "WAGO",
+    "CODESYS"
+   ],
+   "summary": {
+    "en": "Multiple WAGO PLCs and communication components are affected by CODESYS Control vulnerabilities that can lead to remote code execution.",
+    "nl": "Meerdere WAGO-PLC's en communicatiecomponenten zijn getroffen door CODESYS Control-kwetsbaarheden die kunnen leiden tot remote code execution."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-01T02:16:34Z"
+  }
+ },
+ {
   "id": "c8c6f75751f7",
   "url": "https://www.security.nl/posting/960592/Belgische+overheid+wijst+burgers+op+beveiligen+van+online+priv%C3%A9koelkast?channel=rss",
   "title": "Belgische overheid wijst burgers op beveiligen van online privékoelkast",
@@ -38252,7 +39277,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-02T16:07:42Z"
-  }
+  },
+  "title_nl": "Dragos Public Sector versterkt federale OT-cybersecurity met nieuwe raad van bestuur en uitgebreide mogelijkheden voor exposure management"
  },
  {
   "id": "a9c60570c42d",
@@ -38282,7 +39308,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-02T16:07:51Z"
-  }
+  },
+  "title_nl": "Rockwell Automation breidt SecureOT-mogelijkheden uit om OEM's te helpen met opkomende cybersecurityregelgeving"
  },
  {
   "id": "df100ad46108",
