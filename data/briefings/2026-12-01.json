@@ -1,0 +1,194 @@
+{
+ "date": "2026-12-01",
+ "published": "2026-12-01T19:36:18Z",
+ "model": "claude-sonnet-5-5",
+ "item_count": 10,
+ "i18n": {
+  "en": {
+   "title": "",
+   "intro": "Japan's largest power producer JERA reports a data breach, while AI-assisted attack tooling and OT remote access weaknesses dominate the security discussion. A new CODESYS advisory and several VDE and NCSC-NL advisories round out the day."
+  },
+  "nl": {
+   "title": "",
+   "intro": "JERA, de grootste stroomproducent van Japan, meldt een datalek, terwijl AI-gestuurde aanvalstools en zwakke plekken in OT-toegang op afstand de discussie bepalen. Daarnaast verschijnen een nieuwe CODESYS-advisory en meerdere VDE- en NCSC-NL-advisories."
+  }
+ },
+ "stories": [
+  {
+   "sources": [
+    {
+     "id": "f5fdefde0bb0",
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+     "title": "Japan's largest power company JERA hacked, operations unaffected"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Japan's largest power company JERA hit by data breach",
+     "summary": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. Operations were reported as unaffected.",
+     "takeaway": "Energy operators should check that IT breaches cannot reach OT networks and review which sensitive operational data sits on IT systems."
+    },
+    "nl": {
+     "heading": "Grootste Japanse energiebedrijf JERA getroffen door datalek",
+     "summary": "JERA, het grootste elektriciteitsproductiebedrijf van Japan, maakte in het weekend een datalek bekend nadat aanvallers binnendrongen en data stalen. De bedrijfsvoering zou niet zijn geraakt.",
+     "takeaway": "Energiebedrijven moeten controleren dat een IT-inbraak niet kan doorwerken naar OT-netwerken en nagaan welke gevoelige operationele data op IT-systemen staat."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "63ac4fdd6f7a",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/ai/swiss-italian-agencies-warn-of-escalating-ai-driven-attacks-as-autonomous-agents-compromise-organizations-critical-infrastructure/",
+     "title": "Swiss, Italian agencies warn of escalating AI-driven attacks as autonomous agents compromise organizations, critical infrastructure"
+    },
+    {
+     "id": "00229c992d9a",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/ai/artex-ai-framework-automates-cyberattacks-from-reconnaissance-to-privileged-access-microsoft-warns/",
+     "title": "ARTEX AI framework automates cyberattacks from reconnaissance to privileged access, Microsoft warns"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "AI-driven attacks: Swiss and Italian warnings, ARTEX framework abused",
+     "summary": "A report from Switzerland's NCSC confirmed the country's first reported cyberattacks involving AI, and Swiss and Italian agencies warn of escalating AI-driven attacks on organizations and critical infrastructure. Separately, Microsoft researchers warn that threat actors are abusing ARTEX, an open-source AI-powered penetration testing framework, to automate attacks.",
+     "takeaway": "Assume faster, automated reconnaissance against exposed systems and verify that remote access, segmentation and monitoring at the IT/OT boundary hold up."
+    },
+    "nl": {
+     "heading": "AI-gedreven aanvallen: waarschuwingen uit Zwitserland en Italië, misbruik van ARTEX",
+     "summary": "Een rapport van het Zwitserse NCSC bevestigt de eerste gemelde cyberaanvallen met AI in het land, en Zwitserse en Italiaanse instanties waarschuwen voor toenemende AI-gedreven aanvallen op organisaties en vitale infrastructuur. Daarnaast waarschuwen onderzoekers van Microsoft dat aanvallers ARTEX misbruiken, een open-source, AI-gestuurd pentestframework, om aanvallen te automatiseren.",
+     "takeaway": "Ga uit van snellere, geautomatiseerde verkenning van blootgestelde systemen en controleer of toegang op afstand, segmentatie en monitoring op de IT/OT-grens standhouden."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "3c25c649f5fa",
+     "name": "CERT@VDE Advisories",
+     "url": "https://certvde.com/en/advisories/VDE-2026-116/",
+     "title": "CODESYS Control - multiple vulnerabilities in CmpWebserver"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Update: new CODESYS Control advisory on CmpWebServer",
+     "summary": "CERT@VDE published an advisory on multiple vulnerabilities in the CmpWebServer component of the CODESYS Control Runtime, which provides browser-based visualizations for monitoring and controlling processes. Unauthenticated remote attackers could disclose process memory, cause denial-of-service conditions or crash the runtime.",
+     "takeaway": "Check whether CODESYS-based controllers expose their web visualization, restrict network access to it and apply the vendor fixes."
+    },
+    "nl": {
+     "heading": "Update: nieuwe CODESYS Control-advisory over CmpWebServer",
+     "summary": "CERT@VDE publiceerde een advisory over meerdere kwetsbaarheden in de CmpWebServer-component van de CODESYS Control Runtime, die browsergebaseerde visualisaties voor monitoring en besturing van processen biedt. Niet-geauthenticeerde aanvallers op afstand kunnen procesgeheugen lekken, denial-of-service veroorzaken of de runtime laten crashen.",
+     "takeaway": "Controleer of CODESYS-gebaseerde controllers hun webvisualisatie blootstellen, beperk de netwerktoegang ertoe en pas de fixes van de leverancier toe."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "8ff0b5573f3a",
+     "name": "CERT@VDE Advisories",
+     "url": "https://certvde.com/en/advisories/VDE-2026-120/",
+     "title": "Weidmueller: u-link VPN-Client affected by multiple vulnerabilities"
+    },
+    {
+     "id": "13f4110f7028",
+     "name": "CERT@VDE Advisories",
+     "url": "https://certvde.com/en/advisories/VDE-2026-164/",
+     "title": "METTLER TOLEDO: Statement on vulnerability in BIOS/UEFI PXE driver"
+    },
+    {
+     "id": "bc6f6d2bf889",
+     "name": "NCSC-NL Advisories",
+     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0528",
+     "title": "NCSC-2026-0528 [1.00] [M/H] Kwetsbaarheid verholpen in Siemens Mendix OIDC Provider"
+    }
+   ],
+   "source_count": 2,
+   "x_mentions": 0,
+   "cves": [
+    "CVE-2026-9763"
+   ],
+   "i18n": {
+    "en": {
+     "heading": "Other advisories: Weidmueller u-link, METTLER TOLEDO UEFI, Siemens Mendix",
+     "summary": "Weidmueller's u-link VPN-Client has multiple vulnerabilities that could allow arbitrary code execution or manipulation of the network configuration (VDE-2026-120). METTLER TOLEDO issued a statement on CVE-2026-9763, a high-severity BIOS/UEFI PXE driver flaw that may allow memory corruption and code execution in the UEFI environment, and is still assessing affected products. NCSC-NL reports a fixed flaw in Siemens Mendix OIDC Provider (NCSC-2026-0528) where improper JWT integrity validation could let unauthenticated attackers hijack sessions.",
+     "takeaway": "Match these advisories against your asset inventory, update Mendix OIDC Provider and the u-link client where used, and watch for METTLER TOLEDO guidance."
+    },
+    "nl": {
+     "heading": "Overige advisories: Weidmueller u-link, METTLER TOLEDO UEFI, Siemens Mendix",
+     "summary": "De u-link VPN-Client van Weidmueller kent meerdere kwetsbaarheden die uitvoering van willekeurige code of manipulatie van de netwerkconfiguratie mogelijk maken (VDE-2026-120). METTLER TOLEDO publiceerde een statement over CVE-2026-9763, een ernstige kwetsbaarheid in de BIOS/UEFI PXE-driver die geheugencorruptie en code-uitvoering in de UEFI-omgeving kan toestaan; de impact op producten wordt nog onderzocht. NCSC-NL meldt een verholpen kwetsbaarheid in Siemens Mendix OIDC Provider (NCSC-2026-0528) waarbij onjuiste validatie van JWT-integriteit niet-geauthenticeerde aanvallers sessies laat kapen.",
+     "takeaway": "Leg deze advisories naast uw assetinventaris, update Mendix OIDC Provider en de u-link client waar die wordt gebruikt en let op nadere uitleg van METTLER TOLEDO."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "9913c23f4fb4",
+     "name": "Waterfall Security",
+     "url": "https://waterfall-security.com/ot-insights-center/ot-cybersecurity-insights-center/13-ways-to-break-secure-ot-remote-access/",
+     "title": "13 Ways to Break Secure OT Remote Access"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Research: 13 attacks on secure OT remote access architectures",
+     "summary": "Waterfall Security's Andrew Ginter runs 13 attacks against the four Secure Remote Access architectures in widespread use today. He compares how each architecture holds up.",
+     "takeaway": "Review which remote access architecture your OT environment relies on and test it against realistic attack scenarios."
+    },
+    "nl": {
+     "heading": "Onderzoek: 13 aanvallen op architecturen voor veilige OT-toegang op afstand",
+     "summary": "Andrew Ginter van Waterfall Security voert 13 aanvallen uit op de vier meest gebruikte architecturen voor veilige toegang op afstand en vergelijkt hoe goed elk ervan standhoudt.",
+     "takeaway": "Bekijk op welke architectuur voor toegang op afstand uw OT-omgeving leunt en toets die aan realistische aanvalsscenario's."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "b034c5d18fd0",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/threats-attacks/japans-economic-security-law-draws-on-isa-iec-62443-to-strengthen-cybersecurity-oversight-of-critical-infrastructure/",
+     "title": "Japan’s economic security law draws on ISA/IEC 62443 to strengthen cybersecurity oversight of critical infrastructure"
+    },
+    {
+     "id": "9f3b59d90d83",
+     "name": "Security.NL",
+     "url": "https://www.security.nl/posting/963678/Minister%3A+koelsystemen+vallen+onder+CRA-wet%2C+maar+niet+als+kritiek+product?channel=rss",
+     "title": "Minister: koelsystemen vallen onder CRA-wet, maar niet als kritiek product"
+    }
+   ],
+   "source_count": 2,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Regulation: Japan's ESPA draws on IEC 62443, Dutch minister on CRA and cooling systems",
+     "summary": "Japan's Economic Security Promotion Act sets legal measures to strengthen economic security and draws on ISA/IEC 62443 for cybersecurity oversight of critical infrastructure. In the Netherlands, a minister stated that digitally controlled cooling equipment falls under the Cyber Resilience Act but is not listed as a critical product.",
+     "takeaway": "Asset owners should track how IEC 62443 and the CRA shape supplier requirements and ask vendors how their products will comply."
+    },
+    "nl": {
+     "heading": "Regelgeving: Japanse ESPA put uit IEC 62443, Nederlandse minister over CRA en koelsystemen",
+     "summary": "De Japanse Economic Security Promotion Act bevat wettelijke maatregelen voor economische veiligheid en put uit ISA/IEC 62443 voor cybersecuritytoezicht op vitale infrastructuur. In Nederland stelde een minister dat digitaal aangestuurde koelapparatuur onder de Cyber Resilience Act valt, maar niet als kritiek product is aangemerkt.",
+     "takeaway": "Asset owners doen er goed aan te volgen hoe IEC 62443 en de CRA eisen aan leveranciers vormgeven en bij leveranciers na te vragen hoe hun producten gaan voldoen."
+    }
+   }
+  }
+ ]
+}
