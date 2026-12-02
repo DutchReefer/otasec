@@ -1,0 +1,199 @@
+{
+ "date": "2026-12-02",
+ "published": "2026-12-02T16:15:07Z",
+ "model": "claude-sonnet-5-5",
+ "item_count": 10,
+ "i18n": {
+  "en": {
+   "title": "",
+   "intro": "Today's briefing is led by new reporting on CyberAv3ngers moving to multi-vendor OT attacks, along with cyber incidents hitting a Ukrainian utility, the Port of Rotterdam and German transport ticketing. VDE advisories cover Janitza GridVis and Phoenix Contact devices."
+  },
+  "nl": {
+   "title": "",
+   "intro": "De briefing van vandaag opent met nieuwe berichtgeving over CyberAv3ngers, dat overstapt op OT-aanvallen op meerdere leveranciers. Daarnaast zijn er incidenten bij een Oekraïens energiebedrijf, het Havenbedrijf Rotterdam en Duitse ticketing voor openbaar vervoer, plus VDE-advisories over Janitza GridVis en Phoenix Contact."
+  }
+ },
+ "stories": [
+  {
+   "sources": [
+    {
+     "id": "3f100e5f9448",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/ransomware/cyberav3ngers-evolve-to-multi-vendor-ot-attacks-targeting-plc-logic-and-safety-controls-at-critical-infrastructure-sites/",
+     "title": "CyberAv3ngers evolve to multi-vendor OT attacks, targeting PLC logic and safety controls at critical infrastructure sites"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "CyberAv3ngers evolve to multi-vendor OT attacks on PLC logic and safety controls",
+     "summary": "Researchers at Palo Alto Networks' Unit 42 detailed a group it tracks as TGR-STA-1128, also known as CyberAv3ngers. According to the report, the group has moved to multi-vendor OT attacks that target PLC logic and safety controls at critical infrastructure sites.",
+     "takeaway": "Check that PLCs and safety systems are not reachable from the internet or IT networks, and monitor for unauthorized logic changes."
+    },
+    "nl": {
+     "heading": "CyberAv3ngers breiden uit naar OT-aanvallen op meerdere leveranciers, gericht op PLC-logica en veiligheidsfuncties",
+     "summary": "Onderzoekers van Unit 42 van Palo Alto Networks beschrijven een groep die zij volgen als TGR-STA-1128, ook bekend als CyberAv3ngers. Volgens het rapport is de groep overgestapt op OT-aanvallen op meerdere leveranciers, gericht op PLC-logica en veiligheidsfuncties bij kritieke infrastructuur.",
+     "takeaway": "Controleer dat PLC's en veiligheidssystemen niet bereikbaar zijn vanaf internet of IT-netwerken, en monitor op ongeautoriseerde wijzigingen in de logica."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "67b632145e3e",
+     "name": "The Record",
+     "url": "https://therecord.media/russia-kyiv-cyberattack-electricity",
+     "title": "Russian hackers target Kyiv electric utility website amid widespread power outages"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Russian hackers target Kyiv electric utility website during power outages",
+     "summary": "Russian hackers targeted the website of Kyiv's electricity distribution company. This disrupted a service residents rely on to navigate prolonged outages caused by Russian strikes on Ukraine's energy infrastructure.",
+     "takeaway": "Make sure customer-facing outage and information services are resilient and have fallback channels, separate from operational systems."
+    },
+    "nl": {
+     "heading": "Russische hackers richten zich op website van Kyivs energiedistributeur tijdens stroomstoringen",
+     "summary": "Russische hackers hebben de website van het distributiebedrijf voor elektriciteit in Kyiv aangevallen. Hierdoor werd een dienst verstoord waarop inwoners vertrouwen tijdens langdurige stroomstoringen als gevolg van Russische aanvallen op de Oekraïense energie-infrastructuur.",
+     "takeaway": "Zorg dat klantgerichte storings- en informatiediensten weerbaar zijn en alternatieve kanalen hebben, losgekoppeld van operationele systemen."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "365a930a916e",
+     "name": "Security.NL",
+     "url": "https://www.security.nl/posting/964130/Havenbedrijf+Rotterdam+getroffen+door+cyberincident%2C+data+personeel+ingezien?channel=rss",
+     "title": "Havenbedrijf Rotterdam getroffen door cyberincident, data personeel ingezien"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Port of Rotterdam hit by cyber incident, staff data accessed",
+     "summary": "The Port of Rotterdam Authority has been hit by a cyber incident in which attackers also gained access to personal data of staff.",
+     "takeaway": "Port and logistics operators should review access controls and segmentation between corporate IT, HR data and operational systems."
+    },
+    "nl": {
+     "heading": "Havenbedrijf Rotterdam getroffen door cyberincident, personeelsgegevens ingezien",
+     "summary": "Het Havenbedrijf Rotterdam is getroffen door een cyberincident. Daarbij hebben aanvallers ook toegang gekregen tot persoonsgegevens van personeel.",
+     "takeaway": "Haven- en logistieke organisaties doen er goed aan toegangsbeheer en segmentatie tussen kantoor-IT, HR-gegevens en operationele systemen te toetsen."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "f44e1daaaf0a",
+     "name": "The Record",
+     "url": "https://therecord.media/germany-transit-cyberattack-ticketing-system-disrupted",
+     "title": "German public transportation apps disrupted for week after suspected cyberattack"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "German public transport apps disrupted for a week after suspected cyberattack",
+     "summary": "INIT Cloud Solutions, the technology company behind some major German transportation ticketing services, confirmed a security incident. Public transportation apps have been disrupted for a week after the suspected cyberattack.",
+     "takeaway": "Review your dependency on third-party cloud and ticketing providers and agree on incident communication and fallback arrangements."
+    },
+    "nl": {
+     "heading": "Duitse apps voor openbaar vervoer een week verstoord na vermoedelijke cyberaanval",
+     "summary": "INIT Cloud Solutions, het technologiebedrijf achter enkele grote Duitse ticketingdiensten voor openbaar vervoer, heeft een beveiligingsincident bevestigd. Apps voor openbaar vervoer zijn na de vermoedelijke cyberaanval een week verstoord.",
+     "takeaway": "Breng de afhankelijkheid van externe cloud- en ticketingleveranciers in kaart en maak afspraken over incidentcommunicatie en noodprocedures."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "d7c457bb6f49",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/cisa/cisa-warns-agentic-offensive-frameworks-accelerate-cyber-intrusions-urging-stronger-defenses-across-critical-infrastructure/",
+     "title": "CISA warns agentic offensive frameworks accelerate cyber intrusions, urging stronger defenses across critical infrastructure"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Update: CISA warns agentic offensive frameworks accelerate intrusions",
+     "summary": "Following earlier AI-driven attack warnings, CISA published an alert on Tuesday saying threat actors are using agentic offensive frameworks to speed up cyber intrusions. It urges stronger defenses across critical infrastructure.",
+     "takeaway": "Shorten patch and detection cycles for internet-facing and remote access systems, assuming attackers move faster."
+    },
+    "nl": {
+     "heading": "Update: CISA waarschuwt dat agentic offensieve frameworks inbraken versnellen",
+     "summary": "In vervolg op eerdere waarschuwingen over AI-gedreven aanvallen publiceerde CISA dinsdag een alert dat dreigingsactoren agentic offensieve frameworks gebruiken om inbraken te versnellen. Het agentschap dringt aan op sterkere verdediging in de kritieke infrastructuur.",
+     "takeaway": "Verkort patch- en detectiecycli voor systemen die aan internet hangen en voor remote toegang, uitgaande van snellere aanvallers."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "99f5e6917ad4",
+     "name": "CERT@VDE Advisories",
+     "url": "https://certvde.com/en/advisories/VDE-2026-181/",
+     "title": "Janitza: GridVis is affected by multiple vulnerabilities"
+    },
+    {
+     "id": "4556828f579e",
+     "name": "CERT@VDE Advisories",
+     "url": "https://certvde.com/en/advisories/VDE-2026-151/",
+     "title": "Phoenix Contact: PHP2Shell in TC ROUTER 4xxx, FL TIMESERVER NTP, TC EXTENDER 6004, TC EXTENDER 4001 and SCX xPOE devices"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Other advisories: Janitza GridVis and Phoenix Contact PHP2Shell",
+     "summary": "CERT@VDE reports that an unauthenticated remote attacker could exploit Janitza GridVis flaws to reach restricted endpoints or potentially gain remote code execution (VDE-2026-181). Separately, two PHP memory-handling vulnerabilities can lead to RCE in Phoenix Contact TC ROUTER 4xxx, FL TIMESERVER NTP, TC EXTENDER 6004, TC EXTENDER 4001 and SCX xPOE devices (VDE-2026-151).",
+     "takeaway": "Check whether these products are in your environment, apply vendor fixes or mitigations, and restrict network access to them."
+    },
+    "nl": {
+     "heading": "Overige advisories: Janitza GridVis en Phoenix Contact PHP2Shell",
+     "summary": "CERT@VDE meldt dat een niet-geauthenticeerde aanvaller op afstand kwetsbaarheden in Janitza GridVis kan misbruiken om beperkte endpoints te benaderen of mogelijk code op afstand uit te voeren (VDE-2026-181). Daarnaast kunnen twee kwetsbaarheden in het geheugenbeheer van PHP leiden tot RCE in Phoenix Contact TC ROUTER 4xxx, FL TIMESERVER NTP, TC EXTENDER 6004, TC EXTENDER 4001 en SCX xPOE (VDE-2026-151).",
+     "takeaway": "Controleer of deze producten in uw omgeving staan, pas de maatregelen of updates van de leverancier toe en beperk de netwerktoegang ertoe."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "adfaa5e801df",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/reports/takepoint-finds-industrial-organizations-struggle-to-link-ot-cyber-risks-with-operational-consequences-recovery-readiness/",
+     "title": "Takepoint finds industrial organizations struggle to link OT cyber risks with operational consequences, recovery readiness"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Takepoint: industrial firms struggle to link OT cyber risk to operational consequences",
+     "summary": "Research from Takepoint finds industrial organizations are getting better at counting what they own but worse at saying what an attack on those assets would mean. It also points to gaps in recovery readiness.",
+     "takeaway": "Map critical assets to operational impact and test recovery procedures, not just asset inventories."
+    },
+    "nl": {
+     "heading": "Takepoint: industriële organisaties worstelen met koppeling van OT-cyberrisico aan operationele gevolgen",
+     "summary": "Onderzoek van Takepoint laat zien dat industriële organisaties beter worden in het inventariseren van wat ze bezitten, maar slechter in het benoemen van de gevolgen van een aanval daarop. Ook wijst het onderzoek op hiaten in herstelbereidheid.",
+     "takeaway": "Koppel kritieke assets aan operationele impact en test herstelprocedures, in plaats van alleen een assetinventaris bij te houden."
+    }
+   }
+  }
+ ]
+}
