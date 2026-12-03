@@ -1,5 +1,1739 @@
 [
  {
+  "id": "a343d4849828",
+  "url": "https://therecord.media/rotterdam-port-cyberattack-data",
+  "title": "Port of Rotterdam investigating theft of employee data",
+  "excerpt": "The Port of Rotterdam said it recently suffered a cyberattack that gave hackers access to the personal information of its employees.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T17:45:00Z",
+  "fetched": "2026-12-03T18:15:00Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "incident",
+   "sectors": [
+    "transport"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "The Port of Rotterdam reported a cyberattack that gave hackers access to employees' personal information.",
+    "nl": "De Haven van Rotterdam meldde een cyberaanval waarbij hackers toegang kregen tot persoonlijke gegevens van medewerkers."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:21Z"
+  }
+ },
+ {
+  "id": "958f70a8eb98",
+  "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+  "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+  "excerpt": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. The one requirement is network access to the controller's online services, the interface used to program and manage it. Thirteen of the 26 affected products have a fixed version",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T17:43:10Z",
+  "fetched": "2026-12-03T18:14:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 95,
+   "category": "advisory",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [
+    "CODESYS"
+   ],
+   "summary": {
+    "en": "A critical CODESYS Control flaw allows code execution on PLCs without a password or user action, requiring only network access to online services. Thirteen of 26 affected products have a fix.",
+    "nl": "Een kritieke kwetsbaarheid in CODESYS Control maakt code-uitvoering op PLC's mogelijk zonder wachtwoord of gebruikersactie, alleen via netwerktoegang. Dertien van de 26 getroffen producten hebben een oplossing."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:21Z"
+  }
+ },
+ {
+  "id": "a6e8cbd7c6ce",
+  "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+  "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+  "excerpt": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload. The campaign, according to Island, has been active since September 25, 2026, and spans four waves and eight packages, with the attacker progressively iterating its evasion",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T17:24:41Z",
+  "fetched": "2026-12-03T18:14:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A campaign uses malicious PyPI packages that unlock hidden malware based on the victim's Python dependencies.",
+    "nl": "Een campagne gebruikt kwaadaardige PyPI-pakketten die verborgen malware activeren op basis van de Python-afhankelijkheden van het slachtoffer."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:21Z"
+  }
+ },
+ {
+  "id": "e1d559ef09a5",
+  "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+  "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+  "excerpt": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it before it runs. In an isolated test, the",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T17:04:49Z",
+  "fetched": "2026-12-03T18:14:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Malicious fake MCP servers on GitHub deliver crypto-stealing malware to users of AI coding agents on Windows.",
+    "nl": "Kwaadaardige nep-MCP-servers op GitHub verspreiden crypto-stelende malware naar gebruikers van AI-codeeragents op Windows."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:21Z"
+  }
+ },
+ {
+  "id": "a0af4d166778",
+  "url": "https://therecord.media/france-cyberattack-bred-breach",
+  "title": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
+  "excerpt": "French cooperative bank BRED Banque Populaire temporarily suspended online banking services and restricted financial transactions following a cyberattack that exposed customers’ personal and banking information.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T16:15:00Z",
+  "fetched": "2026-12-03T18:15:00Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "French bank BRED suspended online banking and restricted transactions after a cyberattack exposed customer data.",
+    "nl": "De Franse bank BRED heeft online bankieren tijdelijk stilgelegd na een cyberaanval waarbij klantgegevens zijn blootgesteld."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:21Z"
+  }
+ },
+ {
+  "id": "d2c6644fc152",
+  "url": "https://www.security.nl/posting/964324/Transavia+en+Schiphol+kunnen+door+cyberaanval+geen+mails+versturen?channel=rss",
+  "title": "Transavia en Schiphol kunnen door cyberaanval geen mails versturen",
+  "excerpt": "Transavia en Schiphol kunnen door een cyberaanval op marketingplatform Deployteq geen mails versturen, wat gevolgen heeft voor ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T15:56:28Z",
+  "fetched": "2026-12-03T18:15:00Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Transavia and Schiphol cannot send emails after a cyberattack on marketing platform Deployteq.",
+    "nl": "Transavia en Schiphol kunnen geen e-mails versturen na een cyberaanval op marketingplatform Deployteq."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:21Z"
+  }
+ },
+ {
+  "id": "dbeb687fabb4",
+  "url": "https://therecord.media/uk-cryptography-cyber-encryption",
+  "title": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
+  "excerpt": "Britain’s National Cyber Security Centre said that a new threat to encryption affects algorithms “currently in use” and is independent from the theoretical attack on next-generation cryptography Anthropic warned about this week.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T15:15:00Z",
+  "fetched": "2026-12-03T18:15:00Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The UK NCSC confirmed a new threat to encryption algorithms currently in use, independent of an Anthropic research warning.",
+    "nl": "Het Britse NCSC bevestigde een nieuwe bedreiging voor encryptiealgoritmen die nu in gebruik zijn, los van een waarschuwing van Anthropic."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:21Z"
+  }
+ },
+ {
+  "id": "0b66ac033f8a",
+  "url": "https://www.security.nl/posting/964319/%27Kwart+Nederlanders+heeft+met+internet+verbonden+stofzuiger+of+koelkast%27?channel=rss",
+  "title": "'Kwart Nederlanders heeft met internet verbonden stofzuiger of koelkast'",
+  "excerpt": "Een kwart van de Nederlanders heeft een stofzuiger, koelkast of ander huishoudelijk apparaat dat met internet verbonden is, zo ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T15:14:18Z",
+  "fetched": "2026-12-03T18:15:00Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A survey finds a quarter of Dutch households own an internet-connected household appliance such as a vacuum or fridge.",
+    "nl": "Een onderzoek meldt dat een kwart van de Nederlanders een internetverbonden huishoudelijk apparaat heeft, zoals een stofzuiger of koelkast."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:21Z"
+  }
+ },
+ {
+  "id": "adf12462e9f2",
+  "url": "https://www.security.nl/posting/964315/Politie+houdt+via+online+onderzoek+verdachten+bankhelpdeskfraude+aan?channel=rss",
+  "title": "Politie houdt via online onderzoek verdachten bankhelpdeskfraude aan",
+  "excerpt": "De politie heeft door middel van online onderzoek verschillende personen kunnen aanhouden die worden verdacht van grootschalige ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T15:01:32Z",
+  "fetched": "2026-12-03T18:15:00Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Dutch police arrested several suspects of large-scale bank helpdesk fraud following an online investigation.",
+    "nl": "De Nederlandse politie heeft na online onderzoek verschillende verdachten van grootschalige bankhelpdeskfraude aangehouden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:21Z"
+  }
+ },
+ {
+  "id": "406f076027f2",
+  "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+  "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
+  "excerpt": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T15:01:11Z",
+  "fetched": "2026-12-03T18:14:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Attackers extend ClickFix lures into longer attack chains using malvertising, lateral movement and RATs.",
+    "nl": "Aanvallers gebruiken ClickFix-lokaas in langere aanvalsketens met malvertising, laterale beweging en RAT's."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:21Z"
+  }
+ },
+ {
+  "id": "96826da5cb4b",
+  "url": "https://www.helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed/",
+  "title": "Critical TeamCity flaw lets unauthenticated attackers pose as build agents, grab secrets (CVE-2026-136858)",
+  "excerpt": "JetBrains has fixed a critical authentication bypass vulnerability (CVE-2026-136858) in TeamCity On-Premises that allows unauthenticated attackers to impersonate legitimate build agents. Successful exploitation could allow them to intercept builds, access the secrets passed to them, and tamper with build results and artifacts, the company warned on Wednesday. About TeamCity TeamCity is JetBrains’ continuous integration and continuous delivery (CI/CD) server, i.e., the software that automatically builds, tests, packages and often deploys an organization’s code every time … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T14:44:24Z",
+  "fetched": "2026-12-03T18:15:00Z",
+  "cves": [
+   "CVE-2026-136858"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 25,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "JetBrains"
+   ],
+   "summary": {
+    "en": "JetBrains fixed CVE-2026-136858, a critical authentication bypass in TeamCity On-Premises that lets attackers impersonate build agents.",
+    "nl": "JetBrains heeft CVE-2026-136858 verholpen, een kritieke authenticatiebypass in TeamCity On-Premises waarmee aanvallers build-agents kunnen nabootsen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:21Z"
+  }
+ },
+ {
+  "id": "0ec25c866e78",
+  "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+  "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+  "excerpt": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T14:14:17Z",
+  "fetched": "2026-12-03T18:14:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [
+    "Microsoft"
+   ],
+   "summary": {
+    "en": "A device code phishing campaign registered rogue devices in Microsoft Entra ID tenants across 305 organizations.",
+    "nl": "Een device code phishing-campagne registreerde kwaadaardige apparaten in Microsoft Entra ID-omgevingen van 305 organisaties."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:21Z"
+  }
+ },
+ {
+  "id": "91ce0a264489",
+  "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+  "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+  "excerpt": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe. \"Instead of a bogus MSI installer, the infostealer now arrives as a heavily obfuscated JScript file that unpacks a PowerShell stager, a small loader, a",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T14:13:09Z",
+  "fetched": "2026-12-03T18:14:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "threat",
+   "sectors": [
+    "healthcare"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "The Lunex infostealer targets European hospitality firms through a fake Google Translate extension delivery chain.",
+    "nl": "De Lunex infostealer richt zich op Europese horecabedrijven via een nep-Google Translate-extensie als verspreidingsketen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:21Z"
+  }
+ },
+ {
+  "id": "aeb0c9107328",
+  "url": "https://www.security.nl/posting/964301/Kritiek+TeamCity-lek+laat+aanvaller+software+van+bedrijven+aanpassen?channel=rss",
+  "title": "Kritiek TeamCity-lek laat aanvaller software van bedrijven aanpassen",
+  "excerpt": "Een kritieke kwetsbaarheid in TeamCity maakt het mogelijk voor ongeauthenticeerde aanvallers om de software die bedrijven ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T13:50:42Z",
+  "fetched": "2026-12-03T18:15:00Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 25,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "JetBrains"
+   ],
+   "summary": {
+    "en": "A critical TeamCity vulnerability allows unauthenticated attackers to modify software that companies build.",
+    "nl": "Een kritieke kwetsbaarheid in TeamCity stelt ongeauthenticeerde aanvallers in staat software van bedrijven aan te passen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:21Z"
+  }
+ },
+ {
+  "id": "e5648c915b85",
+  "url": "https://www.security.nl/posting/964292/CBS%3A+ruim+helft+Nederlanders+gebruikt+AI%2C+niet-gebruikers+bezorgd+over+privacy?channel=rss",
+  "title": "CBS: ruim helft Nederlanders gebruikt AI, niet-gebruikers bezorgd over privacy",
+  "excerpt": "Ruim de helft van de Nederlanders van 12 jaar en ouder zegt de afgelopen drie maanden gebruik te hebben gemaakt van AI, zo ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T13:36:05Z",
+  "fetched": "2026-12-03T18:15:00Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "CBS reports more than half of Dutch people aged 12 and over used AI in the past three months.",
+    "nl": "Het CBS meldt dat ruim de helft van de Nederlanders van 12 jaar en ouder de afgelopen drie maanden AI heeft gebruikt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:21Z"
+  }
+ },
+ {
+  "id": "b0a67223f62e",
+  "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+  "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+  "excerpt": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T13:30:00Z",
+  "fetched": "2026-12-03T18:14:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "research",
+   "sectors": [],
+   "vendors": [
+    "Microsoft"
+   ],
+   "summary": {
+    "en": "Three zero-click attacks named ReLeak bypass prompt injection protections in Microsoft 365 Copilot to extract email data.",
+    "nl": "Drie zero-click-aanvallen genaamd ReLeak omzeilen prompt-injectiebeveiliging in Microsoft 365 Copilot om e-mailgegevens te stelen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:21Z"
+  }
+ },
+ {
+  "id": "381eed988952",
+  "url": "https://therecord.media/ransomware-united-kingdom-ban",
+  "title": "UK moves forward on ransomware ban, waters down reporting requirements",
+  "excerpt": "Britain will move forward with a plan to ban hospitals, schools, councils and critical infrastructure operators from making ransomware payments while scaling back previous plans to force victims to report such attacks.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T13:30:00Z",
+  "fetched": "2026-12-03T18:15:00Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 70,
+   "category": "regulation",
+   "sectors": [
+    "government",
+    "energy",
+    "healthcare",
+    "transport",
+    "cross_sector"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "The UK will ban ransomware payments for hospitals, schools, councils and critical infrastructure operators, while scaling back mandatory reporting plans.",
+    "nl": "Het VK gaat ransomware-betalingen verbieden voor ziekenhuizen, scholen, gemeenten en exploitanten van kritieke infrastructuur, en beperkt de meldplicht."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:21Z"
+  }
+ },
+ {
+  "id": "14190e41f5a1",
+  "url": "https://www.helpnetsecurity.com/2026/12/03/uk-ransomware-payments-ban/",
+  "title": "UK to ban ransomware payments for public sector, critical infrastructure orgs",
+  "excerpt": "UK hospitals, councils, schools, power stations, transport hubs and other public sector organizations and critical national infrastructure (CNI) providers will be barred from paying ransomware demands, the UK government announced today. The professed goal of this measure is to “undercut the lucrative business model that fuels the crime, making critical sectors a less attractive target and deterring criminals,” and to make the UK the “hardest place in the world to conduct ransomware cyber attacks.” According … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T13:15:06Z",
+  "fetched": "2026-12-03T18:15:00Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 70,
+   "category": "regulation",
+   "sectors": [
+    "government",
+    "energy",
+    "healthcare",
+    "transport",
+    "cross_sector"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "The UK government will bar public sector and critical national infrastructure providers from paying ransomware demands to undercut criminal business models.",
+    "nl": "De Britse regering verbiedt publieke organisaties en aanbieders van kritieke nationale infrastructuur om losgeld te betalen, om het criminele model te ondermijnen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:21Z"
+  }
+ },
+ {
+  "id": "ff0d65ddcf3f",
+  "url": "https://www.helpnetsecurity.com/2026/12/03/pcloud-pass-breach-encrypted-vault-data/",
+  "title": "pCloud Pass breach reached deeper than first disclosed",
+  "excerpt": "Encrypted copies of users’ vault data were exposed in last week’s cyberattack on pCloud Pass, the Swiss-based cloud storage service has confirmed. pCloud disclosed the new details in an email to customers, which follows the company’s initial disclosure on November 27. At that time the company claimed a small number of pCloud Pass user email addresses were exposed and that login attempts were made. “Your data has not been compromised,” pCloud said on Reddit, without … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T12:42:58Z",
+  "fetched": "2026-12-03T18:15:00Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Encrypted vault data of pCloud Pass users was exposed in a cyberattack, according to new disclosures.",
+    "nl": "Versleutelde kluisgegevens van pCloud Pass-gebruikers zijn blootgesteld bij een cyberaanval, blijkt uit nieuwe meldingen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:21Z"
+  }
+ },
+ {
+  "id": "e3a15fa83a76",
+  "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+  "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+  "excerpt": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren't necessarily new techniques. AI is simply making them faster and easier to scale. Even organizations using phishing-resistant MFA can",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T12:34:55Z",
+  "fetched": "2026-12-03T18:14:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A vendor webinar presents lessons from 6,000 real-world MFA attacks and AI-enabled phishing techniques.",
+    "nl": "Een webinar van een leverancier presenteert lessen uit 6.000 echte MFA-aanvallen en door AI ondersteunde phishingtechnieken."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:21Z"
+  }
+ },
+ {
+  "id": "f76bd41fa818",
+  "url": "https://www.security.nl/posting/964256/VK+verbiedt+betalen+van+losgeld+ransomware+voor+publieke+en+vitale+sector?channel=rss",
+  "title": "VK verbiedt betalen van losgeld ransomware voor publieke en vitale sector",
+  "excerpt": "Ziekenhuizen, scholen, energiebedrijven, gemeenten en andere publieke en vitale organisaties in het Verenigd Koninkrijk die ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T12:28:37Z",
+  "fetched": "2026-12-03T18:15:00Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 75,
+   "category": "regulation",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "The United Kingdom will ban public sector and critical infrastructure organisations, including energy and water providers, from paying ransomware ransoms.",
+    "nl": "Het Verenigd Koninkrijk verbiedt publieke organisaties en vitale sectoren, waaronder energie- en waterbedrijven, om losgeld na ransomware-aanvallen te betalen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:39Z"
+  },
+  "title_en": "UK bans ransom payments by public and critical sector organisations after ransomware attacks"
+ },
+ {
+  "id": "ce0c4fb6008b",
+  "url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+  "title": "Patches Take Weeks, Here's What to Do Until Then",
+  "excerpt": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today, that waiting time matters more and more, because attackers are increasingly breaking in through vulnerabilities. Verizon's 2026 Data Breach Investigations Report found that exploiting a vulnerability is now the most common entry point",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T12:03:32Z",
+  "fetched": "2026-12-03T18:14:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "guidance",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "An article advises that teams should mitigate vulnerabilities while waiting for patches, citing Verizon data on exploitation as a common entry point.",
+    "nl": "Een artikel adviseert teams om kwetsbaarheden te beperken terwijl ze op patches wachten, met Verizon-cijfers over misbruik als veelgebruikte toegangsweg."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:39Z"
+  }
+ },
+ {
+  "id": "beaac4c02954",
+  "url": "https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration",
+  "title": "Cryptographic agility: part of your PQC migration",
+  "excerpt": "Cryptography is developing more quickly than we are used to, and your approach needs to keep pace.",
+  "source_id": "ncsc-uk",
+  "source": "NCSC-UK",
+  "lang": "en",
+  "kind": "guidance",
+  "focus": "broad",
+  "published": "2026-12-03T12:00:00Z",
+  "fetched": "2026-12-03T18:15:00Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 30,
+   "category": "guidance",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "NCSC-UK guidance explains that organisations need cryptographic agility to keep pace with fast-changing cryptography during post-quantum migration.",
+    "nl": "Het NCSC-VK geeft advies over cryptografische wendbaarheid om gelijke tred te houden met snelle ontwikkelingen tijdens de overstap naar post-quantum cryptografie."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:39Z"
+  }
+ },
+ {
+  "id": "2bb604561ace",
+  "url": "https://www.security.nl/posting/964250/Brussel+stelt+dat+Meta+gebruikers+onvoldoende+beschermt+tegen+scams?channel=rss",
+  "title": "Brussel stelt dat Meta gebruikers onvoldoende beschermt tegen scams",
+  "excerpt": "De Europese Commissie stelt dat Meta gebruikers van Facebook en Instagram onvoldoende beschermt tegen scam-advertenties op de ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T11:57:31Z",
+  "fetched": "2026-12-03T18:15:00Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "regulation",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The European Commission states that Meta does not sufficiently protect Facebook and Instagram users against scam advertisements.",
+    "nl": "De Europese Commissie stelt dat Meta Facebook- en Instagram-gebruikers onvoldoende beschermt tegen scamadvertenties."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:39Z"
+  }
+ },
+ {
+  "id": "db0c27870274",
+  "url": "https://www.security.nl/posting/964243/Kabinet+gaat+wetgeving+wegens+toename+cyberaanvallen+nog+niet+aanpassen?channel=rss",
+  "title": "Kabinet gaat wetgeving wegens toename cyberaanvallen nog niet aanpassen",
+  "excerpt": "Het kabinet heeft nog geen plannen om beleid of wetgeving wegens de toename van het aantal cyberaanvallen aan te passen. Dat ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T11:39:24Z",
+  "fetched": "2026-12-03T18:15:00Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "regulation",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The Dutch cabinet has no plans yet to change policy or legislation in response to the rise in cyberattacks.",
+    "nl": "Het Nederlandse kabinet heeft nog geen plannen om beleid of wetgeving aan te passen als reactie op de toename van cyberaanvallen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:39Z"
+  }
+ },
+ {
+  "id": "f43f8532ead0",
+  "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+  "title": "UK announces ransomware payment ban for public sector orgs",
+  "excerpt": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T11:33:14Z",
+  "fetched": "2026-12-03T18:14:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 78,
+   "category": "regulation",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "The UK announced that public sector organisations and critical national infrastructure providers will be banned from paying ransoms after ransomware attacks.",
+    "nl": "Het Verenigd Koninkrijk heeft aangekondigd dat publieke organisaties en aanbieders van vitale nationale infrastructuur na ransomware-aanvallen geen losgeld meer mogen betalen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:39Z"
+  }
+ },
+ {
+  "id": "ae76d2151eb7",
+  "url": "https://www.security.nl/posting/964242/ING+stopt+met+traditionele+bankkantoren%3A+%27Bankzaken+steeds+vaker+digitaal%27?channel=rss",
+  "title": "ING stopt met traditionele bankkantoren: 'Bankzaken steeds vaker digitaal'",
+  "excerpt": "ING stopt met alle traditionele bankkantoren, zo heeft de bank vandaag aangekondigd. \"Dagelijkse bankzaken verlopen steeds ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T11:28:00Z",
+  "fetched": "2026-12-03T18:15:00Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "ING announces it is closing all traditional bank branches as daily banking increasingly moves online.",
+    "nl": "ING kondigt aan alle traditionele bankkantoren te sluiten omdat dagelijkse bankzaken steeds vaker digitaal verlopen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:39Z"
+  }
+ },
+ {
+  "id": "c382edd800f8",
+  "url": "https://www.security.nl/posting/964229/Androidlek+laat+aanvaller+code+op+telefoon+uitvoeren+zonder+interactie+gebruiker?channel=rss",
+  "title": "Androidlek laat aanvaller code op telefoon uitvoeren zonder interactie gebruiker",
+  "excerpt": "Verschillende kwetsbaarheden in Android maken het mogelijk voor aanvallers om code op kwetsbare telefoons uit te voeren, zonder ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T11:04:03Z",
+  "fetched": "2026-12-03T18:15:00Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Several Android vulnerabilities allow attackers to execute code on vulnerable phones without user interaction.",
+    "nl": "Meerdere kwetsbaarheden in Android stellen aanvallers in staat code uit te voeren op kwetsbare telefoons zonder interactie van de gebruiker."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:39Z"
+  }
+ },
+ {
+  "id": "3a601c8a08e9",
+  "url": "https://www.helpnetsecurity.com/2026/12/03/github-pull-request-security-checks/",
+  "title": "GitHub scans the code your pull request never touched",
+  "excerpt": "GitHub outlined how developers can check code for vulnerabilities as they write it, review pull requests before merging, and scan existing code. The company said it detected more than 200 million vulnerabilities from January through October 2026, citing internal data. In an ArmorCode survey of 200 senior security and technology leaders, 40% chose the volume of AI-generated code awaiting human review as their top software security challenge. A separate Flux survey found that nearly half … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T11:03:16Z",
+  "fetched": "2026-12-03T18:15:00Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "GitHub"
+   ],
+   "summary": {
+    "en": "GitHub describes tools for scanning code for vulnerabilities during development and reports detecting over 200 million vulnerabilities in 2026.",
+    "nl": "GitHub beschrijft tools om code op kwetsbaarheden te scannen tijdens het ontwikkelen en meldt meer dan 200 miljoen kwetsbaarheden gevonden in 2026."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:39Z"
+  }
+ },
+ {
+  "id": "b1332180b3a7",
+  "url": "https://www.helpnetsecurity.com/2026/12/03/perplexity-autonomous-ai-agent-attack/",
+  "title": "AI agent that failed to breach Perplexity compromised two other companies",
+  "excerpt": "An autonomous AI agent spent two weeks trying to pull cloud credentials out of Perplexity’s infrastructure to reach Amazon Bedrock models, and got much further at two other companies it went after. The attacker wanted access to Amazon Bedrock, the AWS service that offers frontier AI models from several providers through one API, but none of the agent’s attempts against Perplexity’s systems got through, the company said in an incident write-up. “Perplexity Computer, our agent … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T10:42:54Z",
+  "fetched": "2026-12-03T18:15:00Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [
+    "Perplexity",
+    "Amazon Bedrock"
+   ],
+   "summary": {
+    "en": "An autonomous AI agent failed to breach Perplexity's cloud credentials but compromised two other companies, according to an incident write-up.",
+    "nl": "Een autonome AI-agent slaagde er niet in Perplexity te compromitteren, maar wel bij twee andere bedrijven, volgens een incidentrapport."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:39Z"
+  }
+ },
+ {
+  "id": "ac03d6ba9c0f",
+  "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
+  "title": "Microsoft: November Windows updates break Autodesk cloud sync",
+  "excerpt": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T10:20:08Z",
+  "fetched": "2026-12-03T18:14:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Microsoft",
+    "Autodesk"
+   ],
+   "summary": {
+    "en": "Microsoft reports that November 2026 Windows 11 updates cause cloud sync errors for Autodesk users.",
+    "nl": "Microsoft meldt dat Windows 11-updates van november 2026 synchronisatiefouten veroorzaken bij Autodesk-gebruikers."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:39Z"
+  }
+ },
+ {
+  "id": "1ca4d5d9e9d1",
+  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0530",
+  "title": "NCSC-2026-0530 [1.00] [M/H] Kwetsbaarheden verholpen in Google Android",
+  "excerpt": "Google heeft meerdere kwetsbaarheden verholpen in diverse Android-componenten, waaronder UriGrantsManagerService, Notification, Clipboard, WifiServiceImpl, RemoteViews, PackageInstallerService, en andere gerelateerde modules binnen het Android-ecosysteem. De kwetsbaarheden betreffen voornamelijk fouten in permissiecontroles, logica- en synchronisatiefouten, race conditions, onjuiste inputvalidatie, use-after-free-condities en geheugenbeschadiging. Deze fouten maken het mogelijk voor een aanvaller met lokale toegang om zonder extra privileges of gebruikersinteractie privileges te escaleren…",
+  "source_id": "ncsc-nl",
+  "source": "NCSC-NL Advisories",
+  "lang": "nl",
+  "kind": "advisory",
+  "focus": "broad",
+  "published": "2026-12-03T10:18:47Z",
+  "fetched": "2026-12-03T18:15:01Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Google"
+   ],
+   "summary": {
+    "en": "NCSC-NL reports that Google fixed multiple vulnerabilities in Android components that could allow attackers to compromise devices.",
+    "nl": "Het NCSC meldt dat Google meerdere kwetsbaarheden in Android-componenten heeft verholpen die aanvallers apparaten kunnen laten compromitteren."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:39Z"
+  }
+ },
+ {
+  "id": "a99c4937540e",
+  "url": "https://www.security.nl/posting/964223/Veel+cadeaukaarten+in+Nederland+door+hack+bij+Intersolve+niet+te+gebruiken?channel=rss",
+  "title": "Veel cadeaukaarten in Nederland door hack bij Intersolve niet te gebruiken",
+  "excerpt": "Veel cadeaukaarten die in Nederland in omloop zijn kunnen door een hack bij het bedrijf Intersolve op dit moment niet worden ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T10:11:00Z",
+  "fetched": "2026-12-03T18:15:00Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A hack at Intersolve makes many gift cards in circulation in the Netherlands temporarily unusable.",
+    "nl": "Een hack bij Intersolve maakt veel cadeaukaarten in Nederland tijdelijk onbruikbaar."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:39Z"
+  }
+ },
+ {
+  "id": "6e77eee0df05",
+  "url": "https://www.security.nl/posting/964222/Geheime+dienst+VS+pleit+voor+directe+overstap+op+post-quantum+cryptografie?channel=rss",
+  "title": "Geheime dienst VS pleit voor directe overstap op post-quantum cryptografie",
+  "excerpt": "De Amerikaanse geheime dienst NSA adviseert organisaties om direct over te stappen op post-quantum cryptografie. Aanleiding is ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T10:01:55Z",
+  "fetched": "2026-12-03T18:15:00Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 30,
+   "category": "advisory",
+   "sectors": [
+    "government"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "The US NSA advises organisations to move directly to post-quantum cryptography.",
+    "nl": "De Amerikaanse NSA adviseert organisaties om direct over te stappen op post-quantum cryptografie."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:39Z"
+  }
+ },
+ {
+  "id": "1b1a8f82bac2",
+  "url": "https://www.helpnetsecurity.com/2026/12/03/wireshark-5-0-0-released/",
+  "title": "Upgrading to Wireshark 5.0.0? Check these changes before they break your setup",
+  "excerpt": "Wireshark 5.0.0, the first release of the 5.0 branch, can tag each captured packet with the process on the capturing host that sent or received it. The Wireshark developers turned the feature on by default in the GUI, which records process IDs and names unless you switch it off. That changes what a capture file gives away. A pcapng you send to a vendor or attach to a ticket can now tell the recipient which … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T09:52:14Z",
+  "fetched": "2026-12-03T18:15:00Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "guidance",
+   "sectors": [],
+   "vendors": [
+    "Wireshark"
+   ],
+   "summary": {
+    "en": "Wireshark 5.0.0 enables process tagging of captured packets by default, which can reveal host process details in shared capture files.",
+    "nl": "Wireshark 5.0.0 koppelt standaard procesinformatie aan opgenomen pakketten, waardoor capture-bestanden meer over het host-systeem onthullen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:39Z"
+  }
+ },
+ {
+  "id": "4c84a231253a",
+  "url": "https://industrialcyber.co/reports/fdd-details-chinas-rising-cyber-influence-operation-challenging-us-threat-attribution-undermining-washington-alliances/",
+  "title": "FDD details China’s rising cyber influence operation challenging US threat attribution, undermining Washington alliances",
+  "excerpt": "The Foundation for Defense of Democracies (FDD) warned that China has increasingly turned cyber threat attribution into an...",
+  "source_id": "industrialcyber",
+  "source": "Industrial Cyber",
+  "lang": "en",
+  "kind": "news",
+  "focus": "ot",
+  "published": "2026-12-03T09:38:50Z",
+  "fetched": "2026-12-03T18:15:01Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 15,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "FDD warns that China is increasingly using cyber threat attribution as an influence operation against US alliances.",
+    "nl": "FDD waarschuwt dat China cyberdreigingsattributie steeds vaker inzet als beïnvloedingsoperatie tegen Amerikaanse bondgenoten."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:39Z"
+  }
+ },
+ {
+  "id": "d3bfff399df6",
+  "url": "https://industrialcyber.co/regulation-standards-and-compliance/nsa-calls-on-national-security-system-operators-to-accelerate-pqc-transition-address-quantum-vulnerable-cryptography/",
+  "title": "NSA calls on national security system operators to accelerate PQC transition, address quantum-vulnerable cryptography",
+  "excerpt": "The U.S. National Security Agency urged owners, operators, and vendors of National Security Systems (NSS) to speed up...",
+  "source_id": "industrialcyber",
+  "source": "Industrial Cyber",
+  "lang": "en",
+  "kind": "news",
+  "focus": "ot",
+  "published": "2026-12-03T09:38:40Z",
+  "fetched": "2026-12-03T18:15:01Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 35,
+   "category": "advisory",
+   "sectors": [
+    "government"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "The NSA urges operators of National Security Systems to accelerate their transition away from quantum-vulnerable cryptography.",
+    "nl": "De NSA roept beheerders van nationale veiligheidssystemen op hun overstap van quantum-kwetsbare cryptografie te versnellen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:39Z"
+  }
+ },
+ {
+  "id": "7314e865e7f2",
+  "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+  "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+  "excerpt": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher Duarte Santos published his full analysis on Tuesday. No confirmed attacks using the flaw have",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T09:33:45Z",
+  "fetched": "2026-12-03T18:14:59Z",
+  "cves": [
+   "CVE-2026-137330"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "vBulletin"
+   ],
+   "summary": {
+    "en": "A public exploit for critical vBulletin flaw CVE-2026-137330 allows unauthenticated remote code execution on self-hosted forum servers.",
+    "nl": "Een publieke exploit voor kritieke vBulletin-kwetsbaarheid CVE-2026-137330 maakt ongeauthenticeerde code-uitvoering op zelfgehoste forumservers mogelijk."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:39Z"
+  }
+ },
+ {
+  "id": "7f5c3ce738d1",
+  "url": "https://www.helpnetsecurity.com/2026/12/03/crushmft-27-released/",
+  "title": "CrushMFT 27 replaces CrushFTP 12 with a security-first rebuild",
+  "excerpt": "The team behind CrushFTP released CrushMFT 27, a rebuilt managed file transfer server that takes the place of a CrushFTP 12 release. CrushFTP 11 gets security fixes until December 1, 2028, which gives users two years to move. Partners keep connecting with the same SFTP clients, and users keep their accounts. Everything behind those connections is new. A migration assistant copies settings from versions 8 through 11 into a fresh install, reports what happens to … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T09:32:55Z",
+  "fetched": "2026-12-03T18:15:00Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "CrushFTP"
+   ],
+   "summary": {
+    "en": "CrushFTP releases CrushMFT 27 as a rebuilt managed file transfer server replacing CrushFTP 12, with CrushFTP 11 receiving fixes until 2028.",
+    "nl": "CrushFTP brengt CrushMFT 27 uit als herbouwde managed file transfer-server ter vervanging van CrushFTP 12, met beveiligingsupdates voor CrushFTP 11 tot 2028."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:39Z"
+  }
+ },
+ {
+  "id": "1b3bbc1c7310",
+  "url": "https://www.security.nl/posting/964209/Politie+onderzoekt+inzet+ANPR-camera%E2%80%99s+voor+aanpak+verkeersveelplegers?channel=rss",
+  "title": "Politie onderzoekt inzet ANPR-camera’s voor aanpak verkeersveelplegers",
+  "excerpt": "De politie onderzoekt of ANPR-camera's kunnen worden ingezet om verkeersveelplegers aan te pakken. Daarnaast is in Rotterdam ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T09:26:04Z",
+  "fetched": "2026-12-03T18:15:00Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [
+    "government"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "The Dutch police are investigating whether ANPR cameras can be used to tackle traffic offenders.",
+    "nl": "De Nederlandse politie onderzoekt of ANPR-camera's kunnen worden ingezet om verkeersveelplegers aan te pakken."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:39Z"
+  }
+ },
+ {
+  "id": "65ab0b7eade0",
+  "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+  "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+  "excerpt": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T09:08:34Z",
+  "fetched": "2026-12-03T18:14:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 45,
+   "category": "incident",
+   "sectors": [
+    "transport"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "The Port of Rotterdam Authority reports that threat actors accessed employees' personal information in a recent cyberattack.",
+    "nl": "De Havenbedrijf Rotterdam meldt dat dreigactoren bij een recente cyberaanval toegang kregen tot persoonlijke gegevens van medewerkers."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:56Z"
+  }
+ },
+ {
+  "id": "3b9540bd7527",
+  "url": "https://certvde.com/en/advisories/VDE-2026-080/",
+  "title": "MB connect line: Multiple vulnerabilities in mbNET/mbNET.rokey/mbNET.mini",
+  "excerpt": "[VDE-2026-080] Multiple vulnerabilities have been discovered in MB connect line mbNET/mbNET.rokey/mbNET.mini. allowing for RCE, file write and read and CSRF.",
+  "source_id": "certvde",
+  "source": "CERT@VDE Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-12-03T09:00:00Z",
+  "fetched": "2026-12-03T18:15:01Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 75,
+   "category": "advisory",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [
+    "MB connect line"
+   ],
+   "summary": {
+    "en": "CERT@VDE advisory VDE-2026-080 reports multiple vulnerabilities in MB connect line mbNET, mbNET.rokey and mbNET.mini allowing RCE, file read/write and CSRF.",
+    "nl": "CERT@VDE-advisory VDE-2026-080 meldt meerdere kwetsbaarheden in MB connect line mbNET, mbNET.rokey en mbNET.mini, met RCE, bestand lezen/schrijven en CSRF."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:56Z"
+  }
+ },
+ {
+  "id": "0ab8f81d92a5",
+  "url": "https://certvde.com/en/advisories/VDE-2026-142/",
+  "title": "Helmholz: Multiple vulnerabilities in REX200/REX250",
+  "excerpt": "[VDE-2026-142] Multiple vulnerabilities have been discovered in Helmholz REX200/REX250, allowing for RCE, arbitrary file write and read, and CSRF.",
+  "source_id": "certvde",
+  "source": "CERT@VDE Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-12-03T09:00:00Z",
+  "fetched": "2026-12-03T18:15:01Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 70,
+   "category": "advisory",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [
+    "Helmholz"
+   ],
+   "summary": {
+    "en": "CERT@VDE advisory VDE-2026-142 reports multiple vulnerabilities in Helmholz REX200 and REX250 allowing RCE, arbitrary file read/write and CSRF.",
+    "nl": "CERT@VDE-advisory VDE-2026-142 meldt meerdere kwetsbaarheden in Helmholz REX200 en REX250, met RCE, willekeurig bestand lezen/schrijven en CSRF."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:56Z"
+  }
+ },
+ {
+  "id": "b504084c2aeb",
+  "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+  "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+  "excerpt": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service credentials. \"In attempting to breach our systems, the malicious agent rotated through disposable accounts and proxies,",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T08:56:46Z",
+  "fetched": "2026-12-03T18:14:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Perplexity reports an unsuccessful attack by an autonomous AI agent aiming to harvest cloud and AI service credentials.",
+    "nl": "Perplexity meldt een mislukte aanval door een autonome AI-agent die cloud- en AI-service-inloggegevens probeerde te verkrijgen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:56Z"
+  }
+ },
+ {
+  "id": "af842a4f8a9e",
+  "url": "https://www.helpnetsecurity.com/2026/12/03/freebsd-foundation-secure-boot/",
+  "title": "Germany puts €464,160 into fixing FreeBSD’s Secure Boot and supply-chain gaps",
+  "excerpt": "Germany’s Sovereign Tech Agency will pay €464,160 for nine packages of FreeBSD work. The work targets the gaps that keep the operating system out of large enterprise deployments. The FreeBSD Foundation manages the contract, which covers work from October 2026 through January 2027. If you run FreeBSD on hardware that requires Secure Boot, you do a lot of manual setup, and some platforms can’t be supported at all. Companies that ship FreeBSD inside appliances, hosting … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T08:55:43Z",
+  "fetched": "2026-12-03T18:15:00Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Germany's Sovereign Tech Agency funds FreeBSD work on Secure Boot and supply-chain gaps through a contract running to January 2027.",
+    "nl": "Het Duitse Sovereign Tech Agency financiert werk aan FreeBSD op het gebied van Secure Boot en supply-chain-lacunes tot januari 2027."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:56Z"
+  }
+ },
+ {
+  "id": "d36c01718f00",
+  "url": "https://www.security.nl/posting/964203/Ransomwaregroep+mailt+pati%C3%ABnten+ggz-aanbieder+LifeStance+over+datalek?channel=rss",
+  "title": "Ransomwaregroep mailt patiënten ggz-aanbieder LifeStance over datalek",
+  "excerpt": "Een ransomwaregroep heeft patiënten van de Amerikaanse ggz-aanbieder LifeStance Health gemaild over een datalek bij de ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T08:49:20Z",
+  "fetched": "2026-12-03T18:15:00Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A ransomware group emailed patients of LifeStance Health about a data breach.",
+    "nl": "Een ransomwaregroep heeft patiënten van LifeStance Health gemaild over een datalek."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:56Z"
+  }
+ },
+ {
+  "id": "80f056bd1301",
+  "url": "https://www.helpnetsecurity.com/2026/12/03/akeyless-identity-secrets-intelligence/",
+  "title": "Akeyless traces exposed credentials to the systems they put at risk",
+  "excerpt": "Akeyless has announced the general availability of Akeyless Identity & Secrets Intelligence. Enterprises can now uncover unmanaged identities, exposed credentials, and risky access across their environments. Contextual intelligence reveals how these exposures threaten critical systems and data, while AI-powered guidance accelerates remediation. With this latest offering, the Akeyless platform brings together identity risk discovery and remediation, native credential lifecycle management, and runtime access enforcement to deliver end-to-end identity security. Years of cloud adoption and…",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T08:35:28Z",
+  "fetched": "2026-12-03T18:15:00Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Akeyless announces general availability of its Identity and Secrets Intelligence product.",
+    "nl": "Akeyless kondigt de algemene beschikbaarheid van zijn product Identity and Secrets Intelligence aan."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:56Z"
+  }
+ },
+ {
+  "id": "57836cda6505",
+  "url": "https://www.helpnetsecurity.com/2026/12/03/devai-blast-radius/",
+  "title": "DevAI’s Blast Radius shows what a patch could disrupt before it ships",
+  "excerpt": "DevAI has announced Blast Radius, which shows IT teams which business applications and hardware a patch or migration will affect before they run it. Recent major outages have exposed the complexity of seemingly simple upgrades or migrations. Blast Radius traces dependencies from applications through the virtualization layer to the physical infrastructure, reconciling data from CMDB, virtualization, observability, and endpoint security tools through DevAI’s IT Intelligence Engine, giving IT teams a clear understanding of the impact … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T08:14:17Z",
+  "fetched": "2026-12-03T18:15:00Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "DevAI announces Blast Radius, a tool showing IT systems affected by a patch before deployment.",
+    "nl": "DevAI kondigt Blast Radius aan, een tool die IT-systemen toont die door een patch worden geraakt voordat die wordt uitgerold."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:56Z"
+  }
+ },
+ {
+  "id": "895245555ca4",
+  "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
+  "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+  "excerpt": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T07:25:58Z",
+  "fetched": "2026-12-03T18:14:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Microsoft"
+   ],
+   "summary": {
+    "en": "Microsoft confirms recent Windows 11 updates cause boot issues on systems with outdated PxHlpa64.sys drivers.",
+    "nl": "Microsoft bevestigt dat recente Windows 11-updates opstartproblemen veroorzaken op systemen met verouderde PxHlpa64.sys-stuurprogramma's."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:56Z"
+  }
+ },
+ {
+  "id": "443d24a5841d",
+  "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+  "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+  "excerpt": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately. Frontier AI companies have privately disclosed discoveries that affect the security of some cryptographic systems in use today, the agency said, calling the development \"a significant threat to",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T07:03:36Z",
+  "fetched": "2026-12-03T18:14:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 30,
+   "category": "guidance",
+   "sectors": [
+    "government"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "The NSA urges National Security Systems owners to accelerate post-quantum cryptography migration after frontier AI firms disclosed cryptographic weaknesses.",
+    "nl": "De NSA roept eigenaren van Nationale Veiligheidssystemen op hun overstap naar post-quantumcryptografie te versnellen na AI-bevindingen over cryptografische zwaktes."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:56Z"
+  }
+ },
+ {
+  "id": "1390fd428f67",
+  "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+  "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+  "excerpt": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents. The vulnerability, tracked as CVE-2026-136858, carries a CVSS score of 9.1 out of a maximum of 10.0. \"If exploited, this vulnerability may allow an unauthenticated attacker who can reach a TeamCity server",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T06:44:42Z",
+  "fetched": "2026-12-03T18:14:59Z",
+  "cves": [
+   "CVE-2026-136858"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "JetBrains"
+   ],
+   "summary": {
+    "en": "JetBrains discloses critical flaw CVE-2026-136858 in on-premises TeamCity allowing unauthenticated build agent takeover.",
+    "nl": "JetBrains meldt kritieke kwetsbaarheid CVE-2026-136858 in on-premises TeamCity waarmee build-agents zonder authenticatie kunnen worden overgenomen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:56Z"
+  }
+ },
+ {
+  "id": "7713251e8a62",
+  "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+  "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+  "excerpt": "A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K. The activity has been attributed to a temporary state-backed threat cluster Palo Alto Networks Unit 42 tracks as TGR-STA-1128, which is also known as Bauxite, Cyber Av3ngers, GreenJuliett, Hydro",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T05:44:47Z",
+  "fetched": "2026-12-03T18:14:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 90,
+   "category": "threat",
+   "sectors": [
+    "water",
+    "energy"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "A pro-Iranian state-backed cluster runs a sustained campaign against internet-exposed ICS in US and UK water, wastewater and energy organizations.",
+    "nl": "Een pro-Iraans, door een staat gesteund cluster voert een aanhoudende campagne uit tegen internet-blootgestelde ICS bij water-, afvalwater- en energieorganisaties in de VS en het VK."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:56Z"
+  }
+ },
+ {
+  "id": "676e39b4f0e0",
+  "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+  "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+  "excerpt": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-02T22:32:39Z",
+  "fetched": "2026-12-03T18:14:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Osaic Wealth notifies customers of a breach exposing personal information of 3.3 million people.",
+    "nl": "Osaic Wealth informeert klanten over een datalek waarbij persoonsgegevens van 3,3 miljoen mensen zijn blootgesteld."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:56Z"
+  }
+ },
+ {
+  "id": "cd9801a52dab",
+  "url": "https://therecord.media/flock-safety-cameras-layoffs",
+  "title": "Flock announces major staff reduction amid ongoing backlash",
+  "excerpt": "Flock Safety on Wednesday said it is dismissing about 28% of its staff as it fights to stay afloat amid mounting public backlash against its automated license plate reader (ALPR) cameras.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-02T21:30:00Z",
+  "fetched": "2026-12-03T18:15:00Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Flock Safety dismisses about 28% of its staff amid public backlash against its license plate reader cameras.",
+    "nl": "Flock Safety ontslaat ongeveer 28% van zijn personeel te midden van publieke kritiek op zijn kentekencamera's."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:56Z"
+  }
+ },
+ {
+  "id": "da9ad9354ccd",
+  "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+  "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+  "excerpt": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-02T21:06:22Z",
+  "fetched": "2026-12-03T18:14:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "An autonomous AI hacking agent unsuccessfully tried to steal Perplexity cloud credentials for Amazon Bedrock access.",
+    "nl": "Een autonome AI-hackagent heeft zonder succes geprobeerd cloud-inloggegevens van Perplexity te stelen voor toegang tot Amazon Bedrock."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:56Z"
+  }
+ },
+ {
+  "id": "06743be01b17",
+  "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
+  "title": "New TZRat Android malware silently livestreams victims’ screens",
+  "excerpt": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-02T20:57:23Z",
+  "fetched": "2026-12-03T18:14:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Researchers discovered TZRat, an Android RAT that can livestream device screens without a sharing prompt.",
+    "nl": "Onderzoekers ontdekten TZRat, een Android-RAT die schermen kan live streamen zonder deelprompt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:56Z"
+  }
+ },
+ {
+  "id": "f2292918243f",
+  "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+  "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+  "excerpt": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-02T19:30:57Z",
+  "fetched": "2026-12-03T18:14:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Hackers used the CyberStrikeAI pentest framework to breach an ISP's Linux servers and steal subscriber records.",
+    "nl": "Hackers gebruikten het CyberStrikeAI-pentestframework om Linux-servers van een internetprovider te compromitteren en abonneegegevens te stevelen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:56Z"
+  }
+ },
+ {
+  "id": "478f9d8298aa",
+  "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+  "title": "Foxconn confirms security breach after hackers demand $15 million",
+  "excerpt": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-02T19:28:48Z",
+  "fetched": "2026-12-03T18:14:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [
+    "Foxconn"
+   ],
+   "summary": {
+    "en": "Foxconn confirms a breach after threat actor WhiteArmor claimed to have stolen 55 GB of data and demanded a $15 million ransom.",
+    "nl": "Foxconn bevestigt een datalek nadat dreigactor WhiteArmor beweerde 55 GB aan data te hebben gestolen en 15 miljoen dollar losgeld eiste."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:56Z"
+  }
+ },
+ {
+  "id": "50b8c99a536c",
+  "url": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
+  "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
+  "excerpt": "AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the \"checkpoint web\" and why AI agents need distinct identities, permissions, and accountability. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-02T17:18:56Z",
+  "fetched": "2026-12-03T18:14:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Token Security examines how AI agents are pushing platforms toward identity verification, the so-called checkpoint web.",
+    "nl": "Token Security onderzoekt hoe AI-agents platforms ertoe brengen identiteitsverificatie te eisen, het zogenoemde checkpoint web."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:56Z"
+  }
+ },
+ {
   "id": "1d262f012fda",
   "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
   "title": "pCloud confirms hackers accessed encrypted password vaults",
@@ -86,6 +1820,36 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-02T16:12:55Z"
+  }
+ },
+ {
+  "id": "a3ec891cb2cd",
+  "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+  "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+  "excerpt": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is protected once it runs QPR2 with a security patch level of 2026-12-01 or later. Two of them could be",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-02T15:30:43Z",
+  "fetched": "2026-12-03T18:14:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Google"
+   ],
+   "summary": {
+    "en": "Google fixes three Android 17 QPR2 flaws that could allow remote code execution without user interaction.",
+    "nl": "Google verhelpt drie kwetsbaarheden in Android 17 QPR2 die code-uitvoering zonder gebruikersinteractie mogelijk maken."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-03T18:15:56Z"
   }
  },
  {
@@ -19103,7 +20867,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-18T22:00:25Z"
-  }
+  },
+  "title_nl": "Nozomi Networks en Lockheed Martin ontwikkelen geautomatiseerde cyberbeveiligingsbeoordelingen voor defensieomgevingen"
  },
  {
   "id": "1df53018af16",
@@ -19345,7 +21110,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-18T22:00:25Z"
-  }
+  },
+  "title_nl": "SSA-272816 V1.0: Java4Shell-kwetsbaarheid in Industrial Edge"
  },
  {
   "id": "56d98f6f43c2",
@@ -20121,7 +21887,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-17T14:29:43Z"
-  }
+  },
+  "title_nl": "Vermoedelijke ransomware-affiliate uitgeleverd aan VS wegens afpersingseisen van 500 miljoen dollar"
  },
  {
   "id": "5374351d84a4",
@@ -20182,7 +21949,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-17T14:29:43Z"
-  }
+  },
+  "title_nl": "Continue procesproductie: waarom OT-cyberbeveiliging een andere aanpak vereist wanneer fabrieken niet kunnen stilliggen"
  },
  {
   "id": "db2b4dcaa3b4",
@@ -34893,7 +36661,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-01T02:16:34Z"
-  }
+  },
+  "title_nl": "WAGO: meerdere PLC's en communicatiecomponenten getroffen door meerdere kwetsbaarheden die leiden tot RCE"
  },
  {
   "id": "c8c6f75751f7",
@@ -39207,7 +40976,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-04T18:01:03Z"
-  }
+  },
+  "title_nl": "SSA-834709 V1.1 (laatste update: 2026-11-04): ontbrekende authenticatie-kwetsbaarheid in Node-RED op SIMATIC IoT2050 met Industrial OS"
  },
  {
   "id": "221ad226855f",
@@ -74403,34 +76173,6 @@
    "summary": {
     "en": "A proposed IEC 62443-3-2 Appendix C introduces consequence-based risk matrices that replace likelihood with credibility for high-impact OT cyber attacks.",
     "nl": "Een voorgestelde IEC 62443-3-2 Appendix C introduceert op gevolgen gebaseerde risicomatrices, waarbij waarschijnlijkheid wordt vervangen door geloofwaardigheid van high-impact OT-aanvallen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:28:22Z"
-  }
- },
- {
-  "id": "b7d0a22a1215",
-  "url": "https://waterfall-security.com/ot-insights-center/ot-cybersecurity-insights-center/new-attack-visualizations",
-  "title": "New Attack Visualizations, AI Attack Insights & Threat Data",
-  "excerpt": "This webinar reviews recent government directives, clears up the controversy, and introduces practical approaches to islanding. We evaluate islanding advice in the context of the emerging era of AI-based zero-day exploits.",
-  "source_id": "waterfall",
-  "source": "Waterfall Security",
-  "lang": "en",
-  "kind": "vendor",
-  "focus": "ot",
-  "published": "2026-10-04T14:13:39Z",
-  "fetched": "2026-10-18T00:28:07Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 10,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "A Waterfall webinar covers government directives, islanding approaches and AI-based zero-day exploits affecting OT.",
-    "nl": "Een webinar van Waterfall behandelt overheidsrichtlijnen, islanding-benaderingen en AI-gebaseerde zero-day-exploits voor OT."
    },
    "model": "claude-haiku-5-5",
    "at": "2026-10-18T00:28:22Z"

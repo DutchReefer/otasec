@@ -1,0 +1,198 @@
+{
+ "date": "2026-12-03",
+ "published": "2026-12-03T18:17:13Z",
+ "model": "claude-sonnet-5-5",
+ "item_count": 11,
+ "i18n": {
+  "en": {
+   "title": "",
+   "intro": "The UK moves to ban ransomware payments for public bodies and critical infrastructure, while a pro-Iranian campaign against exposed ICS and a new critical CODESYS flaw keep OT teams busy."
+  },
+  "nl": {
+   "title": "",
+   "intro": "Het VK wil het betalen van ransomware-losgeld verbieden voor publieke en vitale organisaties, terwijl een pro-Iraanse campagne tegen blootgestelde ICS en een nieuwe kritieke CODESYS-kwetsbaarheid OT-teams bezighouden."
+  }
+ },
+ "stories": [
+  {
+   "sources": [
+    {
+     "id": "f43f8532ead0",
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+     "title": "UK announces ransomware payment ban for public sector orgs"
+    },
+    {
+     "id": "f76bd41fa818",
+     "name": "Security.NL",
+     "url": "https://www.security.nl/posting/964256/VK+verbiedt+betalen+van+losgeld+ransomware+voor+publieke+en+vitale+sector?channel=rss",
+     "title": "VK verbiedt betalen van losgeld ransomware voor publieke en vitale sector"
+    },
+    {
+     "id": "381eed988952",
+     "name": "The Record",
+     "url": "https://therecord.media/ransomware-united-kingdom-ban",
+     "title": "UK moves forward on ransomware ban, waters down reporting requirements"
+    },
+    {
+     "id": "14190e41f5a1",
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/03/uk-ransomware-payments-ban/",
+     "title": "UK to ban ransomware payments for public sector, critical infrastructure orgs"
+    }
+   ],
+   "source_count": 4,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "UK to ban ransomware payments for public sector and critical infrastructure",
+     "summary": "The UK government announced that public sector organisations and critical national infrastructure providers, including hospitals, councils, schools, power stations and transport hubs, will be barred from paying ransoms. The stated aim is to undercut the criminal business model and make critical sectors a less attractive target. According to The Record, earlier plans to force victims to report attacks are being scaled back.",
+     "takeaway": "Asset owners with UK operations should check how a payment ban affects their incident response and continuity plans, and invest in tested backups and recovery of OT systems."
+    },
+    "nl": {
+     "heading": "VK verbiedt losgeldbetalingen voor publieke en vitale sector",
+     "summary": "De Britse overheid heeft aangekondigd dat publieke organisaties en aanbieders van kritieke nationale infrastructuur, waaronder ziekenhuizen, gemeenten, scholen, energiecentrales en vervoersknooppunten, geen losgeld meer mogen betalen. Het doel is het criminele verdienmodel te ondermijnen en vitale sectoren minder aantrekkelijk te maken als doelwit. Volgens The Record worden eerdere plannen voor een meldplicht voor slachtoffers afgezwakt.",
+     "takeaway": "Asset owners met activiteiten in het VK moeten nagaan wat een betaalverbod betekent voor hun incident response en continuïteitsplannen, en investeren in geteste back-ups en herstel van OT-systemen."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "7713251e8a62",
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+     "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Update: pro-Iranian group escalates campaign against US and UK water and energy ICS",
+     "summary": "A pro-Iranian group has been linked to a sustained campaign against internet-exposed industrial control systems in water, wastewater and energy organisations in the US and UK. Palo Alto Networks Unit 42 tracks the activity as TGR-STA-1128, also known as Bauxite and Cyber Av3ngers, among other names.",
+     "takeaway": "Verify that no PLCs, HMIs or other ICS components are directly reachable from the internet, and monitor remote access for unexpected changes."
+    },
+    "nl": {
+     "heading": "Update: pro-Iraanse groep voert campagne op tegen ICS in Amerikaanse en Britse water- en energiesector",
+     "summary": "Een pro-Iraanse groep wordt gelinkt aan een aanhoudende campagne tegen via internet bereikbare industriële besturingssystemen bij water-, afvalwater- en energiebedrijven in de VS en het VK. Palo Alto Networks Unit 42 volgt de activiteit als TGR-STA-1128, onder meer ook bekend als Bauxite en Cyber Av3ngers.",
+     "takeaway": "Controleer dat geen PLC's, HMI's of andere ICS-componenten rechtstreeks vanaf internet bereikbaar zijn en monitor remote access op onverwachte wijzigingen."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "958f70a8eb98",
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+     "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Update: critical CODESYS Control flaw allows unauthenticated takeover of controllers",
+     "summary": "A critical flaw in the CODESYS Control runtime, used in PLCs from many manufacturers, lets an attacker run code on a controller without a password or user action. The only requirement is network access to the controller's online services. Thirteen of the 26 affected products have a fixed version so far.",
+     "takeaway": "Identify which of your PLCs run CODESYS Control, apply available fixes and restrict network access to the controllers' online services where no fix exists yet."
+    },
+    "nl": {
+     "heading": "Update: kritieke CODESYS Control-kwetsbaarheid maakt overname van controllers zonder authenticatie mogelijk",
+     "summary": "Een kritieke kwetsbaarheid in de CODESYS Control-runtime, die in PLC's van veel fabrikanten wordt gebruikt, laat een aanvaller code uitvoeren op een controller zonder wachtwoord of gebruikersactie. Enige voorwaarde is netwerktoegang tot de online services van de controller. Dertien van de 26 getroffen producten hebben inmiddels een gefixte versie.",
+     "takeaway": "Breng in kaart welke PLC's CODESYS Control draaien, installeer beschikbare fixes en beperk netwerktoegang tot de online services van controllers waarvoor nog geen fix bestaat."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "65ab0b7eade0",
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+     "title": "Port of Rotterdam Authority discloses data breach after cyberattack"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Update: Port of Rotterdam Authority confirms data breach after cyberattack",
+     "summary": "The Port of Rotterdam Authority now says that threat actors gained access to employees' personal information in a recent cyberattack.",
+     "takeaway": "Port and logistics operators should review supplier and partner exposure to staff data theft, and watch for phishing that abuses leaked employee details."
+    },
+    "nl": {
+     "heading": "Update: Havenbedrijf Rotterdam bevestigt datalek na cyberaanval",
+     "summary": "Havenbedrijf Rotterdam meldt nu dat de aanvallers bij een recente cyberaanval toegang kregen tot persoonsgegevens van medewerkers.",
+     "takeaway": "Haven- en logistieke partijen moeten nagaan in hoeverre leveranciers en partners risico lopen bij diefstal van medewerkersdata, en letten op phishing die gelekte personeelsgegevens misbruikt."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "3b9540bd7527",
+     "name": "CERT@VDE Advisories",
+     "url": "https://certvde.com/en/advisories/VDE-2026-080/",
+     "title": "MB connect line: Multiple vulnerabilities in mbNET/mbNET.rokey/mbNET.mini"
+    },
+    {
+     "id": "0ab8f81d92a5",
+     "name": "CERT@VDE Advisories",
+     "url": "https://certvde.com/en/advisories/VDE-2026-142/",
+     "title": "Helmholz: Multiple vulnerabilities in REX200/REX250"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Other advisories: MB connect line mbNET and Helmholz REX200/REX250",
+     "summary": "CERT@VDE published advisories VDE-2026-080 for MB connect line mbNET, mbNET.rokey and mbNET.mini, and VDE-2026-142 for Helmholz REX200/REX250. Both describe multiple vulnerabilities allowing remote code execution, file write and read, and CSRF.",
+     "takeaway": "These are remote access and routing devices, so check whether you deploy them, apply vendor updates and limit access to their management interfaces."
+    },
+    "nl": {
+     "heading": "Overige advisories: MB connect line mbNET en Helmholz REX200/REX250",
+     "summary": "CERT@VDE publiceerde advisories VDE-2026-080 voor MB connect line mbNET, mbNET.rokey en mbNET.mini, en VDE-2026-142 voor Helmholz REX200/REX250. Beide beschrijven meerdere kwetsbaarheden die remote code execution, het schrijven en lezen van bestanden en CSRF mogelijk maken.",
+     "takeaway": "Dit zijn remote access- en routerapparaten, dus controleer of u ze inzet, installeer updates van de leverancier en beperk toegang tot de beheerinterfaces."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "d3bfff399df6",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/regulation-standards-and-compliance/nsa-calls-on-national-security-system-operators-to-accelerate-pqc-transition-address-quantum-vulnerable-cryptography/",
+     "title": "NSA calls on national security system operators to accelerate PQC transition, address quantum-vulnerable cryptography"
+    },
+    {
+     "id": "4c84a231253a",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/reports/fdd-details-chinas-rising-cyber-influence-operation-challenging-us-threat-attribution-undermining-washington-alliances/",
+     "title": "FDD details China’s rising cyber influence operation challenging US threat attribution, undermining Washington alliances"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Policy and research: NSA on post-quantum cryptography, FDD on China's attribution influence operations",
+     "summary": "The US NSA urged owners, operators and vendors of National Security Systems to speed up their transition to post-quantum cryptography. Separately, the Foundation for Defense of Democracies warned that China increasingly turns cyber threat attribution into an influence operation.",
+     "takeaway": "Add quantum-vulnerable cryptography in long-lived OT assets to your lifecycle and supplier roadmap discussions."
+    },
+    "nl": {
+     "heading": "Beleid en onderzoek: NSA over post-quantumcryptografie, FDD over Chinese beïnvloeding van attributie",
+     "summary": "De Amerikaanse NSA riep eigenaren, operators en leveranciers van National Security Systems op de overstap naar post-quantumcryptografie te versnellen. Los daarvan waarschuwde de Foundation for Defense of Democracies dat China cyberdreigingsattributie steeds vaker inzet als beïnvloedingsoperatie.",
+     "takeaway": "Neem quantum-kwetsbare cryptografie in langlopende OT-assets mee in uw gesprekken over levenscyclus en leveranciersroadmaps."
+    }
+   }
+  }
+ ]
+}
