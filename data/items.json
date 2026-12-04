@@ -1,5 +1,670 @@
 [
  {
+  "id": "f6de395a067f",
+  "url": "https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/",
+  "title": "DoorDash breached by attackers using AI, user data accessed",
+  "excerpt": "Attackers using automated AI tools broke into DoorDash systems and accessed users’ information, the company disclosed. DoorDash is the largest food delivery service in the United States, with an app that connects customers with local restaurants and stores and uses independent couriers, which it calls Dashers, to bring them their orders. The company also owns Wolt and Deliveroo and operates in more than 40 countries. “In November, we discovered that unauthorized actors used AI tools … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T09:35:54Z",
+  "fetched": "2026-12-04T09:44:14Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 8,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "DoorDash disclosed that attackers using automated AI tools accessed user information in its systems.",
+    "nl": "DoorDash meldde dat aanvallers met geautomatiseerde AI-tools toegang kregen tot gebruikersgegevens in de systemen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T09:44:30Z"
+  }
+ },
+ {
+  "id": "7d49e8c12a86",
+  "url": "https://www.security.nl/posting/964394/Woolworths+waarschuwt+voor+datalek+met+gegevens+van+14+miljoen+klanten?channel=rss",
+  "title": "Woolworths waarschuwt voor datalek met gegevens van 14 miljoen klanten",
+  "excerpt": "Supermarktketen Woolworths waarschuwt voor een groot datalek waarbij aanvallers toegang hebben gekregen tot de persoonlijke ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T09:20:25Z",
+  "fetched": "2026-12-04T09:44:14Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Supermarket chain Woolworths warns of a data breach involving personal data of 14 million customers.",
+    "nl": "Supermarktketen Woolworths waarschuwt voor een datalek met persoonsgegevens van 14 miljoen klanten."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T09:44:30Z"
+  }
+ },
+ {
+  "id": "dcfb95d4ca1e",
+  "url": "https://www.helpnetsecurity.com/2026/12/04/anthropic-software-logic-bug-detection/",
+  "title": "Anthropic’s AI bug tests uncover previously undisclosed flaws in macOS, Linux and Rust",
+  "excerpt": "Anthropic tested four methods that use LLMs to find logic bugs in software. Agentic code review found the most bugs when the model received only the source code. In a separate round of testing, researchers found previously undisclosed bugs in Caliptra, macOS, the Linux eBPF verifier and the Rust compiler. Logic bugs occur when software violates a rule it is expected to follow. These rules, known as invariants, are often implicit in the code and … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T09:17:04Z",
+  "fetched": "2026-12-04T09:44:14Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Anthropic tested LLM methods for finding logic bugs and reported previously undisclosed flaws in macOS, Linux and Rust.",
+    "nl": "Anthropic testte LLM-methoden voor het vinden van logicafouten en meldde eerder niet gepubliceerde fouten in macOS, Linux en Rust."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T09:44:30Z"
+  }
+ },
+ {
+  "id": "5596675a42c2",
+  "url": "https://certvde.com/en/advisories/VDE-2026-073/",
+  "title": "Heidenhain: TNC7 affected by a Linux Kernel Cryptographic In-Place Memory Vulnerability",
+  "excerpt": "[VDE-2026-073] Heidenhain: TNC7 affected by a Linux Kernel Cryptographic In-Place Memory Vulnerability",
+  "source_id": "certvde",
+  "source": "CERT@VDE Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-12-04T09:00:00Z",
+  "fetched": "2026-12-04T09:44:14Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 60,
+   "category": "advisory",
+   "sectors": [
+    "manufacturing"
+   ],
+   "vendors": [
+    "Heidenhain"
+   ],
+   "summary": {
+    "en": "CERT@VDE advisory VDE-2026-073 states that Heidenhain TNC7 controls are affected by a Linux kernel cryptographic in-place memory vulnerability.",
+    "nl": "CERT@VDE-advies VDE-2026-073 meldt dat Heidenhain TNC7-besturingen getroffen zijn door een cryptografische in-place geheugenkwetsbaarheid in de Linux-kernel."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T09:44:30Z"
+  }
+ },
+ {
+  "id": "e25e66202038",
+  "url": "https://www.security.nl/posting/964386/Acronis+meldt+opnieuw+misbruik+van+lek+in+backup-plug-in+voor+cPanel+%26+WHM?channel=rss",
+  "title": "Acronis meldt opnieuw misbruik van lek in backup-plug-in voor cPanel & WHM",
+  "excerpt": "Leverancier van back-upsoftware Acronis waarschuwt dat een kwetsbaarheid in de Acronis backup-plug-in voor cPanel & WHM wordt ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T08:44:00Z",
+  "fetched": "2026-12-04T09:44:14Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 12,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Acronis warns of renewed exploitation of a vulnerability in its backup plug-in for cPanel and WHM.",
+    "nl": "Acronis waarschuwt opnieuw voor misbruik van een kwetsbaarheid in de backup-plug-in voor cPanel en WHM."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T09:44:30Z"
+  }
+ },
+ {
+  "id": "fd98b7b66db7",
+  "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+  "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+  "excerpt": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T08:38:40Z",
+  "fetched": "2026-12-04T09:44:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Woolworths reports attackers accessed a customer database with personal information of up to 14 million Australians.",
+    "nl": "Woolworths meldt dat aanvallers toegang kregen tot een klantendatabase met persoonsgegevens van tot 14 miljoen Australiërs."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T09:44:30Z"
+  }
+ },
+ {
+  "id": "444de30145f8",
+  "url": "https://www.security.nl/posting/964383/Kritiek+Linux+Netfilter-lek+laat+aanvaller+firewall+rules+omzeilen?channel=rss",
+  "title": "Kritiek Linux Netfilter-lek laat aanvaller firewall rules omzeilen",
+  "excerpt": "Een kritieke kwetsbaarheid in het Netfilter-onderdeel van de Linux-kernel maakt het mogelijk voor aanvallers om firewalls rules ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T08:28:57Z",
+  "fetched": "2026-12-04T09:44:14Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A critical vulnerability in the Linux kernel Netfilter component allows attackers to bypass firewall rules.",
+    "nl": "Een kritieke kwetsbaarheid in de Netfilter-component van de Linux-kernel laat aanvallers firewallregels omzeilen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T09:44:30Z"
+  }
+ },
+ {
+  "id": "e7f177f212b7",
+  "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+  "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+  "excerpt": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T07:37:14Z",
+  "fetched": "2026-12-04T09:44:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 12,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Acronis released hotfixes for an actively exploited vulnerability in its cPanel, WHM and Plesk backup extension.",
+    "nl": "Acronis bracht hotfixes uit voor een actief misbruikte kwetsbaarheid in de backup-extensie voor cPanel, WHM en Plesk."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T09:44:30Z"
+  }
+ },
+ {
+  "id": "b82a1ff8a7e8",
+  "url": "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast/",
+  "title": "December 2026 Patch Tuesday forecast: Patch without unexpected downtime",
+  "excerpt": "I normally look for patch activity to slow down at the end of the year, but it doesn’t look like a break is on the way. Microsoft continues to crank out updates pushing 1,000 CVEs or more reported in each of the past three months. The Patch Apocalypse is here Last month we saw 1,093 CVEs reported, but only CVE-2026-124194 was already being exploited. There were 63 CVEs rated Critical. Microsoft is not alone in … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T07:37:09Z",
+  "fetched": "2026-12-04T09:44:14Z",
+  "cves": [
+   "CVE-2026-124194"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A forecast expects Microsoft Patch Tuesday volumes to stay high, with over 1,000 CVEs reported in recent months.",
+    "nl": "Een voorspelling verwacht dat het aantal Microsoft Patch Tuesday-updates hoog blijft, met meer dan 1.000 CVE's per maand."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T09:44:30Z"
+  }
+ },
+ {
+  "id": "d90d73473f8a",
+  "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+  "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+  "excerpt": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed in the report, five of which it lists as having no public fix. Zimbra released version 10.1.22 the same day, but the",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T07:26:58Z",
+  "fetched": "2026-12-04T09:44:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 12,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Rapid7 reports unpatched Zimbra flaws that let attackers keep mailbox access after password resets.",
+    "nl": "Rapid7 meldt niet-gepatchte Zimbra-kwetsbaarheden waarmee aanvallers toegang tot een mailbox behouden na wachtwoordwijzigingen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T09:44:30Z"
+  }
+ },
+ {
+  "id": "f826bc33c8c8",
+  "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+  "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+  "excerpt": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and schools will be banned from paying ransoms",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T07:08:57Z",
+  "fetched": "2026-12-04T09:44:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 65,
+   "category": "regulation",
+   "sectors": [
+    "cross_sector",
+    "healthcare",
+    "government",
+    "energy",
+    "water",
+    "transport"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "The UK government plans to bar public sector bodies and critical national infrastructure providers from paying ransomware gangs as part of a National Cyber Action Plan.",
+    "nl": "De Britse regering wil publieke instellingen en aanbieders van vitale infrastructuur verbieden losgeld aan ransomwarebendes te betalen, als onderdeel van een nationaal cyberactieplan."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T09:44:30Z"
+  }
+ },
+ {
+  "id": "1f638304c9f7",
+  "url": "https://www.helpnetsecurity.com/2026/12/04/evangelos-markatos-university-of-crete-healthcare-security-risks/",
+  "title": "Slow security in a hospital doesn’t stop attackers, it stops doctors",
+  "excerpt": "In this interview with Help Net Security, Evangelos Markatos, a professor at the University of Crete and Head of the DCS Lab at ICS-FORTH, explains how healthcare security differs from other sectors. He says hospitals must put availability and integrity first, because downtime or altered records can harm patients. When old medical devices cannot be patched, teams should isolate them and segment networks, an approach that manufacturing and energy can borrow. He warns that controls … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T06:30:51Z",
+  "fetched": "2026-12-04T09:44:14Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 35,
+   "category": "guidance",
+   "sectors": [
+    "healthcare"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "An interview explains that hospitals must prioritize availability and integrity, and recommends isolating unpatchable medical devices and segmenting networks.",
+    "nl": "Een interview stelt dat ziekenhuizen beschikbaarheid en integriteit moeten prioriteren en adviseert niet-patchbare medische apparaten te isoleren en netwerken te segmenteren."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T09:44:30Z"
+  }
+ },
+ {
+  "id": "2b53294bfda9",
+  "url": "https://www.helpnetsecurity.com/2026/12/04/product-showcase-avo-phone-security/",
+  "title": "Product showcase: AVO Phone Security checks iPhone settings and flags signs of a scam",
+  "excerpt": "AVO Security, developed by Aifinity Solutions, combines a mobile security checkup with web filtering, link and QR code checks, AI-assisted scam analysis, and email breach monitoring. I tested the iPhone app, starting with the first-run checkup and then trying Web Shield, the AI Scam Checker, the Link Checker, and the Email Breach Check. AVO is available for iPhone, iPad , and Android phones and tablets. The Apple mobile app requires iOS or iPadOS 17 or … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T06:00:15Z",
+  "fetched": "2026-12-04T09:44:14Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 3,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A product showcase reviews AVO Phone Security, a mobile app for iPhone settings checks and scam detection.",
+    "nl": "Een productpresentatie bekijkt AVO Phone Security, een mobiele app voor controle van iPhone-instellingen en scamdetectie."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T09:44:30Z"
+  }
+ },
+ {
+  "id": "3b45ef547ef4",
+  "url": "https://www.helpnetsecurity.com/2026/12/04/sans-ot-security-ai-threats-report/",
+  "title": "AI has ended the assumption that an obscure OT device is a safe one",
+  "excerpt": "Devices reachable from the internet became the fastest-growing way into industrial networks this year, named as an initial attack vector by 44% compared with 33% in 2025, according to the SANS Institute’s 2026 survey on AI threats to OT and IC security. The survey also found that 39% had seen automated scanning and exploitation of internet-exposed OT devices. Plant operators have long treated obscure assets as low-risk because nobody was likely to stumble across them, … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T05:30:57Z",
+  "fetched": "2026-12-04T09:44:14Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 65,
+   "category": "research",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "A SANS 2026 survey finds 44% of OT and ICS teams saw internet-reachable devices as an initial attack vector, up from 33% in 2025.",
+    "nl": "Een SANS-onderzoek uit 2026 toont dat 44% van de OT- en ICS-teams internet-bereikbare apparaten als initiële aanvalsroute zag, tegen 33% in 2025."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T09:44:30Z"
+  }
+ },
+ {
+  "id": "00eb51171ea8",
+  "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+  "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+  "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T04:19:14Z",
+  "fetched": "2026-12-04T09:44:13Z",
+  "cves": [
+   "CVE-2026-87887"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 12,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "CISA added an Acronis Backup plugin flaw for cPanel, WHM and Plesk to its KEV catalog due to active exploitation.",
+    "nl": "CISA voegde een kwetsbaarheid in de Acronis Backup-plugin voor cPanel, WHM en Plesk toe aan de KEV-catalogus vanwege actief misbruik."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T09:44:30Z"
+  }
+ },
+ {
+  "id": "5a31efeaa633",
+  "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+  "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+  "excerpt": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T01:08:48Z",
+  "fetched": "2026-12-04T09:44:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 8,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "DoorDash notifies users of a data breach after threat actors used automated AI tools to steal customer information.",
+    "nl": "DoorDash informeert gebruikers over een datalek nadat dreigingactoren met geautomatiseerde AI-tools klantgegevens stalen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T09:44:30Z"
+  }
+ },
+ {
+  "id": "aae8141993e1",
+  "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+  "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+  "excerpt": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T22:14:03Z",
+  "fetched": "2026-12-04T09:44:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Apple removed 19 fake ad management apps from the App Store that impersonated Meta Ads Manager to steal Facebook accounts.",
+    "nl": "Apple verwijderde 19 nep-advertentiebeheerapps uit de App Store die zich voordeden als Meta Ads Manager om Facebook-accounts te stelen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T09:44:30Z"
+  }
+ },
+ {
+  "id": "7348cc25e25b",
+  "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+  "title": "American Bar Association battles AI-powered cyberattack",
+  "excerpt": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T21:39:06Z",
+  "fetched": "2026-12-04T09:44:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The American Bar Association took its website offline for over a week in response to AI-powered malicious activity.",
+    "nl": "De American Bar Association haalde haar website meer dan een week offline vanwege kwaadaardige activiteit met AI."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T09:44:30Z"
+  }
+ },
+ {
+  "id": "d3e69e3a3e1f",
+  "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+  "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+  "excerpt": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T21:04:26Z",
+  "fetched": "2026-12-04T09:44:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A critical remote code execution flaw in vBulletin forum software allows unauthenticated attackers to run commands.",
+    "nl": "Een kritieke remote code execution-kwetsbaarheid in vBulletin-forumsoftware laat ongeauthenticeerde aanvallers commando's uitvoeren."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T09:44:30Z"
+  }
+ },
+ {
+  "id": "af273c212a77",
+  "url": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads",
+  "title": "European Commission: Meta likely broke the law by allowing scam ads",
+  "excerpt": "An initial assessment by European authorities found that Meta repeatedly failed to protect users from scam ads on Instagram and Facebook.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T20:18:00Z",
+  "fetched": "2026-12-04T09:44:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "regulation",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "European authorities' initial assessment finds Meta repeatedly failed to protect users from scam ads on Instagram and Facebook.",
+    "nl": "Een eerste beoordeling door Europese autoriteiten stelt dat Meta herhaaldelijk onvoldoende bescherming bood tegen scamadvertenties op Instagram en Facebook."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T09:44:30Z"
+  }
+ },
+ {
+  "id": "c86a487f39aa",
+  "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+  "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+  "excerpt": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T19:21:39Z",
+  "fetched": "2026-12-04T09:44:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A critical Linux kernel vulnerability reportedly allows remote attackers to bypass firewall rules using crafted IPv6 packets.",
+    "nl": "Een kritieke Linux-kernelkwetsbaarheid zou externe aanvallers via speciaal opgestelde IPv6-pakketten firewallregels laten omzeilen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T09:44:34Z"
+  }
+ },
+ {
+  "id": "bfc8b50758ad",
+  "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+  "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+  "excerpt": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or user interaction. It comes into play only where fragmented IPv6 traffic reaches a vulnerable kernel.",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T18:23:43Z",
+  "fetched": "2026-12-04T09:44:13Z",
+  "cves": [
+   "CVE-2026-139281"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "CVE-2026-139281, a Netfilter connection tracking flaw in the Linux kernel rated 9.1 by Red Hat, can let attackers send crafted fragmented IPv6 traffic past stateful firewalls.",
+    "nl": "CVE-2026-139281, een Netfilter-connection-tracking-kwetsbaarheid in de Linux-kernel met CVSS 9.1 volgens Red Hat, laat aanvallers via gefragmenteerd IPv6-verkeer stateful firewalls passeren."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T09:44:34Z"
+  }
+ },
+ {
+  "id": "8ec3d30069e3",
+  "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+  "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+  "excerpt": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI to collect and sort stolen credentials. Others are hiding malicious code in places few people think to check. Even security checks are being used as bait,",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-03T17:45:35Z",
+  "fetched": "2026-12-04T09:44:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A weekly roundup of general cybersecurity stories covering AI-assisted attacks, a GPU root exploit and other campaigns.",
+    "nl": "Een wekelijks overzicht van algemene cybersecurityverhalen, waaronder AI-ondersteunde aanvallen, een GPU-root-exploit en andere campagnes."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T09:44:34Z"
+  }
+ },
+ {
   "id": "a343d4849828",
   "url": "https://therecord.media/rotterdam-port-cyberattack-data",
   "title": "Port of Rotterdam investigating theft of employee data",
@@ -20741,7 +21406,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-18T22:00:17Z"
-  }
+  },
+  "title_nl": "Barry-Wehmiller en Kasm Technologies werken samen om externe toegang in OT-omgevingen van de maakindustrie te beveiligen"
  },
  {
   "id": "8b8a3c357e6a",
@@ -20774,7 +21440,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-18T22:00:25Z"
-  }
+  },
+  "title_nl": "Arcova en Young Management & Consulting werken samen om cybersecurity te integreren in engineering en oplevering van kritieke infrastructuur"
  },
  {
   "id": "dcf002d6f803",
@@ -20805,7 +21472,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-18T22:00:25Z"
-  }
+  },
+  "title_nl": "Cohesity breidt cyberweerbaarheid uit over Microsoft Azure, Microsoft 365 en DevOps-omgevingen"
  },
  {
   "id": "8d968ca6eaf9",
@@ -20835,7 +21503,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-18T22:00:25Z"
-  }
+  },
+  "title_nl": "ColorTokens maakt het Xshield-microsegmentatieplatform beschikbaar voor DHS-onderdelen via een Carahsoft BPA"
  },
  {
   "id": "192adf802a6f",

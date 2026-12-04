@@ -1,0 +1,167 @@
+{
+ "date": "2026-12-04",
+ "published": "2026-12-04T09:45:40Z",
+ "model": "claude-sonnet-5-5",
+ "item_count": 9,
+ "i18n": {
+  "en": {
+   "title": "",
+   "intro": "A quiet day: the UK ransomware payment ban gets more detail, a SANS survey shows internet-exposed OT devices are the fastest-growing way in, and a handful of routine advisories land."
+  },
+  "nl": {
+   "title": "",
+   "intro": "Een rustige dag: het Britse verbod op losgeldbetalingen krijgt meer details, een SANS-enquête laat zien dat internetblootgestelde OT-apparaten de snelst groeiende toegangsweg zijn, en er verschijnen enkele routineadvisories."
+  }
+ },
+ "stories": [
+  {
+   "sources": [
+    {
+     "id": "f826bc33c8c8",
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+     "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Update: UK ransomware payment ban tied to National Cyber Action Plan",
+     "summary": "New detail: the ban is part of the National Cyber Action Plan, due to be announced later this month. Hospitals, councils and schools would be barred from paying ransoms, alongside critical national infrastructure (CNI) providers. The stated aim is to cut the financial motive behind ransomware.",
+     "takeaway": "If you operate in or supply the UK public sector or CNI, review your ransomware response and recovery plans on the assumption that paying will not be an option."
+    },
+    "nl": {
+     "heading": "Update: Brits verbod op losgeldbetalingen gekoppeld aan National Cyber Action Plan",
+     "summary": "Nieuw is dat het verbod onderdeel is van het National Cyber Action Plan, dat later deze maand wordt gepresenteerd. Ziekenhuizen, gemeenten en scholen mogen geen losgeld meer betalen, net als aanbieders van kritieke nationale infrastructuur (CNI). Het doel is de financiële prikkel achter ransomware weg te nemen.",
+     "takeaway": "Werkt u in of voor de Britse publieke sector of CNI, herzie dan uw ransomware-response en herstelplannen met als uitgangspunt dat betalen geen optie meer is."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "3b45ef547ef4",
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/04/sans-ot-security-ai-threats-report/",
+     "title": "AI has ended the assumption that an obscure OT device is a safe one"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "SANS survey: internet-exposed OT devices fastest-growing attack vector",
+     "summary": "The SANS Institute's 2026 survey on AI threats to OT and IC security names internet-reachable devices as an initial attack vector for 44% of respondents, up from 33% in 2025. 39% had seen automated scanning and exploitation of internet-exposed OT devices. The report argues that obscurity no longer makes an OT device safe.",
+     "takeaway": "Inventory which OT devices are reachable from the internet and remove or protect that exposure rather than relying on obscurity."
+    },
+    "nl": {
+     "heading": "SANS-enquête: internetblootgestelde OT-apparaten snelst groeiende aanvalsvector",
+     "summary": "In de SANS-enquête 2026 over AI-dreigingen voor OT- en IC-security noemt 44% van de respondenten vanaf internet bereikbare apparaten als initiële aanvalsvector, tegen 33% in 2025. 39% zag geautomatiseerd scannen en misbruiken van internetblootgestelde OT-apparaten. Het rapport stelt dat onbekendheid een OT-apparaat niet meer veilig maakt.",
+     "takeaway": "Breng in kaart welke OT-apparaten vanaf internet bereikbaar zijn en verwijder of beveilig die blootstelling in plaats van te vertrouwen op onbekendheid."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "85b79343c90e",
+     "name": "CERT@VDE Advisories",
+     "url": "https://certvde.com/en/advisories/VDE-2026-147/",
+     "title": "Frauscher: FDS102 for FAdC®/FAdC®i R2 Multiple Vulnerabilities"
+    },
+    {
+     "id": "5596675a42c2",
+     "name": "CERT@VDE Advisories",
+     "url": "https://certvde.com/en/advisories/VDE-2026-073/",
+     "title": "Heidenhain: TNC7 affected by a Linux Kernel Cryptographic In-Place Memory Vulnerability"
+    },
+    {
+     "id": "afcb1f9c5e0b",
+     "name": "CERT@VDE Advisories",
+     "url": "https://certvde.com/en/advisories/VDE-2026-172/",
+     "title": "METTLER TOLEDO: Vulnerability in SevenExcellence pH meter line"
+    },
+    {
+     "id": "47d4162c5447",
+     "name": "CERT@VDE Advisories",
+     "url": "https://certvde.com/en/advisories/VDE-2026-158/",
+     "title": "ifm: Node2Shell in ifm AL1590 Product"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Other advisories: Frauscher, Heidenhain, METTLER TOLEDO, ifm",
+     "summary": "CERT@VDE published advisories for Frauscher FDS102 for FAdC/FAdCi R2 (VDE-2026-147, multiple vulnerabilities), Heidenhain TNC7 (VDE-2026-073, Linux kernel cryptographic in-place memory vulnerability), METTLER TOLEDO SevenExcellence pH meters (VDE-2026-172, hard coded remote user account in firmware 2.2.1 through 4.3.7) and ifm AL1590 (VDE-2026-158, Node2Shell in the Node.js Brotli decoder). For METTLER TOLEDO, firmware 4.3.7 does not create the account by default in Standalone mode. No exploitation is reported.",
+     "takeaway": "Check whether these products are in your estate and apply the vendor fixes or mitigations, starting with devices that are network-reachable."
+    },
+    "nl": {
+     "heading": "Overige advisories: Frauscher, Heidenhain, METTLER TOLEDO, ifm",
+     "summary": "CERT@VDE publiceerde advisories voor Frauscher FDS102 for FAdC/FAdCi R2 (VDE-2026-147, meerdere kwetsbaarheden), Heidenhain TNC7 (VDE-2026-073, Linux-kernelkwetsbaarheid in cryptografisch in-place geheugengebruik), METTLER TOLEDO SevenExcellence pH-meters (VDE-2026-172, hardgecodeerd remote gebruikersaccount in firmware 2.2.1 tot en met 4.3.7) en ifm AL1590 (VDE-2026-158, Node2Shell in de Node.js Brotli-decoder). Bij METTLER TOLEDO maakt firmware 4.3.7 het account in Standalone-modus standaard niet aan. Er is geen misbruik gemeld.",
+     "takeaway": "Controleer of deze producten in uw omgeving staan en pas de fixes of mitigaties van de leverancier toe, te beginnen met apparaten die via het netwerk bereikbaar zijn."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "1f638304c9f7",
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/04/evangelos-markatos-university-of-crete-healthcare-security-risks/",
+     "title": "Slow security in a hospital doesn’t stop attackers, it stops doctors"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Healthcare security: availability and integrity come first",
+     "summary": "In an interview, Evangelos Markatos of the University of Crete and ICS-FORTH says hospitals must put availability and integrity first, because downtime or altered records can harm patients. He advises isolating and segmenting old medical devices that cannot be patched.",
+     "takeaway": "For unpatchable medical or legacy devices, document compensating controls such as isolation and network segmentation."
+    },
+    "nl": {
+     "heading": "Beveiliging in de zorg: beschikbaarheid en integriteit eerst",
+     "summary": "In een interview stelt Evangelos Markatos van de Universiteit van Kreta en ICS-FORTH dat ziekenhuizen beschikbaarheid en integriteit voorop moeten stellen, omdat downtime of gewijzigde dossiers patiënten kunnen schaden. Oude medische apparaten die niet te patchen zijn, moeten volgens hem worden geïsoleerd en gesegmenteerd.",
+     "takeaway": "Leg voor niet-patchbare medische of legacy-apparaten compenserende maatregelen vast, zoals isolatie en netwerksegmentatie."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "95b28c7a40e6",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/news/nie-networks-joins-encs-to-strengthen-ot-cybersecurity-as-northern-ireland-advances-2-2-billion-grid-modernization-program/",
+     "title": "NIE Networks joins ENCS to strengthen OT cybersecurity as Northern Ireland advances £2.2 billion grid modernization program"
+    },
+    {
+     "id": "2d0719e94b9d",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/news/pwc-armadin-partner-to-integrate-agentic-ai-offensive-security-into-cybersecurity-consulting-and-managed-services/",
+     "title": "PwC, Armadin partner to integrate agentic AI offensive security into cybersecurity consulting and managed services"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Industry: NIE Networks joins ENCS, PwC and Armadin partner on agentic AI offensive security",
+     "summary": "Northern Ireland Electricity Networks (NIE Networks) has joined the European Network for Cyber Security (ENCS) to strengthen OT cybersecurity as it advances a £2.2 billion grid modernization program. Separately, PwC US announced a collaboration with Armadin to bring agentic AI offensive security into its consulting and managed services.",
+     "takeaway": "If you buy offensive security services, ask suppliers how AI-driven testing is scoped and controlled in OT environments."
+    },
+    "nl": {
+     "heading": "Industrie: NIE Networks sluit aan bij ENCS, PwC en Armadin werken samen aan agentic AI offensive security",
+     "summary": "Northern Ireland Electricity Networks (NIE Networks) is lid geworden van het European Network for Cyber Security (ENCS) om de OT-cybersecurity te versterken tijdens een netmoderniseringsprogramma van £2,2 miljard. Daarnaast kondigde PwC US een samenwerking met Armadin aan om agentic AI offensive security onderdeel te maken van consulting en managed services.",
+     "takeaway": "Koopt u offensive security-diensten in, vraag leveranciers dan hoe AI-gedreven testen in OT-omgevingen wordt afgebakend en beheerst."
+    }
+   }
+  }
+ ]
+}
