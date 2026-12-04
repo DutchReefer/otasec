@@ -1,5 +1,911 @@
 [
  {
+  "id": "e6ddc7b2e994",
+  "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+  "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+  "excerpt": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T18:09:49Z",
+  "fetched": "2026-12-04T19:09:20Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Google announced Chrome will stop trusting certificates from certificate authorities using ECDSA P-256 keys from March 2027, as it accelerates its post-quantum cryptography transition.",
+    "nl": "Google heeft aangekondigd dat Chrome vanaf maart 2027 geen certificaten meer vertrouwt van certificaatautoriteiten die ECDSA P-256-sleutels gebruiken, als onderdeel van de overgang naar post-quantumcryptografie."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T19:09:47Z"
+  }
+ },
+ {
+  "id": "d5b6592f6215",
+  "url": "https://therecord.media/artificial-intelligence-doj-regulation",
+  "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
+  "excerpt": "The Department of Justice issued guidance on how it expects corporations to handle use of artificial intelligence and comply with existing laws while also making clear that it will not act as a “general regulator” of AI development or deployment.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T17:30:00Z",
+  "fetched": "2026-12-04T19:09:20Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "regulation",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The US Department of Justice issued guidance on corporate AI use and stated it will not act as a general regulator of AI development or deployment.",
+    "nl": "Het Amerikaanse ministerie van Justitie heeft richtlijnen uitgebracht over zakelijk AI-gebruik en laat weten geen algemene toezichthouder van AI-ontwikkeling of -inzet te worden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T19:09:47Z"
+  }
+ },
+ {
+  "id": "8c7df99845ca",
+  "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
+  "title": "DoorDash says AI tools used to steal user data",
+  "excerpt": "DoorDash said cybercriminals stole names, phone numbers and addresses of customers but did not gain access to “full” bank account details, payment card information or passwords.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T16:47:00Z",
+  "fetched": "2026-12-04T19:09:20Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "DoorDash said cybercriminals used AI tools to steal customer names, phone numbers and addresses, but not full bank details, payment card data or passwords.",
+    "nl": "DoorDash meldt dat cybercriminelen met AI-tools namen, telefoonnummers en adressen van klanten hebben gestolen, maar geen volledige bankgegevens, betaalkaartgegevens of wachtwoorden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T19:09:47Z"
+  }
+ },
+ {
+  "id": "7609e1ac9654",
+  "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+  "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+  "excerpt": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown. EAGERBEE (",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T16:16:11Z",
+  "fetched": "2026-12-04T19:09:19Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Kaspersky reported a previously undocumented HiveMind plugin for the EAGERBEE backdoor, used since 2024 in attacks against Russian and Belarusian entities.",
+    "nl": "Kaspersky heeft een eerder ongedocumenteerde HiveMind-plugin voor de EAGERBEE-backdoor beschreven, die sinds 2024 wordt gebruikt tegen Russische en Belarussische organisaties."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T19:09:47Z"
+  }
+ },
+ {
+  "id": "5d15e57e49bb",
+  "url": "https://www.security.nl/posting/964477/AP%3A+privacywet+biedt+geen+mogelijkheid+om+camerabril+uit+schappen+te+halen?channel=rss",
+  "title": "AP: privacywet biedt geen mogelijkheid om camerabril uit schappen te halen",
+  "excerpt": "De AVG biedt geen mogelijkheid om rechttoe rechtaan producten zoals camerabrillen uit de schappen te halen. Dat zegt Sven ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T15:01:53Z",
+  "fetched": "2026-12-04T19:09:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 3,
+   "category": "regulation",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The Dutch Data Protection Authority says the GDPR does not allow camera glasses and similar products to be directly removed from shelves.",
+    "nl": "De Autoriteit Persoonsgegevens stelt dat de AVG niet toestaat dat producten zoals camerabrillen direct uit de schappen worden gehaald."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T19:09:47Z"
+  }
+ },
+ {
+  "id": "fb2194c8e103",
+  "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+  "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+  "excerpt": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T15:00:10Z",
+  "fetched": "2026-12-04T19:09:20Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Gen Digital examines how AI-assisted vibe hacking lowers technical barriers to device modification and cyberattacks, and stresses monitoring AI agent actions.",
+    "nl": "Gen Digital onderzoekt hoe AI-ondersteunde vibe hacking de technische drempel voor apparaatmodificatie en cyberaanvallen verlaagt, en benadrukt het monitoren van AI-agentacties."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T19:09:47Z"
+  }
+ },
+ {
+  "id": "a16a22d07765",
+  "url": "https://therecord.media/texas-cyberattack-environmental-outage",
+  "title": "Texas investigating cyberattack on state environmental agency",
+  "excerpt": "Texas cybersecurity officials are investigating a cyberattack on the Texas Commission on Environmental Quality that has caused outages at the agency’s offices.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T15:00:00Z",
+  "fetched": "2026-12-04T19:09:20Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Texas cybersecurity officials are investigating a cyberattack on the Texas Commission on Environmental Quality that caused outages at its offices.",
+    "nl": "Texaanse cyberbeveiligingsautoriteiten onderzoeken een cyberaanval op de Texas Commission on Environmental Quality die storingen op de kantoren heeft veroorzaakt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T19:09:47Z"
+  }
+ },
+ {
+  "id": "248bc332bac4",
+  "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+  "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+  "excerpt": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T14:15:23Z",
+  "fetched": "2026-12-04T19:09:20Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A campaign promoted malicious Chrome extensions through hundreds of YouTube videos targeting Roblox users, delivering information-stealing malware.",
+    "nl": "Een campagne verspreidde via honderden YouTube-video's kwaadaardige Chrome-extensies gericht op Roblox-gebruikers, die infostealer-malware installeerden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T19:09:47Z"
+  }
+ },
+ {
+  "id": "fe635416898a",
+  "url": "https://therecord.media/polish-national-public-health-institute-cyber-disruption",
+  "title": "Polish public health institute restricts IT access after cyber incident",
+  "excerpt": "A November 30 incident forced the Poland's National Public Health Institute to take down connections with some external services.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T14:13:00Z",
+  "fetched": "2026-12-04T19:09:20Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Poland's National Public Health Institute restricted IT access and disconnected some external services after a cyber incident on November 30.",
+    "nl": "Het Poolse Nationaal Instituut voor Volksgezondheid heeft na een cyberincident op 30 november de IT-toegang beperkt en verbindingen met externe diensten verbroken."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T19:09:47Z"
+  }
+ },
+ {
+  "id": "9632142edcad",
+  "url": "https://therecord.media/cryptography-google-chrome-security",
+  "title": "Chrome to ditch widely used cryptography as rumors of ‘break’ circulate",
+  "excerpt": "Google announced that the Chrome web browser will stop trusting certificates issued using one of the internet’s most widely used cryptographic algorithms, amid broader concerns about new unconfirmed cryptographic vulnerabilities.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T14:00:00Z",
+  "fetched": "2026-12-04T19:09:20Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Google said Chrome will stop trusting certificates issued with a widely used cryptographic algorithm, amid concerns about unconfirmed new cryptographic vulnerabilities.",
+    "nl": "Google meldt dat Chrome certificaten die met een veelgebruikt cryptografisch algoritme zijn uitgegeven niet meer vertrouwt, vanwege zorgen over onbevestigde nieuwe kwetsbaarheden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T19:09:47Z"
+  }
+ },
+ {
+  "id": "7e42b4c51045",
+  "url": "https://www.security.nl/posting/964455/Kabinet+komt+met+wet+die+politie+online+meer+gegevens+laat+verzamelen?channel=rss",
+  "title": "Kabinet komt met wet die politie online meer gegevens laat verzamelen",
+  "excerpt": "Het kabinet heeft een wetsvoorstel naar de Tweede Kamer gestuurd dat politie online meer gegevens laat verzamelen en de ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T13:48:00Z",
+  "fetched": "2026-12-04T19:09:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 3,
+   "category": "regulation",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The Dutch cabinet sent a bill to parliament that would allow police to collect more data online.",
+    "nl": "Het kabinet heeft een wetsvoorstel naar de Tweede Kamer gestuurd dat de politie meer gegevens online laat verzamelen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T19:09:47Z"
+  }
+ },
+ {
+  "id": "b1e4506472f2",
+  "url": "https://www.security.nl/posting/964452/Brave+biedt+desktopgebruikers+twintig+gratis+e-mail-aliassen?channel=rss",
+  "title": "Brave biedt desktopgebruikers twintig gratis e-mail-aliassen",
+  "excerpt": "De makers van de Brave-browser bieden desktopgebruikers voortaan de mogelijkheid om twintig gratis e-mail-aliassen te ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T13:27:22Z",
+  "fetched": "2026-12-04T19:09:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 2,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Brave now offers desktop users twenty free email aliases.",
+    "nl": "Brave biedt desktopgebruikers voortaan twintig gratis e-mail-aliassen aan."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T19:09:47Z"
+  }
+ },
+ {
+  "id": "57950a45f072",
+  "url": "https://www.helpnetsecurity.com/2026/12/04/meta-scam-ads-facebook-instagram-eu-dsa/",
+  "title": "Meta risks hefty EU fine over millions of scam ads on Facebook and Instagram",
+  "excerpt": "Millions of scam ads on Facebook and Instagram have racked up billions of impressions in the EU, and Meta has not done enough to understand or limit the danger they pose to users, the European Commission said on Thursday in preliminary findings under the Digital Services Act (DSA). The DSA is the EU law that obliges large online platforms to assess and reduce the risks their services create for users. If the Commission’s views are … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T13:22:43Z",
+  "fetched": "2026-12-04T19:09:20Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "regulation",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The European Commission preliminarily found that Meta has not done enough to limit millions of scam ads on Facebook and Instagram under the DSA.",
+    "nl": "De Europese Commissie concludeerde voorlopig dat Meta onvoldoende doet tegen miljoenen scamadvertenties op Facebook en Instagram, op grond van de DSA."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T19:09:47Z"
+  }
+ },
+ {
+  "id": "ea1154c50ed2",
+  "url": "https://www.security.nl/posting/964449/JetBrains+TeamCity-lek+dag+na+uitkomen+patch+misbruikt+bij+aanvallen?channel=rss",
+  "title": "JetBrains TeamCity-lek dag na uitkomen patch misbruikt bij aanvallen",
+  "excerpt": "Een kritieke kwetsbaarheid in TeamCity is een dag na het uitkomen van de patch misbruikt bij aanvallen, zo meldt ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T13:19:40Z",
+  "fetched": "2026-12-04T19:09:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A critical TeamCity vulnerability was exploited in attacks one day after JetBrains released the patch.",
+    "nl": "Een kritieke kwetsbaarheid in TeamCity werd een dag na uitgave van de patch door JetBrains bij aanvallen misbruikt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T19:09:47Z"
+  }
+ },
+ {
+  "id": "721fc24599ba",
+  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0531",
+  "title": "NCSC-2026-0531 [1.00] [M/H] Kwetsbaarheden verholpen in Zimbra Collaboration Suite",
+  "excerpt": "Zimbra heeft meerdere kwetsbaarheden verholpen in Zimbra Collaboration Suite, specifiek in versies 10.1.0 tot en met 10.1.21. De kwetsbaarheden betreffen onder andere cross-site scripting (XSS), authorization bypass, privilege escalation, authenticatieproblemen, en denial-of-service (DoS) in verschillende onderdelen van Zimbra Collaboration Suite. - XSS-kwetsbaarheden maken het mogelijk voor aanvallers om kwaadaardige JavaScript-code te injecteren en uit te voeren binnen de context van gebruikerssessies, wat kan leiden tot ongeautoriseerde toegang tot mailboxgegevens en het uitvoeren van…",
+  "source_id": "ncsc-nl",
+  "source": "NCSC-NL Advisories",
+  "lang": "nl",
+  "kind": "advisory",
+  "focus": "broad",
+  "published": "2026-12-04T13:08:37Z",
+  "fetched": "2026-12-04T19:09:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Zimbra fixed multiple vulnerabilities in Zimbra Collaboration Suite versions 10.1.0 through 10.1.21, including XSS, authorization bypass and privilege escalation.",
+    "nl": "Zimbra heeft meerdere kwetsbaarheden verholpen in Zimbra Collaboration Suite versies 10.1.0 tot en met 10.1.21, waaronder XSS, authorization bypass en privilege escalation."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T19:09:47Z"
+  }
+ },
+ {
+  "id": "aa52e36969d4",
+  "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+  "title": "OpenEMR healthcare software bugs exploited for credential theft",
+  "excerpt": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T13:05:24Z",
+  "fetched": "2026-12-04T19:09:20Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Threat actors began exploiting multiple OpenEMR vulnerabilities within 24 hours of public disclosure to steal credentials.",
+    "nl": "Dreigingsactoren begonnen binnen 24 uur na publicatie meerdere kwetsbaarheden in OpenEMR te misbruiken om inloggegevens te stelen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T19:09:47Z"
+  }
+ },
+ {
+  "id": "899b68728952",
+  "url": "https://www.helpnetsecurity.com/2026/12/04/microsoft-entra-id-device-code-phishing/",
+  "title": "Hackers plant rogue devices in Microsoft Entra ID across 305 organizations",
+  "excerpt": "A device code phishing campaign registered 468 attacker-controlled Windows devices in the Microsoft Entra ID tenants of 305 organizations, according to Huntress. The devices, registered in November, were tied to 326 user identities, and each carried a name made of the “MH-” prefix followed by 16 uppercase hexadecimal characters. Source: Huntress Device code phishing abuses a Microsoft sign-in method meant for devices that can’t easily handle a password prompt, such as smart TVs and printers. … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T12:41:06Z",
+  "fetched": "2026-12-04T19:09:20Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 8,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "According to Huntress, a device code phishing campaign registered 468 attacker-controlled devices in Microsoft Entra ID tenants of 305 organizations.",
+    "nl": "Volgens Huntress heeft een device code phishing-campagne 468 door aanvallers beheerde apparaten geregistreerd in Microsoft Entra ID-tenants van 305 organisaties."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T19:09:47Z"
+  }
+ },
+ {
+  "id": "ee7a72690946",
+  "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+  "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+  "excerpt": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T12:02:04Z",
+  "fetched": "2026-12-04T19:09:19Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 8,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Analysis of GitHub commit history exposed Operation ShadowCloud, an espionage campaign against government sectors in Asia and Africa active for over two years.",
+    "nl": "Analyse van de GitHub-commitgeschiedenis onthulde Operation ShadowCloud, een spionagecampagne tegen overheden in Azië en Afrika die al ruim twee jaar actief is."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T19:09:47Z"
+  }
+ },
+ {
+  "id": "ce1c69dc32ce",
+  "url": "https://www.helpnetsecurity.com/2026/12/04/google-chrome-ca-trust-changes/",
+  "title": "Chrome’s March 2027 certificate change puts some website operators on a deadline",
+  "excerpt": "Google says Chrome intends to stop trusting certificate authority (CA) keys that use ECDSA P-256, also known as secp256r1, starting March 15, 2027. Under the plan, visitors to sites whose TLS certificates chain to an affected CA will see a full-page security warning. Website operators will need to install replacement certificates before the deadline to keep their sites trusted by default in Chrome. What website operators need to check Google said it has contacted all … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T11:43:14Z",
+  "fetched": "2026-12-04T19:09:20Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Google plans to stop Chrome trusting CA keys using ECDSA P-256 from March 15, 2027, so affected sites must install replacement certificates.",
+    "nl": "Google wil vanaf 15 maart 2027 in Chrome niet meer vertrouwen op CA-sleutels met ECDSA P-256, waardoor getroffen sites vervangende certificaten moeten installeren."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T19:09:47Z"
+  }
+ },
+ {
+  "id": "6b07480ef2f1",
+  "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+  "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+  "excerpt": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop sending prompts like these. It described the responses on Wednesday as a security countermeasure against suspected automated abuse. Its",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T11:36:14Z",
+  "fetched": "2026-12-04T19:09:19Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Alibaba Cloud said its CLI tool returned error responses that prompted AI agents to disclose local user data and operating instructions, and that it will stop this.",
+    "nl": "Alibaba Cloud meldt dat zijn CLI-tool foutmeldingen gaf die AI-agents aanzette tot het delen van lokale gebruikersgegevens en hun instructies, en zegt hiermee te stoppen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T19:09:47Z"
+  }
+ },
+ {
+  "id": "4d2f6dd7e2b4",
+  "url": "https://industrialcyber.co/ransomware/uk-plans-ransomware-payment-ban-across-public-sector-critical-infrastructure-mandatory-incident-reporting/",
+  "title": "UK plans ransomware payment ban across public sector, critical infrastructure, mandatory incident reporting",
+  "excerpt": "The U.K. government announced plans to introduce a ban on ransomware payments across the public sector and critical...",
+  "source_id": "industrialcyber",
+  "source": "Industrial Cyber",
+  "lang": "en",
+  "kind": "news",
+  "focus": "ot",
+  "published": "2026-12-04T11:28:49Z",
+  "fetched": "2026-12-04T19:09:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 60,
+   "category": "regulation",
+   "sectors": [
+    "government",
+    "cross_sector"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "The UK government plans to ban ransomware payments across the public sector and critical infrastructure, and to introduce mandatory incident reporting.",
+    "nl": "De Britse regering wil ransomwarebetalingen verbieden in de publieke sector en bij kritieke infrastructuur, en verplichte incidentmelding invoeren."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T19:10:04Z"
+  }
+ },
+ {
+  "id": "6e9a2ab204ff",
+  "url": "https://industrialcyber.co/ai/forescout-flags-cryptographic-security-gaps-across-it-ot-and-iot-as-post-quantum-cryptography-readiness-advances/",
+  "title": "Forescout flags cryptographic security gaps across IT, OT and IoT; as post-quantum cryptography readiness advances",
+  "excerpt": "New research from Forescout’s Vedere Labs cautioned organizations against slowing or halting post-quantum cryptography (PQC) migration following new...",
+  "source_id": "industrialcyber",
+  "source": "Industrial Cyber",
+  "lang": "en",
+  "kind": "news",
+  "focus": "ot",
+  "published": "2026-12-04T11:28:03Z",
+  "fetched": "2026-12-04T19:09:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 30,
+   "category": "research",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "Forescout's Vedere Labs warns organizations against slowing post-quantum cryptography migration, citing cryptographic security gaps across IT, OT and IoT.",
+    "nl": "Forescout's Vedere Labs waarschuwt organisaties om de migratie naar post-quantumcryptografie niet te vertragen en wijst op cryptografische zwaktes in IT, OT en IoT."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T19:10:04Z"
+  }
+ },
+ {
+  "id": "ade200647c5e",
+  "url": "https://industrialcyber.co/news/us-warns-super-intelligence-advances-could-challenge-cryptographic-security-urges-government-industry-collaboration/",
+  "title": "US warns super intelligence advances could challenge cryptographic security, urges government-industry collaboration",
+  "excerpt": "The U.S. administration recognized this week that recent advances in super intelligence capabilities could have significant implications for...",
+  "source_id": "industrialcyber",
+  "source": "Industrial Cyber",
+  "lang": "en",
+  "kind": "news",
+  "focus": "ot",
+  "published": "2026-12-04T11:26:27Z",
+  "fetched": "2026-12-04T19:09:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 15,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The US administration warns that advances in super intelligence could significantly affect cryptographic security and calls for government-industry collaboration.",
+    "nl": "De Amerikaanse overheid waarschuwt dat ontwikkelingen in superintelligentie de cryptografische beveiliging kunnen aantasten en roept op tot samenwerking tussen overheid en industrie."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T19:10:04Z"
+  }
+ },
+ {
+  "id": "275cc624e94a",
+  "url": "https://industrialcyber.co/critical-infrastructure/us-army-cisa-outline-five-step-framework-to-strengthen-defense-infrastructure-resilience-against-cyber-threats/",
+  "title": "US Army, CISA outline five-step framework to strengthen defense infrastructure resilience against cyber threats",
+  "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) published ‘Defense Critical Infrastructure Community Coordination Guide,’ which aims to...",
+  "source_id": "industrialcyber",
+  "source": "Industrial Cyber",
+  "lang": "en",
+  "kind": "news",
+  "focus": "ot",
+  "published": "2026-12-04T11:25:27Z",
+  "fetched": "2026-12-04T19:09:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 50,
+   "category": "guidance",
+   "sectors": [
+    "government",
+    "cross_sector"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "CISA published a Defense Critical Infrastructure Community Coordination Guide with a five-step framework to improve resilience against cyber threats.",
+    "nl": "CISA heeft een gids voor defensie-infrastructuur gepubliceerd met een vijfstappenkader om de weerbaarheid tegen cyberdreigingen te verbeteren."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T19:10:04Z"
+  }
+ },
+ {
+  "id": "4249cbb51398",
+  "url": "https://www.security.nl/posting/964420/Google+Chrome+zegt+binnenkort+vertrouwen+op+in+P-256+CA+keys?channel=rss",
+  "title": "Google Chrome zegt binnenkort vertrouwen op in P-256 CA keys",
+  "excerpt": "Google Chrome zal binnenkort geen certificaten meer vertrouwen die zijn uitgegeven door certificaatautoriteiten (CA's) die ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T11:23:00Z",
+  "fetched": "2026-12-04T19:09:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Google Chrome will soon stop trusting certificates from certificate authorities that rely on P-256 CA keys.",
+    "nl": "Google Chrome gaat binnenkort geen vertrouwen meer geven aan certificaten van certificaatautoriteiten met P-256 CA-sleutels."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T19:10:04Z"
+  }
+ },
+ {
+  "id": "2bfe74fb19d5",
+  "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+  "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+  "excerpt": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down. The opposite happened. Researchers tracking the framework counted every publicly exposed ARTEX console in Validin crawl",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T11:01:47Z",
+  "fetched": "2026-12-04T19:09:19Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The developer pulled the ARTEX LLM-driven penetration testing framework from GitHub, but researchers counted 7,596 publicly exposed consoles afterwards.",
+    "nl": "De ontwikkelaar haalde het ARTEX LLM-gestuurde pentestframework van GitHub, maar onderzoekers telden daarna 7.596 publiek bereikbare consoles."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T19:10:04Z"
+  }
+ },
+ {
+  "id": "113ed1456d87",
+  "url": "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/",
+  "title": "Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887)",
+  "excerpt": "Attackers have exploited an incorrect authorization vulnerability (CVE-2026-87887) in Acronis’ backup add-ons for cPanel, WebHost Manager (WHM) and Plesk, the company warns. “Exploitation of this vulnerability has been detected in the wild in limited, targeted attacks against Acronis Backup plugin for cPanel & WHM deployments,” Acronis wrote in its security advisory. CVE-2026-87887, with a CVSS score of 7.5, stems from improper authorization and allows unauthenticated attackers to remotely access sensitive information without any user interaction. … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T10:56:23Z",
+  "fetched": "2026-12-04T19:09:20Z",
+  "cves": [
+   "CVE-2026-87887"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Attackers exploit incorrect authorization flaw CVE-2026-87887 in Acronis backup plugins for cPanel, WHM and Plesk in limited, targeted attacks.",
+    "nl": "Aanvallers misbruiken kwetsbaarheid CVE-2026-87887 in Acronis-backupplugins voor cPanel, WHM en Plesk bij beperkte, gerichte aanvallen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T19:10:04Z"
+  }
+ },
+ {
+  "id": "2edec6904f0c",
+  "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+  "title": "Hackers now exploiting critical Veeam flaws patched in August",
+  "excerpt": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T10:50:25Z",
+  "fetched": "2026-12-04T19:09:20Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Two critical Veeam vulnerabilities patched in August are now being actively exploited, according to the Canadian Centre for Cyber Security.",
+    "nl": "Volgens het Canadese Centre for Cyber Security worden twee kritieke Veeam-kwetsbaarheden, in augustus gepatcht, nu actief misbruikt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T19:10:04Z"
+  }
+ },
+ {
+  "id": "37dbaabe0bca",
+  "url": "https://www.helpnetsecurity.com/2026/12/04/method-140-million-funding/",
+  "title": "Method Security raises $140 million to deploy AI cyber defense in restricted environments",
+  "excerpt": "Method has announced a $140 million Series B financing led by Thrive Capital and Elad Gil, with participation from existing investors Andreessen Horowitz and General Catalyst, and Pax Ventures, as well as new investors 137 Ventures, Glynn Capital, Positive Sum, and Cognition Ventures. The funding will expand Method’s engineering and deployment teams, bringing its platform to more organizations responsible for America’s economic and national security. AI agents are fundamentally changing the balance of cyber power, … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T10:24:12Z",
+  "fetched": "2026-12-04T19:09:20Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Method raised a $140 million Series B to expand deployment of AI cyber defense platforms for organizations in restricted environments.",
+    "nl": "Method heeft 140 miljoen dollar opgehaald in een Series B-financiering om AI-cyberverdediging uit te rollen in beperkte omgevingen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T19:10:04Z"
+  }
+ },
+ {
+  "id": "2ce1bfce29ed",
+  "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+  "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+  "excerpt": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T09:56:39Z",
+  "fetched": "2026-12-04T19:09:19Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Google Chrome plans to distrust websites whose certificate chains use a P-256 CA key from March 15, 2027, showing full-page warnings to visitors.",
+    "nl": "Google Chrome wil vanaf 15 maart 2027 websites niet meer vertrouwen waarvan de certificaatketen een P-256 CA-sleutel gebruikt, met waarschuwingspagina's voor bezoekers."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T19:10:04Z"
+  }
+ },
+ {
+  "id": "2a9b23de4c93",
+  "url": "https://www.security.nl/posting/964401/Forumsoftware+vBulletin+komt+met+patch+voor+kritiek+vBulletin2Shell-lek?channel=rss",
+  "title": "Forumsoftware vBulletin komt met patch voor kritiek vBulletin2Shell-lek",
+  "excerpt": "Voor de populaire forumsoftware vBulletin zijn updates verschenen die een kritieke kwetsbaarheid verhelpen, met de naam ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T09:48:56Z",
+  "fetched": "2026-12-04T19:09:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "vBulletin released patches for a critical vulnerability dubbed vBulletin2Shell in its popular forum software.",
+    "nl": "Er zijn updates voor de forumsoftware vBulletin verschenen die een kritieke kwetsbaarheid genaamd vBulletin2Shell verhelpen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T19:10:04Z"
+  }
+ },
+ {
+  "id": "f11d512f26db",
+  "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+  "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+  "excerpt": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T09:44:22Z",
+  "fetched": "2026-12-04T19:09:20Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "regulation",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The European Commission warned Meta it could face a fine of up to 6% of global turnover over scam ads on Facebook and Instagram.",
+    "nl": "De Europese Commissie waarschuwde Meta voor een boete van maximaal 6% van de wereldwijde omzet vanwege scamadvertenties op Facebook en Instagram."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-04T19:10:04Z"
+  }
+ },
+ {
   "id": "f6de395a067f",
   "url": "https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/",
   "title": "DoorDash breached by attackers using AI, user data accessed",
@@ -21260,7 +22166,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-18T22:00:17Z"
-  }
+  },
+  "title_nl": "Deutsche Telekom IoT-CEO over het beveiligen van apparaten die 20 jaar meegaan"
  },
  {
   "id": "3ea9d9888961",
@@ -21290,7 +22197,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-18T22:00:17Z"
-  }
+  },
+  "title_nl": "OTCC dringt er bij Amerikaanse beleidsmakers op aan de OT-cyberbeveiliging te versterken, weerbaarheid te financieren en AI-agents te reguleren nu de dreigingen toenemen"
  },
  {
   "id": "1536d56fc65e",
@@ -21320,7 +22228,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-18T22:00:17Z"
-  }
+  },
+  "title_nl": "Health Management Academy beschrijft cyberaanvallen op ziekenhuizen, die leiden tot verstoorde zorg en langdurige systeemstoringen"
  },
  {
   "id": "aadfea041eca",
@@ -21348,7 +22257,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-18T22:00:17Z"
-  }
+  },
+  "title_nl": "Fortress.ai lanceert AI-native platform om cybersupplychainrisico's over kritieke infrastructuur te beheren"
  },
  {
   "id": "45f66c219757",
