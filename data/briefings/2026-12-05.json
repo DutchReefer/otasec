@@ -1,0 +1,118 @@
+{
+ "date": "2026-12-05",
+ "published": "2026-12-05T10:48:46Z",
+ "model": "claude-sonnet-5-5",
+ "item_count": 4,
+ "i18n": {
+  "en": {
+   "title": "",
+   "intro": "A quiet day with no new incidents or advisories: the focus is on policy and guidance, from the UK ransomware payment ban to a CISA defense infrastructure guide and post-quantum cryptography warnings."
+  },
+  "nl": {
+   "title": "",
+   "intro": "Een rustige dag zonder nieuwe incidenten of advisories: de aandacht ligt op beleid en richtlijnen, van het Britse verbod op losgeldbetalingen tot een CISA-gids voor defensie-infrastructuur en waarschuwingen over post-quantum cryptografie."
+  }
+ },
+ "stories": [
+  {
+   "sources": [
+    {
+     "id": "4d2f6dd7e2b4",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/ransomware/uk-plans-ransomware-payment-ban-across-public-sector-critical-infrastructure-mandatory-incident-reporting/",
+     "title": "UK plans ransomware payment ban across public sector, critical infrastructure, mandatory incident reporting"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Update: UK ransomware payment ban to come with mandatory incident reporting",
+     "summary": "The UK government announced plans for a ban on ransomware payments across the public sector and critical infrastructure. New in this report is that the plans are paired with mandatory incident reporting.",
+     "takeaway": "If you operate in the UK or supply UK critical infrastructure, review your incident response and reporting procedures and your ransomware resilience, since paying may no longer be an option."
+    },
+    "nl": {
+     "heading": "Update: Brits verbod op losgeldbetalingen gaat gepaard met verplichte incidentmelding",
+     "summary": "De Britse overheid maakte plannen bekend voor een verbod op losgeldbetalingen in de publieke sector en kritieke infrastructuur. Nieuw in deze berichtgeving is dat de plannen samengaan met een verplichte incidentmelding.",
+     "takeaway": "Werkt u in het Verenigd Koninkrijk of levert u aan Britse kritieke infrastructuur, controleer dan uw incidentrespons, meldprocedures en weerbaarheid tegen ransomware, want betalen is mogelijk geen optie meer."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "275cc624e94a",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/critical-infrastructure/us-army-cisa-outline-five-step-framework-to-strengthen-defense-infrastructure-resilience-against-cyber-threats/",
+     "title": "US Army, CISA outline five-step framework to strengthen defense infrastructure resilience against cyber threats"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "CISA and US Army publish defense critical infrastructure coordination guide",
+     "summary": "CISA published the 'Defense Critical Infrastructure Community Coordination Guide', which outlines a five-step framework to strengthen the resilience of defense infrastructure against cyber threats. The guide was developed together with the US Army.",
+     "takeaway": "Asset owners supporting defense or other critical sectors can use the framework to check how well their own coordination and resilience planning is structured."
+    },
+    "nl": {
+     "heading": "CISA en het Amerikaanse leger publiceren coördinatiegids voor kritieke defensie-infrastructuur",
+     "summary": "CISA publiceerde de 'Defense Critical Infrastructure Community Coordination Guide', met een stappenplan van vijf stappen om de weerbaarheid van defensie-infrastructuur tegen cyberdreigingen te versterken. De gids is opgesteld samen met het Amerikaanse leger.",
+     "takeaway": "Asset owners die defensie of andere kritieke sectoren ondersteunen kunnen het raamwerk gebruiken om te toetsen hoe goed hun eigen coördinatie en weerbaarheidsplanning is ingericht."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "6e9a2ab204ff",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/ai/forescout-flags-cryptographic-security-gaps-across-it-ot-and-iot-as-post-quantum-cryptography-readiness-advances/",
+     "title": "Forescout flags cryptographic security gaps across IT, OT and IoT; as post-quantum cryptography readiness advances"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Forescout: cryptographic gaps across IT, OT and IoT, keep PQC migration moving",
+     "summary": "Research from Forescout's Vedere Labs points to cryptographic security gaps across IT, OT and IoT environments. It cautions organizations against slowing or halting post-quantum cryptography (PQC) migration following new developments.",
+     "takeaway": "Inventory the cryptography used in your OT and IoT assets and keep PQC migration planning on the roadmap."
+    },
+    "nl": {
+     "heading": "Forescout: cryptografische zwakke plekken in IT, OT en IoT, houd PQC-migratie op gang",
+     "summary": "Onderzoek van Forescout's Vedere Labs wijst op cryptografische beveiligingslacunes in IT-, OT- en IoT-omgevingen. Het waarschuwt organisaties om de migratie naar post-quantum cryptografie (PQC) niet te vertragen of te stoppen na recente ontwikkelingen.",
+     "takeaway": "Breng in kaart welke cryptografie uw OT- en IoT-assets gebruiken en houd PQC-migratie op de planning."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "ade200647c5e",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/news/us-warns-super-intelligence-advances-could-challenge-cryptographic-security-urges-government-industry-collaboration/",
+     "title": "US warns super intelligence advances could challenge cryptographic security, urges government-industry collaboration"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "US: super intelligence advances could challenge cryptographic security",
+     "summary": "The US administration recognized this week that recent advances in super intelligence capabilities could have significant implications for cryptographic security. It urges collaboration between government and industry.",
+     "takeaway": "Ask suppliers about their cryptographic roadmaps, especially for long-lived OT equipment that is hard to update."
+    },
+    "nl": {
+     "heading": "VS: vooruitgang in superintelligentie kan cryptografische beveiliging onder druk zetten",
+     "summary": "De Amerikaanse regering erkende deze week dat recente vooruitgang in superintelligentie grote gevolgen kan hebben voor cryptografische beveiliging. Ze dringt aan op samenwerking tussen overheid en industrie.",
+     "takeaway": "Vraag leveranciers naar hun cryptografische roadmaps, zeker voor langlevende OT-apparatuur die lastig te updaten is."
+    }
+   }
+  }
+ ]
+}
