@@ -1,5 +1,185 @@
 [
  {
+  "id": "50afcaf81d82",
+  "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+  "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+  "excerpt": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weaknesses are in the underlying mathematics and have always existed,\" the companies said. According to",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-05T18:12:30Z",
+  "fetched": "2026-12-05T19:18:34Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "OpenAI and Anthropic said researchers found cryptography weaknesses in internet encryption during testing of unreleased AI models.",
+    "nl": "OpenAI en Anthropic melden dat onderzoekers zwakheden in internetcryptografie vonden tijdens het testen van niet-uitgebrachte AI-modellen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-05T19:18:42Z"
+  }
+ },
+ {
+  "id": "adfec11ac3ac",
+  "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+  "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+  "excerpt": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-05T17:28:53Z",
+  "fetched": "2026-12-05T19:18:34Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 78,
+   "category": "threat",
+   "sectors": [
+    "cross_sector",
+    "government"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "The FBI warned that hackers are using autonomous AI frameworks to attack government, law enforcement and critical infrastructure organizations, with campaigns running since at least October.",
+    "nl": "De FBI waarschuwt dat hackers autonome AI-frameworks gebruiken om overheids-, opsporings- en kritieke infrastructuurorganisaties aan te vallen, met campagnes sinds minstens oktober."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-05T19:18:42Z"
+  }
+ },
+ {
+  "id": "6e9e8a3946ee",
+  "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+  "title": "GL.iNet admits using reverse shells on routers during breach response",
+  "excerpt": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-05T15:05:15Z",
+  "fetched": "2026-12-05T19:18:34Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [
+    "GL.iNet"
+   ],
+   "summary": {
+    "en": "GL.iNet confirmed it opened reverse-shell connections to customer routers during its response to a November security breach.",
+    "nl": "GL.iNet bevestigt dat het reverse-shell-verbindingen naar klantrouters opende tijdens de respons op een datalek in november."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-05T19:18:42Z"
+  }
+ },
+ {
+  "id": "e237119b584d",
+  "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+  "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+  "excerpt": "[...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-05T14:10:19Z",
+  "fetched": "2026-12-05T19:18:34Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "CTM360 reports fake Google Play and App Store pages used to promote casino scams.",
+    "nl": "CTM360 meldt nep-pagina's in Google Play en de App Store die casinofraude promoten."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-05T19:18:42Z"
+  }
+ },
+ {
+  "id": "615036abdf2c",
+  "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+  "title": "The State of Cybersecurity in the Age of AI",
+  "excerpt": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-05T11:16:48Z",
+  "fetched": "2026-12-05T19:18:34Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A promotional feature discusses cybersecurity trends in the age of AI with contributions from vendors.",
+    "nl": "Een promotioneel artikel bespreekt cybersecuritytrends in het AI-tijdperk met bijdragen van leveranciers."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-05T19:18:42Z"
+  }
+ },
+ {
+  "id": "d4d78b40951e",
+  "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+  "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+  "excerpt": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-05T11:04:59Z",
+  "fetched": "2026-12-05T19:18:34Z",
+  "cves": [
+   "CVE-2026-58072"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 30,
+   "category": "advisory",
+   "sectors": [
+    "healthcare"
+   ],
+   "vendors": [
+    "Veeam",
+    "OpenEMR"
+   ],
+   "summary": {
+    "en": "The Canadian Centre for Cyber Security warned that patched Veeam and OpenEMR flaws, including CVE-2026-58072, are being actively exploited.",
+    "nl": "Het Canadian Centre for Cyber Security waarschuwt dat gepatchte kwetsbaarheden in Veeam en OpenEMR, waaronder CVE-2026-58072, actief worden misbruikt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-05T19:18:42Z"
+  }
+ },
+ {
   "id": "04ac570c5555",
   "url": "https://www.security.nl/posting/964554/AP+kritisch+op+wetsvoorstel+proactieve+dienstverlening+overheid?channel=rss",
   "title": "AP kritisch op wetsvoorstel proactieve dienstverlening overheid",
@@ -22190,7 +22370,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-19T13:16:56Z"
-  }
+  },
+  "title_nl": "Phoenix Contact: meerdere StrongSwan-kwetsbaarheden in FL MGUARD 2xxx- en 4xxx-firmware"
  },
  {
   "id": "448fc316db6c",
@@ -77977,34 +78158,6 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-10-18T00:11:52Z"
-  }
- },
- {
-  "id": "f670d7b47d65",
-  "url": "https://www.ncsc.gov.uk/news/incident-affecting-asos-customers",
-  "title": "Incident affecting ASOS customers",
-  "excerpt": "ASOS has said it is investigating a cyber incident and that some customer personal information may have been accessed.",
-  "source_id": "ncsc-uk",
-  "source": "NCSC-UK",
-  "lang": "en",
-  "kind": "guidance",
-  "focus": "broad",
-  "published": "2026-10-06T12:00:00Z",
-  "fetched": "2026-10-19T09:38:18Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "ASOS is investigating a cyber incident in which some customer personal information may have been accessed.",
-    "nl": "ASOS onderzoekt een cyberincident waarbij mogelijk persoonlijke klantgegevens zijn ingezien."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-19T09:38:40Z"
   }
  }
 ]
