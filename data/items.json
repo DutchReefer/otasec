@@ -1,5 +1,91 @@
 [
  {
+  "id": "a7cf0014dc34",
+  "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+  "title": "G.SKILL website hacked to distribute malware in software downloads",
+  "excerpt": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T21:56:42Z",
+  "fetched": "2026-12-05T01:50:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The official website of computer accessory maker G.SKILL was hacked, and modified software download links distributed a Windows backdoor.",
+    "nl": "De officiële website van computeraccessoirefabrikant G.SKILL is gehackt, en gewijzigde downloadlinks verspreidden een backdoor voor Windows."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-05T01:51:05Z"
+  }
+ },
+ {
+  "id": "bad1ff8f8e4f",
+  "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+  "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+  "excerpt": "The ABA said its website has been subject to 'a high volume of AI-powered malicious activity\" since November 24, and has no time frame for restoration.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T21:00:00Z",
+  "fetched": "2026-12-05T01:50:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 3,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The American Bar Association said its website has been down for 10 days due to a high volume of AI-powered malicious activity.",
+    "nl": "De American Bar Association meldt dat haar website al 10 dagen offline is door een grote hoeveelheid AI-gestuurde kwaadaardige activiteit."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-05T01:51:05Z"
+  }
+ },
+ {
+  "id": "be0ef1d1b4a8",
+  "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+  "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+  "excerpt": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-04T19:18:19Z",
+  "fetched": "2026-12-05T01:50:59Z",
+  "cves": [
+   "CVE-2026-136858"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 12,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Attackers are exploiting a critical vulnerability, CVE-2026-136858, in JetBrains TeamCity On-Premises to hijack build agents.",
+    "nl": "Aanvallers misbruiken een kritieke kwetsbaarheid, CVE-2026-136858, in JetBrains TeamCity On-Premises om build-agents over te nemen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-05T01:51:05Z"
+  }
+ },
+ {
   "id": "e6ddc7b2e994",
   "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
   "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
