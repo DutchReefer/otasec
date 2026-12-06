@@ -1,5 +1,61 @@
 [
  {
+  "id": "c620185f8eba",
+  "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+  "title": "Mixpanel discloses new security breach impacting customers",
+  "excerpt": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-05T20:33:30Z",
+  "fetched": "2026-12-06T01:43:17Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Analytics platform Mixpanel disclosed a new security incident in which threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems.",
+    "nl": "Analyseplatform Mixpanel heeft een nieuw beveiligingsincident gemeld waarbij dreigingsactoren via een kwetsbaarheid in third-party software ongeautoriseerde toegang kregen tot de systemen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-06T01:43:23Z"
+  }
+ },
+ {
+  "id": "8a5a88edbfe9",
+  "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+  "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+  "excerpt": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-05T19:29:11Z",
+  "fetched": "2026-12-06T01:43:17Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Anthropic and OpenAI disclosed that researchers at both companies independently found weaknesses in cryptography used to secure the internet.",
+    "nl": "Anthropic en OpenAI hebben gemeld dat onderzoekers bij beide bedrijven onafhankelijk zwakheden hebben gevonden in cryptografie die het internet beveiligt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-06T01:43:23Z"
+  }
+ },
+ {
   "id": "50afcaf81d82",
   "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
   "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
