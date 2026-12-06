@@ -1,5 +1,121 @@
 [
  {
+  "id": "2885dc19223c",
+  "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+  "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+  "excerpt": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-06T18:36:49Z",
+  "fetched": "2026-12-06T19:18:44Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Principal Financial Group took its systems offline after a security breach, causing customer service disruptions for several days.",
+    "nl": "Principal Financial Group heeft zijn systemen offline gehaald na een beveiligingsinbreuk, wat enkele dagen tot klantstoringen leidde."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-06T19:18:51Z"
+  }
+ },
+ {
+  "id": "b2ea951bbf45",
+  "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+  "title": "FBI urges automated defenses against AI-powered cyberattacks",
+  "excerpt": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-06T17:23:14Z",
+  "fetched": "2026-12-06T19:18:44Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The FBI warns that hackers use AI to automate cyberattacks on government and private organizations, and urges automated incident response.",
+    "nl": "De FBI waarschuwt dat hackers AI gebruiken om cyberaanvallen op overheden en bedrijven te automatiseren en roept op tot geautomatiseerde incidentrespons."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-06T19:18:51Z"
+  }
+ },
+ {
+  "id": "90a9181d9a4c",
+  "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+  "title": "Monash IVF data breach exposes fertility, patient data",
+  "excerpt": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-06T15:13:25Z",
+  "fetched": "2026-12-06T19:18:44Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [
+    "healthcare"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "Monash IVF Group reports that hackers breached its network and stole health and fertility treatment data of some patients.",
+    "nl": "Monash IVF Group meldt dat hackers zijn netwerk zijn binnengedrongen en gezondheids- en fertiliteitsgegevens van sommige patienten hebben gestolen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-06T19:18:51Z"
+  }
+ },
+ {
+  "id": "d880605e0812",
+  "url": "https://www.security.nl/posting/964650/GL_iNet+opende+reverse+shell+op+routers+van+klanten+in+reactie+op+aanval?channel=rss",
+  "title": "GL.iNet opende reverse shell op routers van klanten in reactie op aanval",
+  "excerpt": "Routerfabrikant GL.iNet heeft in een reactie op een aanval een reverse shell op de routers van klanten geopend, zonder die ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-06T10:48:00Z",
+  "fetched": "2026-12-06T19:18:45Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [
+    "GL.iNet"
+   ],
+   "summary": {
+    "en": "Router maker GL.iNet opened a reverse shell on customer routers in response to an attack, according to the report.",
+    "nl": "Routerfabrikant GL.iNet heeft in reactie op een aanval een reverse shell op klantrouters geopend, volgens het bericht."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-06T19:18:51Z"
+  }
+ },
+ {
   "id": "81bd67227166",
   "url": "https://www.helpnetsecurity.com/2026/12/06/week-in-review-sap-tight-lipped-on-its-github-environment-breach-patch-tuesday-forecast/",
   "title": "Week in review: SAP tight-lipped on its GitHub environment breach, Patch Tuesday forecast",
@@ -6955,6 +7071,36 @@
    "at": "2026-12-02T16:13:33Z"
   },
   "title_en": "Rijkswaterstaat: A24 temporarily closed due to software problem in tunnel control"
+ },
+ {
+  "id": "06c0f92813b0",
+  "url": "https://ics-cert.kaspersky.com/publications/reports/2026/12/01/threat-landscape-for-industrial-automation-systems-q3-2026/",
+  "title": "Threat landscape for industrial automation systems. Q3 2026",
+  "excerpt": "During the quarter, the percentage of ICS computers on which malicious scripts and phishing pages, spyware and malicious documents were blocked increased significantly",
+  "source_id": "kaspersky-ics-cert",
+  "source": "Kaspersky ICS CERT",
+  "lang": "en",
+  "kind": "research",
+  "focus": "ot",
+  "published": "2026-12-01T09:00:00Z",
+  "fetched": "2026-12-06T19:18:45Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 60,
+   "category": "threat",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "Kaspersky ICS CERT reports that the share of ICS computers blocking malicious scripts, phishing pages, spyware and malicious documents increased significantly in Q3 2026.",
+    "nl": "Kaspersky ICS CERT meldt dat het aandeel ICS-computers dat kwaadaardige scripts, phishingpagina's, spyware en kwaadaardige documenten blokkeerde in Q3 2026 sterk is gestegen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-06T19:18:51Z"
+  }
  },
  {
   "id": "82cee8e605b4",
@@ -22549,7 +22695,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-19T13:16:56Z"
-  }
+  },
+  "title_nl": "Phoenix Contact: Use-after-free kwetsbaarheid in Linux-kernel IPv4 TCP-optieverwerking in FL MGUARD 2xxx- en 4xxx-firmware"
  },
  {
   "id": "e2d20fbd2583",
@@ -78275,37 +78422,6 @@
    "summary": {
     "en": "Cisco fixed multiple vulnerabilities in NX-OS Software, including a Python sandbox escape and unauthenticated remote exploitation via the NX-API feature.",
     "nl": "Cisco heeft meerdere kwetsbaarheden verholpen in NX-OS Software, waaronder een ontsnapping uit de Python-sandbox en ongeauthenticeerd misbruik via de NX-API-functie."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:11:52Z"
-  }
- },
- {
-  "id": "5e3613d7f603",
-  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0405",
-  "title": "NCSC-2026-0405 [1.00] [M/H] Kwetsbaarheden verholpen in Google Android",
-  "excerpt": "Google heeft kwetsbaarheden verholpen in Android. Samsung heeft de voor Samsung Mobile relevante kwetsbaarheden verholpen in hun producten. De kwetsbaarheden betreffen onder andere onjuiste bounds checking, ontbrekende permissiecontroles, integer overflows, onjuist geïnitialiseerde pointers, type confusion, race conditions en onjuiste exception handling. Deze fouten kunnen leiden tot out-of-bounds memory reads en writes, geheugen corruptie, privilege escalatie, informatielekken, denial-of-service situaties en controle over het systeem door een aanvaller. Exploitatie kan lokaal of op afstand…",
-  "source_id": "ncsc-nl",
-  "source": "NCSC-NL Advisories",
-  "lang": "nl",
-  "kind": "advisory",
-  "focus": "broad",
-  "published": "2026-10-07T15:21:06Z",
-  "fetched": "2026-10-14T21:44:16Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "advisory",
-   "sectors": [],
-   "vendors": [
-    "Google",
-    "Samsung"
-   ],
-   "summary": {
-    "en": "Google and Samsung fixed multiple Android kernel and component vulnerabilities enabling memory corruption, privilege escalation and information disclosure on mobile devices.",
-    "nl": "Google en Samsung hebben meerdere Android-kwetsbaarheden verholpen die geheugencorruptie, privilege escalation en informatielekken op mobiele apparaten mogelijk maken."
    },
    "model": "claude-haiku-5-5",
    "at": "2026-10-18T00:11:52Z"
