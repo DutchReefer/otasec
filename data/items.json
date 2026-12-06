@@ -1,5 +1,120 @@
 [
  {
+  "id": "81bd67227166",
+  "url": "https://www.helpnetsecurity.com/2026/12/06/week-in-review-sap-tight-lipped-on-its-github-environment-breach-patch-tuesday-forecast/",
+  "title": "Week in review: SAP tight-lipped on its GitHub environment breach, Patch Tuesday forecast",
+  "excerpt": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Zurich’s CISO on Microsoft 365, rogue AI projects and 3 a.m. incidents In this Help Net Security interview, René Christian Gehlen, CISO for the City of Zürich, explains how a city whose security team works with police, hospitals and public transport decides where security money goes. He talks about risk-based budgeting, plans to test an open-source alternative to Microsoft 365, … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-06T09:00:13Z",
+  "fetched": "2026-12-06T10:27:33Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Help Net Security weekly roundup covering SAP's GitHub environment breach, a Zurich CISO interview on Microsoft 365, and a Patch Tuesday forecast.",
+    "nl": "Wekelijks overzicht van Help Net Security met onder meer de GitHub-omgevingsinbraak bij SAP, een interview met de CISO van Zürich over Microsoft 365 en een Patch Tuesday-verwachting."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-06T10:27:39Z"
+  }
+ },
+ {
+  "id": "0afe94fffdb9",
+  "url": "https://www.security.nl/posting/964643/Gehackt+cadeaukaartplatform+waarschuwt+klanten+van+wie+gegevens+zijn+gelekt?channel=rss",
+  "title": "Gehackt cadeaukaartplatform waarschuwt klanten van wie gegevens zijn gelekt",
+  "excerpt": "Cadeaukaartplatform Intersolve, dat onlangs werd gehackt, heeft mensen gewaarschuwd van wie de persoonsgegevens zijn gelekt. ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-06T08:51:18Z",
+  "fetched": "2026-12-06T10:27:33Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Gift card platform Intersolve warned customers after a hack exposed their personal data.",
+    "nl": "Cadeaukaartplatform Intersolve heeft klanten gewaarschuwd nadat een hack persoonsgegevens heeft blootgelegd."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-06T10:27:39Z"
+  }
+ },
+ {
+  "id": "9fe07c849968",
+  "url": "https://www.security.nl/posting/964640/Nederlandse+universiteiten+getroffen+door+datalek+bij+plagiaatsoftware+Turnitin?channel=rss",
+  "title": "Nederlandse universiteiten getroffen door datalek bij plagiaatsoftware Turnitin",
+  "excerpt": "Nederlandse universiteiten en hogescholen zijn getroffen door een datalek bij plagiaatsoftware Turnitin. Aanvallers wisten ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-06T08:39:48Z",
+  "fetched": "2026-12-06T10:27:33Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Dutch universities and colleges were affected by a data breach at plagiarism software provider Turnitin, where attackers gained access to data.",
+    "nl": "Nederlandse universiteiten en hogescholen zijn getroffen door een datalek bij plagiaatsoftware Turnitin, waarbij aanvallers toegang kregen tot gegevens."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-06T10:27:39Z"
+  }
+ },
+ {
+  "id": "bf6be3aa1a68",
+  "url": "https://www.security.nl/posting/964636/AI-bedrijven%3A+gevonden+crypto-kwetsbaarheden+geen+direct+gevaar?channel=rss",
+  "title": "AI-bedrijven: gevonden crypto-kwetsbaarheden geen direct gevaar",
+  "excerpt": "AI-bedrijven Anthropic en OpenAI stellen in een gezamenlijke verklaring dat ze kwetsbaarheden hebben gevonden in 'sommige ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-06T08:14:41Z",
+  "fetched": "2026-12-06T10:27:33Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "research",
+   "sectors": [],
+   "vendors": [
+    "Anthropic",
+    "OpenAI"
+   ],
+   "summary": {
+    "en": "Anthropic and OpenAI state in a joint statement that vulnerabilities they found in some AI systems pose no direct danger.",
+    "nl": "Anthropic en OpenAI stellen in een gezamenlijke verklaring dat de kwetsbaarheden die ze in sommige AI-systemen vonden geen direct gevaar vormen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-06T10:27:39Z"
+  }
+ },
+ {
   "id": "c620185f8eba",
   "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
   "title": "Mixpanel discloses new security breach impacting customers",
@@ -112,7 +227,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-05T19:18:42Z"
-  }
+  },
+  "title_nl": "FBI waarschuwt dat hackers autonome AI gebruiken om overheid en kritieke infrastructuur aan te vallen"
  },
  {
   "id": "6e9e8a3946ee",
@@ -1136,7 +1252,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-04T19:10:04Z"
-  }
+  },
+  "title_nl": "VK plant verbod op ransomwarebetalingen in publieke sector en kritieke infrastructuur, verplichte incidentmelding"
  },
  {
   "id": "6e9a2ab204ff",
@@ -1166,7 +1283,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-04T19:10:04Z"
-  }
+  },
+  "title_nl": "Forescout signaleert lacunes in cryptografische beveiliging binnen IT, OT en IoT, terwijl paraatheid voor post-quantum cryptografie toeneemt"
  },
  {
   "id": "ade200647c5e",
@@ -1194,7 +1312,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-04T19:10:04Z"
-  }
+  },
+  "title_nl": "VS waarschuwt dat vooruitgang in superintelligentie cryptografische beveiliging kan uitdagen, roept op tot samenwerking tussen overheid en bedrijfsleven"
  },
  {
   "id": "275cc624e94a",
@@ -1225,7 +1344,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-04T19:10:04Z"
-  }
+  },
+  "title_nl": "US Army en CISA schetsen kader in vijf stappen om de weerbaarheid van defensie-infrastructuur tegen cyberdreigingen te versterken"
  },
  {
   "id": "4249cbb51398",
@@ -1567,7 +1687,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-04T09:44:30Z"
-  }
+  },
+  "title_nl": "Heidenhain: TNC7 getroffen door een Linux Kernel Cryptographic In-Place Memory kwetsbaarheid"
  },
  {
   "id": "e25e66202038",
@@ -1772,7 +1893,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-04T09:44:30Z"
-  }
+  },
+  "title_nl": "VK gaat ziekenhuizen, scholen en kritieke infrastructuur verbieden losgeldbetalingen te doen aan ransomwarebendes"
  },
  {
   "id": "1f638304c9f7",
@@ -1802,7 +1924,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-04T09:44:30Z"
-  }
+  },
+  "title_nl": "Trage beveiliging in een ziekenhuis houdt aanvallers niet tegen, maar wel artsen"
  },
  {
   "id": "2b53294bfda9",
@@ -1860,7 +1983,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-04T09:44:30Z"
-  }
+  },
+  "title_nl": "AI heeft de aanname doorbroken dat een obscuur OT-apparaat veilig is"
  },
  {
   "id": "00eb51171ea8",
@@ -2178,7 +2302,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-03T18:15:21Z"
-  }
+  },
+  "title_nl": "Kritieke CODESYS-kwetsbaarheid stelt hackers in staat industriële controllers over te nemen zonder wachtwoord"
  },
  {
   "id": "a6e8cbd7c6ce",
@@ -2616,7 +2741,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-03T18:15:21Z"
-  }
+  },
+  "title_nl": "VK zet stappen richting ransomwareverbod, meldplicht wordt afgezwakt"
  },
  {
   "id": "14190e41f5a1",
@@ -2650,7 +2776,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-03T18:15:21Z"
-  }
+  },
+  "title_nl": "VK gaat ransomwarebetalingen verbieden voor publieke sector en organisaties in kritieke infrastructuur"
  },
  {
   "id": "ff0d65ddcf3f",
@@ -2879,7 +3006,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-03T18:15:39Z"
-  }
+  },
+  "title_nl": "VK kondigt verbod op ransomwarebetalingen aan voor publieke sector"
  },
  {
   "id": "ae76d2151eb7",
@@ -3173,7 +3301,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-03T18:15:39Z"
-  }
+  },
+  "title_nl": "FDD beschrijft groeiende Chinese cyberinvloedoperatie die Amerikaanse dreigingsattributie uitdaagt en Washingtonse allianties ondermijnt"
  },
  {
   "id": "d3bfff399df6",
@@ -3203,7 +3332,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-03T18:15:39Z"
-  }
+  },
+  "title_nl": "NSA roept exploitanten van nationale veiligheidssystemen op de PQC-overgang te versnellen en quantumkwetsbare cryptografie aan te pakken"
  },
  {
   "id": "7314e865e7f2",
@@ -3325,7 +3455,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-03T18:15:56Z"
-  }
+  },
+  "title_nl": "Havenbedrijf Rotterdam meldt datalek na cyberaanval"
  },
  {
   "id": "3b9540bd7527",
@@ -3357,7 +3488,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-03T18:15:56Z"
-  }
+  },
+  "title_nl": "MB connect line: meerdere kwetsbaarheden in mbNET/mbNET.rokey/mbNET.mini"
  },
  {
   "id": "0ab8f81d92a5",
@@ -3389,7 +3521,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-03T18:15:56Z"
-  }
+  },
+  "title_nl": "Helmholz: meerdere kwetsbaarheden in REX200/REX250"
  },
  {
   "id": "b504084c2aeb",
@@ -3652,7 +3785,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-03T18:15:56Z"
-  }
+  },
+  "title_nl": "Aan Iran gelieerde hackers voeren campagne tegen water- en energiesystemen in VS en VK op"
  },
  {
   "id": "676e39b4f0e0",
@@ -3939,7 +4073,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-02T16:12:55Z"
-  }
+  },
+  "title_nl": "Russische hackers richten zich op website van Kyivs elektriciteitsbedrijf midden in grootschalige stroomstoringen"
  },
  {
   "id": "a3ec891cb2cd",
@@ -4145,7 +4280,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-02T16:12:55Z"
-  }
+  },
+  "title_nl": "Duitse openbaarvervoerapps een week lang ontregeld na vermoedelijke cyberaanval"
  },
  {
   "id": "4eefd27f1967",
@@ -4753,7 +4889,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-02T16:13:14Z"
-  }
+  },
+  "title_nl": "Janitza: GridVis is getroffen door meerdere kwetsbaarheden"
  },
  {
   "id": "3561b815fcd9",
@@ -4925,7 +5062,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-02T16:13:14Z"
-  }
+  },
+  "title_nl": "Phoenix Contact: PHP2Shell in TC ROUTER 4xxx, FL TIMESERVER NTP, TC EXTENDER 6004, TC EXTENDER 4001 en SCX xPOE-apparaten"
  },
  {
   "id": "ab3dad74e287",
@@ -5071,7 +5209,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-02T16:13:33Z"
-  }
+  },
+  "title_nl": "Takepoint constateert dat industriële organisaties moeite hebben OT-cyberrisico's te koppelen aan operationele gevolgen en herstelparaatheid"
  },
  {
   "id": "3f100e5f9448",
@@ -5101,7 +5240,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-02T16:13:33Z"
-  }
+  },
+  "title_nl": "CyberAv3ngers evolueren naar multi-vendor OT-aanvallen, gericht op PLC-logica en veiligheidssystemen bij sites van kritieke infrastructuur"
  },
  {
   "id": "d7c457bb6f49",
@@ -5131,7 +5271,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-02T16:13:33Z"
-  }
+  },
+  "title_nl": "CISA waarschuwt dat agentische offensieve frameworks inbraken versnellen en roept op tot sterkere verdediging van kritieke infrastructuur"
  },
  {
   "id": "2d0719e94b9d",
@@ -5159,7 +5300,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-02T16:13:33Z"
-  }
+  },
+  "title_nl": "PwC en Armadin werken samen om agentische offensieve AI-beveiliging te integreren in cybersecurityadvies en managed services"
  },
  {
   "id": "95b28c7a40e6",
@@ -5189,7 +5331,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-02T16:13:33Z"
-  }
+  },
+  "title_nl": "NIE Networks sluit zich aan bij ENCS om OT-cybersecurity te versterken terwijl Noord-Ierland een netmodernisering van 2,2 miljard pond voortzet"
  },
  {
   "id": "3a51881186ac",
@@ -5761,7 +5904,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-01T19:34:05Z"
-  }
+  },
+  "title_nl": "13 manieren om veilige OT-toegang op afstand te doorbreken"
  },
  {
   "id": "9a5a432d33b3",
@@ -5879,7 +6023,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-01T19:34:05Z"
-  }
+  },
+  "title_nl": "Japans grootste energiebedrijf JERA gehackt, bedrijfsvoering onaangetast"
  },
  {
   "id": "fab2815f9d64",
@@ -6151,7 +6296,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-01T19:34:23Z"
-  }
+  },
+  "title_nl": "Weidmueller: u-link VPN-client getroffen door meerdere kwetsbaarheden"
  },
  {
   "id": "13f4110f7028",
@@ -6185,7 +6331,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-01T19:34:23Z"
-  }
+  },
+  "title_nl": "METTLER TOLEDO: verklaring over kwetsbaarheid in BIOS/UEFI PXE-driver"
  },
  {
   "id": "31d74a7dcc44",
@@ -6653,7 +6800,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-02T16:13:33Z"
-  }
+  },
+  "title_nl": "Frauscher: FDS102 voor FAdC®/FAdC®i R2 meerdere kwetsbaarheden"
  },
  {
   "id": "afcb1f9c5e0b",
@@ -6685,7 +6833,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-02T16:13:33Z"
-  }
+  },
+  "title_nl": "METTLER TOLEDO: kwetsbaarheid in SevenExcellence pH-meterlijn"
  },
  {
   "id": "47d4162c5447",
@@ -6717,7 +6866,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-02T16:13:33Z"
-  }
+  },
+  "title_nl": "ifm: Node2Shell in ifm AL1590-product"
  },
  {
   "id": "a648979028b6",
@@ -6862,7 +7012,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-02T16:13:50Z"
-  }
+  },
+  "title_nl": "Cyberincident bij Peninsula Energy verstoort uraniumactiviteiten in Wyoming, terwijl Osaki Electric een gefaseerde productieherstart voorbereidt"
  },
  {
   "id": "93ec37c56f72",
@@ -6894,7 +7045,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-02T16:13:50Z"
-  }
+  },
+  "title_nl": "Van kwetsbare assets naar operationele gevolgen: verschuiving in hoe industriële organisaties cyberrisico definiëren"
  },
  {
   "id": "dffc1717d137",
@@ -6924,7 +7076,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-02T16:13:50Z"
-  }
+  },
+  "title_nl": "ThreatLocker behaalt FedRAMP Moderate-certificering voor zero trust-platform gericht op federale overheidsinstanties"
  },
  {
   "id": "a9d6daf829dc",
@@ -6984,7 +7137,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-02T16:13:50Z"
-  }
+  },
+  "title_nl": "Waterfall, Cloudcomputing en MSF bundelen krachten om Europese industriële en kritieke infrastructuur te beschermen"
  },
  {
   "id": "52735da1952c",
@@ -7112,7 +7266,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-02T16:13:50Z"
-  }
+  },
+  "title_nl": "ICSA-26-335-01: WAGO OS Linux"
  },
  {
   "id": "8efba2c14378",
@@ -78151,66 +78306,6 @@
    "summary": {
     "en": "Google and Samsung fixed multiple Android kernel and component vulnerabilities enabling memory corruption, privilege escalation and information disclosure on mobile devices.",
     "nl": "Google en Samsung hebben meerdere Android-kwetsbaarheden verholpen die geheugencorruptie, privilege escalation en informatielekken op mobiele apparaten mogelijk maken."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:11:52Z"
-  }
- },
- {
-  "id": "603db4771ad4",
-  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0404",
-  "title": "NCSC-2026-0404 [1.00] [M/H] Kwetsbaarheden verholpen in WatchGuard Fireware OS",
-  "excerpt": "WatchGuard heeft meerdere kwetsbaarheden verholpen in Fireware OS. De impact van deze kwetsbaarheden varieert, net als de toegangsrechten die nodig zijn voor misbruik. - Een aanvaller met schrijfrechten op het systeem kan via een kwetsbaarheid in SAML single sign-on-sessies een kwaadaardig sessiebestand laden en arbitraire code uitvoeren. - Geauthenticeerde beheerders kunnen via path traversal in de WebUI Management Agent willekeurige lokale bestanden lezen. Een low-privileged geauthenticeerde gebruiker kan via resource-uitputting van diagnostische tools een denial-of-service veroorzaken…",
-  "source_id": "ncsc-nl",
-  "source": "NCSC-NL Advisories",
-  "lang": "nl",
-  "kind": "advisory",
-  "focus": "broad",
-  "published": "2026-10-07T07:27:17Z",
-  "fetched": "2026-10-14T21:44:16Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 30,
-   "category": "advisory",
-   "sectors": [],
-   "vendors": [
-    "WatchGuard"
-   ],
-   "summary": {
-    "en": "WatchGuard fixed multiple Fireware OS vulnerabilities, including SAML session code execution and path traversal allowing arbitrary local file reads by administrators.",
-    "nl": "WatchGuard heeft meerdere Fireware OS-kwetsbaarheden verholpen, waaronder codeuitvoering via SAML-sessies en path traversal waarmee beheerders willekeurige lokale bestanden kunnen lezen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:11:52Z"
-  }
- },
- {
-  "id": "65f569296e14",
-  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0403",
-  "title": "NCSC-2026-0403 [1.00] [M/H] Kwetsbaarheden verholpen in SonicWall SMA1000 Appliance",
-  "excerpt": "SonicWall heeft meerdere kwetsbaarheden verholpen in de SonicWall SMA1000 Appliance. De kwetsbaarheden omvatten een pre-authenticatie Server-Side Request Forgery (SSRF) die ongeauthenticeerde aanvallers in staat stelt om onbevoegde interne verzoeken uit te voeren. Daarnaast is er een post-authenticatie remote code execution kwetsbaarheid via OS command injection. Verder is er een Zip Slip kwetsbaarheid in de management console die het mogelijk maakt om bestanden buiten de bedoelde directories te extraheren. Tot slot is er een stored Cross-Site Scripting (XSS) kwetsbaarheid aanwezig in de…",
-  "source_id": "ncsc-nl",
-  "source": "NCSC-NL Advisories",
-  "lang": "nl",
-  "kind": "advisory",
-  "focus": "broad",
-  "published": "2026-10-07T06:20:47Z",
-  "fetched": "2026-10-14T21:44:16Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 35,
-   "category": "advisory",
-   "sectors": [],
-   "vendors": [
-    "SonicWall"
-   ],
-   "summary": {
-    "en": "SonicWall fixed multiple SMA1000 appliance vulnerabilities, including pre-authentication SSRF and post-authentication remote code execution via OS command injection.",
-    "nl": "SonicWall heeft meerdere kwetsbaarheden in de SMA1000-appliance verholpen, waaronder pre-authenticatie SSRF en remote code execution via OS command injection na authenticatie."
    },
    "model": "claude-haiku-5-5",
    "at": "2026-10-18T00:11:52Z"

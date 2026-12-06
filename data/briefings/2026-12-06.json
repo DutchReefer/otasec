@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-06",
+ "published": "2026-12-06T10:28:25Z",
+ "model": "claude-sonnet-5-5",
+ "item_count": 1,
+ "i18n": {
+  "en": {
+   "title": "",
+   "intro": "A quiet day with one notable item: the FBI warns that attackers are using autonomous AI frameworks against government and critical infrastructure targets."
+  },
+  "nl": {
+   "title": "",
+   "intro": "Een rustige dag met één opvallend bericht: de FBI waarschuwt dat aanvallers autonome AI-frameworks inzetten tegen overheden en kritieke infrastructuur."
+  }
+ },
+ "stories": [
+  {
+   "sources": [
+    {
+     "id": "adfec11ac3ac",
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+     "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "FBI warns of autonomous AI frameworks used against government and critical infrastructure",
+     "summary": "The FBI says hackers are using autonomous AI frameworks to attack government, law enforcement and critical infrastructure organizations worldwide. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, while human attackers still direct them.",
+     "takeaway": "Check that monitoring and detection cover the full intrusion chain, from reconnaissance to data exfiltration, on both IT and the IT/OT boundary, as automation can speed up attacks."
+    },
+    "nl": {
+     "heading": "FBI waarschuwt voor autonome AI-frameworks tegen overheid en kritieke infrastructuur",
+     "summary": "De FBI meldt dat hackers autonome AI-frameworks gebruiken om overheden, wetshandhavers en organisaties in kritieke infrastructuur wereldwijd aan te vallen. De campagnes lopen minstens sinds oktober. De tools automatiseren aanvalsstappen van verkenning tot datadiefstal, terwijl menselijke aanvallers ze nog steeds aansturen.",
+     "takeaway": "Controleer of monitoring en detectie de hele aanvalsketen dekken, van verkenning tot data-exfiltratie, in IT en op de grens tussen IT en OT, omdat automatisering aanvallen kan versnellen."
+    }
+   }
+  }
+ ]
+}
