@@ -1,0 +1,149 @@
+{
+ "date": "2026-12-07",
+ "published": "2026-12-07T11:40:26Z",
+ "model": "claude-sonnet-5-5",
+ "item_count": 6,
+ "i18n": {
+  "en": {
+   "title": "",
+   "intro": "A battery maker restarts production after a cyberattack, while Australia tightens critical infrastructure enforcement and new survey and threat data underline OT and IoT exposure."
+  },
+  "nl": {
+   "title": "",
+   "intro": "Een accufabrikant komt na een cyberaanval weer op gang, Australië scherpt de handhaving voor kritieke infrastructuur aan en nieuwe onderzoeks- en dreigingsdata laten zien hoe kwetsbaar OT en IoT zijn."
+  }
+ },
+ "stories": [
+  {
+   "sources": [
+    {
+     "id": "2a148e9c74ee",
+     "name": "Security.NL",
+     "url": "https://www.security.nl/posting/964728/LG+hervat+wereldwijde+productie+van+accu%27s+na+stillegging+door+cyberaanval?channel=rss",
+     "title": "LG hervat wereldwijde productie van accu's na stillegging door cyberaanval"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "LG Energy Solution partly resumes global battery production after cyberattack",
+     "summary": "LG Energy Solution, a large maker of batteries for electric vehicles, has partly resumed global production after it was halted by a cyberattack. The report does not give further details in the available excerpt.",
+     "takeaway": "Check that your own plants have tested restore procedures and segmentation between IT and production, and ask key suppliers how they would handle a similar shutdown."
+    },
+    "nl": {
+     "heading": "LG Energy Solution hervat wereldwijde accuproductie deels na cyberaanval",
+     "summary": "LG Energy Solution, een grote fabrikant van accu's voor elektrische auto's, heeft de wereldwijde productie deels hervat nadat die was stilgelegd door een cyberaanval. Het beschikbare fragment geeft verder geen details.",
+     "takeaway": "Controleer of je eigen fabrieken geteste herstelprocedures en segmentatie tussen IT en productie hebben, en vraag belangrijke leveranciers hoe zij een vergelijkbare stillegging zouden aanpakken."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "1b4ee004f6ad",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/critical-infrastructure/australias-cisc-steps-up-soci-act-enforcement-warns-critical-infrastructure-operators-of-regulatory-action/",
+     "title": "Australia’s CISC steps up SOCI Act enforcement, warns critical infrastructure operators of regulatory action"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Australia's CISC steps up SOCI Act enforcement",
+     "summary": "Australia's Critical Infrastructure Security Centre (CISC) is strengthening its compliance and enforcement activities under the Security of Critical Infrastructure (SOCI) Act. It warns critical infrastructure operators of possible regulatory action.",
+     "takeaway": "If you operate assets in Australia, review your SOCI Act obligations and compliance evidence now."
+    },
+    "nl": {
+     "heading": "Australische CISC verscherpt handhaving van de SOCI Act",
+     "summary": "Het Australische Critical Infrastructure Security Centre (CISC) versterkt zijn toezicht en handhaving onder de Security of Critical Infrastructure (SOCI) Act. Het waarschuwt exploitanten van kritieke infrastructuur voor mogelijke regelgevende maatregelen.",
+     "takeaway": "Heb je activa in Australië, loop dan nu je verplichtingen onder de SOCI Act en je compliancebewijs na."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "829b1675c7a6",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/reports/adaptive-malware-supply-chain-compromises-and-removable-media-attacks-expose-ot-security-weaknesses-sans-finds/",
+     "title": "Adaptive malware, supply chain compromises and removable media attacks expose OT security weaknesses, SANS finds"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Update: SANS survey finds adaptive malware, supply chain and removable media attacks in OT",
+     "summary": "Further findings from the SANS Institute survey of industrial control system professionals show that 58% of respondents observed adaptive malware. The survey also points to supply chain compromises and removable media attacks as OT security weaknesses.",
+     "takeaway": "Review your removable media controls and supplier access practices in OT environments."
+    },
+    "nl": {
+     "heading": "Update: SANS-enquête ziet adaptieve malware, supply chain- en removable media-aanvallen in OT",
+     "summary": "Nieuwe bevindingen uit de SANS Institute-enquête onder ICS-professionals laten zien dat 58% van de respondenten adaptieve malware heeft waargenomen. De enquête wijst ook op supply chain-compromittering en aanvallen via removable media als zwakke plekken in OT-beveiliging.",
+     "takeaway": "Beoordeel je beheer van removable media en de toegang van leveranciers in OT-omgevingen."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "045cf72b42b6",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/reports/mirai-botnet-command-injection-and-decade-old-flaws-drive-attacks-on-industrial-iot-devices-zscaler-finds/",
+     "title": "Mirai botnet, command injection and decade-old flaws drive attacks on industrial IoT devices, Zscaler finds"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Zscaler: Mirai and old flaws drive attacks on industrial IoT devices",
+     "summary": "Zscaler's ThreatLabz reported blocking more than 7.4 million IoT malware transactions. It links the attacks to the Mirai botnet, command injection and decade-old flaws.",
+     "takeaway": "Inventory IoT and industrial IoT devices, retire or patch those with old known flaws, and keep them off direct internet exposure."
+    },
+    "nl": {
+     "heading": "Zscaler: Mirai en oude kwetsbaarheden drijven aanvallen op industriële IoT-apparaten",
+     "summary": "ThreatLabz van Zscaler meldt meer dan 7,4 miljoen IoT-malwaretransacties te hebben geblokkeerd. De aanvallen worden gelinkt aan het Mirai-botnet, command injection en tien jaar oude kwetsbaarheden.",
+     "takeaway": "Inventariseer IoT- en industriële IoT-apparaten, vervang of patch apparaten met oude bekende kwetsbaarheden en haal ze van directe internetblootstelling."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "77b3eae10355",
+     "name": "CERT@VDE Advisories",
+     "url": "https://certvde.com/en/advisories/VDE-2026-193/",
+     "title": "Lenze: Controller with vulnerability in encrypted OPC UA PubSub in Combination with SKS Server"
+    },
+    {
+     "id": "be9ce839a59c",
+     "name": "CERT@VDE Advisories",
+     "url": "https://certvde.com/en/advisories/VDE-2025-106/",
+     "title": "Beckhoff: XSS Vulnerability in TwinCAT 3 HMI Server"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Other advisories: Lenze and Beckhoff",
+     "summary": "CERT@VDE published VDE-2026-193 for Lenze Controller family products, covering a vulnerability in encrypted OPC UA PubSub used with an SKS server. VDE-2025-106 describes an XSS vulnerability in the Beckhoff TwinCAT 3 HMI Server, where an administrator can upload arbitrary content into the CUSTOM_CSS field. No exploitation is mentioned.",
+     "takeaway": "Check whether you use these Lenze or Beckhoff products and follow the vendor guidance in the advisories."
+    },
+    "nl": {
+     "heading": "Overige advisories: Lenze en Beckhoff",
+     "summary": "CERT@VDE publiceerde VDE-2026-193 voor producten uit de Lenze Controller-familie, over een kwetsbaarheid in versleutelde OPC UA PubSub in combinatie met een SKS-server. VDE-2025-106 beschrijft een XSS-kwetsbaarheid in de Beckhoff TwinCAT 3 HMI Server, waarbij een beheerder willekeurige inhoud in het veld CUSTOM_CSS kan uploaden. Er wordt geen uitbuiting gemeld.",
+     "takeaway": "Controleer of je deze Lenze- of Beckhoff-producten gebruikt en volg de aanwijzingen van de fabrikant in de advisories."
+    }
+   }
+  }
+ ]
+}
