@@ -1,5 +1,89 @@
 [
  {
+  "id": "82311845f711",
+  "url": "https://www.helpnetsecurity.com/2026/12/07/parrotos-7-5-released/",
+  "title": "ParrotOS 7.5 updates Metasploit, Burp Suite and the GVM scanner stack",
+  "excerpt": "ParrotOS 7.5 moves the distribution’s APT repository settings into a new file, fixes OpenVAS/GVM packages that failed to install on Echo, and adds a tiling Hyprland desktop. Users on 7.4 can upgrade in place with sudo parrot-upgrade, without reinstalling. If you run a custom mirror, check your settings after upgrading. Parrot now writes its official sources to /etc/apt/sources.list.d/parrot.sources in deb822, a format that puts each setting in its own named field. The change applies to … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-06T23:15:50Z",
+  "fetched": "2026-12-07T01:53:44Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "ParrotOS 7.5 release updates penetration testing tools and changes APT repository configuration format.",
+    "nl": "ParrotOS 7.5 brengt updates voor pentesttools en wijzigt het formaat van de APT-repositoryconfiguratie."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-07T01:53:48Z"
+  }
+ },
+ {
+  "id": "e5d7161e0e1d",
+  "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+  "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+  "excerpt": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-06T21:27:55Z",
+  "fetched": "2026-12-07T01:53:44Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "An open-source honeypot named ArtexPot exploits a flaw in the ARTEX AI pentesting framework to counterattack intruders.",
+    "nl": "Een open-source honeypot genaamd ArtexPot misbruikt een fout in het ARTEX AI pentestframework om indringers terug aan te vallen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-07T01:53:48Z"
+  }
+ },
+ {
+  "id": "a33930df7425",
+  "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+  "title": "Liberty Mutual investigates data breach after hackers email customers",
+  "excerpt": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-06T21:01:30Z",
+  "fetched": "2026-12-07T01:53:44Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Liberty Mutual is investigating a data breach at a third-party vendor after the Redwire extortion group emailed customers claiming data theft.",
+    "nl": "Liberty Mutual onderzoekt een datalek bij een externe leverancier nadat de afpersingsgroep Redwire klanten heeft gemaild en datadiefstal claimt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-07T01:53:48Z"
+  }
+ },
+ {
   "id": "2885dc19223c",
   "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
   "title": "Principal Financial Group hit by cyberattack, takes systems offline",
