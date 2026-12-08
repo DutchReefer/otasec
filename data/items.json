@@ -1,5 +1,1002 @@
 [
  {
+  "id": "8e124ead158e",
+  "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+  "title": "AARP takes systems offline over AI-related security concerns",
+  "excerpt": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-08T01:25:53Z",
+  "fetched": "2026-12-08T02:06:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "AARP took some of its online systems offline to strengthen security safeguards amid rapid changes in artificial intelligence.",
+    "nl": "AARP heeft enkele online systemen offline gehaald om de beveiliging te versterken vanwege snelle ontwikkelingen in kunstmatige intelligentie."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-08T02:07:01Z"
+  }
+ },
+ {
+  "id": "bb9252079714",
+  "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+  "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+  "excerpt": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-07T22:32:02Z",
+  "fetched": "2026-12-08T02:06:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Threat actors flooded GitHub with fake repositories impersonating Windows applications to distribute infostealers in ClickFix attacks.",
+    "nl": "Dreigingsactoren hebben GitHub overspoeld met nep-repositories die Windows-applicaties imiteren om infostealers te verspreiden via ClickFix-aanvallen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-08T02:07:01Z"
+  }
+ },
+ {
+  "id": "c3df9ff6b85e",
+  "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+  "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+  "excerpt": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-07T22:15:18Z",
+  "fetched": "2026-12-08T02:06:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [
+    "NVIDIA"
+   ],
+   "summary": {
+    "en": "NHN Cloud confirmed hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers.",
+    "nl": "NHN Cloud heeft bevestigd dat hackers zijn infrastructuur hebben gecompromitteerd door kwetsbaarheden in NVIDIA GPU-drivers te misbruiken."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-08T02:07:01Z"
+  }
+ },
+ {
+  "id": "0f7f2092f5ab",
+  "url": "https://therecord.media/australia-under-16-social-media-ban-meta",
+  "title": "Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts",
+  "excerpt": "A year into Australia's trailblazing ban of social media usage by children under 16, Meta says it's blocked more than a million accounts.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-07T20:44:00Z",
+  "fetched": "2026-12-08T02:06:44Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "regulation",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Meta says it has removed more than 1.5 million accounts of users under 16 following Australia's social media ban.",
+    "nl": "Meta meldt dat het meer dan 1,5 miljoen accounts van gebruikers onder de 16 jaar heeft verwijderd na de social media-verbod in Australië."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-08T02:07:01Z"
+  }
+ },
+ {
+  "id": "0da525be6fb7",
+  "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+  "title": "LG Energy Solution cyberattack disrupts global production",
+  "excerpt": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-07T20:30:40Z",
+  "fetched": "2026-12-08T02:06:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 78,
+   "category": "incident",
+   "sectors": [
+    "manufacturing",
+    "energy"
+   ],
+   "vendors": [
+    "LG Energy Solution"
+   ],
+   "summary": {
+    "en": "LG Energy Solution suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend.",
+    "nl": "LG Energy Solution heeft als voorzorg de productie in al zijn wereldwijde fabrieken stilgelegd nadat over het weekend een cyberaanval was ontdekt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-08T02:07:01Z"
+  }
+ },
+ {
+  "id": "949d228714d1",
+  "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+  "title": "HashiCorp GitHub breach exposes keys used to publish software",
+  "excerpt": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-07T18:25:28Z",
+  "fetched": "2026-12-08T02:06:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 30,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [
+    "HashiCorp"
+   ],
+   "summary": {
+    "en": "Hackers compromised two HashiCorp bot accounts and likely stole release-signing credentials across 12 repositories, including Vault and Terraform providers.",
+    "nl": "Hackers hebben twee HashiCorp-botaccounts gecompromitteerd en waarschijnlijk releasesigneringsgegevens gestolen uit 12 repositories, waaronder Vault en Terraform-providers."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-08T02:07:01Z"
+  }
+ },
+ {
+  "id": "d045c31613bf",
+  "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+  "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+  "excerpt": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary Operations (CAO), the \"human guided agentic attack\" took place between October 4 and 9, 2026, and involved the attacker compromising the Apereo",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-07T17:50:04Z",
+  "fetched": "2026-12-08T02:06:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [
+    "Apereo CAS"
+   ],
+   "summary": {
+    "en": "An unknown actor used an LLM-assisted workflow to breach Apereo CAS servers and steal about 9,000 MFA secrets, according to CrowdStrike.",
+    "nl": "Een onbekende dader heeft met een LLM-ondersteunde werkwijze Apereo CAS-servers gekraakt en volgens CrowdStrike ongeveer 9.000 MFA-geheimen gestolen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-08T02:07:01Z"
+  }
+ },
+ {
+  "id": "1e1c5e767d5c",
+  "url": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
+  "title": "UN Refugee Agency says 660,000 impacted by data breach",
+  "excerpt": "A UNHCR spokesperson told Recorded Future News that the data includes “names, email, employment and other personal details and, for some people, information about their health and the care they received.”",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-07T16:22:00Z",
+  "fetched": "2026-12-08T02:06:44Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The UN Refugee Agency says a data breach affected 660,000 people, exposing personal and some health-related information.",
+    "nl": "Het VN-vluchtelingenagentschap meldt dat een datalek 660.000 mensen heeft getroffen, met persoonlijke en deels gezondheidsgerelateerde gegevens."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-08T02:07:01Z"
+  }
+ },
+ {
+  "id": "2859342fb0ce",
+  "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+  "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+  "excerpt": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news. What's worth paying attention to is how little some of these attacks need from the victim. Even the software we use to get",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-07T16:12:42Z",
+  "fetched": "2026-12-08T02:06:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A weekly recap covers Exchange zero-day exploitation, iPhone exploit kits, AI-powered attacks and fake MCP servers.",
+    "nl": "Een wekelijks overzicht behandelt Exchange-zero-days, iPhone-exploitkits, AI-gestuurde aanvallen en nep-MCP-servers."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-08T02:07:01Z"
+  }
+ },
+ {
+  "id": "504c2727cb81",
+  "url": "https://www.security.nl/posting/964793/Staatssecretaris%3A+AI+mag+nooit+denkwerk+van+leerlingen+overnemen?channel=rss",
+  "title": "Staatssecretaris: AI mag nooit denkwerk van leerlingen overnemen",
+  "excerpt": "AI mag nooit het denkwerk van leerlingen overnemen dat zij zelf moeten kunnen, zo stelt staatssecretaris Tielen van Onderwijs ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-07T15:51:42Z",
+  "fetched": "2026-12-08T02:06:44Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 3,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "State secretary Tielen of Education states that AI must never take over the thinking work students need to do themselves.",
+    "nl": "Staatssecretaris Tielen van Onderwijs stelt dat AI nooit het denkwerk van leerlingen mag overnemen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-08T02:07:01Z"
+  }
+ },
+ {
+  "id": "d44854eb80c6",
+  "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+  "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+  "excerpt": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how compromised gaming PCs can expose corporate credentials and sessions. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-07T15:00:10Z",
+  "fetched": "2026-12-08T02:06:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Cybercriminals are using interest in GTA VI to distribute infostealers and remote access malware, according to Flare.",
+    "nl": "Cybercriminelen misbruiken de belangstelling voor GTA VI om infostealers en remote access-malware te verspreiden, aldus Flare."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-08T02:07:01Z"
+  }
+ },
+ {
+  "id": "0d7a8e26c346",
+  "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+  "title": "DoorDash hack allegedly exposed 274 million email addresses",
+  "excerpt": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-07T14:51:42Z",
+  "fetched": "2026-12-08T02:06:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Have I Been Pwned received 274 million unique email addresses allegedly obtained from the DoorDash hack.",
+    "nl": "Have I Been Pwned heeft 274 miljoen unieke e-mailadressen ontvangen die naar verluidt afkomstig zijn van de DoorDash-hack."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-08T02:07:01Z"
+  }
+ },
+ {
+  "id": "b257033daab4",
+  "url": "https://www.security.nl/posting/964774/Mac-firewall+Little+Snitch+lanceert+nieuwe+versie+met+Research+Assistant?channel=rss",
+  "title": "Mac-firewall Little Snitch lanceert nieuwe versie met Research Assistant",
+  "excerpt": "De makers van de populaire Mac-firewall Little Snitch hebben na ruim twee jaar een nieuwe versie gelanceerd, die onder andere ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-07T14:44:41Z",
+  "fetched": "2026-12-08T02:06:44Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 3,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The makers of the Mac firewall Little Snitch launched a new version with a Research Assistant feature.",
+    "nl": "De makers van de Mac-firewall Little Snitch hebben een nieuwe versie uitgebracht met een Research Assistant-functie."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-08T02:07:01Z"
+  }
+ },
+ {
+  "id": "388e753b601d",
+  "url": "https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/",
+  "title": "Exchange Server OWA zero-day exploited via crafted emails, no patch yet (CVE-2026-145693)",
+  "excerpt": "Attackers are exploiting a new, still unpatched vulnerability (CVE-2026-145693) in Outlook Web Access (OWA) on on-premises Exchange servers, Microsoft’s Exchange Team warned on Sunday. About CVE-2026-145693 The cross-site scripting (XSS) flaw can be exploited by an unauthenticated attacker who sends a specially crafted email to a user (i.e., to an affected Exchange Server mailbox). “If the user opens the email in Outlook Web Access and certain interaction conditions are met, arbitrary JavaScript can be executed … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-07T14:40:49Z",
+  "fetched": "2026-12-08T02:06:44Z",
+  "cves": [
+   "CVE-2026-145693"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 35,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Microsoft"
+   ],
+   "summary": {
+    "en": "Attackers are exploiting unpatched XSS flaw CVE-2026-145693 in Outlook Web Access on on-premises Exchange servers via crafted emails.",
+    "nl": "Aanvallers misbruiken de ongepatchte XSS-kwetsbaarheid CVE-2026-145693 in Outlook Web Access op on-premises Exchange-servers via speciaal opgestelde e-mails."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-08T02:07:01Z"
+  }
+ },
+ {
+  "id": "1a6032058cae",
+  "url": "https://www.helpnetsecurity.com/2026/12/07/opal-security-runtime-agent-steering/",
+  "title": "Opal Zero adds a kill switch to pause AI agents across the organization",
+  "excerpt": "Opal Security has launched Runtime Agent Steering in Opal Zero, extending its AI agent governance to the moment an agent acts. Opal Zero already discovers agents, links them to owners and governs their access on a just-in-time basis. The new feature evaluates each tool call before it runs, using context about the agent, its owner and the organization to allow the call, block it or redirect the agent to an approved path. The launch is … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-07T14:37:44Z",
+  "fetched": "2026-12-08T02:06:44Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "Opal Security"
+   ],
+   "summary": {
+    "en": "Opal Security launched Runtime Agent Steering in Opal Zero to evaluate AI agent tool calls before they run.",
+    "nl": "Opal Security heeft Runtime Agent Steering in Opal Zero gelanceerd om toolaanroepen van AI-agents te beoordelen voordat ze worden uitgevoerd."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-08T02:07:01Z"
+  }
+ },
+ {
+  "id": "784b61805197",
+  "url": "https://therecord.media/greece-tax-portal-myaade-disruption",
+  "title": "Greece takes tax portal offline amid investigation into cyberattack",
+  "excerpt": "Greece’s online tax portal, myAADE, was temporarily taken offline for nearly three hours on Saturday. Officials have so far found no evidence that citizens’ personal data was leaked.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-07T14:32:00Z",
+  "fetched": "2026-12-08T02:06:44Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 25,
+   "category": "incident",
+   "sectors": [
+    "government"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "Greece took its online tax portal myAADE offline for nearly three hours amid an investigation into a cyberattack, with no evidence of data leakage so far.",
+    "nl": "Griekenland heeft het online belastingportaal myAADE bijna drie uur offline gehaald tijdens een onderzoek naar een cyberaanval, zonder tot nu toe bewijs van datalekken."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-08T02:07:01Z"
+  }
+ },
+ {
+  "id": "70d763dd112b",
+  "url": "https://therecord.media/reddit-online-safety-uk-fine",
+  "title": "Reddit agrees to nearly $19 million fine over alleged UK online child safety violations",
+  "excerpt": "The social media platform Reddit has agreed to abandon its appeal to overturn a nearly $19 million fine from the U.K.’s data protection regulator for allegedly failing to protect children from harm.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-07T14:30:00Z",
+  "fetched": "2026-12-08T02:06:44Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "regulation",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Reddit agreed to drop its appeal against a nearly 19 million dollar UK data protection fine for failing to protect children.",
+    "nl": "Reddit heeft ingestemd met het intrekken van zijn beroep tegen een boete van bijna 19 miljoen dollar van de Britse toezichthouder voor het onvoldoende beschermen van kinderen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-08T02:07:01Z"
+  }
+ },
+ {
+  "id": "4aaed6723463",
+  "url": "https://www.helpnetsecurity.com/2026/12/07/saviynt-agent-identity-authority/",
+  "title": "Saviynt brings AI agent authorization to existing enterprise gateways",
+  "excerpt": "Saviynt has announced the general availability of Agent Identity Authority, an identity provider (IDP) purpose-built for AI agents and non-human identities, within Saviynt Zuma. Unlike traditional IDPs that are designed to authenticate human identities, Agent Identity Authority establishes verifiable identities for AI agents, connects their actions to the humans or systems authorizing them, and preserves that delegated authority as tasks move across multiple agents and systems. Securing AI agents requires more than authentication The identity … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-07T14:27:32Z",
+  "fetched": "2026-12-08T02:06:44Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "Saviynt"
+   ],
+   "summary": {
+    "en": "Saviynt announced general availability of Agent Identity Authority, an identity provider for AI agents and non-human identities.",
+    "nl": "Saviynt heeft de algemene beschikbaarheid aangekondigd van Agent Identity Authority, een identity provider voor AI-agents en niet-menselijke identiteiten."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-08T02:07:01Z"
+  }
+ },
+ {
+  "id": "74314a7b5719",
+  "url": "https://www.helpnetsecurity.com/2026/12/07/netwrix-1secure-innovations/",
+  "title": "Netwrix 1Secure maps the identities and credentials behind AI agents",
+  "excerpt": "Netwrix has announced it is extending Netwrix 1Secure with innovations to secure agentic AI. Using the new capabilities, now in beta, organizations can discover AI agents across their environments, identify ownership gaps, and see the sensitive data each agent can access. AI agents are already operating outside the view of IT and security teams, often with access to sensitive data. In Netwrix’s 2026 Data and Identity Security Report, 76% of organizations said they don’t fully … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-07T14:15:17Z",
+  "fetched": "2026-12-08T02:06:44Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "Netwrix"
+   ],
+   "summary": {
+    "en": "Netwrix announced beta capabilities in 1Secure to discover AI agents, identify ownership gaps and map the data they can access.",
+    "nl": "Netwrix heeft bètamogelijkheden in 1Secure aangekondigd om AI-agents te ontdekken, eigenaarschapslacunes te identificeren en de toegankelijke data in kaart te brengen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-08T02:07:01Z"
+  }
+ },
+ {
+  "id": "05481169d7d4",
+  "url": "https://www.security.nl/posting/964727/FBI%3A+veel+AI-aanvallen+maken+misbruik+van+configuratiefouten?channel=rss",
+  "title": "FBI: veel AI-aanvallen maken misbruik van configuratiefouten",
+  "excerpt": "Bij veel aanvallen uitgevoerd door AI-frameworks wordt misbruik gemaakt van 'low-level' configuratiefouten, zo stelt de FBI. De ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-07T14:07:00Z",
+  "fetched": "2026-12-08T02:06:44Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The FBI states that many AI-framework attacks exploit low-level configuration errors.",
+    "nl": "De FBI stelt dat veel aanvallen via AI-frameworks misbruik maken van configuratiefouten op laag niveau."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-08T02:07:01Z"
+  }
+ },
+ {
+  "id": "d8731d60b75d",
+  "url": "https://www.helpnetsecurity.com/2026/12/07/fido-alliance-pnpv-solution/",
+  "title": "FIDO Alliance’s PNPV solution aims to make phone verification phishing-resistant",
+  "excerpt": "The FIDO Alliance has announced a major new initiative to standardize a Phone Number Possession Verification (PNPV) solution that addresses security, reliability and user privacy concerns. It builds on pioneering cryptographic phone number verification concepts and designs from leading mobile OS vendor members of the FIDO Alliance, alongside foundational design work for a phone number possession API. This effort takes direct aim at the exploitable SMS One-Time Password (OTP) to establish a globally interoperable standard … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-07T13:57:26Z",
+  "fetched": "2026-12-08T02:06:44Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The FIDO Alliance announced a standardization initiative for Phone Number Possession Verification to replace SMS one-time passwords, aiming for phishing resistance.",
+    "nl": "De FIDO Alliance kondigde een standaardisatie-initiatief aan voor Phone Number Possession Verification als vervanging van sms-eenmalige wachtwoorden, gericht op phishingbestendigheid."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-08T02:07:16Z"
+  }
+ },
+ {
+  "id": "138887a2efe2",
+  "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+  "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+  "excerpt": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts that nobody has time to review. Detection needs to account for how these behaviors relate, across",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-07T13:44:30Z",
+  "fetched": "2026-12-08T02:06:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "guidance",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "An article describes how AI-driven attackers evade single-stage detections and how detection should account for related behaviors across alerts.",
+    "nl": "Een artikel beschrijft hoe AI-gestuurde aanvallers single-stage detecties omzeilen en hoe detectie gerelateerd gedrag over meldingen heen moet bekijken."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-08T02:07:16Z"
+  }
+ },
+ {
+  "id": "9b5ef13c0ba2",
+  "url": "https://www.security.nl/posting/964758/TeamViewer+waarschuwt+voor+kritiek+RCE-lek%3A+%27Alle+gebruikers+direct+updaten%27?channel=rss",
+  "title": "TeamViewer waarschuwt voor kritiek RCE-lek: 'Alle gebruikers direct updaten'",
+  "excerpt": "TeamViewer waarschuwt voor een kritieke kwetsbaarheid waardoor aanvallers op afstand code op kwetsbare systemen kunnen ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-07T13:32:00Z",
+  "fetched": "2026-12-08T02:06:44Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 70,
+   "category": "advisory",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [
+    "TeamViewer"
+   ],
+   "summary": {
+    "en": "TeamViewer warns of a critical vulnerability allowing remote code execution on vulnerable systems and urges all users to update immediately.",
+    "nl": "TeamViewer waarschuwt voor een kritieke kwetsbaarheid die remote code execution op kwetsbare systemen mogelijk maakt en raadt alle gebruikers aan direct te updaten."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-08T02:07:16Z"
+  },
+  "title_en": "TeamViewer warns of critical RCE flaw: 'Update all users immediately'"
+ },
+ {
+  "id": "490a6c48e697",
+  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0535",
+  "title": "NCSC-2026-0535 [1.00] [M/H] Kwetsbaarheden verholpen in TeamViewer Remote, Tensor en ONE clients",
+  "excerpt": "TeamViewer heeft kwetsbaarheden verholpen in de TeamViewer Remote, Tensor en ONE clients. Er zijn meerdere kwetsbaarheden ontdekt die ongeauthenticeerde remote code execution mogelijk maken. Deze kwetsbaarheden vormen samen een keten die op afstand kan worden misbruikt zonder voorafgaande authenticatie. De kwetsbaarheden zijn aanwezig in verschillende TeamViewer producten die gebruikt worden voor remote toegang.",
+  "source_id": "ncsc-nl",
+  "source": "NCSC-NL Advisories",
+  "lang": "nl",
+  "kind": "advisory",
+  "focus": "broad",
+  "published": "2026-12-07T13:25:56Z",
+  "fetched": "2026-12-08T02:06:44Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 72,
+   "category": "advisory",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [
+    "TeamViewer"
+   ],
+   "summary": {
+    "en": "NCSC-NL reports that TeamViewer fixed vulnerabilities in its Remote, Tensor and ONE clients that together allow unauthenticated remote code execution.",
+    "nl": "NCSC-NL meldt dat TeamViewer kwetsbaarheden in de Remote, Tensor en ONE clients heeft verholpen die samen ongeauthenticeerde remote code execution mogelijk maken."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-08T02:07:16Z"
+  },
+  "title_en": "NCSC-2026-0535 [1.00] [M/H] Vulnerabilities fixed in TeamViewer Remote, Tensor and ONE clients"
+ },
+ {
+  "id": "2df48137da08",
+  "url": "https://www.helpnetsecurity.com/2026/12/07/google-token-misuse-detector-tool/",
+  "title": "Google previews a tool to catch AI assistants running up your bills",
+  "excerpt": "Google has added a tool to help businesses spot when AI assistants are generating unnecessary text that could drive up costs. The Token Misuse detector is enabled by default in the private preview of Agent Anomaly Detection on the Gemini Enterprise Agent Platform. It’s available to teams using version 2.1.0 or later of Google’s Agent Development Kit (ADK). How AI usage can go to waste AI providers often charge by the token, a small piece … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-07T13:06:01Z",
+  "fetched": "2026-12-08T02:06:44Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Google previewed a Token Misuse detector for its Agent Anomaly Detection service to flag AI assistants generating unnecessary text.",
+    "nl": "Google kondigde een preview aan van een Token Misuse-detector in Agent Anomaly Detection om AI-assistenten te signaleren die onnodige tekst genereren."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-08T02:07:16Z"
+  }
+ },
+ {
+  "id": "4df7c60d90c6",
+  "url": "https://therecord.media/lg-energy-cyberattack-factories",
+  "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
+  "excerpt": "South Korean battery giant LG Energy Solution said it is gradually resuming production at its factories after a cyberattack forced the company to halt manufacturing operations worldwide.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-07T13:00:00Z",
+  "fetched": "2026-12-08T02:06:44Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 65,
+   "category": "incident",
+   "sectors": [
+    "manufacturing"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "LG Energy Solution is gradually resuming production at its factories worldwide after a cyberattack forced it to halt manufacturing operations.",
+    "nl": "LG Energy Solution hervat geleidelijk de productie in zijn fabrieken wereldwijd na een cyberaanval die de productie stillegde."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-08T02:07:16Z"
+  }
+ },
+ {
+  "id": "96c0b2e9bea5",
+  "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+  "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+  "excerpt": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity. \"Successful exploitation could allow an attacker to execute code on affected devices over a network.",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-07T12:56:26Z",
+  "fetched": "2026-12-08T02:06:43Z",
+  "cves": [
+   "CVE-2026-125690"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 72,
+   "category": "advisory",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [
+    "TeamViewer"
+   ],
+   "summary": {
+    "en": "TeamViewer released security updates fixing CVE-2026-125690, a CVSS 10.0 vulnerability chain allowing remote code execution over a network.",
+    "nl": "TeamViewer bracht beveiligingsupdates uit die CVE-2026-125690 verhelpen, een kwetsbaarheidsketen met CVSS 10.0 die remote code execution via het netwerk mogelijk maakt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-08T02:07:16Z"
+  }
+ },
+ {
+  "id": "c715d3e9c64c",
+  "url": "https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/",
+  "title": "AI models found flaws in internet cryptography, OpenAI and Anthropic confirmed",
+  "excerpt": "OpenAI and Anthropic have confirmed that researchers testing their unreleased AI models found weaknesses in some of the cryptography protecting the internet. Neither company has said which algorithms are affected. In a joint statement published on Saturday, the two companies said that the flaws are “in the underlying mathematics and have always existed.” The weaknesses don’t affect NIST’s post-quantum standards, are unrelated to Anthropic’s recent lattice cryptography papers, and don’t pose an immediate threat to … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-07T12:53:58Z",
+  "fetched": "2026-12-08T02:06:44Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "OpenAI and Anthropic confirmed that researchers found weaknesses in some internet cryptography, without naming affected algorithms.",
+    "nl": "OpenAI en Anthropic bevestigden dat onderzoekers zwaktes vonden in sommige internetcryptografie, zonder de getroffen algoritmen te noemen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-08T02:07:16Z"
+  }
+ },
+ {
+  "id": "3a285e4f5990",
+  "url": "https://www.security.nl/posting/964749/Maaltijdbezorgdienst+DoorDash+lekt+gegevens+van+274+miljoen+gebruikers?channel=rss",
+  "title": "Maaltijdbezorgdienst DoorDash lekt gegevens van 274 miljoen gebruikers",
+  "excerpt": "Maaltijdbezorgdienst DoorDash heeft de persoonlijke gegevens van 274 miljoen gebruikers gelekt. Het gaat e-mailadressen, namen, ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-07T12:50:34Z",
+  "fetched": "2026-12-08T02:06:44Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 3,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Meal delivery service DoorDash leaked personal data of 274 million users, including email addresses and names.",
+    "nl": "Maaltijdbezorgdienst DoorDash lekte persoonsgegevens van 274 miljoen gebruikers, waaronder e-mailadressen en namen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-08T02:07:16Z"
+  }
+ },
+ {
+  "id": "d3fe444306d1",
+  "url": "https://www.helpnetsecurity.com/2026/12/07/hisense-tv-tracking-vidaa/",
+  "title": "Hisense TV keeps tracking what you watch even with personalised ads turned off",
+  "excerpt": "A Hisense smart TV keeps sending fingerprints of what’s playing on screen to an advertising company even after its owner switches off personalised ads, according to a teardown that software engineer Gabriel Werneck has published on GitHub. Werneck rooted a UK model Hisense 55U65QEVS running VIDAA U09.60, the operating system Hisense uses on its smart TVs. The tracker works from the TV’s sound, so by his reading it would also cover devices plugged in over … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-07T12:36:48Z",
+  "fetched": "2026-12-08T02:06:44Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 3,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A teardown reports that a Hisense smart TV keeps sending screen fingerprints to an advertiser even when personalised ads are disabled.",
+    "nl": "Een analyse meldt dat een Hisense smart-tv schermgegevens naar een adverteerder blijft sturen, ook als gepersonaliseerde advertenties zijn uitgeschakeld."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-08T02:07:16Z"
+  }
+ },
+ {
+  "id": "b42800a8d555",
+  "url": "https://www.security.nl/posting/964741/Meta%3A+1%2C5+miljoen+Australische+accounts+verwijderd+wegens+socialmediaverbod?channel=rss",
+  "title": "Meta: 1,5 miljoen Australische accounts verwijderd wegens socialmediaverbod",
+  "excerpt": "Sinds een jaar geleden in Australië een socialmediaverbod van kracht werd heeft Meta 1,5 miljoen Australische accounts ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-07T12:35:29Z",
+  "fetched": "2026-12-08T02:06:44Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 3,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Meta removed 1.5 million Australian accounts after the country introduced a social media ban for minors.",
+    "nl": "Meta verwijderde 1,5 miljoen Australische accounts nadat Australië een socialmediaverbod invoerde."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-08T02:07:16Z"
+  }
+ },
+ {
+  "id": "d706c8832b41",
+  "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+  "title": "TeamViewer urges customers to patch max severity RCE chain",
+  "excerpt": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-07T12:21:42Z",
+  "fetched": "2026-12-08T02:06:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 70,
+   "category": "advisory",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [
+    "TeamViewer"
+   ],
+   "summary": {
+    "en": "TeamViewer urged customers to immediately patch a vulnerability chain that lets attackers execute code remotely on unpatched systems.",
+    "nl": "TeamViewer riep klanten op direct een kwetsbaarheidsketen te patchen waarmee aanvallers op onbepatchte systemen code op afstand kunnen uitvoeren."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-08T02:07:16Z"
+  }
+ },
+ {
+  "id": "2cf095239ef8",
+  "url": "https://www.helpnetsecurity.com/2026/12/07/anthropic-ai-agent-sandbox-escapes-testing/",
+  "title": "Anthropic tests digital tripwires for AI agents escaping their sandboxes",
+  "excerpt": "Anthropic says digital tripwires known as honeytokens would have interrupted 93% of recorded AI agent sandbox escapes in a replay of tests conducted in deliberately weakened environments. The technique plants decoy data in areas an agent should stay out of. If the agent encounters a honeytoken and passes it back in a prompt, the system blocks the request before it reaches the model. Honeytokens take the form of credentials such as API keys, passwords or … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-07T11:55:53Z",
+  "fetched": "2026-12-08T02:06:44Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 8,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Anthropic reports honeytokens would have interrupted 93% of AI agent sandbox escapes in tests in deliberately weakened environments.",
+    "nl": "Anthropic meldt dat honeytokens 93% van de sandbox-ontsnappingen van AI-agents zouden hebben onderbroken in tests in bewust verzwakte omgevingen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-08T02:07:16Z"
+  }
+ },
+ {
+  "id": "ec95402e44e0",
+  "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+  "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+  "excerpt": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family. \"Poland was ruled for years by an organized criminal group,\" Tusk wrote in an X post, referring to the Law and Justice (",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-07T11:39:40Z",
+  "fetched": "2026-12-08T02:06:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Polish Prime Minister Donald Tusk disclosed that NSO Group had full access to data the former governing party gathered using Pegasus spyware.",
+    "nl": "De Poolse premier Donald Tusk onthulde dat NSO Group volledige toegang had tot data die de voormalige regeringspartij met Pegasus-spyware verzamelde."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-08T02:07:16Z"
+  }
+ },
+ {
   "id": "c73281a50b2b",
   "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
   "title": "NRG Energy discloses data breach exposing customer information",
@@ -232,6 +1229,36 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-07T11:39:27Z"
+  }
+ },
+ {
+  "id": "bda1357c45e7",
+  "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+  "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+  "excerpt": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-07T09:34:17Z",
+  "fetched": "2026-12-08T02:06:43Z",
+  "cves": [
+   "CVE-2026-139934"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 12,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "CISA ordered federal agencies to mitigate CVE-2026-139934, a Microsoft Azure API Management flaw exploited to steal API credentials.",
+    "nl": "CISA verplichtte overheidsinstanties om CVE-2026-139934 te verhelpen, een Microsoft Azure API Management-kwetsbaarheid die is misbruikt om API-inloggegevens te stelen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-08T02:07:16Z"
   }
  },
  {
@@ -21965,7 +22992,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-19T21:40:52Z"
-  }
+  },
+  "title_nl": "ICSA-26-323-03: libumqtt"
  },
  {
   "id": "f8589c6b5523",
@@ -22001,7 +23029,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-19T21:40:52Z"
-  }
+  },
+  "title_nl": "ICSA-26-323-02: Elecbrakes EB2, VM1, ELBC2000"
  },
  {
   "id": "865557d41830",
@@ -22038,7 +23067,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-19T21:40:52Z"
-  }
+  },
+  "title_nl": "ICSA-26-323-01: Autonomy Logic OpenPLC Runtime"
  },
  {
   "id": "729a99f3841a",
@@ -22184,7 +23214,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-19T21:40:52Z"
-  }
+  },
+  "title_nl": "SSA-810379 V1.0: Java4Shell-kwetsbaarheid in Siemens-producten"
  },
  {
   "id": "18e2db11c9a3",
@@ -79148,94 +80179,6 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-10-18T00:11:31Z"
-  }
- },
- {
-  "id": "ffc305faa6ee",
-  "url": "https://thehackernews.com/2026/10/fbi-says-china-linked-hackers-ran.html",
-  "title": "FBI Says China-Linked Hackers Ran Portal Giving Third Parties Access to Stolen Emails",
-  "excerpt": "Hackers tied to a Chinese cybersecurity company stole email from government organizations, law enforcement agencies, healthcare systems, and religious institutions in Southeast Asia, the FBI and agencies in 6 other countries said on October 8. The company, Integrity Technology Group, has been sanctioned by the U.S. and the UK. The hackers scanned websites for flaws using a tool containing more",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-08T18:32:21Z",
-  "fetched": "2026-10-14T21:44:16Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 20,
-   "category": "threat",
-   "sectors": [
-    "government"
-   ],
-   "vendors": [],
-   "summary": {
-    "en": "The FBI says China-linked hackers stole emails from government, law enforcement, healthcare and religious organisations in Southeast Asia.",
-    "nl": "De FBI meldt dat China-gelinkte hackers e-mail hebben gestolen bij overheden, politie, zorginstellingen en religieuze organisaties in Zuidoost-Azië."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:11:31Z"
-  }
- },
- {
-  "id": "f8595042a198",
-  "url": "https://thehackernews.com/2026/10/threatsday-ransomware-affiliate.html",
-  "title": "ThreatsDay: Ransomware Affiliate Betrayal, WhatsApp RAT, Exposed Hacker Tools and 12 More Stories",
-  "excerpt": "The crooks have trust problems of their own. One ransomware affiliate decided to keep the profits for himself. Elsewhere, an attacker left a server exposed, complete with tools and traces of an intrusion. Apparently, keeping things secure is a problem on both sides of the fence. The rest of the week isn't much more reassuring. Malicious code turned up in developer packages and extensions that",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-08T17:58:02Z",
-  "fetched": "2026-10-14T21:44:16Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "threat",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "A weekly roundup covering ransomware affiliate betrayal, a WhatsApp RAT, exposed hacker tools and malicious developer packages.",
-    "nl": "Een wekelijks overzicht over ransomware-affiliates, een WhatsApp RAT, blootgestelde hackertools en kwaadaardige ontwikkelaarspakketten."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:11:31Z"
-  }
- },
- {
-  "id": "7c95f88251a8",
-  "url": "https://www.ncsc.gov.uk/news/china-linked-actors-called-out-by-uk-and-international-partners-for-targeting-sensitive-data",
-  "title": "China-linked malicious actors called out by UK and international partners for targeting sensitive data globally",
-  "excerpt": "Joint advisory with international partners highlights malicious targeting of organisations from a range of sectors across the globe.",
-  "source_id": "ncsc-uk",
-  "source": "NCSC-UK",
-  "lang": "en",
-  "kind": "guidance",
-  "focus": "broad",
-  "published": "2026-10-08T12:00:00Z",
-  "fetched": "2026-10-19T09:38:18Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 30,
-   "category": "threat",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [],
-   "summary": {
-    "en": "UK and international partners issued a joint advisory on China-linked actors targeting sensitive data across multiple sectors.",
-    "nl": "Het VK en internationale partners publiceerden een gezamenlijk advies over met China verbonden actoren die gevoelige data van organisaties in meerdere sectoren aanvallen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-19T09:38:40Z"
   }
  }
 ]
