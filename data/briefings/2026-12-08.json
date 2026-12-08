@@ -1,0 +1,337 @@
+{
+ "date": "2026-12-08",
+ "published": "2026-12-08T13:20:46Z",
+ "model": "claude-sonnet-5-5",
+ "item_count": 37,
+ "i18n": {
+  "en": {
+   "title": "",
+   "intro": "A TeamViewer remote code execution chain tops the day, alongside shared Java4Shell and Linux TCP exposure in industrial products. LG Energy Solution's production halt and a large Siemens patch batch complete the picture."
+  },
+  "nl": {
+   "title": "",
+   "intro": "Een TeamViewer-keten voor remote code execution voert de dag aan, naast gedeelde blootstelling aan Java4Shell en een Linux TCP-lek in industriële producten. De productiestop bij LG Energy Solution en een grote Siemens-patchbatch completeren het beeld."
+  }
+ },
+ "stories": [
+  {
+   "sources": [
+    {
+     "id": "490a6c48e697",
+     "name": "NCSC-NL Advisories",
+     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0535",
+     "title": "NCSC-2026-0535 [1.00] [M/H] Kwetsbaarheden verholpen in TeamViewer Remote, Tensor en ONE clients"
+    },
+    {
+     "id": "9b5ef13c0ba2",
+     "name": "Security.NL",
+     "url": "https://www.security.nl/posting/964758/TeamViewer+waarschuwt+voor+kritiek+RCE-lek%3A+%27Alle+gebruikers+direct+updaten%27?channel=rss",
+     "title": "TeamViewer waarschuwt voor kritiek RCE-lek: 'Alle gebruikers direct updaten'"
+    },
+    {
+     "id": "c8a5d31446ba",
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/08/teamviewer-fixes-critical-vulnerability-chain-update-quickly-cve-2026-125690/",
+     "title": "TeamViewer fixes critical vulnerability chain, update quickly! (CVE-2026-125690)"
+    }
+   ],
+   "source_count": 3,
+   "x_mentions": 0,
+   "cves": [
+    "CVE-2026-125690"
+   ],
+   "i18n": {
+    "en": {
+     "heading": "TeamViewer fixes critical unauthenticated RCE chain (CVE-2026-125690)",
+     "summary": "TeamViewer fixed a chain of vulnerabilities in its Remote, Tensor and ONE clients that allows unauthenticated remote code execution without user interaction. The company also applied a temporary server-side measure that limits who can connect to vulnerable devices while users upgrade. NCSC-NL rates the advisory M/H and TeamViewer urges all users to update immediately.",
+     "takeaway": "Inventory TeamViewer clients on engineering workstations and remote-access paths to OT, and upgrade to the fixed version now."
+    },
+    "nl": {
+     "heading": "TeamViewer verhelpt kritieke RCE-keten zonder authenticatie (CVE-2026-125690)",
+     "summary": "TeamViewer heeft een keten van kwetsbaarheden verholpen in de Remote-, Tensor- en ONE-clients waarmee aanvallers zonder authenticatie en zonder gebruikersinteractie code op afstand kunnen uitvoeren. Het bedrijf heeft ook tijdelijk server-side beperkt wie met kwetsbare apparaten kan verbinden, zodat gebruikers de tijd hebben om te updaten. NCSC-NL beoordeelt de melding als M/H en TeamViewer roept alle gebruikers op direct te updaten.",
+     "takeaway": "Breng TeamViewer-clients op engineeringstations en remote-toegangspaden naar OT in kaart en werk direct bij naar de gefixte versie."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "ffa9908d0d3f",
+     "name": "Siemens ProductCERT",
+     "url": "https://cert-portal.siemens.com/productcert/html/ssa-489635.html",
+     "title": "SSA-489635 V1.0: Java4Shell Vulnerability in Private Mendix Platform"
+    },
+    {
+     "id": "fb4aeddfde58",
+     "name": "CERT@VDE Advisories",
+     "url": "https://certvde.com/en/advisories/VDE-2026-190/",
+     "title": "METTLER TOLEDO: Java4Shell in FreshX Suite"
+    },
+    {
+     "id": "f2a98ac0d479",
+     "name": "CERT@VDE Advisories",
+     "url": "https://certvde.com/en/advisories/VDE-2026-191/",
+     "title": "METTLER TOLEDO: Java4Shell in Store Server Pack (SSP)"
+    }
+   ],
+   "source_count": 2,
+   "x_mentions": 0,
+   "cves": [
+    "CVE-2026-114938"
+   ],
+   "i18n": {
+    "en": {
+     "heading": "Java4Shell (CVE-2026-114938) reaches Mendix and METTLER TOLEDO products",
+     "summary": "Following OpenJDK security updates of November 17, 2026 for a critical heap-based out-of-bounds write in the HotSpot Base64 decoder, Siemens reports the issue in Private Mendix Platform. CERT@VDE lists METTLER TOLEDO FreshX Suite and Store Server Pack, where SSP 5.7.0 through 5.7.3 should go to 5.7.4-1. A temporary patch is advised for FreshX Suite until a fixed version is installed.",
+     "takeaway": "Check which of your applications bundle a vulnerable Java runtime and apply vendor patches or temporary fixes."
+    },
+    "nl": {
+     "heading": "Java4Shell (CVE-2026-114938) raakt Mendix- en METTLER TOLEDO-producten",
+     "summary": "Na de OpenJDK-beveiligingsupdates van 17 november 2026 voor een kritieke heap-based out-of-bounds write in de Base64-decoder van HotSpot meldt Siemens het lek in Private Mendix Platform. CERT@VDE vermeldt METTLER TOLEDO FreshX Suite en Store Server Pack, waarbij SSP 5.7.0 tot en met 5.7.3 naar 5.7.4-1 moet. Voor FreshX Suite wordt een tijdelijke patch geadviseerd totdat een gefixte versie is geïnstalleerd.",
+     "takeaway": "Controleer welke applicaties een kwetsbare Java-runtime meeleveren en pas patches of tijdelijke fixes van de leverancier toe."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "18b373b3cc31",
+     "name": "CERT@VDE Advisories",
+     "url": "https://certvde.com/en/advisories/VDE-2026-179/",
+     "title": "WAGO: Multiple Devices Affected by Linux TCP Flaw"
+    },
+    {
+     "id": "f13aee519fce",
+     "name": "Siemens ProductCERT",
+     "url": "https://cert-portal.siemens.com/productcert/html/ssa-427637.html",
+     "title": "SSA-427637 V1.0: Use-After-Free Vulnerability in SENTRON 7KT PAC1261 Data Manager"
+    }
+   ],
+   "source_count": 2,
+   "x_mentions": 0,
+   "cves": [
+    "CVE-2026-98432"
+   ],
+   "i18n": {
+    "en": {
+     "heading": "Linux kernel TCP use-after-free affects WAGO devices and Siemens SENTRON",
+     "summary": "A use-after-free in the Linux kernel IPv4 TCP connection handling (CVE-2026-98432) affects multiple WAGO devices and the Siemens SENTRON 7KT PAC1261 Data Manager. Siemens says an unauthenticated remote attacker could cause memory corruption, denial of service or potentially code execution. Siemens is preparing fixes and recommends mitigations in the meantime.",
+     "takeaway": "Restrict network access to affected devices to trusted segments and apply mitigations or firmware updates as vendors release them."
+    },
+    "nl": {
+     "heading": "Linux-kernel TCP use-after-free raakt WAGO-apparaten en Siemens SENTRON",
+     "summary": "Een use-after-free in de IPv4 TCP-afhandeling van de Linux-kernel (CVE-2026-98432) raakt meerdere WAGO-apparaten en de Siemens SENTRON 7KT PAC1261 Data Manager. Volgens Siemens kan een ongeauthenticeerde aanvaller op afstand geheugencorruptie, denial of service of mogelijk code-uitvoering veroorzaken. Siemens werkt aan fixes en adviseert intussen mitigaties.",
+     "takeaway": "Beperk netwerktoegang tot de betrokken apparaten tot vertrouwde segmenten en pas mitigaties of firmware-updates toe zodra leveranciers die uitbrengen."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "0da525be6fb7",
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+     "title": "LG Energy Solution cyberattack disrupts global production"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "LG Energy Solution halts global production after cyberattack",
+     "summary": "BleepingComputer reports that LG Energy Solution suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. This follows the earlier report of a partial restart of battery production.",
+     "takeaway": "Review how an IT compromise could force a precautionary stop of your plants, and test your isolation and restart procedures."
+    },
+    "nl": {
+     "heading": "LG Energy Solution legt wereldwijde productie stil na cyberaanval",
+     "summary": "BleepingComputer meldt dat LG Energy Solution de productie op al zijn wereldwijde locaties uit voorzorg heeft stilgelegd na het ontdekken van een cyberaanval in het weekend. Dit sluit aan op het eerdere bericht over een gedeeltelijke hervatting van de batterijproductie.",
+     "takeaway": "Beoordeel hoe een IT-compromittering kan leiden tot een voorzorgsstop van uw fabrieken en test uw isolatie- en herstartprocedures."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "e4627a6df0a9",
+     "name": "Siemens ProductCERT",
+     "url": "https://cert-portal.siemens.com/productcert/html/ssa-289944.html",
+     "title": "SSA-289944 V1.0: Multiple Vulnerabilities in the Previous Web Pages of SIMATIC S7 PLCs Web Server"
+    },
+    {
+     "id": "653f902284c6",
+     "name": "Siemens ProductCERT",
+     "url": "https://cert-portal.siemens.com/productcert/html/ssa-100665.html",
+     "title": "SSA-100665 V1.0: Two Vulnerabilities in SIMATIC S7-1500"
+    },
+    {
+     "id": "7b8f5cc372cd",
+     "name": "Siemens ProductCERT",
+     "url": "https://cert-portal.siemens.com/productcert/html/ssa-452276.html",
+     "title": "SSA-452276 V1.4 (Last Update: 2026-12-08): Eval Injection Vulnerability in SIMATIC S7-1500"
+    },
+    {
+     "id": "0c7b50301a55",
+     "name": "Siemens ProductCERT",
+     "url": "https://cert-portal.siemens.com/productcert/html/ssa-339744.html",
+     "title": "SSA-339744 V1.0: Two Vulnerabilities in SIMATIC S7 PLC Web Server"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Siemens publishes four advisories for SIMATIC S7-1500 PLCs",
+     "summary": "The advisories cover web server flaws (session retention, CSRF enabling PLC variable writes, HTTP request smuggling behind proxies), PUT/GET and BRCV SFB issues allowing memory disclosure or denial of service, and an eval injection via imported trace files, now at V1.4. Siemens has released new versions for several affected products and recommends updating.",
+     "takeaway": "Update S7-1500 firmware and make sure PLC web servers are not reachable from untrusted networks."
+    },
+    "nl": {
+     "heading": "Siemens publiceert vier advisories voor SIMATIC S7-1500 PLC's",
+     "summary": "De advisories betreffen webserverlekken (behoud van sessies, CSRF waarmee PLC-variabelen kunnen worden geschreven, HTTP request smuggling achter proxy's), problemen met PUT/GET en BRCV SFB die geheugenlekkage of denial of service mogelijk maken, en een eval injection via geïmporteerde trace-bestanden (nu V1.4). Siemens heeft nieuwe versies voor meerdere producten uitgebracht en adviseert te updaten.",
+     "takeaway": "Werk de S7-1500-firmware bij en zorg dat de webservers van PLC's niet bereikbaar zijn vanaf onvertrouwde netwerken."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "93de6d5613c6",
+     "name": "CERT@VDE Advisories",
+     "url": "https://certvde.com/en/advisories/VDE-2026-115/",
+     "title": "METZ CONNECT: Multiple security vulnerabilities in EWIO2 firmware"
+    },
+    {
+     "id": "1d1014ea57a9",
+     "name": "CERT@VDE Advisories",
+     "url": "https://certvde.com/en/advisories/VDE-2026-136/",
+     "title": "Wiesemann & Theis GmbH: Multiple Vulnerabilities in MariaDB"
+    },
+    {
+     "id": "f5bc52c517f3",
+     "name": "CERT@VDE Advisories",
+     "url": "https://certvde.com/en/advisories/VDE-2026-194/",
+     "title": "Harman: Unauthenticated firmware update in HEOS (AIOS-6) devices"
+    },
+    {
+     "id": "e1904d9a3994",
+     "name": "Siemens ProductCERT",
+     "url": "https://cert-portal.siemens.com/productcert/html/ssa-924499.html",
+     "title": "SSA-924499 V1.0: Directory Path Traversal in SICAM FCM Configurator"
+    },
+    {
+     "id": "26b27d7df766",
+     "name": "Siemens ProductCERT",
+     "url": "https://cert-portal.siemens.com/productcert/html/ssa-328642.html",
+     "title": "SSA-328642 V1.1 (Last Update: 2026-12-08): \"Copy Fail\" Vulnerability in Multiple Industrial Products"
+    },
+    {
+     "id": "f2a946266336",
+     "name": "Siemens ProductCERT",
+     "url": "https://cert-portal.siemens.com/productcert/html/ssa-909171.html",
+     "title": "SSA-909171 V1.0: Multiple Vulnerabilities in WIBU CodeMeter Runtime Affecting Siemens Industrial Products"
+    },
+    {
+     "id": "cd8cda3d824a",
+     "name": "Siemens ProductCERT",
+     "url": "https://cert-portal.siemens.com/productcert/html/ssa-781903.html",
+     "title": "SSA-781903 V1.1 (Last Update: 2026-12-08): Denial of Service Vulnerability in Desigo DXR and PXC Controllers"
+    },
+    {
+     "id": "6773921917c3",
+     "name": "Siemens ProductCERT",
+     "url": "https://cert-portal.siemens.com/productcert/html/ssa-778413.html",
+     "title": "SSA-778413 V1.0: Memory Corruption Vulnerabilities in SCALANCE LPE9403 and LPE9423"
+    },
+    {
+     "id": "42366a79375d",
+     "name": "Siemens ProductCERT",
+     "url": "https://cert-portal.siemens.com/productcert/html/ssa-706153.html",
+     "title": "SSA-706153 V1.0: Multiple vulnerabilities in Building X Access app before V2.3.2"
+    },
+    {
+     "id": "1219ee6cc3b5",
+     "name": "Siemens ProductCERT",
+     "url": "https://cert-portal.siemens.com/productcert/html/ssa-143746.html",
+     "title": "SSA-143746 V1.0: Multiple Vulnerabilities in Polarion Before V2512"
+    },
+    {
+     "id": "151ea3041505",
+     "name": "Siemens ProductCERT",
+     "url": "https://cert-portal.siemens.com/productcert/html/ssa-828211.html",
+     "title": "SSA-828211 V1.1 (Last Update: 2026-12-08): Denial of Service Vulnerability in SIMATIC S7-PLCSIM Advanced"
+    },
+    {
+     "id": "77be619da9e0",
+     "name": "Siemens ProductCERT",
+     "url": "https://cert-portal.siemens.com/productcert/html/ssa-471625.html",
+     "title": "SSA-471625 V1.0: Multiple File Parsing Vulnerabilities in Tecnomatix Plant Simulation"
+    },
+    {
+     "id": "dc13bdca9ffc",
+     "name": "Siemens ProductCERT",
+     "url": "https://cert-portal.siemens.com/productcert/html/ssa-442511.html",
+     "title": "SSA-442511 V1.0: Multiple PDFium Heap-based Buffer Overflow Vulnerabilities in COMOS"
+    },
+    {
+     "id": "d2e8a406386f",
+     "name": "Siemens ProductCERT",
+     "url": "https://cert-portal.siemens.com/productcert/html/ssa-008010.html",
+     "title": "SSA-008010 V1.0: Improper Checksum Verification Vulnerability in debsbom before V0.11.0"
+    },
+    {
+     "id": "8b1ec3fe587d",
+     "name": "Siemens ProductCERT",
+     "url": "https://cert-portal.siemens.com/productcert/html/ssa-470355.html",
+     "title": "SSA-470355 V1.1 (Last Update: 2026-12-08): Zlib and Foxit Vulnerabilities in CADRA"
+    },
+    {
+     "id": "9d46dfbe08d2",
+     "name": "Siemens ProductCERT",
+     "url": "https://cert-portal.siemens.com/productcert/html/ssa-446448.html",
+     "title": "SSA-446448 V2.4 (Last Update: 2026-12-08): Denial of Service Vulnerability in PROFINET Stack Integrated on Interniche Stack"
+    }
+   ],
+   "source_count": 2,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Other advisories: METZ CONNECT, Wiesemann & Theis, Harman and more Siemens",
+     "summary": "CERT@VDE reports eight flaws in METZ CONNECT EWIO2 firmware (including authentication bypass on websocket interfaces), critical MariaDB flaws in Wiesemann & Theis controllers, and unauthenticated firmware updates in Harman HEOS devices. Siemens adds advisories on SICAM FCM Configurator path traversal, Copy Fail, WIBU CodeMeter, Desigo DXR and PXC BACnet denial of service, SCALANCE LPE9403 and LPE9423, PROFINET on Interniche, and several engineering and simulation tools.",
+     "takeaway": "Match these advisories against your asset inventory and prioritise exposed controllers and building automation devices."
+    },
+    "nl": {
+     "heading": "Overige advisories: METZ CONNECT, Wiesemann & Theis, Harman en meer Siemens",
+     "summary": "CERT@VDE meldt acht kwetsbaarheden in de EWIO2-firmware van METZ CONNECT (waaronder authenticatie-bypass op websocket-interfaces), kritieke MariaDB-lekken in controllers van Wiesemann & Theis en firmware-updates zonder authenticatie in Harman HEOS-apparaten. Siemens voegt advisories toe over path traversal in SICAM FCM Configurator, Copy Fail, WIBU CodeMeter, BACnet-denial-of-service in Desigo DXR en PXC, SCALANCE LPE9403 en LPE9423, PROFINET op Interniche en diverse engineering- en simulatietools.",
+     "takeaway": "Leg deze advisories naast uw assetinventaris en geef prioriteit aan bereikbare controllers en gebouwautomatiseringsapparatuur."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "922a88525a9e",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/threats-attacks/enisa-joins-cisa-and-mitre-as-cve-top-level-root-expanding-europes-role-in-global-vulnerability-management/",
+     "title": "ENISA joins CISA and MITRE as CVE Top-Level Root, expanding Europe’s role in global vulnerability management"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "ENISA joins CVE Program as Top-Level Root",
+     "summary": "The European Union Agency for Cybersecurity has joined the CVE Program as a Top-Level Root, alongside CISA and MITRE. Industrial Cyber presents this as an expanded European role in global vulnerability management.",
+     "takeaway": "Nothing to patch, but track how European CVE coordination evolves in your vulnerability management and supplier reporting."
+    },
+    "nl": {
+     "heading": "ENISA treedt toe tot CVE-programma als Top-Level Root",
+     "summary": "Het EU-cyberagentschap ENISA is toegetreden tot het CVE-programma als Top-Level Root, naast CISA en MITRE. Industrial Cyber presenteert dit als een grotere Europese rol in wereldwijd kwetsbaarhedenbeheer.",
+     "takeaway": "Er is niets te patchen, maar volg hoe de Europese CVE-coördinatie zich ontwikkelt voor uw kwetsbaarhedenbeheer en leveranciersrapportage."
+    }
+   }
+  }
+ ]
+}
