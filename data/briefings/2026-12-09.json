@@ -1,0 +1,229 @@
+{
+ "date": "2026-12-09",
+ "published": "2026-12-09T12:51:59Z",
+ "model": "claude-sonnet-5-5",
+ "item_count": 13,
+ "i18n": {
+  "en": {
+   "title": "",
+   "intro": "AGCO's manufacturing disruption leads a day of mostly advisories and sector reports, with workforce and maritime risk studies alongside new vendor patches."
+  },
+  "nl": {
+   "title": "",
+   "intro": "De productieverstoring bij AGCO voert een dag aan met vooral advisories en sectorrapporten, aangevuld met studies over personeelstekort en maritieme risico's en nieuwe patches van leveranciers."
+  }
+ },
+ "stories": [
+  {
+   "sources": [
+    {
+     "id": "787631fd0b0f",
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+     "title": "AGCO cyberattack disrupts manufacturing, delays customer orders"
+    },
+    {
+     "id": "96005a4e359c",
+     "name": "The Record",
+     "url": "https://therecord.media/agco-agriculture-company-ptx-hacked",
+     "title": "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack"
+    }
+   ],
+   "source_count": 2,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "AGCO cyberattack disrupts PTx manufacturing and delays orders",
+     "summary": "AGCO disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. The company told the SEC that PTx, its smart farming and autonomous system, has been shut down since November.",
+     "takeaway": "Check how your own production and supplier connections would hold up if a key supplier or business unit went offline, and verify that IT incidents can be isolated from OT."
+    },
+    "nl": {
+     "heading": "Cyberaanval bij AGCO verstoort productie van PTx en vertraagt orders",
+     "summary": "AGCO maakte een cyberincident bekend bij PTx, het precisielandbouwbedrijfsonderdeel, waardoor de productie is verstoord en klantorders vertraagd zijn. Het bedrijf meldde aan de SEC dat PTx, het slimme landbouw- en autonome systeem, sinds november is stilgelegd.",
+     "takeaway": "Controleer hoe uw eigen productie en leveranciersverbindingen standhouden als een belangrijke leverancier of bedrijfsonderdeel uitvalt, en of IT-incidenten van OT zijn te isoleren."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "35e6a61a622e",
+     "name": "NCSC-NL Advisories",
+     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0537",
+     "title": "NCSC-2026-0537 [1.00] [M/H] Kwetsbaarheden verholpen in Siemens producten"
+    },
+    {
+     "id": "44e55d546b3d",
+     "name": "CERT@VDE Advisories",
+     "url": "https://certvde.com/en/advisories/VDE-2026-095/",
+     "title": "MBS: Several Security Vulnerabilities in the UGW Firmware"
+    },
+    {
+     "id": "7a28a10b2cf2",
+     "name": "NCSC-NL Advisories",
+     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0551",
+     "title": "NCSC-2026-0551 [1.00] [M/H] Kwetsbaarheden verholpen in WatchGuard Fireware OS"
+    },
+    {
+     "id": "2979a743ea2d",
+     "name": "NCSC-NL Advisories",
+     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0538",
+     "title": "NCSC-2026-0538 [1.00] [M/H] Kwetsbaarheden verholpen in SAP-producten door SAP"
+    }
+   ],
+   "source_count": 2,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Other advisories: Siemens, MBS UGW, WatchGuard Fireware OS and SAP",
+     "summary": "NCSC-NL reports fixes for Siemens products such as SIMATIC and COMOS, covering DoS, authentication bypass and unauthorized access, as well as multiple fixes in WatchGuard Fireware OS and SAP products including SAP Manufacturing Integration and Intelligence (MII). CERT@VDE reports several vulnerabilities in MBS Universal Gateways (UGW-A and UGW-X series) for building automation, where an authorized user can escalate privileges to Admin and then System in firmware before 6.0.12.",
+     "takeaway": "Match these advisories against your asset inventory, prioritise internet-facing firewalls and gateways, and plan patching for the affected OT and building systems."
+    },
+    "nl": {
+     "heading": "Overige advisories: Siemens, MBS UGW, WatchGuard Fireware OS en SAP",
+     "summary": "NCSC-NL meldt fixes voor Siemens-producten zoals SIMATIC en COMOS, met risico op DoS, omzeilen van authenticatie en ongeautoriseerde toegang, daarnaast diverse fixes in WatchGuard Fireware OS en SAP-producten waaronder SAP Manufacturing Integration and Intelligence (MII). CERT@VDE meldt meerdere kwetsbaarheden in MBS Universal Gateways (UGW-A- en UGW-X-serie) voor gebouwautomatisering, waarbij een geautoriseerde gebruiker kan escaleren naar Admin en daarna System in firmware ouder dan 6.0.12.",
+     "takeaway": "Vergelijk deze advisories met uw asset-inventaris, geef prioriteit aan firewalls en gateways met internetblootstelling en plan patches voor de getroffen OT- en gebouwsystemen."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "2ead614019e1",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/reports/cytur-identifies-growing-ransomware-risks-exposed-satellite-systems-network-segmentation-gaps-across-maritime/",
+     "title": "CYTUR identifies growing ransomware risks, exposed satellite systems, network segmentation gaps across maritime"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "CYTUR: maritime ransomware up 224% in 2026",
+     "summary": "CYTUR reports that ransomware attacks on shipping lines, ports and shipyards surged 224% in 2026, from 21 to 68. The report also points to exposed satellite systems and network segmentation gaps across the maritime sector.",
+     "takeaway": "Maritime and port operators should review segmentation between IT, OT and satellite links and check what is exposed externally."
+    },
+    "nl": {
+     "heading": "CYTUR: ransomware in de maritieme sector 224% hoger in 2026",
+     "summary": "CYTUR meldt dat ransomware-aanvallen op rederijen, havens en scheepswerven in 2026 met 224% zijn gestegen, van 21 naar 68. Het rapport wijst ook op blootgestelde satellietsystemen en gebrekkige netwerksegmentatie in de maritieme sector.",
+     "takeaway": "Maritieme en havenpartijen doen er goed aan de segmentatie tussen IT, OT en satellietverbindingen te toetsen en te controleren wat extern bereikbaar is."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "9c61b40453f9",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/reports/crest-warns-ot-ics-cybersecurity-demand-could-outpace-specialist-skills-raising-concerns-over-service-quality-and-delivery/",
+     "title": "CREST warns OT/ICS cybersecurity demand could outpace specialist skills, raising concerns over service quality and delivery"
+    },
+    {
+     "id": "3311e7f0f634",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/news/comptia-introduces-secot-certification-to-secure-ics-systems-address-industrial-workforce-skills-gap/",
+     "title": "CompTIA introduces SecOT+ certification to secure ICS systems, address industrial workforce skills gap"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "OT/ICS skills gap in focus: CREST warning and new CompTIA SecOT+",
+     "summary": "CREST warns that demand for OT/ICS cybersecurity services could outpace specialist skills, raising concerns over service quality and delivery. CompTIA launched SecOT+, its first certification dedicated to securing ICS, aimed at the industrial workforce skills gap.",
+     "takeaway": "When contracting OT security services, ask suppliers about the OT-specific qualifications and experience of the staff doing the work."
+    },
+    "nl": {
+     "heading": "Tekort aan OT/ICS-expertise centraal: waarschuwing CREST en nieuwe CompTIA SecOT+",
+     "summary": "CREST waarschuwt dat de vraag naar OT/ICS-beveiligingsdiensten het aanbod aan specialisten kan overtreffen, met zorgen over kwaliteit en levering. CompTIA lanceerde SecOT+, de eerste certificering gericht op het beveiligen van ICS, bedoeld om het vaardighedentekort in de industrie te verkleinen.",
+     "takeaway": "Vraag bij het inkopen van OT-beveiligingsdiensten naar de OT-specifieke kwalificaties en ervaring van het inzetbare personeel."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "2e95f3a8ae2b",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/critical-infrastructure/advanced-reactor-cybersecurity-must-align-nuclear-safety-ot-security-and-military-authorization-janus-cyber-paper-says/",
+     "title": "Advanced reactor cybersecurity must align nuclear safety, OT security and military authorization, Janus Cyber paper says"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Janus Cyber: build advanced reactor security into design",
+     "summary": "A Janus Cyber paper says developers planning advanced reactor deployments at U.S. military installations should build cybersecurity into reactor design and engineering from the start. It argues for aligning nuclear safety, OT security and military authorization.",
+     "takeaway": "For new energy and nuclear projects, include security requirements in design and procurement rather than adding them after commissioning."
+    },
+    "nl": {
+     "heading": "Janus Cyber: bouw beveiliging van geavanceerde reactoren in het ontwerp in",
+     "summary": "Een paper van Janus Cyber stelt dat ontwikkelaars die geavanceerde reactoren op Amerikaanse militaire locaties willen inzetten cybersecurity vanaf het begin in ontwerp en engineering moeten opnemen. Het pleit voor afstemming tussen nucleaire veiligheid, OT-beveiliging en militaire autorisatie.",
+     "takeaway": "Neem bij nieuwe energie- en nucleaire projecten beveiligingseisen op in ontwerp en inkoop in plaats van achteraf."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "35f0e7cc61ff",
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+     "title": "Nestlé investigates cyberattack claimed by two hacking groups"
+    },
+    {
+     "id": "c04b15032c1e",
+     "name": "Security.NL",
+     "url": "https://www.security.nl/posting/964927/Franse+kliniek+annuleert+150+operaties+wegens+ransomware-aanval?channel=rss",
+     "title": "Franse kliniek annuleert 150 operaties wegens ransomware-aanval"
+    }
+   ],
+   "source_count": 2,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Nestlé investigates breach claims; Paris clinic cancels 150 operations after ransomware",
+     "summary": "Nestlé is investigating a cybersecurity incident after two hacking groups claimed to have breached its systems and stolen corporate data. Separately, a private clinic in Paris cancelled about 150 operations because of a ransomware attack.",
+     "takeaway": "Confirm that your incident response and continuity plans cover operational processes, such as production or patient care, and not only data recovery."
+    },
+    "nl": {
+     "heading": "Nestlé onderzoekt claims over hack; Parijse kliniek annuleert 150 operaties na ransomware",
+     "summary": "Nestlé onderzoekt een cyberincident nadat twee hackersgroepen beweerden de systemen te hebben gehackt en bedrijfsgegevens te hebben gestolen. Los daarvan annuleerde een privékliniek in Parijs ongeveer honderdvijftig operaties door een ransomware-aanval.",
+     "takeaway": "Controleer of uw incident- en continuïteitsplannen ook operationele processen zoals productie of patiëntenzorg dekken, en niet alleen dataherstel."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "bf2f6d03dd8d",
+     "name": "The Record",
+     "url": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
+     "title": "Major cyber info-sharing law would get a brief reprieve under House spending bill"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "CISA 2015 info-sharing law gets brief reprieve in House spending bill",
+     "summary": "CISA 2015, which gives industry legal safeguards to share threat data with other organizations and the federal government, is included in the House's stopgap spending bill. This would give the law a brief reprieve.",
+     "takeaway": "US-linked operators that share threat data through ISACs or with government should track whether the legal protections continue."
+    },
+    "nl": {
+     "heading": "Informatiedelingswet CISA 2015 krijgt korte verlenging in Huis-uitgavenwet",
+     "summary": "CISA 2015, die bedrijven juridische waarborgen biedt om dreigingsinformatie te delen met andere organisaties en de Amerikaanse overheid, is opgenomen in het tijdelijke uitgavenwetsvoorstel van het Huis. Daarmee krijgt de wet kort uitstel.",
+     "takeaway": "Beheerders met Amerikaanse banden die dreigingsinformatie delen via ISAC's of met de overheid moeten volgen of de juridische bescherming blijft bestaan."
+    }
+   }
+  }
+ ]
+}

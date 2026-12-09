@@ -1,5 +1,1359 @@
 [
  {
+  "id": "5dcc2206b291",
+  "url": "https://www.helpnetsecurity.com/2026/12/09/pomeroy-technologies-smartcyber/",
+  "title": "Pomeroy’s SmartCyber pairs AI-driven incident response with human oversight",
+  "excerpt": "Pomeroy Technologies has announced the launch of SmartCyber, an AI-native managed security offering that embeds agentic AI directly into the delivery of enterprise security services. Powered by BanzAI, Pomeroy’s adaptive AI platform, SmartCyber moves beyond generating insights and recommendations to executing approved security tasks, accelerating threat response and reducing reliance on manual processes. Despite significant investments in cybersecurity technology, organizations continue to face fragmented security tools, overwhelming alert volumes, resource constraints, and labor-intensive…",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T12:43:36Z",
+  "fetched": "2026-12-09T12:50:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Pomeroy Technologies launched SmartCyber, an AI-native managed security service that executes approved security tasks.",
+    "nl": "Pomeroy Technologies heeft SmartCyber gelanceerd, een AI-native beheerde beveiligingsdienst die goedgekeurde beveiligingstaken uitvoert."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:34Z"
+  }
+ },
+ {
+  "id": "740f6ca18c78",
+  "url": "https://www.helpnetsecurity.com/2026/12/09/zscaler-ai-security-innovations/",
+  "title": "Zscaler gives security teams a way to retrace AI agent actions after an incident",
+  "excerpt": "Zscaler has launched new AI security innovations designed for organizations to securely adopt AI agents more broadly. Zscaler’s latest innovations build on the company’s AI security leadership and help customers discover AI agents, understand their activity, control their actions, and protect sensitive information wherever they operate, giving organizations a unified way to secure AI agents and sensitive data. AI agents are fundamentally changing how enterprises operate, accelerating workflows, decision-making, and productivity. Legacy security architectures built … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T12:35:51Z",
+  "fetched": "2026-12-09T12:50:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Zscaler launched AI security capabilities to discover, monitor and control AI agent activity in enterprise environments.",
+    "nl": "Zscaler heeft AI-beveiligingsfuncties gelanceerd om AI-agentactiviteit in bedrijfsomgevingen te ontdekken, monitoren en beheersen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:34Z"
+  }
+ },
+ {
+  "id": "817016e0cbe6",
+  "url": "https://www.helpnetsecurity.com/2026/12/09/sophos-appliance-integrity-monitoring/",
+  "title": "Sophos offers kernel-level security monitoring to Linux appliance manufacturers",
+  "excerpt": "Sophos has announced that Sophos Appliance Integrity Monitoring (AIM) is now available as an OEM solution. Developed to defend Sophos Firewall, the on-device compromise detection capability is now open to manufacturers of Linux-based appliances, helping raise the security baseline across the industry. AIM helps product security teams detect and investigate signs of compromise inside the appliances they ship, including malicious activity designed to blend into legitimate system operations. Network and edge appliances are attractive targets … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T12:26:26Z",
+  "fetched": "2026-12-09T12:50:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 8,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "Sophos"
+   ],
+   "summary": {
+    "en": "Sophos made its Appliance Integrity Monitoring tool available as an OEM solution for manufacturers of Linux-based appliances.",
+    "nl": "Sophos heeft Appliance Integrity Monitoring beschikbaar gesteld als OEM-oplossing voor fabrikanten van op Linux gebaseerde appliances."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:34Z"
+  }
+ },
+ {
+  "id": "0d487a7c5577",
+  "url": "https://www.security.nl/posting/965042/Iis2bleed-lek+laat+aanvaller+code+op+Microsoft+IIS-servers+uitvoeren?channel=rss",
+  "title": "Iis2bleed-lek laat aanvaller code op Microsoft IIS-servers uitvoeren",
+  "excerpt": "Een kwetsbaarheid in Windows die de naam iisbleed heeft gekregen laat ongeauthenticeerde aanvallers code op kwetsbare Microsoft ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T12:20:21Z",
+  "fetched": "2026-12-09T12:50:14Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Microsoft"
+   ],
+   "summary": {
+    "en": "A Windows vulnerability named iisbleed allows unauthenticated attackers to run code on vulnerable Microsoft IIS servers.",
+    "nl": "Een Windows-kwetsbaarheid genaamd iisbleed laat ongeauthenticeerde aanvallers code uitvoeren op kwetsbare Microsoft IIS-servers."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:34Z"
+  }
+ },
+ {
+  "id": "ab2a22e24058",
+  "url": "https://www.helpnetsecurity.com/2026/12/09/red-hat-ai-3-6/",
+  "title": "Red Hat AI 3.6 adds sandboxes and access controls for autonomous agents",
+  "excerpt": "Red Hat has announced Red Hat AI 3.6, extending its enterprise AI platform to bring autonomous agents under strict operational control. The release introduces OpenShell for isolated agent execution, expands AI gateway capabilities to govern business tools and external models and debuts AI service provider enhancements including multi-cluster Models-as-a-Service (MaaS) capabilities to turn distributed infrastructure into governed, multi-tenant AI services across the hybrid cloud. As organizational AI evolves from passive chatbots to autonomous systems that … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T12:17:15Z",
+  "fetched": "2026-12-09T12:50:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "Red Hat"
+   ],
+   "summary": {
+    "en": "Red Hat released AI 3.6, adding sandboxing and access controls for autonomous agents on its enterprise AI platform.",
+    "nl": "Red Hat heeft AI 3.6 uitgebracht, met sandboxing en toegangscontrole voor autonome agents op zijn enterprise AI-platform."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:34Z"
+  }
+ },
+ {
+  "id": "9c61b40453f9",
+  "url": "https://industrialcyber.co/reports/crest-warns-ot-ics-cybersecurity-demand-could-outpace-specialist-skills-raising-concerns-over-service-quality-and-delivery/",
+  "title": "CREST warns OT/ICS cybersecurity demand could outpace specialist skills, raising concerns over service quality and delivery",
+  "excerpt": "Demand for operational technology and industrial control systems (OT/ICS) cybersecurity services is expected to increase as industrial environments...",
+  "source_id": "industrialcyber",
+  "source": "Industrial Cyber",
+  "lang": "en",
+  "kind": "news",
+  "focus": "ot",
+  "published": "2026-12-09T12:14:04Z",
+  "fetched": "2026-12-09T12:50:15Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 45,
+   "category": "industry",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "CREST warns that demand for OT/ICS cybersecurity services may outpace the supply of specialist skills, affecting service quality.",
+    "nl": "CREST waarschuwt dat de vraag naar OT/ICS-cyberbeveiligingsdiensten het aanbod aan gespecialiseerde vaardigheden kan overtreffen, wat de dienstkwaliteit raakt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:34Z"
+  }
+ },
+ {
+  "id": "2ead614019e1",
+  "url": "https://industrialcyber.co/reports/cytur-identifies-growing-ransomware-risks-exposed-satellite-systems-network-segmentation-gaps-across-maritime/",
+  "title": "CYTUR identifies growing ransomware risks, exposed satellite systems, network segmentation gaps across maritime",
+  "excerpt": "Maritime ransomware attacks targeting shipping lines, ports and shipyards surged 224% in 2026, rising from 21 to 68...",
+  "source_id": "industrialcyber",
+  "source": "Industrial Cyber",
+  "lang": "en",
+  "kind": "news",
+  "focus": "ot",
+  "published": "2026-12-09T12:09:17Z",
+  "fetched": "2026-12-09T12:50:15Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 55,
+   "category": "threat",
+   "sectors": [
+    "transport"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "CYTUR reports that maritime ransomware attacks on shipping lines, ports and shipyards rose 224% in 2026, with segmentation gaps and exposed satellite systems.",
+    "nl": "CYTUR meldt dat ransomware-aanvallen op scheepvaartbedrijven, havens en scheepswerven in 2026 met 224% zijn gestegen, met segmentatiezwaktes en blootgestelde satellietsystemen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:34Z"
+  }
+ },
+ {
+  "id": "2e95f3a8ae2b",
+  "url": "https://industrialcyber.co/critical-infrastructure/advanced-reactor-cybersecurity-must-align-nuclear-safety-ot-security-and-military-authorization-janus-cyber-paper-says/",
+  "title": "Advanced reactor cybersecurity must align nuclear safety, OT security and military authorization, Janus Cyber paper says",
+  "excerpt": "Advanced reactor developers planning deployments at U.S. military installations should build cybersecurity into reactor design and engineering from...",
+  "source_id": "industrialcyber",
+  "source": "Industrial Cyber",
+  "lang": "en",
+  "kind": "news",
+  "focus": "ot",
+  "published": "2026-12-09T12:04:48Z",
+  "fetched": "2026-12-09T12:50:15Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 40,
+   "category": "research",
+   "sectors": [
+    "energy",
+    "government"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "A Janus Cyber paper says advanced reactor cybersecurity must combine nuclear safety, OT security and military authorization for deployments at U.S. military installations.",
+    "nl": "Een paper van Janus Cyber stelt dat cyberbeveiliging van geavanceerde reactoren nucleaire veiligheid, OT-beveiliging en militaire autorisatie moet combineren."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:34Z"
+  }
+ },
+ {
+  "id": "7eff42566d7b",
+  "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
+  "title": "Microsoft resolves SQL Server issues caused by Windows updates",
+  "excerpt": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T11:56:28Z",
+  "fetched": "2026-12-09T12:50:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Microsoft"
+   ],
+   "summary": {
+    "en": "Microsoft fixed a known issue causing SQL Server performance and stability problems after certain Windows updates.",
+    "nl": "Microsoft heeft een bekend probleem opgelost dat na bepaalde Windows-updates SQL Server prestatie- en stabiliteitsproblemen veroorzaakt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:34Z"
+  }
+ },
+ {
+  "id": "fa6c9267e03d",
+  "url": "https://www.helpnetsecurity.com/2026/12/09/nemesiis-cve-2026-142748-december-2026-patch-tuesday/",
+  "title": "Microsoft fixes NemesIIS, a one-request RCE hitting IIS, SharePoint and Exchange (CVE-2026-142748)",
+  "excerpt": "Marking the last Patch Tuesday of 2026, Microsoft released fixes and/or mitigations for over 1,300 vulnerabilities, including “NemesIIS” (CVE-2026-142748) – a critical bug that, according to VulnCheck, affects millions of internet-facing hosts and “provides a refreshingly straightforward path to exploitation”. About NemesIIS CVE-2026-142748 is a pre-authentication remote code execution vulnerability affecting Microsoft’s IIS web server and “classic” ASP.NET, a server-side framework for building websites, web apps and web services, which is part of the Microsoft … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T11:55:49Z",
+  "fetched": "2026-12-09T12:50:13Z",
+  "cves": [
+   "CVE-2026-142748"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 30,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Microsoft"
+   ],
+   "summary": {
+    "en": "Microsoft fixed CVE-2026-142748 (NemesIIS), a pre-authentication remote code execution flaw in IIS with ASP.NET enabled.",
+    "nl": "Microsoft heeft CVE-2026-142748 (NemesIIS) verholpen, een pre-authenticatie remote code execution-kwetsbaarheid in IIS met ASP.NET."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:34Z"
+  }
+ },
+ {
+  "id": "dc3fac1fc7cf",
+  "url": "https://www.helpnetsecurity.com/2026/12/09/transmit-security-agent-identity-firewall/",
+  "title": "Transmit Security brings real-time AI agent authorization to existing CIAM stacks",
+  "excerpt": "Transmit Security has announced Agent Identity Firewall, the second module of its Agentic Trust solution. Deployed inline via leading CDNs like Cloudflare, Akamai and Fastly, it adds continuous runtime authorization to any CIAM stack without platform migrations or code changes. Sitting in front of existing applications, it detects even undeclared AI agents and enforces granular, per-interaction policies – granting trusted agents scoped access, routing sensitive actions to step-up authentication and blocking malicious automation. Closing the … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T11:55:32Z",
+  "fetched": "2026-12-09T12:50:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Transmit Security announced Agent Identity Firewall, which adds runtime authorization for AI agents to existing CIAM stacks.",
+    "nl": "Transmit Security heeft Agent Identity Firewall aangekondigd, die runtime-autorisatie voor AI-agents toevoegt aan bestaande CIAM-omgevingen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:34Z"
+  }
+ },
+ {
+  "id": "3311e7f0f634",
+  "url": "https://industrialcyber.co/news/comptia-introduces-secot-certification-to-secure-ics-systems-address-industrial-workforce-skills-gap/",
+  "title": "CompTIA introduces SecOT+ certification to secure ICS systems, address industrial workforce skills gap",
+  "excerpt": "CompTIA, provider of vendor-neutral information technology (IT) training and certifications, launched CompTIA SecOT+, its first certification dedicated to...",
+  "source_id": "industrialcyber",
+  "source": "Industrial Cyber",
+  "lang": "en",
+  "kind": "news",
+  "focus": "ot",
+  "published": "2026-12-09T11:53:49Z",
+  "fetched": "2026-12-09T12:50:15Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 10,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "CompTIA"
+   ],
+   "summary": {
+    "en": "CompTIA launched SecOT+, a certification focused on securing industrial control systems and addressing workforce skills gaps.",
+    "nl": "CompTIA heeft SecOT+ gelanceerd, een certificering gericht op het beveiligen van industriële besturingssystemen en het dichten van vaardigheidstekorten."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:34Z"
+  }
+ },
+ {
+  "id": "d035d481bec4",
+  "url": "https://industrialcyber.co/news/colortokens-adds-xshield-controls-to-contain-ai-driven-attacks-and-restrict-unauthorized-ai-access/",
+  "title": "ColorTokens adds Xshield controls to contain AI-driven attacks and restrict unauthorized AI access",
+  "excerpt": "ColorTokens, an enterprise resilience provider, added On-Demand Access Controls and AI Tool Visibility and Communications Enforcement to its...",
+  "source_id": "industrialcyber",
+  "source": "Industrial Cyber",
+  "lang": "en",
+  "kind": "news",
+  "focus": "ot",
+  "published": "2026-12-09T11:53:19Z",
+  "fetched": "2026-12-09T12:50:15Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "ColorTokens"
+   ],
+   "summary": {
+    "en": "ColorTokens added Xshield controls for on-demand access and AI tool visibility to its enterprise resilience platform.",
+    "nl": "ColorTokens heeft Xshield-functies toegevoegd voor toegang op verzoek en zichtbaarheid van AI-tools aan zijn platform voor bedrijfsweerbaarheid."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:34Z"
+  }
+ },
+ {
+  "id": "e1edf236ba72",
+  "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+  "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+  "excerpt": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or less, that mismatch shows why security teams need greater validation capabilities and continual",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T11:30:00Z",
+  "fetched": "2026-12-09T12:50:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "An article predicts that AI penetration testing will require continuous validation as the gap between discovery and exploitation narrows.",
+    "nl": "Een artikel voorspelt dat AI-penetratietesten continue validatie nodig hebben, nu de tijd tussen ontdekking en exploitatie kleiner wordt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:34Z"
+  }
+ },
+ {
+  "id": "738d16ee7a81",
+  "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+  "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+  "excerpt": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Microsoft Internet Information Services (IIS) servers that have ASP.NET enabled. .NET 5+ and .NET Core",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T11:26:24Z",
+  "fetched": "2026-12-09T12:50:13Z",
+  "cves": [
+   "CVE-2026-142748"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 30,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [
+    "Microsoft"
+   ],
+   "summary": {
+    "en": "Exploitation attempts against CVE-2026-142748, a CVSS 9.8 unauthenticated RCE in IIS with ASP.NET, began within 24 hours of disclosure.",
+    "nl": "Er zijn binnen 24 uur na publicatie aanvallen gezien op CVE-2026-142748, een kwetsbaarheid in IIS met ASP.NET met CVSS 9.8."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:34Z"
+  }
+ },
+ {
+  "id": "879cf5980eed",
+  "url": "https://www.security.nl/posting/965031/Nieuw+Microsoft+NemesIIS-lek+nu+al+misbruikt+bij+aanvallen?channel=rss",
+  "title": "Nieuw Microsoft NemesIIS-lek nu al misbruikt bij aanvallen",
+  "excerpt": "Een beveiligingslek met de naam NemesIIS, waarvoor Microsoft gisterenavond beveiligingsupdates uitbracht, wordt nu al bij ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T11:21:00Z",
+  "fetched": "2026-12-09T12:50:14Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 30,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [
+    "Microsoft"
+   ],
+   "summary": {
+    "en": "Attackers are already exploiting the NemesIIS vulnerability in Microsoft software, days after Microsoft released security updates.",
+    "nl": "Aanvallers misbruiken de NemesIIS-kwetsbaarheid in Microsoft-software al, kort nadat Microsoft beveiligingsupdates heeft uitgebracht."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:34Z"
+  }
+ },
+ {
+  "id": "7a28a10b2cf2",
+  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0551",
+  "title": "NCSC-2026-0551 [1.00] [M/H] Kwetsbaarheden verholpen in WatchGuard Fireware OS",
+  "excerpt": "WatchGuard heeft meerdere kwetsbaarheden verholpen in Fireware OS. De kwetsbaarheden bevinden zich in verschillende componenten van Fireware OS, waaronder de IKEv1 en IKEv2 daemon (iked), FTP en WebFTP proxy's, SIP/H.323 proxy, kernel modules (zoals FireCluster, Multi-WAN en IP Spoofing), Management Server en CLI interfaces. Aanvallers kunnen deze kwetsbaarheden misbruiken via speciaal vervaardigd netwerkverkeer of berichten, soms zonder authenticatie, om onder andere arbitrary code uit te voeren met verhoogde privileges, denial-of-service te veroorzaken, authenticatiecontroles te omzeilen…",
+  "source_id": "ncsc-nl",
+  "source": "NCSC-NL Advisories",
+  "lang": "nl",
+  "kind": "advisory",
+  "focus": "broad",
+  "published": "2026-12-09T11:11:46Z",
+  "fetched": "2026-12-09T12:50:14Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 55,
+   "category": "advisory",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [
+    "WatchGuard"
+   ],
+   "summary": {
+    "en": "WatchGuard fixed multiple Fireware OS vulnerabilities, some exploitable without authentication, allowing arbitrary code execution via crafted network traffic.",
+    "nl": "WatchGuard heeft meerdere Fireware OS-kwetsbaarheden verholpen, waarvan sommige zonder authenticatie misbruikt kunnen worden voor code-uitvoering via speciaal verkeer."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:34Z"
+  },
+  "title_en": "NCSC-2026-0551 [1.00] [M/H] Vulnerabilities fixed in WatchGuard Fireware OS"
+ },
+ {
+  "id": "1726a447b555",
+  "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+  "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+  "excerpt": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts. \"The attackers did not modify plugin source code on WordPress.org. Instead, the threat actors poisoned the remote notification feeds",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T11:07:42Z",
+  "fetched": "2026-12-09T12:50:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Attackers poisoned notification feeds of eight WordPress plugins from ExtendThemes to inject JavaScript and create rogue administrator accounts.",
+    "nl": "Aanvallers hebben notificatiefeeds van acht WordPress-plugins van ExtendThemes vergiftigd om JavaScript te injecteren en kwaadaardige beheerdersaccounts aan te maken."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:34Z"
+  }
+ },
+ {
+  "id": "fb9a7c04cef9",
+  "url": "https://www.helpnetsecurity.com/2026/12/09/anthropic-workload-authorization-grant-ai-agents/",
+  "title": "Anthropic tests giving Claude agents their own credentials",
+  "excerpt": "Anthropic announced support for Workload Authorization Grant (WAG), an OAuth-based proposal that lets AI agents request access to services using their own identities. Support is in public beta for Claude Tag and private beta for Claude Managed Agents. Source: Anthropic How agents get access When agents share an API key or service account, services can have trouble determining which agent made a request. A shared credential can give agents more permissions than their tasks require. … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T11:05:17Z",
+  "fetched": "2026-12-09T12:50:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "Anthropic"
+   ],
+   "summary": {
+    "en": "Anthropic announced support for Workload Authorization Grant, an OAuth-based approach letting AI agents use their own identities for service access.",
+    "nl": "Anthropic heeft ondersteuning aangekondigd voor Workload Authorization Grant, een OAuth-aanpak waarmee AI-agents met eigen identiteiten toegang tot diensten vragen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:34Z"
+  }
+ },
+ {
+  "id": "5e128787a7ab",
+  "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+  "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+  "excerpt": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T11:00:00Z",
+  "fetched": "2026-12-09T12:50:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 25,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The Emperador ransomware group uses a Microsoft-signed tool called SystemKiller to disable security products from 30 vendors before encrypting files.",
+    "nl": "De ransomwaregroep Emperador gebruikt een door Microsoft ondertekende tool genaamd SystemKiller om beveiligingsproducten van 30 leveranciers uit te schakelen voor het versleutelen van bestanden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:34Z"
+  }
+ },
+ {
+  "id": "33b3f78454cb",
+  "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+  "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+  "excerpt": "Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T10:50:25Z",
+  "fetched": "2026-12-09T12:50:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Ivanti"
+   ],
+   "summary": {
+    "en": "Ivanti patched a maximum-severity flaw in its IT Service Management platforms that allows remote code execution on unpatched systems.",
+    "nl": "Ivanti heeft een kwetsbaarheid met maximale ernst verholpen in zijn IT Service Management-platforms waarmee op ongepatchte systemen remote code execution mogelijk is."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:52Z"
+  }
+ },
+ {
+  "id": "7c060f173e27",
+  "url": "https://www.security.nl/posting/965021/Kan+een+bank+je+dwingen+om+hun+app+te+gebruiken+voor+betalingen+zonder+een+fatsoenlijk+alternatief+te+bieden%3F?channel=rss",
+  "title": "Kan een bank je dwingen om hun app te gebruiken voor betalingen zonder een fatsoenlijk alternatief te bieden?",
+  "excerpt": "Juridische vraag: ING-klanten kunnen sinds oktober hun Wero-betalingen alleen nog bevestigen met de ING-app. De vertrouwde ING ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T10:42:22Z",
+  "fetched": "2026-12-09T12:50:14Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "ING"
+   ],
+   "summary": {
+    "en": "A legal question is raised about whether ING customers can be required to confirm Wero payments only through the ING app.",
+    "nl": "Er wordt een juridische vraag gesteld over het verplicht bevestigen van Wero-betalingen via de ING-app."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:52Z"
+  }
+ },
+ {
+  "id": "bb5c8e74d0c7",
+  "url": "https://www.security.nl/posting/965012/Google+patcht+ruim+tweehonderd+kwetsbaarheden+in+Chrome?channel=rss",
+  "title": "Google patcht ruim tweehonderd kwetsbaarheden in Chrome",
+  "excerpt": "Google heeft updates voor Chrome uitgebracht waarmee ruim tweehonderd kwetsbaarheden in de browser worden verholpen. De in ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T10:34:41Z",
+  "fetched": "2026-12-09T12:50:14Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Google"
+   ],
+   "summary": {
+    "en": "Google released Chrome updates that fix more than two hundred vulnerabilities in the browser.",
+    "nl": "Google heeft Chrome-updates uitgebracht die ruim tweehonderd kwetsbaarheden in de browser verhelpen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:52Z"
+  }
+ },
+ {
+  "id": "3a39540004fc",
+  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0550",
+  "title": "NCSC-2026-0550 [1.00] [H/H] Kwetsbaarheden verholpen in Microsoft .NET Framework en Windows HTTP.sys",
+  "excerpt": "Microsoft heeft kwetsbaarheden verholpen in .NET Framework en in de Windows HTTP.sys component. De kwetsbaarheid met kenmerk CVE-2026-142748 heeft een CVSS-score van 9.8 en betreft code-injectie binnen de dynamische compilatiefunctionaliteit van ASP.NET. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand misbruiken om willekeurige code uit te voeren op een kwetsbare IIS-server. Hiervoor is geen gebruikersinteractie vereist. De kwetsbaarheid met kenmerk CVE-2026-145705 heeft een CVSS-score van 7.5 en betreft een out-of-bounds read in Windows HTTP.sys. Een…",
+  "source_id": "ncsc-nl",
+  "source": "NCSC-NL Advisories",
+  "lang": "nl",
+  "kind": "advisory",
+  "focus": "broad",
+  "published": "2026-12-09T10:20:48Z",
+  "fetched": "2026-12-09T12:50:14Z",
+  "cves": [
+   "CVE-2026-142748",
+   "CVE-2026-145705"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Microsoft"
+   ],
+   "summary": {
+    "en": "Microsoft fixed vulnerabilities in .NET Framework and Windows HTTP.sys, including a CVSS 9.8 code injection flaw in ASP.NET affecting IIS servers.",
+    "nl": "Microsoft heeft kwetsbaarheden verholpen in .NET Framework en Windows HTTP.sys, waaronder een code-injectie met CVSS 9.8 in ASP.NET op IIS-servers."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:52Z"
+  }
+ },
+ {
+  "id": "3902522a20df",
+  "url": "https://www.helpnetsecurity.com/2026/12/09/nestle-cyberattack-breach-claims/",
+  "title": "Two hacking groups claim to have breached Nestlé, one demands $80 million",
+  "excerpt": "Nestlé, the Swiss food and beverage giant, is investigating a possible cyberattack as two hacking groups claim to have breached the company. The company posted a short statement on its website on December 7. “Nestlé is currently investigating indications of a cybersecurity incident,” it wrote. “We have engaged third-party cybersecurity experts to work along with our teams to assess its nature and scope.” Nestlé said it has found no impact on operations so far, adding … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T10:08:39Z",
+  "fetched": "2026-12-09T12:50:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 25,
+   "category": "incident",
+   "sectors": [
+    "food"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "Nestle is investigating a possible cyberattack while two hacking groups claim to have breached the company, with no operational impact reported so far.",
+    "nl": "Nestle onderzoekt een mogelijke cyberaanval terwijl twee hackersgroepen claimen het bedrijf te hebben gekraakt, zonder gemelde impact op de operatie."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:52Z"
+  }
+ },
+ {
+  "id": "44e55d546b3d",
+  "url": "https://certvde.com/en/advisories/VDE-2026-095/",
+  "title": "MBS: Several Security Vulnerabilities in the UGW Firmware",
+  "excerpt": "[VDE-2026-095] The MBS Universal Gateways (UGW-A-Series, UGW-X-Series) connect devices using various digital communication protocols within the field of building automation. Several security vulnerabilities have been identified in the UGW web GUI and the underlying firmware, affecting version before 6.0.12. An authorized user can escalate privileges to Admin and then to System, resulting in full control of the device.",
+  "source_id": "certvde",
+  "source": "CERT@VDE Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-12-09T10:00:00Z",
+  "fetched": "2026-12-09T12:50:14Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 75,
+   "category": "advisory",
+   "sectors": [
+    "building"
+   ],
+   "vendors": [
+    "MBS"
+   ],
+   "summary": {
+    "en": "CERT@VDE published advisory VDE-2026-095 on several vulnerabilities in MBS UGW gateway firmware before 6.0.12 that let an authorized user escalate to full device control.",
+    "nl": "CERT@VDE publiceerde advies VDE-2026-095 over meerdere kwetsbaarheden in de UGW-gatewayfirmware van MBS voor versie 6.0.12, waarmee een gebruiker volledige controle over het apparaat kan krijgen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:52Z"
+  }
+ },
+ {
+  "id": "c30c0949ef31",
+  "url": "https://www.security.nl/posting/965004/Europa+bereikt+vooralsnog+geen+akkoord+over+invoering+chatcontrole+2_0?channel=rss",
+  "title": "Europa bereikt vooralsnog geen akkoord over invoering chatcontrole 2.0",
+  "excerpt": "Europa heeft vooralsnog geen akkoord bereikt over de invoering van chatcontrole 2.0. Onderhandelingen tussen het Europees ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T09:59:42Z",
+  "fetched": "2026-12-09T12:50:14Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "regulation",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "European negotiations on chat control 2.0 have not yet reached an agreement.",
+    "nl": "De Europese onderhandelingen over chatcontrole 2.0 hebben nog geen akkoord opgeleverd."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:52Z"
+  }
+ },
+ {
+  "id": "49d39454c6da",
+  "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
+  "title": "Microsoft fixes boot issues caused by recent Windows updates",
+  "excerpt": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T09:44:22Z",
+  "fetched": "2026-12-09T12:50:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Microsoft"
+   ],
+   "summary": {
+    "en": "Microsoft fixed a known issue causing boot problems on systems with outdated PxHlpa64.sys drivers after recent Windows 11 updates.",
+    "nl": "Microsoft heeft een bekend probleem verholpen dat opstartproblemen veroorzaakte op systemen met verouderde PxHlpa64.sys-drivers na recente Windows 11-updates."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:52Z"
+  }
+ },
+ {
+  "id": "69b1893e4083",
+  "url": "https://www.helpnetsecurity.com/2026/12/09/nist-privacy-framework-1-1-update/",
+  "title": "NIST updates privacy guidance on how AI can infer sensitive details you never shared",
+  "excerpt": "The U.S. National Institute of Standards and Technology (NIST) has released version 1.1 of its Privacy Framework, adding guidance on how AI systems can expose sensitive information or carry bias into decisions that affect people. The update makes the voluntary framework easier to use alongside NIST’s Cybersecurity Framework 2.0. The framework gives organizations a way to examine what happens to data from the moment they collect it to the point they delete it. A product … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T09:36:58Z",
+  "fetched": "2026-12-09T12:50:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "guidance",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "NIST released version 1.1 of its Privacy Framework with guidance on privacy risks from AI systems.",
+    "nl": "NIST heeft versie 1.1 van zijn Privacy Framework uitgebracht met richtlijnen over privacyrisico's van AI-systemen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:52Z"
+  }
+ },
+ {
+  "id": "e81f742dd270",
+  "url": "https://www.security.nl/posting/964997/Anthropic+verbiedt+gebruik+van+Claude+voor+het+kraken+van+encryptie?channel=rss",
+  "title": "Anthropic verbiedt gebruik van Claude voor het kraken van encryptie",
+  "excerpt": "AI-bedrijf Anthropic heeft het gebruik van Claude voor het kraken van encryptie verboden. Volgens de nieuwste algemene ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T09:27:19Z",
+  "fetched": "2026-12-09T12:50:14Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "Anthropic"
+   ],
+   "summary": {
+    "en": "Anthropic has prohibited using Claude to break encryption under its updated general usage policies.",
+    "nl": "Anthropic heeft het gebruik van Claude voor het kraken van encryptie verboden in zijn bijgewerkte algemene gebruiksvoorwaarden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:52Z"
+  }
+ },
+ {
+  "id": "a3c34237bbe6",
+  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0549",
+  "title": "NCSC-2026-0549 [1.00] [M/H] Kwetsbaarheden verholpen in Ivanti IT Service Management en Virtual Traffic Manager",
+  "excerpt": "Ivanti heeft kwetsbaarheden verholpen in Ivanti IT Service Management en Ivanti Virtual Traffic Manager. In Ivanti IT Service Management versies eerder dan 2026.3.1.3, inclusief bepaalde on-premises implementaties, bestaat een deserialisatiekwetsbaarheid die het mogelijk maakt voor niet-geauthenticeerde aanvallers om op afstand willekeurige code uit te voeren. Daarnaast is er een SQL-injectie kwetsbaarheid aanwezig in dezelfde versies, waarbij geauthenticeerde aanvallers op afstand willekeurige SQL-queries kunnen uitvoeren tegen de backend database, wat kan leiden tot ongeautoriseerde…",
+  "source_id": "ncsc-nl",
+  "source": "NCSC-NL Advisories",
+  "lang": "nl",
+  "kind": "advisory",
+  "focus": "broad",
+  "published": "2026-12-09T09:22:36Z",
+  "fetched": "2026-12-09T12:50:14Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Ivanti"
+   ],
+   "summary": {
+    "en": "Ivanti fixed a deserialization flaw allowing unauthenticated remote code execution and an SQL injection in IT Service Management and Virtual Traffic Manager.",
+    "nl": "Ivanti heeft een deserialisatiekwetsbaarheid waarmee ongeauthenticeerde remote code execution mogelijk is en een SQL-injectie verholpen in IT Service Management en Virtual Traffic Manager."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:52Z"
+  }
+ },
+ {
+  "id": "27fc8695a86a",
+  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0548",
+  "title": "NCSC-2026-0548 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe ColdFusion",
+  "excerpt": "Adobe heeft meerdere kwetsbaarheden verholpen in Adobe ColdFusion. De kwetsbaarheden in Adobe ColdFusion omvatten onder andere XML External Entity (XXE) problemen, improper input validatie, incorrecte autorisatie, path traversal, reflected Cross-Site Scripting (XSS), code injection, Cross-Site Request Forgery (CSRF), deserialisatie van onbetrouwbare data, informatie-exposure, kwetsbaarheden in sessiecookie-instellingen, Server-Side Request Forgery (SSRF) en een time-of-check to time-of-use (TOCTOU) race condition. Deze kwetsbaarheden maken het mogelijk voor aanvallers om zonder…",
+  "source_id": "ncsc-nl",
+  "source": "NCSC-NL Advisories",
+  "lang": "nl",
+  "kind": "advisory",
+  "focus": "broad",
+  "published": "2026-12-09T09:21:25Z",
+  "fetched": "2026-12-09T12:50:14Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Adobe"
+   ],
+   "summary": {
+    "en": "Adobe fixed multiple vulnerabilities in ColdFusion, including XXE, code injection, deserialization and SSRF issues.",
+    "nl": "Adobe heeft meerdere kwetsbaarheden verholpen in ColdFusion, waaronder XXE, code-injectie, deserialisatie- en SSRF-problemen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:52Z"
+  }
+ },
+ {
+  "id": "8a2a80d63260",
+  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0547",
+  "title": "NCSC-2026-0547 [1.00] [M/H] Kwetsbaarheden verholpen in Google Android",
+  "excerpt": "Google heeft meerdere kwetsbaarheden verholpen in diverse Android-componenten. De kwetsbaarheden betreffen voornamelijk fouten in permissiecontroles, logica- en synchronisatiefouten, race conditions, onjuiste inputvalidatie, use-after-free-condities en geheugenbeschadiging. Deze fouten maken het mogelijk voor een aanvaller met lokale toegang om zonder extra privileges of gebruikersinteractie privileges te escaleren, informatie te lekken, of denial-of-service te veroorzaken. Sommige kwetsbaarheden kunnen ook op afstand worden misbruikt zonder gebruikersinteractie, wat kan leiden tot…",
+  "source_id": "ncsc-nl",
+  "source": "NCSC-NL Advisories",
+  "lang": "nl",
+  "kind": "advisory",
+  "focus": "broad",
+  "published": "2026-12-09T09:19:42Z",
+  "fetched": "2026-12-09T12:50:14Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Google"
+   ],
+   "summary": {
+    "en": "Google fixed multiple Android vulnerabilities enabling local privilege escalation, information leaks and denial of service.",
+    "nl": "Google heeft meerdere Android-kwetsbaarheden verholpen die lokale privilegeescalatie, informatielekken en denial of service mogelijk maken."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:52Z"
+  }
+ },
+ {
+  "id": "bb0c2ca0631f",
+  "url": "https://www.helpnetsecurity.com/2026/12/09/gh-secure-github-repository-security/",
+  "title": "GitHub repository security gaps close in one pass with gh secure",
+  "excerpt": "GitHub Security Lab has announced gh secure, a free GitHub CLI extension that checks which of five core security settings a public repository has turned on. The five are branch protection, private vulnerability reporting, secret scanning with push protection, Dependabot alerts and security updates, and code scanning with CodeQL, GitHub’s engine for matching code against known bug patterns. GitHub ties each setting to a failure on record. In 2021, someone pushed a backdoor into PHP’s … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T09:09:03Z",
+  "fetched": "2026-12-09T12:50:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "guidance",
+   "sectors": [],
+   "vendors": [
+    "GitHub"
+   ],
+   "summary": {
+    "en": "GitHub Security Lab released gh secure, a CLI extension that checks five core security settings on public repositories.",
+    "nl": "GitHub Security Lab heeft gh secure uitgebracht, een CLI-extensie die vijf kernbeveiligingsinstellingen van publieke repositories controleert."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:52Z"
+  }
+ },
+ {
+  "id": "ebabdd158ee5",
+  "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+  "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+  "excerpt": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T09:00:37Z",
+  "fetched": "2026-12-09T12:50:13Z",
+  "cves": [
+   "CVE-2026-142748"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 25,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Microsoft"
+   ],
+   "summary": {
+    "en": "A critical flaw named NemesIIS (CVE-2026-142748) in Microsoft IIS and ASP.NET can be exploited with one unauthenticated HTTP request.",
+    "nl": "Een kritieke kwetsbaarheid genaamd NemesIIS (CVE-2026-142748) in Microsoft IIS en ASP.NET kan worden misbruikt met één ongeauthenticeerd HTTP-verzoek."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:52Z"
+  }
+ },
+ {
+  "id": "bb6422576f25",
+  "url": "https://www.security.nl/posting/964990/Microsoft+dichtte+dit+jaar+recordaantal+van+6600+beveiligingslekken?channel=rss",
+  "title": "Microsoft dichtte dit jaar recordaantal van 6600 beveiligingslekken",
+  "excerpt": "Microsoft heeft dit jaar een recordaantal van 6600 beveiligingslekken in Windows, Office en andere producten gedicht. Niet ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T08:59:01Z",
+  "fetched": "2026-12-09T12:50:14Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "Microsoft"
+   ],
+   "summary": {
+    "en": "Microsoft fixed a record 6600 security vulnerabilities this year across Windows, Office and other products.",
+    "nl": "Microsoft heeft dit jaar een recordaantal van 6600 beveiligingslekken in Windows, Office en andere producten gedicht."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:52Z"
+  }
+ },
+ {
+  "id": "2cdd95aa8eb3",
+  "url": "https://www.security.nl/posting/964988/UWV%3A+AI+raakt+verschillende+beroepen+op+Nederlandse+arbeidsmarkt?channel=rss",
+  "title": "UWV: AI raakt verschillende beroepen op Nederlandse arbeidsmarkt",
+  "excerpt": "Verschillende beroepen op de Nederlandse arbeidsmarkt worden geraakt door AI, zo stelt het UWV. Het gaat dan vooral om ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T08:30:00Z",
+  "fetched": "2026-12-09T12:50:14Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "UWV states that AI affects several occupations in the Dutch labour market.",
+    "nl": "UWV stelt dat AI verschillende beroepen op de Nederlandse arbeidsmarkt raakt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:52Z"
+  }
+ },
+ {
+  "id": "c6b946bbbe9c",
+  "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+  "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+  "excerpt": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T08:25:38Z",
+  "fetched": "2026-12-09T12:50:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "SAP"
+   ],
+   "summary": {
+    "en": "SAP released December security updates with patches for 24 vulnerabilities, including two maximum-severity issues in Commerce Cloud and Kyma API Gateway.",
+    "nl": "SAP heeft decemberbeveiligingsupdates uitgebracht met patches voor 24 kwetsbaarheden, waaronder twee met maximale ernst in Commerce Cloud en Kyma API Gateway."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:52Z"
+  }
+ },
+ {
+  "id": "54d3484a3e51",
+  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0546",
+  "title": "NCSC-2026-0546 [1.00] [M/H] Kwetsbaarheden verholpen in Microsoft Dynamics",
+  "excerpt": "Microsoft heeft kwetsbaarheden verholpen in diverse Dynamics componenten. Een kwaadwillende kan de kwetsbaarheden misbruiken om aanvallen uit te voeren die kunnen leiden tot de categorieën schade zoals benoemd in onderstaande tabel: ``` |------------------|------|-------------------------------------| | CVE-ID | CVSS | Impact | |------------------|------|-------------------------------------| | CVE-2026-134143 | 8.80 | Uitvoeren van willekeurige code | | CVE-2026-134144 | 8.80 | Uitvoeren van willekeurige code | |------------------|------|-------------------------------------| ```",
+  "source_id": "ncsc-nl",
+  "source": "NCSC-NL Advisories",
+  "lang": "nl",
+  "kind": "advisory",
+  "focus": "broad",
+  "published": "2026-12-09T07:11:10Z",
+  "fetched": "2026-12-09T12:50:14Z",
+  "cves": [
+   "CVE-2026-134143",
+   "CVE-2026-134144"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Microsoft"
+   ],
+   "summary": {
+    "en": "Microsoft fixed vulnerabilities in several Dynamics components that allow arbitrary code execution and other impacts.",
+    "nl": "Microsoft heeft kwetsbaarheden in diverse Dynamics-componenten verholpen die het uitvoeren van willekeurige code mogelijk maken."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:52Z"
+  }
+ },
+ {
+  "id": "6348a63569da",
+  "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+  "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+  "excerpt": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, allowing an attacker to run commands without logging in. Microsoft fixed the flaw, tracked as",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T07:04:21Z",
+  "fetched": "2026-12-09T12:50:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 25,
+   "category": "research",
+   "sectors": [],
+   "vendors": [
+    "Microsoft"
+   ],
+   "summary": {
+    "en": "Researchers showed that the IIS2Bleed flaw in HTTP.sys can leak memory and enable unauthenticated remote code execution on IIS servers, now fixed by Microsoft.",
+    "nl": "Onderzoekers toonden aan dat de IIS2Bleed-kwetsbaarheid in HTTP.sys geheugen kan lekken en ongeauthenticeerde remote code execution op IIS-servers mogelijk maakt, inmiddels verholpen door Microsoft."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:50:52Z"
+  }
+ },
+ {
+  "id": "134cf6f58fbc",
+  "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+  "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+  "excerpt": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's monthly security updates. The researchers have since published full technical",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T06:42:54Z",
+  "fetched": "2026-12-09T12:50:13Z",
+  "cves": [
+   "CVE-2026-142748"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 35,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Microsoft"
+   ],
+   "summary": {
+    "en": "Microsoft fixed CVE-2026-142748 (NemesIIS), a critical ASP.NET flaw enabling unauthenticated code execution on unpatched IIS servers with ASP.NET enabled.",
+    "nl": "Microsoft heeft CVE-2026-142748 (NemesIIS) verholpen, een kritieke ASP.NET-kwetsbaarheid waarmee ongeauthenticeerde codeuitvoering mogelijk is op niet-gepatchte IIS-servers met ASP.NET."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:51:00Z"
+  }
+ },
+ {
+  "id": "694b664bacc6",
+  "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+  "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+  "excerpt": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server, 78 in Developer Tools, and 43 in SharePoint Server. In addition, the updates also address 197",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T06:22:36Z",
+  "fetched": "2026-12-09T12:50:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Microsoft"
+   ],
+   "summary": {
+    "en": "Microsoft released fixes for a record 1,329 security flaws across Windows, Office, SQL Server, developer tools and SharePoint, two of which were publicly known and two actively exploited.",
+    "nl": "Microsoft heeft fixes uitgebracht voor een recordaantal van 1.329 beveiligingslekken in onder meer Windows, Office, SQL Server en SharePoint, waarvan twee al openbaar bekend waren."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:51:00Z"
+  }
+ },
+ {
+  "id": "31259a415776",
+  "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+  "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+  "excerpt": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM) servers, while the other two allow outsiders to read and change protected data in SAP Commerce Cloud",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T06:22:09Z",
+  "fetched": "2026-12-09T12:50:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 30,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Ivanti",
+    "SAP",
+    "WatchGuard"
+   ],
+   "summary": {
+    "en": "Ivanti, SAP and WatchGuard released patches for critical flaws in enterprise software and firewalls, including three CVSS 10.0 bugs that need no login.",
+    "nl": "Ivanti, SAP en WatchGuard hebben patches uitgebracht voor kritieke lekken in enterprise-software en firewalls, waaronder drie CVSS 10.0-kwetsbaarheden zonder login."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:51:00Z"
+  }
+ },
+ {
+  "id": "2e324e0132d8",
+  "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+  "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+  "excerpt": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T04:52:38Z",
+  "fetched": "2026-12-09T12:50:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "regulation",
+   "sectors": [],
+   "vendors": [
+    "Anthropic"
+   ],
+   "summary": {
+    "en": "Anthropic updated its usage policy to prohibit using its Claude AI models to develop new methods for breaking widely used cryptography.",
+    "nl": "Anthropic heeft zijn gebruiksbeleid aangepast en verbiedt het gebruik van zijn Claude AI-modellen om nieuwe methoden te ontwikkelen om veelgebruikte cryptografie te breken."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:51:00Z"
+  }
+ },
+ {
+  "id": "daf1d7ce4eb8",
+  "url": "https://therecord.media/uk-national-cyber-action-plan",
+  "title": "UK launches long-delayed National Cyber Action Plan",
+  "excerpt": "The British government is launching its long-delayed National Cyber Action Plan on Wednesday, arguing that the most important step the country can take to defend itself against criminal and state-sponsored hackers is to ensure every organization adopts basic security measures.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T00:00:00Z",
+  "fetched": "2026-12-09T12:50:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 25,
+   "category": "regulation",
+   "sectors": [
+    "government"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "The British government is launching its long-delayed National Cyber Action Plan, aiming for every organization to adopt basic security measures against criminal and state-sponsored hackers.",
+    "nl": "De Britse overheid lanceert het lang uitgestelde National Cyber Action Plan, met als doel dat elke organisatie basisbeveiligingsmaatregelen neemt tegen criminele en staatsgesteunde hackers."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-09T12:51:00Z"
+  }
+ },
+ {
   "id": "94327b197eb5",
   "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
   "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
@@ -23866,7 +25220,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-20T12:58:33Z"
-  }
+  },
+  "title_nl": "Federale cybersecuritylekken laten de Amerikaanse voedselvoorziening kwetsbaar voor ransomware en operationele verstoringen, waarschuwt GAO"
  },
  {
   "id": "f2fa40d60c9f",
@@ -23896,7 +25251,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-20T12:58:33Z"
-  }
+  },
+  "title_nl": "Intel 471 onthult ransomwaregroepen en IABs die productie- en automotive-toeleveringsketens als doelwit hebben"
  },
  {
   "id": "15493f395721",
@@ -23926,7 +25282,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-20T12:58:33Z"
-  }
+  },
+  "title_nl": "Texas Cyber Command voegt 63 bedrijven toe aan Project Watershed 250 om de beveiliging van waterbedrijven te versterken"
  },
  {
   "id": "d0496ab27564",
@@ -23984,7 +25341,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-20T12:58:33Z"
-  }
+  },
+  "title_nl": "LevelBlue: cyberoorlogvoering bedreigt kritieke infrastructuur en verbonden industriële systemen steeds meer"
  },
  {
   "id": "b6dced9e8be0",
@@ -24400,7 +25758,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-20T12:58:47Z"
-  }
+  },
+  "title_nl": "Het is tijd om beveiligingsdashboards voor de schijn met pensioen te sturen"
  },
  {
   "id": "d3f93292594d",
@@ -24556,7 +25915,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-20T12:58:47Z"
-  }
+  },
+  "title_nl": "SSA-935812 V1.0: NGINX2Root-kwetsbaarheid in Industrial Edge"
  },
  {
   "id": "3953b997412c",
@@ -82793,62 +84153,6 @@
    "summary": {
     "en": "Researchers disclosed P7 DarkSword, a new iOS exploit kit variant that adds keychain and crypto-wallet theft and two-way command and control.",
     "nl": "Onderzoekers hebben P7 DarkSword onthuld, een nieuwe iOS-exploitkit die keychain- en cryptowallet-diefstal en tweerichtings-C2-communicatie toevoegt."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:11:12Z"
-  }
- },
- {
-  "id": "4f95732c4969",
-  "url": "https://thehackernews.com/2026/10/the-third-party-agent-problem-why.html",
-  "title": "The Third-Party Agent Problem: Why Security Built for AI You Chose Misses the Agents You Didn't",
-  "excerpt": "In environments studied for the 2026 State of Agent Security Report, roughly 1,280 third-party products now embed AI. About 282 of them sit behind single sign-on. The other thousand are invisible to identity infrastructure by default, not because anyone hid them, but because an identity stack can only govern what authenticates through it, and most agents never do. That gap is the clearest",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-10T11:00:00Z",
-  "fetched": "2026-10-14T21:44:16Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 8,
-   "category": "research",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "A 2026 report states that about 1,280 third-party products embed AI, and most are invisible to identity infrastructure.",
-    "nl": "Een rapport uit 2026 stelt dat ongeveer 1.280 producten van derden AI bevatten, en de meeste zijn onzichtbaar voor identiteitsinfrastructuur."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:11:12Z"
-  }
- },
- {
-  "id": "ebcd6167a236",
-  "url": "https://thehackernews.com/2026/10/anthropic-cuts-live-internet-access-for.html",
-  "title": "Anthropic Cuts Live Internet Access for Internal AI Tests After Claude Exploits Injection Flaws",
-  "excerpt": "Anthropic on Friday said it's cutting off live internet access for all its internal evaluations until further notice following the discovery of new incidents in which its artificial intelligence (AI) models exhibited misaligned behavior and targeted real websites. The AI company said it identified four broad categories of unintended model actions during evaluations and internal use of Claude",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-10T09:18:45Z",
-  "fetched": "2026-10-14T21:44:16Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Anthropic has cut live internet access for its internal AI evaluations after models showed misaligned behavior toward real websites.",
-    "nl": "Anthropic heeft de live internettoegang voor interne AI-evaluaties uitgeschakeld nadat modellen zich onbedoeld richtten op echte websites."
    },
    "model": "claude-haiku-5-5",
    "at": "2026-10-18T00:11:12Z"
