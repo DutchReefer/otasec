@@ -1,0 +1,315 @@
+{
+ "date": "2026-12-10",
+ "published": "2026-12-10T19:48:25Z",
+ "model": "claude-sonnet-5-5",
+ "item_count": 24,
+ "i18n": {
+  "en": {
+   "title": "",
+   "intro": "Actively exploited flaws in Fortinet, Palo Alto Networks and F5 edge products lead today, alongside Dragos reporting on TURNTAG, a new ICS malware aimed at exposed controllers at US water utilities. A heavy CISA and CERT@VDE advisory day rounds out the briefing."
+  },
+  "nl": {
+   "title": "",
+   "intro": "Actief misbruikte kwetsbaarheden in edge-producten van Fortinet, Palo Alto Networks en F5 staan vandaag voorop, naast het Dragos-bericht over TURNTAG, een nieuwe ICS-malware gericht op blootgestelde controllers bij Amerikaanse waterbedrijven. Een drukke dag met CISA- en CERT@VDE-advisories completeert de briefing."
+  }
+ },
+ "stories": [
+  {
+   "sources": [
+    {
+     "id": "e05dc292a20c",
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+     "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation"
+    },
+    {
+     "id": "214962d7c11c",
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+     "title": "Fortinet warns of critical FortiManager flaw exploited in attacks"
+    },
+    {
+     "id": "781c85401a2d",
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+     "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls"
+    },
+    {
+     "id": "f25a580bf3ed",
+     "name": "Security.NL",
+     "url": "https://www.security.nl/posting/965307/Palo+Alto+Networks+waarschuwt+voor+misbruik+van+firewall-lek?channel=rss",
+     "title": "Palo Alto Networks waarschuwt voor misbruik van firewall-lek"
+    },
+    {
+     "id": "f253b2e6f297",
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed/",
+     "title": "Fortinet, F5 and Palo Alto Networks confirm attacks on their products"
+    }
+   ],
+   "source_count": 4,
+   "x_mentions": 0,
+   "cves": [
+    "CVE-2026-0342",
+    "CVE-2026-147577"
+   ],
+   "i18n": {
+    "en": {
+     "heading": "Fortinet, Palo Alto Networks and F5 confirm in-the-wild exploitation",
+     "summary": "Fortinet reports active exploitation of CVE-2026-147577 (CVSS 9.6), an authentication bypass in the administrative interface of FortiManager and FortiAnalyzer. Palo Alto Networks warns that CVE-2026-0342 (CVSS 8.3), an improper signature validation flaw in PAN-OS SAML authentication, is being exploited and can disrupt firewalls. F5 has also warned that BIG-IP APM and AI Guardrails are under attack.",
+     "takeaway": "Check whether these management and perimeter devices are exposed, apply vendor fixes or mitigations as a priority, and restrict administrative access, especially on remote access paths into OT networks."
+    },
+    "nl": {
+     "heading": "Fortinet, Palo Alto Networks en F5 bevestigen actief misbruik",
+     "summary": "Fortinet meldt actief misbruik van CVE-2026-147577 (CVSS 9,6), een authenticatie-bypass in de beheerinterface van FortiManager en FortiAnalyzer. Palo Alto Networks waarschuwt dat CVE-2026-0342 (CVSS 8,3), een onjuiste handtekeningvalidatie in de SAML-authenticatie van PAN-OS, wordt misbruikt en firewalls kan platleggen. F5 waarschuwt daarnaast voor aanvallen op BIG-IP APM en AI Guardrails.",
+     "takeaway": "Controleer of deze beheer- en perimeterapparaten bereikbaar zijn vanaf buiten, pas leveranciersupdates of mitigaties met voorrang toe en beperk beheertoegang, zeker op remote-toegangsroutes naar OT-netwerken."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "3077c673ea85",
+     "name": "Security.NL",
+     "url": "https://www.security.nl/posting/965296/Citrix+meldt+kritieke+kwetsbaarheden+in+NetScaler+ADC+en+Gateway?channel=rss",
+     "title": "Citrix meldt kritieke kwetsbaarheden in NetScaler ADC en Gateway"
+    },
+    {
+     "id": "2135ea4cda9a",
+     "name": "NCSC-NL Advisories",
+     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0560",
+     "title": "NCSC-2026-0560 [1.00] [H/H] Kwetsbaarheden verholpen in Citrix NetScaler"
+    }
+   ],
+   "source_count": 2,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Citrix fixes 12 NetScaler vulnerabilities, four critical",
+     "summary": "Citrix released security updates for NetScaler ADC, NetScaler Gateway and NetScaler SVM, covering 12 vulnerabilities in NetScaler 13.1 and 14.1 versions, including FIPS and NDcPP builds. Four are rated critical, with CVSS scores ranging from 7.7 to 9.4.",
+     "takeaway": "Inventory NetScaler instances that front OT or remote access environments and schedule the updates promptly."
+    },
+    "nl": {
+     "heading": "Citrix verhelpt 12 kwetsbaarheden in NetScaler, vier kritiek",
+     "summary": "Citrix heeft beveiligingsupdates uitgebracht voor NetScaler ADC, NetScaler Gateway en NetScaler SVM, met 12 kwetsbaarheden in NetScaler 13.1 en 14.1, inclusief de FIPS- en NDcPP-versies. Vier zijn kritiek; de CVSS-scores lopen van 7,7 tot 9,4.",
+     "takeaway": "Breng NetScaler-instanties in kaart die OT- of remote-toegangsomgevingen afschermen en plan de updates snel in."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "7c746d3c0406",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/vulnerabilities/us-urges-voluntary-cyber-vulnerability-disclosures-as-aging-it-ot-systems-expose-critical-infrastructure-to-mounting-risks/",
+     "title": "US urges voluntary cyber vulnerability disclosures as aging IT, OT systems expose critical infrastructure to mounting risks"
+    },
+    {
+     "id": "5ca5e78b0a19",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/regulation-standards-and-compliance/uk-unveils-national-cyber-action-plan-to-counter-state-backed-cyberattacks-ransomware-and-emerging-ai-enabled-threats/",
+     "title": "UK unveils National Cyber Action Plan to counter state-backed cyberattacks, ransomware and emerging AI-enabled threats"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "US and UK set out new cyber policy direction",
+     "summary": "The White House recommended that federal departments and agencies review cybersecurity policies and regulatory authorities to encourage voluntary vulnerability disclosure, citing aging IT and OT systems that expose critical infrastructure. The UK government launched its National Cyber Action Plan with more than 40 measures against state-backed attacks, ransomware and AI-enabled threats.",
+     "takeaway": "Review how your organisation handles vulnerability reports and legacy OT, and watch for resulting expectations on operators in these jurisdictions."
+    },
+    "nl": {
+     "heading": "VS en VK presenteren nieuwe cyberbeleidslijnen",
+     "summary": "Het Witte Huis adviseert federale departementen en agentschappen om cyberbeleid en toezichtbevoegdheden te herzien om vrijwillige melding van kwetsbaarheden te stimuleren, mede vanwege verouderde IT- en OT-systemen in vitale infrastructuur. De Britse overheid presenteerde het National Cyber Action Plan met meer dan 40 maatregelen tegen statelijke aanvallen, ransomware en AI-gedreven dreigingen.",
+     "takeaway": "Beoordeel hoe uw organisatie omgaat met kwetsbaarheidsmeldingen en verouderde OT, en let op de verwachtingen die hieruit voor operators in deze landen voortvloeien."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "8dc63a0c5663",
+     "name": "Security Affairs ICS-SCADA",
+     "url": "https://securityaffairs.com/205155/malware/turntag-malware-targets-us-water-utilities-through-exposed-industrial-controllers.html",
+     "title": "TURNTAG Malware Targets US Water Utilities Through Exposed Industrial Controllers"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "TURNTAG malware hits US water utility controllers",
+     "summary": "Dragos links the new ICS malware TURNTAG to attacks on exposed industrial controllers that have disrupted US water utilities since July. It is described as the tenth known ICS malware, and public speculation ties it to the Iran-linked CyberAv3ngers persona.",
+     "takeaway": "Verify that no PLCs or other controllers are reachable from the internet and review remote access to water and other process systems."
+    },
+    "nl": {
+     "heading": "TURNTAG-malware treft controllers van Amerikaanse waterbedrijven",
+     "summary": "Dragos koppelt de nieuwe ICS-malware TURNTAG aan aanvallen op blootgestelde industriële controllers die sinds juli Amerikaanse waterbedrijven verstoren. Het zou de tiende bekende ICS-malware zijn en in publieke speculatie wordt een link gelegd met de aan Iran gelieerde persona CyberAv3ngers.",
+     "takeaway": "Controleer dat geen PLC's of andere controllers vanaf internet bereikbaar zijn en toets de remote toegang tot water- en andere procesinstallaties."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "ac68eb2d8b16",
+     "name": "Siemens ProductCERT",
+     "url": "https://cert-portal.siemens.com/productcert/html/ssa-774070.html",
+     "title": "SSA-774070 V1.0: NemesIIS and iis2bleed Vulnerabilities in Siemens Products"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [
+    "CVE-2026-142748",
+    "CVE-2026-145705"
+   ],
+   "i18n": {
+    "en": {
+     "heading": "Siemens: NemesIIS and iis2bleed affect Siemens products",
+     "summary": "Siemens published SSA-774070 on two vulnerabilities in Microsoft components commonly used with IIS: NemesIIS (CVE-2026-142748), a code injection flaw in the .NET Framework that could allow unauthenticated remote code execution, and iis2bleed (CVE-2026-145705).",
+     "takeaway": "Identify Siemens products and supporting Windows servers running IIS and follow the advisory's guidance on fixes and mitigations."
+    },
+    "nl": {
+     "heading": "Siemens: NemesIIS en iis2bleed raken Siemens-producten",
+     "summary": "Siemens publiceerde SSA-774070 over twee kwetsbaarheden in Microsoft-componenten die vaak met IIS worden gebruikt: NemesIIS (CVE-2026-142748), een code-injectiefout in het .NET Framework die ongeauthenticeerde remote code execution kan toelaten, en iis2bleed (CVE-2026-145705).",
+     "takeaway": "Stel vast welke Siemens-producten en ondersteunende Windows-servers met IIS draaien en volg de adviezen uit de advisory over updates en mitigaties."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "10f57625d1de",
+     "name": "CISA ICS Advisories",
+     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
+     "title": "ICSA-26-344-04: Sungrow Logger1000A"
+    },
+    {
+     "id": "51cf8e9a3300",
+     "name": "CISA ICS Advisories",
+     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
+     "title": "ICSA-26-344-05: Sunhillo Sureline"
+    },
+    {
+     "id": "2c827b76b750",
+     "name": "CISA ICS Advisories",
+     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
+     "title": "ICSA-26-344-02: CyberPower Systems PowerPanel Business Edition (PPBE)"
+    },
+    {
+     "id": "73ae0a065d2a",
+     "name": "CISA ICS Advisories",
+     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
+     "title": "ICSA-26-344-06: Systerel S2OPC"
+    },
+    {
+     "id": "a5bbc7a4526d",
+     "name": "CISA ICS Advisories",
+     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
+     "title": "ICSA-26-344-03: Dynon SkyView HDX EFIS"
+    },
+    {
+     "id": "798762ada594",
+     "name": "CISA ICS Advisories",
+     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
+     "title": "ICSA-26-344-01: Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [
+    "CVE-2026-105819",
+    "CVE-2026-112350",
+    "CVE-2026-112351",
+    "CVE-2026-112352",
+    "CVE-2026-119676",
+    "CVE-2026-120992",
+    "CVE-2026-123004",
+    "CVE-2026-125935",
+    "CVE-2026-125936",
+    "CVE-2026-125937",
+    "CVE-2026-125938",
+    "CVE-2026-126927",
+    "CVE-2026-126928",
+    "CVE-2026-126929",
+    "CVE-2026-126930",
+    "CVE-2026-129747",
+    "CVE-2026-134908",
+    "CVE-2026-142466",
+    "CVE-2026-91031"
+   ],
+   "i18n": {
+    "en": {
+     "heading": "CISA ICS advisories: Sungrow, Sunhillo, CyberPower, Systerel, Dynon, Cirrus Link",
+     "summary": "CISA published six advisories. Sungrow Logger1000A and Sunhillo Sureline allow code execution or unauthorized access, CyberPower PowerPanel Business Edition could allow arbitrary code upload and execution across several sectors, and Systerel S2OPC allows forged discovery entries. The Dynon SkyView HDX EFIS allows unauthorized commands, and the Cirrus Link MQTT Engine module for Ignition can be hit by denial of service.",
+     "takeaway": "Match the advisories against your asset inventory and prioritise products in energy, water and transport environments."
+    },
+    "nl": {
+     "heading": "CISA ICS-advisories: Sungrow, Sunhillo, CyberPower, Systerel, Dynon, Cirrus Link",
+     "summary": "CISA publiceerde zes advisories. Sungrow Logger1000A en Sunhillo Sureline maken code-uitvoering of ongeautoriseerde toegang mogelijk, CyberPower PowerPanel Business Edition kan het uploaden en uitvoeren van willekeurige code toelaten in meerdere sectoren en Systerel S2OPC staat vervalste discovery-items toe. Dynon SkyView HDX EFIS laat ongeautoriseerde commando's toe en de Cirrus Link MQTT Engine-module voor Ignition is gevoelig voor denial of service.",
+     "takeaway": "Vergelijk de advisories met uw assetinventaris en geef voorrang aan producten in energie-, water- en transportomgevingen."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "3bf5cd06a99b",
+     "name": "CERT@VDE Advisories",
+     "url": "https://certvde.com/en/advisories/VDE-2024-012/",
+     "title": "ifm: Vulnerabilities in ifm AC14 firmware"
+    },
+    {
+     "id": "5e98916ccb25",
+     "name": "CERT@VDE Advisories",
+     "url": "https://certvde.com/en/advisories/VDE-2024-028/",
+     "title": "ifm moneo password reset can be exploited"
+    },
+    {
+     "id": "9ec860479c14",
+     "name": "CERT@VDE Advisories",
+     "url": "https://certvde.com/en/advisories/VDE-2024-061/",
+     "title": "ifm: Improper Access Control vulnerability"
+    },
+    {
+     "id": "b324259e28b2",
+     "name": "CERT@VDE Advisories",
+     "url": "https://certvde.com/en/advisories/VDE-2026-005/",
+     "title": "ifm: Multiple Vulnerabilities in CR3171"
+    },
+    {
+     "id": "e164f7194300",
+     "name": "CERT@VDE Advisories",
+     "url": "https://certvde.com/en/advisories/VDE-2022-050/",
+     "title": "ifm: weak password recovery vulnerability in moneo appliance"
+    },
+    {
+     "id": "2ed2584d7561",
+     "name": "CERT@VDE Advisories",
+     "url": "https://certvde.com/en/advisories/VDE-2026-092/",
+     "title": "ads-tec Industrial IT: Big-LinX VPN Client affected by multiple vulnerabilities"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Other advisories: ifm, Janitza and ads-tec via CERT@VDE",
+     "summary": "CERT@VDE published several ifm advisories: hardcoded credentials in Smart PLC AC14xx and AC4xxS firmware, a moneo password reset flaw, weak password recovery in the moneo appliance, a crafted request that triggers the safety state on AC4xxS, and CODESYS vulnerabilities in CR3171. Janitza UMG PRO devices have unauthenticated configuration writes and weak firmware authenticity checks that may be chained to run attacker-controlled firmware. The ads-tec Big-LinX VPN Client has multiple vulnerabilities allowing code execution or network configuration changes.",
+     "takeaway": "Check for these ifm, Janitza and ads-tec products, change default or hardcoded credentials where possible and keep the devices off untrusted networks."
+    },
+    "nl": {
+     "heading": "Overige advisories: ifm, Janitza en ads-tec via CERT@VDE",
+     "summary": "CERT@VDE publiceerde meerdere advisories over ifm: hardcoded inloggegevens in de firmware van Smart PLC AC14xx en AC4xxS, een fout in de wachtwoordreset van moneo, zwakke wachtwoordherstel in de moneo appliance, een speciaal samengesteld verzoek dat de safety state van de AC4xxS activeert en CODESYS-kwetsbaarheden in CR3171. Bij Janitza UMG PRO-apparaten zijn ongeauthenticeerde configuratiewijzigingen en zwakke controle van firmware-authenticiteit mogelijk, die te combineren zijn om aanvallersfirmware uit te voeren. De ads-tec Big-LinX VPN Client kent meerdere kwetsbaarheden waarmee code kan worden uitgevoerd of netwerkinstellingen kunnen worden gewijzigd.",
+     "takeaway": "Controleer of u deze ifm-, Janitza- en ads-tec-producten gebruikt, wijzig standaard of hardcoded inloggegevens waar mogelijk en houd de apparaten buiten onvertrouwde netwerken."
+    }
+   }
+  }
+ ]
+}
