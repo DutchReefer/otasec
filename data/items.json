@@ -1,5 +1,756 @@
 [
  {
+  "id": "a8629318d567",
+  "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+  "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+  "excerpt": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T23:05:10Z",
+  "fetched": "2026-12-10T04:12:20Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "IBM subsidiary HashiCorp suspended its HCP Terraform cloud services after attackers gained unauthorized access to its environment.",
+    "nl": "Dochterbedrijf HashiCorp van IBM heeft de HCP Terraform-clouddiensten opgeschort nadat aanvallers ongeautoriseerde toegang tot de omgeving kregen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-10T04:12:41Z"
+  }
+ },
+ {
+  "id": "adc3903af75a",
+  "url": "https://therecord.media/supreme-court-1988-vppa-online-video-ruling",
+  "title": "1988 VHS rental privacy law can apply to online video consumers, high court rules",
+  "excerpt": "The 1988 Video Privacy Protection Act still has legs, the Supreme Court ruled in a decision that could carry significant implications for targeted advertising and data brokers.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T21:32:00Z",
+  "fetched": "2026-12-10T04:12:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "regulation",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The US Supreme Court ruled that the 1988 Video Privacy Protection Act can apply to online video consumers.",
+    "nl": "Het Amerikaanse Hooggerechtshof oordeelde dat de Video Privacy Protection Act uit 1988 ook kan gelden voor online videoconsumenten."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-10T04:12:41Z"
+  }
+ },
+ {
+  "id": "cfd313c4a4a2",
+  "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+  "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+  "excerpt": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T20:57:15Z",
+  "fetched": "2026-12-10T04:12:20Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Cloud provider Latitude.sh suffered a cyberattack that disrupted its management platform and virtual machines, and customer servers were hacked.",
+    "nl": "Cloudprovider Latitude.sh werd getroffen door een cyberaanval die het beheerplatform en virtuele machines verstoorde, waarna klantservers zijn gehackt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-10T04:12:41Z"
+  }
+ },
+ {
+  "id": "c160f028c5c1",
+  "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+  "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+  "excerpt": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T20:11:08Z",
+  "fetched": "2026-12-10T04:12:20Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A ClickFix campaign targeting cryptocurrency users abuses the OpenCode app to deliver malicious instructions to AI agents on Windows.",
+    "nl": "Een ClickFix-campagne gericht op cryptogebruikers misbruikt de OpenCode-app om kwaadaardige instructies naar AI-agents op Windows te sturen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-10T04:12:41Z"
+  }
+ },
+ {
+  "id": "71c51444667f",
+  "url": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record",
+  "title": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
+  "excerpt": "A severe vulnerability in web server software for Windows known as Internet Information Services (IIS) is top of mind for incident response firms.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T19:51:56Z",
+  "fetched": "2026-12-10T04:12:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 25,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Incident responders warn about the severe IIS vulnerability known as NemesIIS in Windows web server software, during a record Microsoft Patch Tuesday.",
+    "nl": "Incidentresponders waarschuwen voor de ernstige IIS-kwetsbaarheid NemesIIS in Windows-webserversoftware, tijdens een recordaantal Microsoft Patch Tuesday-updates."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-10T04:12:41Z"
+  }
+ },
+ {
+  "id": "ccc788a83578",
+  "url": "https://therecord.media/texas-bank-cyberattack-ransomware",
+  "title": "International Bank of Commerce says hackers stole customer data before extortion threat",
+  "excerpt": "The Texas-based parent company of International Bank of Commerce said hackers stole Social Security numbers and account details of troves of its customers during a cybersecurity incident in November.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T17:30:00Z",
+  "fetched": "2026-12-10T04:12:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "International Bank of Commerce says hackers stole customer Social Security numbers and account details during a November cybersecurity incident.",
+    "nl": "International Bank of Commerce meldt dat hackers klantgegevens, waaronder sofinummers en rekeninggegevens, hebben gestolen tijdens een cyberincident in november."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-10T04:12:41Z"
+  }
+ },
+ {
+  "id": "9bb4bb039a5d",
+  "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+  "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+  "excerpt": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian state-aligned operation targeting Kazakhstan, Uzbekistan, Armenia, Azerbaijan, Georgia, and Türkiye.",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T17:28:54Z",
+  "fetched": "2026-12-10T04:12:20Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 55,
+   "category": "threat",
+   "sectors": [
+    "energy",
+    "government",
+    "transport"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "Check Point Research tracks Caspian Raven, a Russia-linked espionage campaign targeting 36 entities in energy, defense, government and aviation across Central Asia and the Caucasus.",
+    "nl": "Check Point Research volgt Caspian Raven, een Russisch gelinkte spionagecampagne tegen 36 organisaties in energie, defensie, overheid en luchtvaart in Centraal-Azië en de Kaukasus."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-10T04:12:41Z"
+  },
+  "title_nl": "Met Rusland gelieerde Caspian Raven-hackers vallen 36 entiteiten aan in cyberspionagecampagne"
+ },
+ {
+  "id": "1c852e036860",
+  "url": "https://www.security.nl/posting/965126/Cisco+waarschuwt+voor+kritiek+lek%3A+Secure+Email+Gateways+gehackt+via+e-mail?channel=rss",
+  "title": "Cisco waarschuwt voor kritiek lek: Secure Email Gateways gehackt via e-mail",
+  "excerpt": "Aanvallers maken misbruik van een kritieke kwetsbaarheid om volledige controle over Cisco Secure Email Gateways te krijgen, zo ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T16:24:44Z",
+  "fetched": "2026-12-10T04:12:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Cisco"
+   ],
+   "summary": {
+    "en": "Cisco warns that attackers are exploiting a critical vulnerability to gain full control of Cisco Secure Email Gateways.",
+    "nl": "Cisco waarschuwt dat aanvallers een kritieke kwetsbaarheid misbruiken om volledige controle over Cisco Secure Email Gateways te krijgen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-10T04:12:41Z"
+  }
+ },
+ {
+  "id": "4420d1ee077e",
+  "url": "https://www.security.nl/posting/965111/%27Aanval+op+Amerikaanse+waterbedrijven+raakte+tweeduizend+online+PLC%27s%27?channel=rss",
+  "title": "'Aanval op Amerikaanse waterbedrijven raakte tweeduizend online PLC's'",
+  "excerpt": "Bij een aanval op Amerikaanse waterbedrijven die afgelopen juli plaatsvond werden ruim tweeduizend programmable logic ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T16:07:49Z",
+  "fetched": "2026-12-10T04:12:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 80,
+   "category": "incident",
+   "sectors": [
+    "water"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "An attack on US water utilities last July affected more than 2,000 internet-exposed programmable logic controllers.",
+    "nl": "Een aanval op Amerikaanse waterbedrijven afgelopen juli heeft meer dan 2.000 online bereikbare programmable logic controllers getroffen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-10T04:12:41Z"
+  },
+  "title_en": "'Attack on US Water Utilities Hit Two Thousand Online PLCs'"
+ },
+ {
+  "id": "56c63adcabc8",
+  "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+  "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+  "excerpt": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T15:52:58Z",
+  "fetched": "2026-12-10T04:12:20Z",
+  "cves": [
+   "CVE-2026-145705"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 30,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The IIS2Bleed vulnerability in Microsoft Windows lets unauthenticated attackers read server memory and potentially achieve remote code execution.",
+    "nl": "De IIS2Bleed-kwetsbaarheid in Microsoft Windows stelt ongeauthenticeerde aanvallers in staat servergeheugen te lezen en mogelijk code op afstand uit te voeren."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-10T04:12:41Z"
+  }
+ },
+ {
+  "id": "e4e0cb40e10d",
+  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0552",
+  "title": "NCSC-2026-0552 [1.00] [H/H] Kwetsbaarheid verholpen in F5 Networks BIG-IP Access Policy Manager",
+  "excerpt": "F5 Networks heeft een kwetsbaarheid verholpen in BIG-IP Access Policy Manager (APM). De kwetsbaarheid stelt een ongeauthenticeerde kwaadwillende in staat om malafide code uit te voeren. Hiertoe dient de kwaadwillende malafide netwerkverkeer naar het kwetsbare systeem te versturen en moet Virtual Desktop Infrastructure (VDI) geconfigureerd zijn. F5 Networks geeft aan dat de kwetsbaarheid actief wordt misbruikt.",
+  "source_id": "ncsc-nl",
+  "source": "NCSC-NL Advisories",
+  "lang": "nl",
+  "kind": "advisory",
+  "focus": "broad",
+  "published": "2026-12-09T15:40:56Z",
+  "fetched": "2026-12-10T04:12:22Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 35,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "F5 Networks"
+   ],
+   "summary": {
+    "en": "F5 Networks fixed an unauthenticated code execution vulnerability in BIG-IP Access Policy Manager, which F5 says is being actively exploited.",
+    "nl": "F5 Networks heeft een kwetsbaarheid in BIG-IP Access Policy Manager verholpen waarmee ongeauthenticeerd code kan worden uitgevoerd, en F5 meldt actief misbruik."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-10T04:12:41Z"
+  }
+ },
+ {
+  "id": "6e3f52b08a93",
+  "url": "https://www.security.nl/posting/965102/Cadeaukaarten+nog+altijd+niet+te+gebruiken%2C+onduidelijk+wanneer+wel?channel=rss",
+  "title": "Cadeaukaarten nog altijd niet te gebruiken, onduidelijk wanneer wel",
+  "excerpt": "Cadeaukaarten van honderden Nederlandse bedrijven en organisaties zijn nog altijd niet te gebruiken of aan te schaffen en het ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T15:02:35Z",
+  "fetched": "2026-12-10T04:12:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Gift cards from hundreds of Dutch companies and organizations still cannot be used or purchased, with no clear restoration date.",
+    "nl": "Cadeaukaarten van honderden Nederlandse bedrijven en organisaties zijn nog steeds niet te gebruiken of aan te schaffen, zonder duidelijke datum voor herstel."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-10T04:12:41Z"
+  }
+ },
+ {
+  "id": "a586296066ed",
+  "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+  "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+  "excerpt": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T15:01:11Z",
+  "fetched": "2026-12-10T04:12:20Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "guidance",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Specops Software reviews 2026 social engineering attacks and lessons for identity security in onboarding and account recovery.",
+    "nl": "Specops Software bekijkt sociale-engineeringaanvallen uit 2026 en lessen voor identiteitsbeveiliging bij onboarding en accountherstel."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-10T04:12:41Z"
+  }
+ },
+ {
+  "id": "948d6f5b32c2",
+  "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+  "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+  "excerpt": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Debian. Tracked as CVE-2026-136270 (CVSS score: 7.8), the issue affects glibc versions 2.2 through",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T14:54:01Z",
+  "fetched": "2026-12-10T04:12:20Z",
+  "cves": [
+   "CVE-2026-136270"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 25,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A glibc flaw present since 2000 (CVE-2026-136270) allows local privilege escalation via setuid programs on Ubuntu and Debian, with fixes available.",
+    "nl": "Een glibc-fout uit 2000 (CVE-2026-136270) maakt lokale privilege-escalatie mogelijk via setuid-programma's op Ubuntu en Debian, met beschikbare fixes."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-10T04:12:41Z"
+  }
+ },
+ {
+  "id": "63000144cab2",
+  "url": "https://www.security.nl/posting/965099/Grootschalig+misbruik+van+Microsoft+NemesIIS-lek+gerapporteerd?channel=rss",
+  "title": "Grootschalig misbruik van Microsoft NemesIIS-lek gerapporteerd",
+  "excerpt": "Aanvallers maken op grote schaal misbruik van het Microsoft NemesIIS-lek, waardoor ongeauthenticeerde aanvallers code op ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T14:47:42Z",
+  "fetched": "2026-12-10T04:12:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 30,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Attackers are exploiting the Microsoft NemesIIS vulnerability at large scale, allowing unauthenticated attackers to run code on IIS servers.",
+    "nl": "Aanvallers maken op grote schaal misbruik van de Microsoft NemesIIS-kwetsbaarheid, waardoor ongeauthenticeerde aanvallers code op IIS-servers kunnen uitvoeren."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-10T04:12:41Z"
+  }
+ },
+ {
+  "id": "a8a00399f4c1",
+  "url": "https://www.helpnetsecurity.com/2026/12/09/bedrock-data-metadata-lake/",
+  "title": "Bedrock Data’s Metadata Lake ranks services for post-quantum migration by data exposure",
+  "excerpt": "Bedrock Data has announced post-quantum readiness support in ArgusAI, its AI security and governance product. ArgusAI gives security teams two capabilities for the post-quantum transition. Agent DLP, ArgusAI’s runtime data loss prevention for AI agents, stops AI agents from adding services that rely on classical-only cryptography, the encryption that quantum computing and recent AI discoveries put at risk. The Bedrock Data Metadata Lake, which maps the sensitivity, access and lineage of enterprise data, sets the … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T14:46:05Z",
+  "fetched": "2026-12-10T04:12:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Bedrock Data announced post-quantum readiness support in its ArgusAI product for AI security and data governance.",
+    "nl": "Bedrock Data heeft post-quantum gereedheidsondersteuning aangekondigd in zijn ArgusAI-product voor AI-beveiliging en datagovernance."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-10T04:12:41Z"
+  }
+ },
+ {
+  "id": "05bba26fd97f",
+  "url": "https://www.helpnetsecurity.com/2026/12/09/woolworths-data-breach-online-shopping/",
+  "title": "Woolworths halts online shopping after second cyberattack, customer data offered on dark web",
+  "excerpt": "A second cyber security incident in four days has forced Australian retail giant Woolworths to shut down online shopping and its Everyday Rewards loyalty program. Last week, the company disclosed that cyber criminals had accessed a customer database holding about 14 million Australian records. Woolworths listed first name and surname, date of birth, address, email, phone number and Everyday Rewards card number as the data that was accessed, while “credit card information, bank details and … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T14:42:03Z",
+  "fetched": "2026-12-10T04:12:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Woolworths shut down online shopping after a second cyberattack, with customer records for about 14 million Australians offered on the dark web.",
+    "nl": "Woolworths heeft online winkelen stilgelegd na een tweede cyberaanval, waarbij klantgegevens van ongeveer 14 miljoen Australiërs op het dark web worden aangeboden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-10T04:12:41Z"
+  }
+ },
+ {
+  "id": "3055a5c989b0",
+  "url": "https://www.helpnetsecurity.com/2026/12/09/zenity-detonation-chamber/",
+  "title": "Zenity runs AI agent skills in a sandbox to catch malicious behavior",
+  "excerpt": "Zenity has expanded AI agent supply chain security capabilities with the addition of Detonation Chamber to its platform and enhancements to its Software Package Protection. These advancements help enterprises assess the security risks of AI agent skills before use and prevent the installation of malicious and vulnerable software packages. AI agents are changing the nature of software supply chain risk. In traditional software development, dependencies can be evaluated and tested before deployment. AI agents can … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T14:38:06Z",
+  "fetched": "2026-12-10T04:12:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Zenity added a Detonation Chamber and package protection to its platform to assess risks of AI agent skills and block malicious packages.",
+    "nl": "Zenity heeft een Detonation Chamber en pakketbescherming aan zijn platform toegevoegd om risico's van AI-agentvaardigheden te beoordelen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-10T04:12:41Z"
+  }
+ },
+ {
+  "id": "8723576118b6",
+  "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+  "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+  "excerpt": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale. The malware has been codenamed TURNTAG by Dragos, which attributed the artifact to a threat group it calls",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T14:27:04Z",
+  "fetched": "2026-12-10T04:12:20Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 90,
+   "category": "threat",
+   "sectors": [
+    "water",
+    "oil_gas",
+    "manufacturing"
+   ],
+   "vendors": [
+    "Rockwell Automation"
+   ],
+   "summary": {
+    "en": "Dragos disclosed TURNTAG, an ICS malware that alters alarm and safety settings on internet-exposed Rockwell Automation PLCs at water, oil and gas, and manufacturing sites.",
+    "nl": "Dragos heeft TURNTAG onthuld, ICS-malware die alarm- en veiligheidsinstellingen wijzigt op internet-bereikbare Rockwell Automation PLC's bij water-, olie- en gas- en productiebedrijven."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-10T04:12:41Z"
+  },
+  "title_nl": "Nieuwe TURNTAG-malware past alarm- en veiligheidsinstellingen aan op internet-blootgestelde Rockwell PLC's"
+ },
+ {
+  "id": "789155029195",
+  "url": "https://www.security.nl/posting/965083/Kabinet+presenteert+plan+om+afhankelijkheid+van+Amerikaanse+tech+te+verkleinen?channel=rss",
+  "title": "Kabinet presenteert plan om afhankelijkheid van Amerikaanse tech te verkleinen",
+  "excerpt": "Het kabinet heeft de 'routekaart digitale autonomie overheid' gepresenteerd die ervoor moet zorgen dat de overheid minder ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T14:21:53Z",
+  "fetched": "2026-12-10T04:12:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "regulation",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The Dutch cabinet presented a roadmap to reduce government dependence on American technology providers.",
+    "nl": "Het Nederlandse kabinet heeft een routekaart gepresenteerd om de afhankelijkheid van de overheid van Amerikaanse techbedrijven te verkleinen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-10T04:12:41Z"
+  }
+ },
+ {
+  "id": "4b3c36e0d307",
+  "url": "https://www.security.nl/posting/965080/Oplichters+doen+zich+op+Instagram+voor+als+Fraudehelpdesk?channel=rss",
+  "title": "Oplichters doen zich op Instagram voor als Fraudehelpdesk",
+  "excerpt": "Oplichters doen zich op Instagram voor als de Fraudehelpdesk, waarbij mensen via privéberichten worden benaderd. Dat laat de ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T13:50:27Z",
+  "fetched": "2026-12-10T04:12:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Scammers on Instagram impersonate the Dutch Fraudehelpdesk and approach people through private messages.",
+    "nl": "Oplichters doen zich op Instagram voor als de Fraudehelpdesk en benaderen mensen via privéberichten."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-10T04:12:53Z"
+  }
+ },
+ {
+  "id": "9cd4fda4254e",
+  "url": "https://therecord.media/japan-cyberattack-political-party",
+  "title": "Japanese opposition party discloses data breach affecting hundreds of members",
+  "excerpt": "Japan’s Democratic Party for the People (DPP) said hackers had stolen the personal information of nearly 900 of its members and supporters after exploiting a flaw in its newly introduced membership management system.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T13:45:00Z",
+  "fetched": "2026-12-10T04:12:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Japan's Democratic Party for the People says hackers stole personal data of nearly 900 members and supporters through a flaw in a new membership system.",
+    "nl": "De Japanse Democratic Party for the People meldt dat hackers persoonsgegevens van bijna 900 leden en supporters hebben gestolen via een lek in een nieuw ledensysteem."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-10T04:12:53Z"
+  }
+ },
+ {
+  "id": "653519289500",
+  "url": "https://www.security.nl/posting/965073/%27Tientallen+Nederlandse+websites+ge%C3%AFnfecteerd+met+ClickFix-code%27?channel=rss",
+  "title": "'Tientallen Nederlandse websites geïnfecteerd met ClickFix-code'",
+  "excerpt": "Tientallen Nederlandse websites, vooral van kleine ondernemers, zijn geïnfecteerd met ClickFix-code die bezoekers met malware ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T13:20:00Z",
+  "fetched": "2026-12-10T04:12:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Dozens of Dutch websites, mainly of small businesses, were infected with ClickFix code that pushes malware to visitors.",
+    "nl": "Tientallen Nederlandse websites, vooral van kleine ondernemers, zijn geïnfecteerd met ClickFix-code die bezoekers malware laat installeren."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-10T04:12:53Z"
+  }
+ },
+ {
+  "id": "73e090e83b0c",
+  "url": "https://therecord.media/china-anthropic-mythos-kimi",
+  "title": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
+  "excerpt": "A Chinese artificial intelligence model that anyone can download performed as well as one of the most tightly controlled American AI systems in tests of its ability to hack into simulated corporate networks, according to Britain’s AI Security Institute.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T13:00:00Z",
+  "fetched": "2026-12-10T04:12:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 12,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The UK AI Security Institute found a publicly downloadable Chinese AI model matched a tightly controlled US model in simulated corporate network hacking tests.",
+    "nl": "Het Britse AI Security Institute constateerde dat een Chinees AI-model dat iedereen kan downloaden in gesimuleerde hacktests op bedrijfsnetwerken even goed presteerde als een streng beveiligd Amerikaans model."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-10T04:12:53Z"
+  }
+ },
+ {
+  "id": "bbaff544d683",
+  "url": "https://www.security.nl/posting/965068/Kamervragen+over+het+kraken+van+encryptie+door+AI-bedrijven?channel=rss",
+  "title": "Kamervragen over het kraken van encryptie door AI-bedrijven",
+  "excerpt": "In de Tweede Kamer zijn vragen gesteld aan minister Van Weel van Justitie en Veiligheid, staatssecretaris Aerdts voor Digitale ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T12:52:44Z",
+  "fetched": "2026-12-10T04:12:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 8,
+   "category": "regulation",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Members of the Dutch parliament asked the justice and digital affairs ministers questions about AI companies cracking encryption.",
+    "nl": "In de Tweede Kamer zijn vragen gesteld aan de bewindslieden over het kraken van encryptie door AI-bedrijven."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-10T04:12:53Z"
+  }
+ },
+ {
+  "id": "df99cb62c359",
+  "url": "https://www.helpnetsecurity.com/2026/12/09/github-infostealer-campaign-mops-stealer/",
+  "title": "Hackers stockpiled hundreds of GitHub accounts for months before flooding the site with malware",
+  "excerpt": "GitHub accounts left dormant for months were used to spread Mops Stealer, a fairly recent infostealer, through fake game cheats and cracked software, software supply chain security company Socket reported. “In total we identified more than 3,500 malicious repositories across more than 350 accounts,” wrote Socket’s Brian Baskin, the author of the analysis. The company grouped the lures into 220 families and says its numbers are a minimum. “Nearly all of the accounts whose registration … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T12:50:53Z",
+  "fetched": "2026-12-10T04:12:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Attackers used long-dormant GitHub accounts to spread Mops Stealer through fake game cheats and cracked software, according to Socket.",
+    "nl": "Aanvallers gebruikten maandenlang inactieve GitHub-accounts om Mops Stealer te verspreiden via nep-game-cheats en gekraakte software, aldus Socket."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-10T04:12:53Z"
+  }
+ },
+ {
   "id": "5dcc2206b291",
   "url": "https://www.helpnetsecurity.com/2026/12/09/pomeroy-technologies-smartcyber/",
   "title": "Pomeroy’s SmartCyber pairs AI-driven incident response with human oversight",
@@ -25,6 +776,34 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-09T12:50:34Z"
+  }
+ },
+ {
+  "id": "5c89b66aa0e5",
+  "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+  "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+  "excerpt": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday. The escape worked in gVisor's default configuration, and the last fix was shipped last week. Operators who run untrusted containers on gVisor",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-09T12:40:00Z",
+  "fetched": "2026-12-10T04:12:20Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Researchers chained four gVisor vulnerabilities to escape a container sandbox and gain root on the host, with a fix released last week.",
+    "nl": "Onderzoekers combineerden vier kwetsbaarheden in gVisor om een containersandbox te ontsnappen en root-rechten op de host te krijgen; vorige week is een fix uitgebracht."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-10T04:12:53Z"
   }
  },
  {
@@ -173,7 +952,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-09T12:50:34Z"
-  }
+  },
+  "title_nl": "CREST waarschuwt dat de vraag naar OT/ICS-cybersecurity het aanbod aan gespecialiseerde vaardigheden kan overtreffen, met zorgen over dienstkwaliteit en levering"
  },
  {
   "id": "2ead614019e1",
@@ -203,7 +983,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-09T12:50:34Z"
-  }
+  },
+  "title_nl": "CYTUR signaleert toenemende ransomwarerisico's, blootgestelde satellietsystemen en zwakke netwerksegmentatie in de maritieme sector"
  },
  {
   "id": "2e95f3a8ae2b",
@@ -234,6 +1015,37 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-09T12:50:34Z"
+  },
+  "title_nl": "Cybersecurity van geavanceerde reactoren moet nucleaire veiligheid, OT-security en militaire autorisatie op elkaar afstemmen, stelt een paper van Janus Cyber"
+ },
+ {
+  "id": "06e2ead273fc",
+  "url": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
+  "title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
+  "excerpt": "The NCSC is urging UK organisations to take immediate action to mitigate CVE-2026-142748, a critical vulnerability affecting Microsoft .NET Framework ASP.NET.",
+  "source_id": "ncsc-uk",
+  "source": "NCSC-UK",
+  "lang": "en",
+  "kind": "guidance",
+  "focus": "broad",
+  "published": "2026-12-09T12:00:00Z",
+  "fetched": "2026-12-10T04:12:21Z",
+  "cves": [
+   "CVE-2026-142748"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The UK NCSC urges organisations to act immediately on active exploitation of critical vulnerability CVE-2026-142748 in Microsoft .NET Framework ASP.NET.",
+    "nl": "Het Britse NCSC roept organisaties op direct actie te ondernemen tegen actief misbruik van de kritieke kwetsbaarheid CVE-2026-142748 in Microsoft .NET Framework ASP.NET."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-10T04:12:53Z"
   }
  },
  {
@@ -354,7 +1166,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-09T12:50:34Z"
-  }
+  },
+  "title_nl": "CompTIA introduceert SecOT+-certificering om ICS-systemen te beveiligen en het tekort aan industriële vaardigheden aan te pakken"
  },
  {
   "id": "d035d481bec4",
@@ -384,7 +1197,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-09T12:50:34Z"
-  }
+  },
+  "title_nl": "ColorTokens voegt Xshield-controles toe om AI-gedreven aanvallen in te dammen en ongeautoriseerde AI-toegang te beperken"
  },
  {
   "id": "e1edf236ba72",
@@ -778,7 +1592,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-09T12:50:52Z"
-  }
+  },
+  "title_nl": "MBS: Meerdere beveiligingskwetsbaarheden in de UGW-firmware"
  },
  {
   "id": "c30c0949ef31",
@@ -1441,7 +2256,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-09T00:46:22Z"
-  }
+  },
+  "title_nl": "Cyberaanval op AGCO verstoort productie en vertraagt klantorders"
  },
  {
   "id": "4fa53557e642",
@@ -1684,7 +2500,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-09T00:46:22Z"
-  }
+  },
+  "title_nl": "Belangrijke wet voor cyberinformatiedeling krijgt korte verlenging in Huis van Afgevaardigden-begrotingswetsvoorstel"
  },
  {
   "id": "85ad47d51fc8",
@@ -1964,7 +2781,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-09T00:46:22Z"
-  }
+  },
+  "title_nl": "Nestlé onderzoekt cyberaanval die door twee hackersgroepen is opgeëist"
  },
  {
   "id": "2da8441cf1ff",
@@ -2052,7 +2870,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-09T00:46:49Z"
-  }
+  },
+  "title_nl": "Landbouwmachinegigant AGCO meldt verstoring van bedrijfsvoering en productie na cyberaanval"
  },
  {
   "id": "c04b15032c1e",
@@ -2793,7 +3612,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-08T13:18:56Z"
-  }
+  },
+  "title_nl": "METZ CONNECT: Meerdere beveiligingskwetsbaarheden in EWIO2-firmware"
  },
  {
   "id": "ef865790853a",
@@ -2913,7 +3733,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-08T13:18:56Z"
-  }
+  },
+  "title_nl": "Wiesemann & Theis GmbH: Meerdere kwetsbaarheden in MariaDB"
  },
  {
   "id": "f5bc52c517f3",
@@ -2943,7 +3764,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-08T13:18:56Z"
-  }
+  },
+  "title_nl": "Harman: Niet-geauthenticeerde firmware-update in HEOS (AIOS-6)-apparaten"
  },
  {
   "id": "18b373b3cc31",
@@ -2976,7 +3798,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-08T13:18:56Z"
-  }
+  },
+  "title_nl": "WAGO: Meerdere apparaten getroffen door Linux TCP-fout"
  },
  {
   "id": "6a829ce31bfc",
@@ -3066,7 +3889,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-08T13:19:15Z"
-  }
+  },
+  "title_nl": "TeamViewer verhelpt kritieke kwetsbaarhedenketen, update snel! (CVE-2026-125690)"
  },
  {
   "id": "fd07e5fb9411",
@@ -3392,7 +4216,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-08T13:19:15Z"
-  }
+  },
+  "title_nl": "METTLER TOLEDO: Java4Shell in FreshX Suite"
  },
  {
   "id": "f2a98ac0d479",
@@ -3426,7 +4251,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-08T13:19:15Z"
-  }
+  },
+  "title_nl": "METTLER TOLEDO: Java4Shell in Store Server Pack (SSP)"
  },
  {
   "id": "f8b9afcdc696",
@@ -3486,7 +4312,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-08T13:19:15Z"
-  }
+  },
+  "title_nl": "Cybersecuritygaten in datacenters slaan over naar OT/ICS-omgevingen en brengen operationele en kritieke infrastructuur in gevaar"
  },
  {
   "id": "2a15343bfc22",
@@ -3542,7 +4369,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-08T13:19:15Z"
-  }
+  },
+  "title_nl": "Group-IB legt Patchwork-phishingcampagnes bloot die gecompromitteerde mailboxen gebruiken om de BADNEWS-backdoor te verspreiden"
  },
  {
   "id": "3da0b34c8060",
@@ -3606,7 +4434,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-08T13:19:15Z"
-  }
+  },
+  "title_nl": "Palo Alto-topman roept NAVO en overheden op operationele cybersamenwerking tegen hybride dreigingen te verdiepen"
  },
  {
   "id": "922a88525a9e",
@@ -3634,7 +4463,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-08T13:19:36Z"
-  }
+  },
+  "title_nl": "ENISA wordt CVE Top-Level Root naast CISA en MITRE, en versterkt de Europese rol in wereldwijd kwetsbaarheidsbeheer"
  },
  {
   "id": "f554e47905b2",
@@ -3665,7 +4495,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-08T13:19:36Z"
-  }
+  },
+  "title_nl": "RoviSys breidt partnerschap met Nozomi Networks uit om industriële cybersecurity te versterken"
  },
  {
   "id": "8bb6529a5870",
@@ -3695,7 +4526,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-08T13:19:36Z"
-  }
+  },
+  "title_nl": "BlueVoyant sluit zich aan bij Project Watershed 250 van Texas Cyber Command om de beveiliging van de toeleveringsketen van waterbedrijven te versterken"
  },
  {
   "id": "3727b9024187",
@@ -3725,7 +4557,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-08T13:19:36Z"
-  }
+  },
+  "title_nl": "ARIA Cybersecurity beweert dat AZT misbruik van AI-blootgestelde kwetsbaarheden voorkomt zonder beveiligingspatches"
  },
  {
   "id": "3974968de383",
@@ -3799,7 +4632,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-09T00:46:49Z"
-  }
+  },
+  "title_nl": "ICSA-26-342-02: CISA Malcolm"
  },
  {
   "id": "945d7ac524ab",
@@ -3833,7 +4667,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-09T00:46:49Z"
-  }
+  },
+  "title_nl": "ICSA-26-342-01: CEFALY Connected"
  },
  {
   "id": "80ea80cfa759",
@@ -3866,7 +4701,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-08T13:19:36Z"
-  }
+  },
+  "title_nl": "Rockwell Automation zet industriële AI verder met offline agents, beveiligde runtimes en codegeneratie aan de rand van het netwerk"
  },
  {
   "id": "8e124ead158e",
@@ -3926,7 +4762,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-08T13:19:36Z"
-  }
+  },
+  "title_nl": "SSA-924499 V1.0: Directory path traversal in SICAM FCM Configurator"
  },
  {
   "id": "f2a946266336",
@@ -3959,7 +4796,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-08T13:19:36Z"
-  }
+  },
+  "title_nl": "SSA-909171 V1.0: Meerdere kwetsbaarheden in WIBU CodeMeter Runtime die Siemens-industrieproducten treffen"
  },
  {
   "id": "151ea3041505",
@@ -3991,7 +4829,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-08T13:19:36Z"
-  }
+  },
+  "title_nl": "SSA-828211 V1.1 (Laatste update: 2026-12-08): Denial-of-service-kwetsbaarheid in SIMATIC S7-PLCSIM Advanced"
  },
  {
   "id": "cd8cda3d824a",
@@ -4023,7 +4862,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-08T13:19:36Z"
-  }
+  },
+  "title_nl": "SSA-781903 V1.1 (Laatste update: 2026-12-08): Denial-of-service-kwetsbaarheid in Desigo DXR- en PXC-controllers"
  },
  {
   "id": "6773921917c3",
@@ -4055,7 +4895,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-08T13:19:36Z"
-  }
+  },
+  "title_nl": "SSA-778413 V1.0: Geheugencorruptiekwetsbaarheden in SCALANCE LPE9403 en LPE9423"
  },
  {
   "id": "42366a79375d",
@@ -4087,7 +4928,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-08T13:19:36Z"
-  }
+  },
+  "title_nl": "SSA-706153 V1.0: Meerdere kwetsbaarheden in Building X Access-app vóór V2.3.2"
  },
  {
   "id": "ffa9908d0d3f",
@@ -4121,7 +4963,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-08T13:19:36Z"
-  }
+  },
+  "title_nl": "SSA-489635 V1.0: Java4Shell-kwetsbaarheid in Private Mendix Platform"
  },
  {
   "id": "77be619da9e0",
@@ -4153,7 +4996,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-08T13:19:36Z"
-  }
+  },
+  "title_nl": "SSA-471625 V1.0: Meerdere kwetsbaarheden bij het verwerken van bestanden in Tecnomatix Plant Simulation"
  },
  {
   "id": "8b1ec3fe587d",
@@ -4183,7 +5027,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-08T13:19:36Z"
-  }
+  },
+  "title_nl": "SSA-470355 V1.1 (Laatste update: 2026-12-08): Zlib- en Foxit-kwetsbaarheden in CADRA"
  },
  {
   "id": "7b8f5cc372cd",
@@ -4215,7 +5060,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-08T13:19:36Z"
-  }
+  },
+  "title_nl": "SSA-452276 V1.4 (Laatste update: 2026-12-08): Eval-injectiekwetsbaarheid in SIMATIC S7-1500"
  },
  {
   "id": "9d46dfbe08d2",
@@ -4247,7 +5093,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-08T13:19:36Z"
-  }
+  },
+  "title_nl": "SSA-446448 V2.4 (Laatste update: 2026-12-08): Denial-of-service-kwetsbaarheid in PROFINET-stack geïntegreerd op Interniche-stack"
  },
  {
   "id": "dc13bdca9ffc",
@@ -24505,7 +25352,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-21T11:11:01Z"
-  }
+  },
+  "title_nl": "Hackers misbruiken kritieke kwetsbaarheden in VMware, Cisco en Apache terwijl spionageaanvallen opduiken"
  },
  {
   "id": "f0b8696c25c4",
@@ -24931,7 +25779,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-20T21:10:19Z"
-  }
+  },
+  "title_nl": "Equinor voorkomt cyberaanval terwijl aparte inbraak bij Skagerak Energi zorgen oproept in de Noorse energiesector"
  },
  {
   "id": "724eced49e7a",
