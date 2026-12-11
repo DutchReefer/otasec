@@ -1,0 +1,155 @@
+{
+ "date": "2026-12-11",
+ "published": "2026-12-11T10:19:42Z",
+ "model": "claude-sonnet-5-5",
+ "item_count": 10,
+ "i18n": {
+  "en": {
+   "title": "",
+   "intro": "Today's briefing follows up on the TURNTAG water-sector malware and the ongoing attacks on edge firewalls, and adds an elevated threat level for Australian critical infrastructure."
+  },
+  "nl": {
+   "title": "",
+   "intro": "De briefing van vandaag vervolgt het verhaal over TURNTAG-malware in de watersector en de aanhoudende aanvallen op firewalls aan de netwerkrand, en meldt een verhoogd dreigingsniveau voor Australische vitale infrastructuur."
+  }
+ },
+ "stories": [
+  {
+   "sources": [
+    {
+     "id": "3a0c2f45131b",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/industrial-cyber-attacks/dragos-links-struvite-hackers-to-turntag-malware-campaign-manipulating-exposed-industrial-controllers/",
+     "title": "Dragos links STRUVITE hackers to TURNTAG malware campaign manipulating exposed industrial controllers"
+    },
+    {
+     "id": "a1c87140a237",
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+     "title": "New TurnTag ICS malware changed settings in attacks on water utilities"
+    }
+   ],
+   "source_count": 2,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Update: Dragos details TURNTAG and links it to STRUVITE",
+     "summary": "Dragos has published details of TURNTAG, described as the 10th known ICS malware, and of the STRUVITE actor linked to the campaign. BleepingComputer reports that the malware changed values in Rockwell Automation CompactLogix and ControlLogix controllers in attacks on the U.S. water sector. Dragos describes the campaign as manipulating exposed industrial controllers.",
+     "takeaway": "Check whether any CompactLogix or ControlLogix controllers are reachable from the internet, remove that exposure, and monitor for unexpected setpoint or configuration changes."
+    },
+    "nl": {
+     "heading": "Update: Dragos beschrijft TURNTAG en koppelt het aan STRUVITE",
+     "summary": "Dragos heeft details gepubliceerd over TURNTAG, volgens hen de tiende bekende ICS-malware, en over de actor STRUVITE die aan de campagne wordt gekoppeld. BleepingComputer meldt dat de malware waarden wijzigde in Rockwell Automation CompactLogix- en ControlLogix-controllers bij aanvallen op de Amerikaanse watersector. Dragos omschrijft de campagne als het manipuleren van blootgestelde industriële controllers.",
+     "takeaway": "Controleer of CompactLogix- of ControlLogix-controllers vanaf het internet bereikbaar zijn, haal die blootstelling weg en monitor op onverwachte wijzigingen in setpoints of configuratie."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "56095a7b3ab7",
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+     "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks"
+    },
+    {
+     "id": "922c97c01e4a",
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+     "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Update: new PAN-OS flaw under attack, 238 FortiGate firewalls compromised",
+     "summary": "Palo Alto Networks warns that threat actors are trying to exploit a new high-severity vulnerability in PAN-OS for firewall appliances. Separately, an exposed ransomware staging server revealed that an actor had compromised 238 FortiGate firewalls across 27 countries to steal credentials and breach corporate networks.",
+     "takeaway": "Apply the Palo Alto Networks guidance for PAN-OS, review FortiGate devices and credentials for signs of compromise, and keep OT networks segmented from IT edge devices."
+    },
+    "nl": {
+     "heading": "Update: nieuwe PAN-OS-kwetsbaarheid aangevallen, 238 FortiGate-firewalls gecompromitteerd",
+     "summary": "Palo Alto Networks waarschuwt dat aanvallers proberen een nieuwe, ernstige kwetsbaarheid in PAN-OS voor firewall-appliances te misbruiken. Los daarvan bleek uit een openbaar toegankelijke ransomware-staging-server dat een actor 238 FortiGate-firewalls in 27 landen had gecompromitteerd om inloggegevens te stelen en bedrijfsnetwerken binnen te dringen.",
+     "takeaway": "Pas de adviezen van Palo Alto Networks voor PAN-OS toe, controleer FortiGate-apparaten en wachtwoorden op tekenen van compromittering en houd OT-netwerken gesegmenteerd van IT-randapparatuur."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "7e77d17235e2",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/critical-infrastructure/ci-isac-warns-of-escalating-cyberattacks-on-australian-critical-infrastructure-as-ai-tools-boost-breaches-ransomware-threats/",
+     "title": "CI-ISAC warns of escalating cyberattacks on Australian critical infrastructure as AI tools boost breaches, ransomware threats"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "CI-ISAC Australia raises threat level to Elevated",
+     "summary": "CI-ISAC Australia raised its cyber threat level from Guarded to Elevated, citing a sharp increase in confirmed cyber incidents. The organisation points to AI tools boosting breaches and to ransomware threats against Australian critical infrastructure.",
+     "takeaway": "Operators in or supplying Australian critical infrastructure should review incident response readiness and monitoring coverage in light of the higher threat level."
+    },
+    "nl": {
+     "heading": "CI-ISAC Australië verhoogt dreigingsniveau naar Elevated",
+     "summary": "CI-ISAC Australië heeft het cyberdreigingsniveau verhoogd van Guarded naar Elevated, vanwege een sterke toename van bevestigde cyberincidenten. De organisatie wijst op AI-tools die inbraken versterken en op ransomwaredreiging voor Australische vitale infrastructuur.",
+     "takeaway": "Operators in of leveranciers aan Australische vitale infrastructuur doen er goed aan hun incidentrespons en monitoring te toetsen in het licht van het hogere dreigingsniveau."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "59dd39121508",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/ransomware/caspian-raven-targets-energy-defense-and-government-organizations-across-caspian-region-check-point-finds/",
+     "title": "Caspian Raven targets energy, defense and government organizations across Caspian region, Check Point finds"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Caspian Raven espionage campaign targets energy and defense",
+     "summary": "Check Point Research identified a cyber espionage campaign dubbed Caspian Raven. It targets government entities and organizations, including energy and defense, in the Caspian region.",
+     "takeaway": "Energy sector organizations with ties to the region should check Check Point's published indicators against their logs and review remote access paths."
+    },
+    "nl": {
+     "heading": "Spionagecampagne Caspian Raven richt zich op energie en defensie",
+     "summary": "Check Point Research heeft een spionagecampagne ontdekt met de naam Caspian Raven. Deze richt zich op overheidsinstanties en organisaties in de Caspische regio, waaronder energie en defensie.",
+     "takeaway": "Energiebedrijven met banden met de regio kunnen de door Check Point gepubliceerde indicatoren met hun logs vergelijken en hun toegangspaden op afstand beoordelen."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "2797173e047b",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/news/rasotec-warns-legacy-ot-systems-flat-networks-active-directory-weaknesses-raise-manufacturing-ransomware-risks/",
+     "title": "rasotec warns legacy OT systems, flat networks, Active Directory weaknesses raise manufacturing ransomware risks"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "rasotec: legacy OT and flat networks drive manufacturing ransomware risk",
+     "summary": "Penetration testing firm rasotec says its tests of manufacturing plants repeatedly find the same weaknesses. It names legacy OT systems, flat networks and Active Directory weaknesses as factors raising ransomware risk.",
+     "takeaway": "Prioritise network segmentation between IT and OT and a review of Active Directory hardening in plants running legacy systems."
+    },
+    "nl": {
+     "heading": "rasotec: verouderde OT en vlakke netwerken vergroten ransomwarerisico in de maakindustrie",
+     "summary": "Pentestbedrijf rasotec stelt dat zijn tests bij productiebedrijven steeds dezelfde zwaktes blootleggen. Het noemt verouderde OT-systemen, vlakke netwerken en zwakke plekken in Active Directory als factoren die het ransomwarerisico vergroten.",
+     "takeaway": "Geef prioriteit aan segmentatie tussen IT en OT en aan het beoordelen van de Active Directory-beveiliging in fabrieken met verouderde systemen."
+    }
+   }
+  }
+ ]
+}
