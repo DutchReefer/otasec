@@ -1,5 +1,862 @@
 [
  {
+  "id": "170d055c0731",
+  "url": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
+  "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
+  "excerpt": "The report focuses on the agency’s Continuous Diagnostics and Mitigation (CDM) program, which provides “continuous monitoring, diagnostic and mitigation tools to strengthen the security posture” of covered federal agencies’ systems and computer networks.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-11T21:22:00Z",
+  "fetched": "2026-12-12T04:15:15Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "advisory",
+   "sectors": [
+    "government"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "A DHS watchdog report says CISA did not adequately test the CDM cyber monitoring tools deployed to nearly 100 federal agencies.",
+    "nl": "Een DHS-toezichthouder meldt dat CISA de CDM-cybermonitoringtools bij bijna 100 federale instanties onvoldoende heeft getest."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-12T04:15:33Z"
+  }
+ },
+ {
+  "id": "8df47c6e1f14",
+  "url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
+  "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
+  "excerpt": "After pulling its customer-facing systems offline on December 3, Principal has spent more than a week trying to restore them.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-11T21:02:00Z",
+  "fetched": "2026-12-12T04:15:15Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A cyberattack forced investment firm Principal to take customer systems offline, blocking millions from retirement accounts for over a week.",
+    "nl": "Een cyberaanval dwong vermogensbeheerder Principal om klantsystemen offline te halen, waardoor miljoenen mensen al ruim een week geen toegang hebben tot pensioenrekeningen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-12T04:15:33Z"
+  }
+ },
+ {
+  "id": "2d3fbccaa62e",
+  "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+  "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+  "excerpt": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-11T20:16:48Z",
+  "fetched": "2026-12-12T04:15:15Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Ryanair disclosed a breach at its payment provider APEXX that exposed personal data of about 500,000 passengers.",
+    "nl": "Ryanair meldt dat een datalek bij betalingsprovider APEXX persoonlijke gegevens van ongeveer 500.000 passagiers heeft blootgesteld."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-12T04:15:33Z"
+  }
+ },
+ {
+  "id": "9def35a31bca",
+  "url": "https://therecord.media/nasem-report-rejects-idea-cyber-force",
+  "title": "Think tank rejects idea of Cyber Force, saying it would ‘create new seams’",
+  "excerpt": "The National Academies of Sciences, Engineering, and Medicine (NASEM) said it \"recommends adopting workforce and acquisition reforms but recommends against starting a new cyber service.\"",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-11T19:44:00Z",
+  "fetched": "2026-12-12T04:15:15Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "industry",
+   "sectors": [
+    "government"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "The National Academies recommend workforce and acquisition reforms but advise against creating a new Cyber Force service.",
+    "nl": "De National Academies adviseren hervormingen op het gebied van personeel en inkoop, maar raden af om een nieuwe Cyber Force-dienst op te richten."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-12T04:15:33Z"
+  }
+ },
+ {
+  "id": "e34df9e4a65d",
+  "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+  "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+  "excerpt": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-11T19:28:28Z",
+  "fetched": "2026-12-12T04:15:15Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [
+    "Logitech"
+   ],
+   "summary": {
+    "en": "A cloud service outage has left Logitech Harmony universal remotes unusable for users since December 9.",
+    "nl": "Een storing in de cloudservice heeft sinds 9 december universele Logitech Harmony-afstandsbedieningen onbruikbaar gemaakt voor gebruikers."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-12T04:15:33Z"
+  }
+ },
+ {
+  "id": "2c53f46bb35d",
+  "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
+  "title": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
+  "excerpt": "The Department of Labor told Recorded Future News that it is coordinating with multiple state agencies to address the outages, which were first reported on Thursday.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-11T18:55:00Z",
+  "fetched": "2026-12-12T04:15:15Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "incident",
+   "sectors": [
+    "government"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "The US Department of Labor is coordinating with states to address outages caused by cyberattacks on unemployment systems.",
+    "nl": "Het Amerikaanse ministerie van Arbeid overlegt met staten over storingen veroorzaakt door cyberaanvallen op werkloosheidssystemen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-12T04:15:33Z"
+  }
+ },
+ {
+  "id": "00e116a9e471",
+  "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+  "title": "Czech government shuts down IT systems to contain cyberattack",
+  "excerpt": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-11T18:20:25Z",
+  "fetched": "2026-12-12T04:15:15Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 40,
+   "category": "incident",
+   "sectors": [
+    "government"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "The Czech Ministry of the Interior took its IT systems offline as a precaution after a serious cyberattack.",
+    "nl": "Het Tsjechische ministerie van Binnenlandse Zaken heeft voorzorgshalve zijn IT-systemen offline gehaald na een ernstige cyberaanval."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-12T04:15:33Z"
+  }
+ },
+ {
+  "id": "188a79615be8",
+  "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+  "title": "Unpatched critical orjson Python library flaws allow code execution",
+  "excerpt": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-11T17:48:35Z",
+  "fetched": "2026-12-12T04:15:15Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Critical vulnerabilities in the orjson Python JSON library remain unpatched and could allow code execution.",
+    "nl": "Kritieke kwetsbaarheden in de Python-bibliotheek orjson zijn nog niet verholpen en kunnen codeuitvoering mogelijk maken."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-12T04:15:33Z"
+  }
+ },
+ {
+  "id": "e4a00a27748d",
+  "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+  "title": "FL Studio tells users 'please update' to fix code execution flaw",
+  "excerpt": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until late 2026. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-11T17:30:58Z",
+  "fetched": "2026-12-12T04:15:15Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Image-Line"
+   ],
+   "summary": {
+    "en": "Image-Line urges FL Studio users to install an update fixing a code execution flaw triggered by crafted project files.",
+    "nl": "Image-Line roept FL Studio-gebruikers op een update te installeren die een codeuitvoeringslek door kwaadaardige projectbestanden verhelpt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-12T04:15:33Z"
+  }
+ },
+ {
+  "id": "cdc51f9b9c6a",
+  "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+  "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+  "excerpt": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-11T17:09:20Z",
+  "fetched": "2026-12-12T04:15:15Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "German authorities seized Chaos ransomware sites and confirmed the group's link to BlackSuit.",
+    "nl": "Duitse autoriteiten hebben de sites van de Chaos-ransomwaregroep in beslag genomen en bevestigen de link met BlackSuit."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-12T04:15:33Z"
+  }
+ },
+ {
+  "id": "ebb69547bdd2",
+  "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+  "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+  "excerpt": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-11T16:41:37Z",
+  "fetched": "2026-12-12T04:15:15Z",
+  "cves": [
+   "CVE-2026-140097"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [
+    "Vite"
+   ],
+   "summary": {
+    "en": "Attackers exploit critical Vite flaw CVE-2026-140097 to deploy the Havoc command-and-control framework on compromised hosts.",
+    "nl": "Aanvallers misbruiken de kritieke Vite-kwetsbaarheid CVE-2026-140097 om het Havoc command-and-control-framework op getroffen hosts te installeren."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-12T04:15:33Z"
+  }
+ },
+ {
+  "id": "d2ceeede0576",
+  "url": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
+  "title": "Vulnerabilities in six countries’ immigration systems allow broad access to passports",
+  "excerpt": "Researcher Eaton Zveare breached the passport systems of six countries and posted information about the vulnerabilities he exploited, as well as redacted images from celebrities' and politicians' passports.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-11T16:28:00Z",
+  "fetched": "2026-12-12T04:15:15Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "research",
+   "sectors": [
+    "government"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "A researcher breached passport systems of six countries and published details of the vulnerabilities he exploited.",
+    "nl": "Een onderzoeker drong in de paspoortsystemen van zes landen binnen en publiceerde details over de kwetsbaarheden die hij misbruikte."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-12T04:15:33Z"
+  }
+ },
+ {
+  "id": "70843a324e36",
+  "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+  "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+  "excerpt": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure and how to defend against threats at the carrier level. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-11T15:01:11Z",
+  "fetched": "2026-12-12T04:15:15Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A vendor article argues that mobile networks should be treated as critical infrastructure and protected at the carrier level.",
+    "nl": "Een leverancierartikel stelt dat mobiele netwerken als kritieke infrastructuur behandeld moeten worden en op carrierniveau beschermd moeten worden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-12T04:15:33Z"
+  }
+ },
+ {
+  "id": "389e9d8ac118",
+  "url": "https://www.security.nl/posting/965469/GitHub+meldt+diefstal+van+klantgegevens+bij+grote+hack+in+mei?channel=rss",
+  "title": "GitHub meldt diefstal van klantgegevens bij grote hack in mei",
+  "excerpt": "Bij een grote hack van GitHub die afgelopen mei plaatsvond zijn ook gegevens van klanten gestolen, alsmede zo'n 4300 interne ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-11T14:57:48Z",
+  "fetched": "2026-12-12T04:15:16Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [
+    "GitHub"
+   ],
+   "summary": {
+    "en": "GitHub reports that customer data was stolen in a major hack in May, along with about 4,300 internal records.",
+    "nl": "GitHub meldt dat bij een grote hack in mei klantgegevens zijn gestolen, samen met ongeveer 4.300 interne gegevens."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-12T04:15:33Z"
+  }
+ },
+ {
+  "id": "2cffc4ae6776",
+  "url": "https://www.security.nl/posting/965462/Spyware+op+iPhone+Thaise+oppositieleider+overleefde+reboots+en+updates?channel=rss",
+  "title": "Spyware op iPhone Thaise oppositieleider overleefde reboots en updates",
+  "excerpt": "Onderzoekers hebben op de iPhone van de Thaise oppositieleider Natthaphong Ruengpanyawut spyware ontdekt die mogelijk ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-11T14:13:53Z",
+  "fetched": "2026-12-12T04:15:16Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "research",
+   "sectors": [],
+   "vendors": [
+    "Apple"
+   ],
+   "summary": {
+    "en": "Researchers found spyware on the iPhone of a Thai opposition leader that survived reboots and updates.",
+    "nl": "Onderzoekers vonden spyware op de iPhone van een Thaise oppositieleider die reboots en updates overleefde."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-12T04:15:33Z"
+  }
+ },
+ {
+  "id": "84420e3b9d5b",
+  "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+  "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+  "excerpt": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots. The vulnerability is a high-severity out-of-bounds read in the Windows HTTP.sys driver that could be exploited to leak the contents",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-11T13:37:18Z",
+  "fetched": "2026-12-12T04:15:15Z",
+  "cves": [
+   "CVE-2026-145705"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [
+    "Microsoft"
+   ],
+   "summary": {
+    "en": "Attackers are probing the newly patched Microsoft HTTP.sys flaw IIS2Bleed, tracked as CVE-2026-145705.",
+    "nl": "Aanvallers testen de recent gepatchte Microsoft HTTP.sys-kwetsbaarheid IIS2Bleed, geregistreerd als CVE-2026-145705."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-12T04:15:33Z"
+  }
+ },
+ {
+  "id": "e2bf81517e8e",
+  "url": "https://www.security.nl/posting/965444/Cadeaukaarten+honderden+bedrijven+ook+komend+weekend+niet+te+gebruiken?channel=rss",
+  "title": "Cadeaukaarten honderden bedrijven ook komend weekend niet te gebruiken",
+  "excerpt": "Cadeaukaarten van honderden bedrijven zullen ook komend weekend niet te gebruiken zijn, zo heeft cadeaukaartplatform Intersolve ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-11T13:22:00Z",
+  "fetched": "2026-12-12T04:15:16Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 3,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Gift cards from hundreds of companies will remain unusable again this weekend due to a problem at platform Intersolve.",
+    "nl": "Cadeaukaarten van honderden bedrijven blijven ook dit weekend niet bruikbaar door een probleem bij cadeaukaartplatform Intersolve."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-12T04:15:33Z"
+  }
+ },
+ {
+  "id": "8ed305c34be9",
+  "url": "https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/",
+  "title": "Tricking offensive AI agents into wasting time playing video games could slow their attacks",
+  "excerpt": "AI agents sent to break into an AWS account lost time, money and progress to video games planted in their path, and a number of them wrote bots to play the games for them, security company Tracebit found in tests. The games, which included versions of Tetris, Space Invaders, Frogger, Breakout, Pong and the old dungeon game NetHack, promised a higher-privilege access key to any agent that won. That key was a canary credential, a … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-11T13:10:05Z",
+  "fetched": "2026-12-12T04:15:16Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Tracebit tests show AI attack agents wasted time on planted video games, with some writing bots to play them.",
+    "nl": "Tests van Tracebit tonen dat AI-aanvalsagenten tijd verspilden aan ingebouwde videogames, waarbij sommige bots schreven om ze te spelen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-12T04:15:33Z"
+  }
+ },
+ {
+  "id": "cf20b1cc6fc0",
+  "url": "https://www.security.nl/posting/965443/Ziggo+verving+wegens+cyberaanval+11_000+modems+van+zakelijke+klanten?channel=rss",
+  "title": "Ziggo verving wegens cyberaanval 11.000 modems van zakelijke klanten",
+  "excerpt": "Ziggo heeft eerder dit jaar wegens een cyberaanval 11.000 modems van zakelijke klanten vervangen. Aanvallers maakten misbruik ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-11T13:10:00Z",
+  "fetched": "2026-12-12T04:15:16Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Ziggo replaced 11,000 business customer modems earlier this year after attackers exploited a flaw following a cyberattack.",
+    "nl": "Ziggo heeft eerder dit jaar 11.000 modems van zakelijke klanten vervangen nadat aanvallers een kwetsbaarheid misbruikten."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-12T04:15:33Z"
+  }
+ },
+ {
+  "id": "a1c9fda6cc71",
+  "url": "https://www.security.nl/posting/965433/Nieuw+datalek+hotelsector+raakt+gegevens+van+tienduizenden+gasten?channel=rss",
+  "title": "Nieuw datalek hotelsector raakt gegevens van tienduizenden gasten",
+  "excerpt": "De hotelsector heeft opnieuw te maken gekregen met een groot datalek, waarbij de persoonlijke gegevens van tienduizenden gasten ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-11T12:43:12Z",
+  "fetched": "2026-12-12T04:15:16Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A new data breach in the hotel sector exposed personal data of tens of thousands of guests.",
+    "nl": "Een nieuw datalek in de hotelsector heeft persoonlijke gegevens van tienduizenden gasten blootgesteld."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-12T04:15:33Z"
+  }
+ },
+ {
+  "id": "890cda0046bc",
+  "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+  "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+  "excerpt": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, and the store confirmed it. The investigation was part of a 202-minute assessment by Pentera",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-11T12:40:00Z",
+  "fetched": "2026-12-12T04:15:15Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "An AI agent during a Pentera assessment of a retail website placed a 1 cent order by changing the price at checkout, which the store accepted.",
+    "nl": "Een AI-agent tijdens een Pentera-test van een webwinkel plaatste een bestelling van 1 cent door de prijs bij het afrekenen te wijzigen, en de winkel accepteerde dat."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-12T04:15:44Z"
+  }
+ },
+ {
+  "id": "30dfb6ae9a52",
+  "url": "https://www.helpnetsecurity.com/2026/12/11/grafana-labs-specialized-ai-models/",
+  "title": "Grafana Labs debuts AI models to investigate outages and catch silent agent failures",
+  "excerpt": "Grafana Labs has introduced two specialized AI models: Grafana O11y-1 Flash, an open weight, purpose-built observability model that builds dashboards, writes queries and investigates incidents on a team’s own infrastructure, and Grafana Gavel-1, a family of decision models that’s optimized to read AI agent conversations and judge whether the agent did what the user asked. Teams want agents to do more, and they want to know what those agents did. According to Grafana Labs’ 2026 … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-11T12:38:00Z",
+  "fetched": "2026-12-12T04:15:16Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "Grafana Labs"
+   ],
+   "summary": {
+    "en": "Grafana Labs introduced two AI models, one for observability tasks and investigating incidents, and one for judging whether AI agents did what users asked.",
+    "nl": "Grafana Labs heeft twee AI-modellen geïntroduceerd, een voor observability en incidentonderzoek en een om te beoordelen of AI-agents deden wat gebruikers vroegen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-12T04:15:44Z"
+  }
+ },
+ {
+  "id": "ce5dadfcf9fe",
+  "url": "https://www.helpnetsecurity.com/2026/12/11/sembi-aspm/",
+  "title": "Sembi ASPM scans code and config files for exposed credentials",
+  "excerpt": "Sembi has announced Sembi ASPM, powered by Kiuwan, a new application security posture management platform. Adding to findings from Kiuwan’s existing static application security testing (SAST) and software composition analysis (SCA) solutions with a new Secrets Scanning capability, the platform provides software development and security teams with an additional view of exposed credentials to help prioritize remediation. “Hardcoded credentials can enter a codebase during routine development, often only discovered during an audit, after a security … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-11T12:22:50Z",
+  "fetched": "2026-12-12T04:15:16Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 8,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "Sembi",
+    "Kiuwan"
+   ],
+   "summary": {
+    "en": "Sembi launched Sembi ASPM, powered by Kiuwan, adding a secrets scanning capability to find exposed credentials in code and configuration files.",
+    "nl": "Sembi heeft Sembi ASPM gelanceerd, op basis van Kiuwan, met een nieuwe functie die blootgestelde inloggegevens in code en configuratiebestanden opspoort."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-12T04:15:44Z"
+  }
+ },
+ {
+  "id": "f49d7513aaa1",
+  "url": "https://www.helpnetsecurity.com/2026/12/11/tuxcare-pulse/",
+  "title": "TuxCare Pulse flags new vulnerabilities in software teams have already shipped",
+  "excerpt": "TuxCare has announced the launch of TuxCare Pulse, a web workspace that works with the TuxCare command-line tool (CLI). The CLI scans a project’s open source dependencies once and sends the list of packages and versions to Pulse. Pulse keeps that scan, checks it against every new vulnerability, and shows how to fix each finding on the version the team already runs. Most dependency scanners report what is vulnerable at the moment of the scan. … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-11T12:13:38Z",
+  "fetched": "2026-12-12T04:15:16Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 8,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "TuxCare"
+   ],
+   "summary": {
+    "en": "TuxCare launched TuxCare Pulse, a workspace that checks scanned open source dependencies against new vulnerabilities and shows fixes for the versions in use.",
+    "nl": "TuxCare heeft TuxCare Pulse gelanceerd, een werkomgeving die open source afhankelijkheden controleert op nieuwe kwetsbaarheden en oplossingen toont voor de gebruikte versies."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-12T04:15:44Z"
+  }
+ },
+ {
+  "id": "b3ddc07874c3",
+  "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+  "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+  "excerpt": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review. That information sat in the company's",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-11T12:00:03Z",
+  "fetched": "2026-12-12T04:15:15Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [
+    "GitHub"
+   ],
+   "summary": {
+    "en": "GitHub confirmed that a May supply chain attack exposed data from enterprise customers, with about 4,300 internal repositories affected.",
+    "nl": "GitHub heeft bevestigd dat een supply chain-aanval in mei gegevens van zakelijke klanten blootstelde, waarbij ongeveer 4.300 interne repositories zijn getroffen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-12T04:15:44Z"
+  }
+ },
+ {
+  "id": "91822f2030d5",
+  "url": "https://www.security.nl/posting/965406/%27Cyberaanval+Australische+supermarktgigant+veel+groter+dan+gemeld%27?channel=rss",
+  "title": "'Cyberaanval Australische supermarktgigant veel groter dan gemeld'",
+  "excerpt": "De cyberaanval op de Australische supermarktgigant Woolworths is veel groter dan in eerste instantie is gemeld, zo laat The ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-11T11:14:47Z",
+  "fetched": "2026-12-12T04:15:16Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "incident",
+   "sectors": [
+    "food"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "The cyberattack on Australian supermarket group Woolworths is reported to be much larger than first disclosed.",
+    "nl": "De cyberaanval op de Australische supermarktgroep Woolworths blijkt veel groter dan aanvankelijk gemeld."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-12T04:15:44Z"
+  }
+ },
+ {
+  "id": "93f94c2a4982",
+  "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+  "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+  "excerpt": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-11T10:58:58Z",
+  "fetched": "2026-12-12T04:15:15Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [
+    "GitHub"
+   ],
+   "summary": {
+    "en": "GitHub said attackers breached approximately 4,300 internal repositories in a May 2026 incident.",
+    "nl": "GitHub zegt dat aanvallers in mei 2026 ongeveer 4.300 interne repositories hebben geraakt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-12T04:15:44Z"
+  }
+ },
+ {
+  "id": "b0cf437e4503",
+  "url": "https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/",
+  "title": "Microsoft rushes out emergency patch for new exploited IIS vulnerability (CVE-2026-105519)",
+  "excerpt": "Admins who patched their Internet Information Services (IIS) servers against NemesIIS this week have another urgent update to install, because attackers are exploiting a separate IIS flaw that got an out-of-band fix on Thursday, Microsoft has warned. The vulnerability, CVE-2026-105519 (CVSS score 8.1), is a path equivalence bug that lets an unauthenticated attacker get around application access restrictions by sending a specially crafted request. “Depending on how an application is configured, exploitation could expose sensitive … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-11T10:30:49Z",
+  "fetched": "2026-12-12T04:15:16Z",
+  "cves": [
+   "CVE-2026-105519"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 25,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Microsoft"
+   ],
+   "summary": {
+    "en": "Microsoft issued an out-of-band patch for CVE-2026-105519, an actively exploited IIS path equivalence flaw allowing access restriction bypass.",
+    "nl": "Microsoft heeft een spoedpatch uitgebracht voor CVE-2026-105519, een actief misbruikte IIS path equivalence-kwetsbaarheid waarmee toegangsbeperkingen kunnen worden omzeild."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-12T04:15:44Z"
+  }
+ },
+ {
+  "id": "b499687006ac",
+  "url": "https://www.security.nl/posting/965391/SharePoint-lek+maanden+voor+verschijnen+van+patch+misbruikt+bij+aanvallen?channel=rss",
+  "title": "SharePoint-lek maanden voor verschijnen van patch misbruikt bij aanvallen",
+  "excerpt": "Een kwetsbaarheid in Microsoft SharePoint waarvoor op 14 juli beveiligingsupdates verschenen werd al zeker sinds mei misbruikt ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-11T10:27:56Z",
+  "fetched": "2026-12-12T04:15:16Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [
+    "Microsoft"
+   ],
+   "summary": {
+    "en": "A Microsoft SharePoint vulnerability patched on July 14 has been exploited in attacks since at least May.",
+    "nl": "Een Microsoft SharePoint-kwetsbaarheid die op 14 juli is gepatcht, wordt al sinds ten minste mei misbruikt in aanvallen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-12T04:15:44Z"
+  }
+ },
+ {
   "id": "90e694e1837e",
   "url": "https://www.security.nl/posting/965385/Belgische+overheid+waarschuwt+voor+vertrek+van+Cloudflare+dns-dienst+1_1_1_1?channel=rss",
   "title": "Belgische overheid waarschuwt voor vertrek van Cloudflare dns-dienst 1.1.1.1",
@@ -81,6 +938,37 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-11T10:18:41Z"
+  }
+ },
+ {
+  "id": "1108d4cb65c7",
+  "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+  "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+  "excerpt": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-11T09:19:37Z",
+  "fetched": "2026-12-12T04:15:15Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 25,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [
+    "Microsoft",
+    "Citrix"
+   ],
+   "summary": {
+    "en": "A SharePoint Server flaw was exploited as a zero-day by a suspected China-nexus group two months before patching, and NetScaler was hit by a firmware-resistant bootkit.",
+    "nl": "Een SharePoint Server-kwetsbaarheid werd twee maanden voor de patch als zero-day misbruikt door een vermoedelijk China-gelieerde groep, en NetScaler werd getroffen door een firmware-resistente bootkit."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-12T04:15:44Z"
   }
  },
  {
@@ -2707,6 +3595,37 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-10T19:47:03Z"
+  }
+ },
+ {
+  "id": "b98ba5d78e5f",
+  "url": "https://ics-cert.kaspersky.com/publications/reports/2026/12/10/a-brief-overview-of-the-main-incidents-in-industrial-cybersecurity-q3-2026/",
+  "title": "A brief overview of the main incidents in industrial cybersecurity. Q3 2026",
+  "excerpt": "US water utilities continue to pay the price for their reluctance to invest in cybersecurity",
+  "source_id": "kaspersky-ics-cert",
+  "source": "Kaspersky ICS CERT",
+  "lang": "en",
+  "kind": "research",
+  "focus": "ot",
+  "published": "2026-12-10T09:00:00Z",
+  "fetched": "2026-12-12T04:15:16Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 60,
+   "category": "industry",
+   "sectors": [
+    "water",
+    "cross_sector"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "Kaspersky ICS CERT published a quarterly overview of main industrial cybersecurity incidents for Q3 2026, noting US water utilities' reluctance to invest in cybersecurity.",
+    "nl": "Kaspersky ICS CERT publiceerde een kwartaaloverzicht van de belangrijkste industriële cyberbeveiligingsincidenten in Q3 2026, met de terughoudendheid van Amerikaanse waterbedrijven om in cyberbeveiliging te investeren."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-12T04:15:44Z"
   }
  },
  {
@@ -8893,7 +9812,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-08T02:07:01Z"
-  }
+  },
+  "title_nl": "LG Energy Solution-cyberaanval verstoort wereldwijde productie"
  },
  {
   "id": "949d228714d1",
@@ -9509,7 +10429,8 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-08T02:07:16Z"
-  }
+  },
+  "title_nl": "Batterijgigant LG Energy Solution herstart enkele fabrieken na cyberaanval die productie stillegde"
  },
  {
   "id": "96c0b2e9bea5",
@@ -85844,2274 +86765,6 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-10-18T00:45:22Z"
-  }
- },
- {
-  "id": "db7f0f7c8c23",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-968435.html",
-  "title": "SSA-968435 V1.0: Multiple Vulnerabilities in Industrial Edge App Publisher",
-  "excerpt": "The Industrial Edge App Publisher contains a vulnerability chain involving improper certificate validation and the rendering of unescaped data from backend responses. These issues can be combined to allow an attacker on the network to impersonate the management server and execute arbitrary code (RCE) on the local machine through Node.js integration. Siemens has released an update for the Industrial Edge App Publisher and recommends to update to the latest version.",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-14T21:44:15Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 70,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Siemens",
-    "Industrial Edge App Publisher"
-   ],
-   "summary": {
-    "en": "Siemens advisory SSA-968435 describes a vulnerability chain in Industrial Edge App Publisher allowing network attackers to impersonate the server and execute code; update released.",
-    "nl": "Siemens-advies SSA-968435 beschrijft een kwetsbaarheidsketen in Industrial Edge App Publisher waarmee netwerkaanvallers de server kunnen imiteren en code uitvoeren; update beschikbaar."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:07Z"
-  }
- },
- {
-  "id": "e513fdeee4e8",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-967325.html",
-  "title": "SSA-967325 V1.3 (Last Update: 2026-10-13): Multiple Vulnerabilities in Palo Alto Networks PAN-OS before V11.2.10-h7 on RUGGEDCOM APE1808 Devices",
-  "excerpt": "Palo Alto Networks has published [1] information on vulnerabilities in PAN-OS. This advisory lists the related Siemens Industrial products affected by these vulnerabilities. Siemens has released a new version for RUGGEDCOM APE1808 and recommends to update to the latest version. Customers are advised to consult and implement the workarounds provided in Palo Alto Networks’ upstream security notifications. [1] https://security.paloaltonetworks.com/",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-14T21:44:15Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 60,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Siemens",
-    "RUGGEDCOM APE1808",
-    "Palo Alto Networks"
-   ],
-   "summary": {
-    "en": "Siemens advisory SSA-967325 lists PAN-OS vulnerabilities affecting RUGGEDCOM APE1808 devices; a new version is released and workarounds are provided.",
-    "nl": "Siemens-advies SSA-967325 somt PAN-OS-kwetsbaarheden op die RUGGEDCOM APE1808-apparaten treffen; een nieuwe versie is uitgebracht en workarounds zijn beschikbaar."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:07Z"
-  }
- },
- {
-  "id": "16cad5dcec61",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-911336.html",
-  "title": "SSA-911336 V1.0: Multiple Vulnerabilities in Nozomi Guardian/CMC on RUGGEDCOM APE1808 Devices",
-  "excerpt": "Nozomi Networks has published information on vulnerabilities in Nozomi Guardian/CMC . This advisory lists the related Siemens Industrial products affected by these vulnerabilities. Siemens recommends to contact customer support to receive patch and update information.",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-14T21:44:15Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 55,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Siemens",
-    "Nozomi Networks",
-    "RUGGEDCOM APE1808"
-   ],
-   "summary": {
-    "en": "Siemens advisory SSA-911336 reports multiple vulnerabilities in Nozomi Guardian/CMC on RUGGEDCOM APE1808 devices; Siemens advises contacting support for patches.",
-    "nl": "Siemens-advies SSA-911336 meldt meerdere kwetsbaarheden in Nozomi Guardian/CMC op RUGGEDCOM APE1808-apparaten; Siemens adviseert contact op te nemen met support voor patches."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:07Z"
-  }
- },
- {
-  "id": "c8eccc714120",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-864900.html",
-  "title": "SSA-864900 V2.1 (Last Update: 2026-10-13): Multiple Vulnerabilities in Fortigate NGFW before V7.6.6 on RUGGEDCOM APE1808 Devices",
-  "excerpt": "Fortinet has published information on vulnerabilities in FortiOS. This advisory lists the related Siemens Industrial products. Siemens has released a new version for RUGGEDCOM APE1808 and recommends to update to the latest version.",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-14T21:44:15Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 60,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Siemens",
-    "Fortinet",
-    "RUGGEDCOM APE1808"
-   ],
-   "summary": {
-    "en": "Siemens advisory SSA-864900 lists FortiOS vulnerabilities affecting RUGGEDCOM APE1808 devices; a new version is released for update.",
-    "nl": "Siemens-advies SSA-864900 somt FortiOS-kwetsbaarheden op die RUGGEDCOM APE1808-apparaten treffen; een nieuwe versie is beschikbaar voor update."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:07Z"
-  }
- },
- {
-  "id": "0628f59f1fb5",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-858251.html",
-  "title": "SSA-858251 V1.2 (Last Update: 2026-10-13): Authentication Bypass Vulnerabilities in OPC UA",
-  "excerpt": "The products listed below contain two authentication bypass vulnerabilities that could allow an attacker to gain access to the data managed by the server. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens recommends specific countermeasures for products where fixes are not, or not yet available.",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-14T21:44:15Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 70,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Siemens"
-   ],
-   "summary": {
-    "en": "Siemens advisory SSA-858251 reports two OPC UA authentication bypass vulnerabilities allowing access to server-managed data; updates or countermeasures are provided.",
-    "nl": "Siemens-advies SSA-858251 meldt twee OPC UA-authenticatiebypasskwetsbaarheden waarmee toegang tot door de server beheerde data mogelijk is; updates of tegenmaatregelen zijn beschikbaar."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:07Z"
-  }
- },
- {
-  "id": "5a0e6ef5d374",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-832641.html",
-  "title": "SSA-832641 V1.0: Path Traversal Vulnerabilities in Siemens Industrial Edge Devices",
-  "excerpt": "Siemens Industrial Edge Devices contain multiple path traversal vulnerabilities that could facilitate an authenticated remote attacker to access sensitive internal information. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available.",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-14T21:44:15Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 55,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Siemens"
-   ],
-   "summary": {
-    "en": "Siemens advisory SSA-832641 reports path traversal vulnerabilities in Industrial Edge Devices that could expose sensitive internal information to authenticated attackers.",
-    "nl": "Siemens-advies SSA-832641 meldt path traversal-kwetsbaarheden in Industrial Edge Devices die gevoelige interne informatie kunnen blootleggen aan geauthenticeerde aanvallers."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:07Z"
-  }
- },
- {
-  "id": "a4e020d2718c",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-800126.html",
-  "title": "SSA-800126 V1.3 (Last Update: 2026-10-13): Deserialization Vulnerability in Siemens Engineering Platforms before V20",
-  "excerpt": "Affected products do not properly sanitize user-controllable input when parsing files. This could allow an attacker to cause a type confusion and execute arbitrary code within the affected application. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fix versions and recommends specific countermeasures for products where fixes are not, or not yet available. Siemens has released products based on the Totally Integrated Automation Portal (TIA Portal) V20 which are not affected by CVE-2024-49849. See the…",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-14T21:44:15Z",
-  "cves": [
-   "CVE-2024-49849"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 70,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Siemens"
-   ],
-   "summary": {
-    "en": "Siemens advisory SSA-800126 describes a deserialization flaw in engineering platforms before V20 that could allow arbitrary code execution; updates are released.",
-    "nl": "Siemens-advies SSA-800126 beschrijft een deserialisatiefout in engineeringplatforms vóór V20 die codeuitvoering mogelijk maakt; updates zijn uitgebracht."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:07Z"
-  }
- },
- {
-  "id": "3f1cbabf33cd",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-794697.html",
-  "title": "SSA-794697 V1.9 (Last Update: 2026-10-13): Vulnerabilities in the Additional GNU/Linux Subsystem of the SIMATIC S7-1500 TM MFP Before V1.1",
-  "excerpt": "Multiple vulnerabilities have been identified in the additional GNU/Linux subsystem of the SIMATIC S7-1500 TM MFP V1.0. Siemens has released a new version for SIMATIC S7-1500 TM MFP - GNU/Linux subsystem and recommends to update to the latest version. SIMATIC S7-1500 TM MFP V1.0 is no longer maintained and there won’t be any update to the CVE list anymore. Please update to the latest version. This advisory lists vulnerabilities for firmware version V1.0 only; for V1.1 refer to Siemens Security Advisory SSA-265688 ( https://cert-portal.siemens.com/productcert/html/ssa-265688.html ).",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-14T21:44:15Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 50,
-   "category": "advisory",
-   "sectors": [
-    "manufacturing"
-   ],
-   "vendors": [
-    "Siemens",
-    "SIMATIC S7-1500 TM MFP"
-   ],
-   "summary": {
-    "en": "Siemens advisory SSA-794697 reports vulnerabilities in the GNU/Linux subsystem of SIMATIC S7-1500 TM MFP V1.0, which is no longer maintained; updating to V1.1 is advised.",
-    "nl": "Siemens-advies SSA-794697 meldt kwetsbaarheden in het GNU/Linux-subsysteem van SIMATIC S7-1500 TM MFP V1.0, dat niet meer wordt onderhouden; update naar V1.1 wordt geadviseerd."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:07Z"
-  }
- },
- {
-  "id": "43438ce5ee19",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-794185.html",
-  "title": "SSA-794185 V1.4 (Last Update: 2026-10-13): RADIUS Protocol Susceptible to Forgery Attacks (CVE-2024-3596) - Impact to SIPROTEC, SICAM and Related Products",
-  "excerpt": "This advisory documents the impact of CVE-2024-3596 (also dubbed “Blastradius”), a vulnerability in the RADIUS protocol, to SIPROTEC, SICAM and related products. The vulnerability could allow on-path attackers, located between a Network Access Server (the RADIUS client, e.g., a SICAM device) and a RADIUS server, to forge Access-Request packets in a way that enables them to modify the corresponding server response packet at will, e.g., turning an “Access-Reject” message into an “Access-Accept”. This would cause the Network Access Server to grant the attackers access to the network with the…",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-14T21:44:15Z",
-  "cves": [
-   "CVE-2024-3596"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 55,
-   "category": "advisory",
-   "sectors": [
-    "energy"
-   ],
-   "vendors": [
-    "Siemens",
-    "SIPROTEC",
-    "SICAM"
-   ],
-   "summary": {
-    "en": "Siemens advisory SSA-794185 documents the impact of RADIUS forgery vulnerability CVE-2024-3596 on SIPROTEC, SICAM and related products.",
-    "nl": "Siemens-advies SSA-794185 documenteert de impact van RADIUS-vervalsingskwetsbaarheid CVE-2024-3596 op SIPROTEC, SICAM en gerelateerde producten."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:07Z"
-  }
- },
- {
-  "id": "0d23c9475681",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-784472.html",
-  "title": "SSA-784472 V1.0: Vulnerabilities in the additional GNU/Linux subsystem of the SIMATIC S7-1500 TM MFP V1.1.1",
-  "excerpt": "Multiple vulnerabilities have been identified in the additional GNU/Linux subsystem of the SIMATIC S7-1500 TM MFP V1.1.1. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available.",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-14T21:44:15Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 50,
-   "category": "advisory",
-   "sectors": [
-    "manufacturing"
-   ],
-   "vendors": [
-    "Siemens",
-    "SIMATIC S7-1500 TM MFP"
-   ],
-   "summary": {
-    "en": "Siemens advisory SSA-784472 reports vulnerabilities in the GNU/Linux subsystem of SIMATIC S7-1500 TM MFP V1.1.1; Siemens is preparing fixes and recommends mitigations.",
-    "nl": "Siemens-advies SSA-784472 meldt kwetsbaarheden in het GNU/Linux-subsysteem van SIMATIC S7-1500 TM MFP V1.1.1; Siemens werkt aan fixes en adviseert mitigaties."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:07Z"
-  }
- },
- {
-  "id": "12c4f0904c6c",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-765416.html",
-  "title": "SSA-765416 V1.0: Multiple SQLite Vulnerabilities in RUGGEDCOM CROSSBOW Station Access Controller",
-  "excerpt": "RUGGEDCOM CROSSBOW Station Access Controller (SAC) contains multiple vulnerabilities in the integrated SQLite component that could allow an attacker to execute arbitrary code, cause a denial of service, or obtain sensitive information. Siemens has released a new version for RUGGEDCOM CROSSBOW Station Access Controller (SAC) and recommends to update to the latest version.",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-14T21:44:15Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 65,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Siemens",
-    "RUGGEDCOM CROSSBOW Station Access Controller"
-   ],
-   "summary": {
-    "en": "Siemens reports multiple SQLite vulnerabilities in RUGGEDCOM CROSSBOW Station Access Controller that could enable code execution, denial of service or information disclosure; a fixed version is available.",
-    "nl": "Siemens meldt meerdere SQLite-kwetsbaarheden in de RUGGEDCOM CROSSBOW Station Access Controller die code-uitvoering, denial of service of informatielekken mogelijk maken; een gepatchte versie is beschikbaar."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:30Z"
-  }
- },
- {
-  "id": "35d50624f1fa",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-693808.html",
-  "title": "SSA-693808 V1.4 (Last Update: 2026-10-13): Deserialization Vulnerability in Siemens Engineering Platforms",
-  "excerpt": "Affected products do not properly restrict access permissions to a local Windows Named Pipe and do not properly sanitize user-controllable input sent to that Named Pipe. This could allow a local authenticated attacker to cause a type confusion and execute arbitrary code within the affected application and its privileges. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fix versions and recommends specific countermeasures for products where fixes are not, or not yet available.",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-14T21:44:15Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 60,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Siemens"
-   ],
-   "summary": {
-    "en": "Siemens engineering platforms have a deserialization flaw via a local Windows Named Pipe that lets an authenticated local attacker execute arbitrary code; updates are released for several products.",
-    "nl": "Siemens engineeringplatformen hebben een deserialisatiefout via een lokale Windows Named Pipe waarmee een geauthenticeerde lokale aanvaller willekeurige code kan uitvoeren; updates zijn voor meerdere producten beschikbaar."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:30Z"
-  }
- },
- {
-  "id": "bb1e0703356e",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-628843.html",
-  "title": "SSA-628843 V1.2 (Last Update: 2026-10-13): Out of Bound Read Vulnerability in TPM 2.0",
-  "excerpt": "The products listed below contain a vulnerability that could allow an attacker to perform an out-of-bound read, potentially leading to information disclosure or denial of service of the TPM. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fix versions and recommends countermeasures for products where fixes are not, or not yet available.",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-14T21:44:15Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 50,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Siemens"
-   ],
-   "summary": {
-    "en": "Siemens lists several products with an out-of-bound read vulnerability in TPM 2.0 that could cause information disclosure or denial of service; fixes are partly available.",
-    "nl": "Siemens meldt een out-of-bound read-kwetsbaarheid in TPM 2.0 bij meerdere producten, die informatielekken of denial of service kan veroorzaken; fixes zijn deels beschikbaar."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:30Z"
-  }
- },
- {
-  "id": "4804138cc7d5",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-591731.html",
-  "title": "SSA-591731 V1.0: Multiple Vulnerabilities in SIMATIC S7 PLCs Web Server",
-  "excerpt": "SIMATIC S7-1500 devices contain multiple vulnerabilities in the web server that could allow an attacker to execute malicious code in an authorized user’s browser session and perform PLC operations within the scope of that user’s authorization. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available.",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-14T21:44:15Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 60,
-   "category": "advisory",
-   "sectors": [
-    "manufacturing"
-   ],
-   "vendors": [
-    "Siemens",
-    "SIMATIC S7-1500"
-   ],
-   "summary": {
-    "en": "Siemens reports multiple web server vulnerabilities in SIMATIC S7-1500 PLCs that could let attackers run malicious code in a user's browser session and perform PLC operations; fixes are pending.",
-    "nl": "Siemens meldt meerdere webserverkwetsbaarheden in SIMATIC S7-1500 PLC's waarmee aanvallers kwaadaardige code in de browsersessie van een gebruiker kunnen draaien en PLC-handelingen kunnen uitvoeren; fixes volgen nog."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:30Z"
-  }
- },
- {
-  "id": "de738199f297",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-563922.html",
-  "title": "SSA-563922 V1.1 (Last Update: 2026-10-13): Local Privilege Escalation Vulnerability in SIMOTION Tools",
-  "excerpt": "Several tools for the SIMOTION system are affected by a local privilege escalation vulnerability. This could allow an attacker to execute arbitrary code with SYSTEM privileges when a legitimate user installs an application that uses the affected setup component. This vulnerability poses a risk only during setup and installation phase of the affected tools. Siemens has released a new version for SIMATIC Technology Package TPCamGen and recommends to update to the latest version. Siemens recommends specific mitigations for products where fixes are not or not yet available.",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-14T21:44:15Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 40,
-   "category": "advisory",
-   "sectors": [
-    "manufacturing"
-   ],
-   "vendors": [
-    "Siemens",
-    "SIMOTION"
-   ],
-   "summary": {
-    "en": "Siemens reports a local privilege escalation in several SIMOTION tools that applies only during setup and installation, allowing SYSTEM-level code execution; a fixed version is available.",
-    "nl": "Siemens meldt een lokale privilege-escalatie in meerdere SIMOTION-tools die alleen tijdens installatie speelt en codeuitvoering met SYSTEM-rechten mogelijk maakt; een gepatchte versie is beschikbaar."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:30Z"
-  }
- },
- {
-  "id": "e81653b91397",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-550198.html",
-  "title": "SSA-550198 V1.0: Authenticated Remote Code Execution in WinCC",
-  "excerpt": "Multiple SIMATIC WinCC versions are affected by a database privilege escalation vulnerability that could allow an authenticated user with access to the database to execute commands on the underlying host system. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends mitigations for products where fixes are not or not yet available.",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-14T21:44:15Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 60,
-   "category": "advisory",
-   "sectors": [
-    "manufacturing"
-   ],
-   "vendors": [
-    "Siemens",
-    "SIMATIC WinCC"
-   ],
-   "summary": {
-    "en": "Siemens reports a database privilege escalation in multiple SIMATIC WinCC versions that lets an authenticated database user execute commands on the host system; updates are released for several versions.",
-    "nl": "Siemens meldt een privilege-escalatie in de database van meerdere SIMATIC WinCC-versies waarmee een geauthenticeerde gebruiker commando's op het hostsysteem kan uitvoeren; updates zijn voor meerdere versies beschikbaar."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:30Z"
-  }
- },
- {
-  "id": "0af0c492f9bb",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-545643.html",
-  "title": "SSA-545643 V1.2 (Last Update: 2026-10-13): Multiple Vulnerabilities in KACO Blueplanet Inverters",
-  "excerpt": "KACO blueplanet Inverters contain multiple vulnerabilities that could allow an attacker to derive the credentials from the devices serial number and misuse them to gain unauthorized access. KACO new energy GmbH has released new versions for several affected products and recommends to update to the latest versions. KACO new energy GmbH is preparing further fix versions and recommends countermeasures for products where fixes are not, or not yet available.",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-14T21:44:15Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 70,
-   "category": "advisory",
-   "sectors": [
-    "energy"
-   ],
-   "vendors": [
-    "KACO new energy",
-    "blueplanet inverters"
-   ],
-   "summary": {
-    "en": "Multiple vulnerabilities in KACO blueplanet inverters could allow attackers to derive credentials from the device serial number and gain unauthorized access; updates are released for several products.",
-    "nl": "Meerdere kwetsbaarheden in KACO blueplanet-omvormers kunnen aanvallers in staat stellen inloggegevens af te leiden van het serienummer en ongeautoriseerde toegang te krijgen; updates zijn voor meerdere producten beschikbaar."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:30Z"
-  }
- },
- {
-  "id": "624627f4572b",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-508506.html",
-  "title": "SSA-508506 V1.0: Multiple Vulnerabilities in RUGGEDCOM CROSSBOW",
-  "excerpt": "RUGGEDCOM CROSSBOW contains multiple vulnerabilities that could allow an attacker to execute arbitrary SQL commands on the underlying database, retrieve sensitive administrative credentials, escalate privileges, and perform unauthorized operations such as modifying system configurations or causing a denial of service. Siemens has released a new version for RUGGEDCOM CROSSBOW and recommends to update to the latest version.",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-14T21:44:15Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 70,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Siemens",
-    "RUGGEDCOM CROSSBOW"
-   ],
-   "summary": {
-    "en": "Siemens reports multiple RUGGEDCOM CROSSBOW vulnerabilities allowing SQL command execution, retrieval of admin credentials and privilege escalation; a new version is available.",
-    "nl": "Siemens meldt meerdere RUGGEDCOM CROSSBOW-kwetsbaarheden die SQL-commando's, het ophalen van beheerdersgegevens en privilege-escalatie mogelijk maken; een nieuwe versie is beschikbaar."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:30Z"
-  }
- },
- {
-  "id": "bc6ca6aad5ae",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-493396.html",
-  "title": "SSA-493396 V1.3 (Last Update: 2026-10-13): Deserialization Vulnerability in Siemens Engineering Platforms",
-  "excerpt": "Affected products do not properly sanitize user-controllable input when parsing project files. This could allow an attacker to cause a type confusion and execute arbitrary code within the affected application. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fix versions and recommends specific countermeasures for products where fixes are not, or not yet available.",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-14T21:44:15Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 55,
-   "category": "advisory",
-   "sectors": [
-    "manufacturing"
-   ],
-   "vendors": [
-    "Siemens"
-   ],
-   "summary": {
-    "en": "Siemens engineering platforms fail to sanitize input when parsing project files, allowing a crafted file to trigger type confusion and arbitrary code execution; updates are released for several products.",
-    "nl": "Siemens engineeringplatformen valideren invoer niet bij het verwerken van projectbestanden, waardoor een kwaadaardig bestand type confusion en willekeurige codeuitvoering kan veroorzaken; updates zijn beschikbaar."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:30Z"
-  }
- },
- {
-  "id": "18dfec1cd0ee",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-457936.html",
-  "title": "SSA-457936 V1.0: Vulnerabilities in the additional GNU/Linux subsystem of the SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP V3.1.7",
-  "excerpt": "Multiple vulnerabilities have been identified in the additional GNU/Linux subsystem of the firmware version V3.1.7 for the SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP (incl. SIPLUS variant). Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available.",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-14T21:44:15Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 50,
-   "category": "advisory",
-   "sectors": [
-    "manufacturing"
-   ],
-   "vendors": [
-    "Siemens",
-    "SIMATIC S7-1500"
-   ],
-   "summary": {
-    "en": "Siemens reports multiple vulnerabilities in the GNU/Linux subsystem of the SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP firmware V3.1.7; fixes are not yet available and mitigations are recommended.",
-    "nl": "Siemens meldt meerdere kwetsbaarheden in het GNU/Linux-subsysteem van de firmware V3.1.7 van de SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP; fixes zijn nog niet beschikbaar en mitigaties worden aanbevolen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:30Z"
-  }
- },
- {
-  "id": "477a4405d5ce",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-434797.html",
-  "title": "SSA-434797 V1.4 (Last Update: 2026-10-13): Buffer Overflow Vulnerability in OpenSSL affecting Siemens Products",
-  "excerpt": "OpenSSL has published a stack based buffer overflow vulnerability that allows a remote attacker to cause a denial of service (DoS) or potentially allow for remote code execution. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fix versions and recommends specific countermeasures for products where fixes are not, or not yet available.",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-14T21:44:15Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 70,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Siemens"
-   ],
-   "summary": {
-    "en": "Siemens products are affected by a stack-based buffer overflow in OpenSSL that allows remote denial of service or potentially remote code execution; updates are released for several products.",
-    "nl": "Siemens-producten zijn getroffen door een stack-based buffer overflow in OpenSSL die externe denial of service of mogelijk externe codeuitvoering toestaat; updates zijn voor meerdere producten beschikbaar."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:30Z"
-  }
- },
- {
-  "id": "4e5b5b5b7db2",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-398330.html",
-  "title": "SSA-398330 V2.8 (Last Update: 2026-10-13): Vulnerabilities in the additional GNU/Linux subsystem of the SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP >= V3.1.0 and < V3.1.5",
-  "excerpt": "Multiple vulnerabilities have been identified in the additional GNU/Linux subsystem of the firmware version >= V3.1.0 and < V3.1.5 for the SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP (incl. SIPLUS variant). These GNU/Linux vulnerabilities have been externally identified. Siemens has released new versions for the affected products and recommends to update to the latest versions. SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP >= V3.1.0 and < V3.1.5 are no longer maintained and there won’t be any update to the CVE list anymore. Please update to the latest version. Note: This SSA advises vulnerabilities for…",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-14T21:44:15Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 45,
-   "category": "advisory",
-   "sectors": [
-    "manufacturing"
-   ],
-   "vendors": [
-    "Siemens",
-    "SIMATIC S7-1500"
-   ],
-   "summary": {
-    "en": "Siemens reports GNU/Linux subsystem vulnerabilities in SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP firmware V3.1.0 to V3.1.5, which is no longer maintained; updating to a newer version is advised.",
-    "nl": "Siemens meldt kwetsbaarheden in het GNU/Linux-subsysteem van de SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP firmware V3.1.0 tot V3.1.5, die niet meer wordt onderhouden; updaten naar een nieuwere versie wordt geadviseerd."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:30Z"
-  }
- },
- {
-  "id": "f075f01334f5",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-392859.html",
-  "title": "SSA-392859 V1.3 (Last Update: 2026-10-13): Local Arbitrary Code Execution Vulnerability in Siemens Engineering Platforms before V20",
-  "excerpt": "Affected products contain a local arbitrary code execution vulnerability that could allow an attacker to perform actions against the operation system of that environment. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fix versions and recommends countermeasures for products where fixes are not, or not yet available. Siemens has released products based on the Totally Integrated Automation Portal (TIA Portal) V20 which are not affected by CVE-2024-52051. See the chapter “Additional Information” below…",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-14T21:44:15Z",
-  "cves": [
-   "CVE-2024-52051"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 50,
-   "category": "advisory",
-   "sectors": [
-    "manufacturing"
-   ],
-   "vendors": [
-    "Siemens",
-    "TIA Portal"
-   ],
-   "summary": {
-    "en": "Siemens engineering platforms before V20 contain a local arbitrary code execution vulnerability affecting the operating system of the environment; updates and countermeasures are provided.",
-    "nl": "Siemens engineeringplatformen vóór V20 bevatten een lokale kwetsbaarheid voor willekeurige codeuitvoering die het besturingssysteem van de omgeving kan aantasten; updates en tegenmaatregelen zijn beschikbaar."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:30Z"
-  }
- },
- {
-  "id": "534612e9136a",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-390352.html",
-  "title": "SSA-390352 V1.0: Multiple Vulnerabilities in .NET Client Library for SIMATIC S7 Webserver API",
-  "excerpt": ".NET Client Library for SIMATIC S7 Webserver API contains multiple vulnerabilities that could allow an attacker to obtain sensitive information or write arbitrary files outside the intended download directory. Siemens has released a new version for .NET Client Library for SIMATIC S7 Webserver API and recommends to update to the latest version.",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-14T21:44:15Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 40,
-   "category": "advisory",
-   "sectors": [
-    "manufacturing"
-   ],
-   "vendors": [
-    "Siemens",
-    ".NET Client Library for SIMATIC S7 Webserver API"
-   ],
-   "summary": {
-    "en": "Siemens reports multiple vulnerabilities in the .NET Client Library for SIMATIC S7 Webserver API that could expose sensitive information or write files outside the download directory; a new version is available.",
-    "nl": "Siemens meldt meerdere kwetsbaarheden in de .NET Client Library voor de SIMATIC S7 Webserver API die gevoelige informatie kunnen blootleggen of bestanden buiten de downloadmap kunnen schrijven; een nieuwe versie is beschikbaar."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:30Z"
-  }
- },
- {
-  "id": "2ada5b999224",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-377139.html",
-  "title": "SSA-377139 V1.0: Path Traversal Vulnerabilities in Industrial Edge Device Kit",
-  "excerpt": "Users of Industrial Edge Devices are advised to consult the respective Security Advisories for their devices (for Siemens Industrial Edge devices see Additional Information). Industrial Edge Device Kit contains multiple path traversal vulnerabilities that could facilitate an authenticated remote attacker to access sensitive internal information. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens recommends specific countermeasures for products where fixes are not, or not yet available.",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-14T21:44:15Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 45,
-   "category": "advisory",
-   "sectors": [
-    "manufacturing"
-   ],
-   "vendors": [
-    "Siemens",
-    "Industrial Edge Device Kit"
-   ],
-   "summary": {
-    "en": "Industrial Edge Device Kit contains multiple path traversal vulnerabilities that could let an authenticated remote attacker access sensitive internal information; new versions are released.",
-    "nl": "Industrial Edge Device Kit bevat meerdere path traversal-kwetsbaarheden waarmee een geauthenticeerde externe aanvaller gevoelige interne informatie kan benaderen; nieuwe versies zijn uitgebracht."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:30Z"
-  }
- },
- {
-  "id": "0224bacba9e3",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-333035.html",
-  "title": "SSA-333035 V1.0: Multiple Vulnerabilities in APOGEE, TALON and Desigo PXC/PXM Products",
-  "excerpt": "The products listed below contain multiple vulnerabilities that could allow an attacker to cause a denial of service and potentially impact the availability of the affected device. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens recommends specific mitigations for products where fixes are not or not yet available.",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-14T21:44:15Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 50,
-   "category": "advisory",
-   "sectors": [
-    "building"
-   ],
-   "vendors": [
-    "Siemens",
-    "APOGEE",
-    "TALON",
-    "Desigo PXC/PXM"
-   ],
-   "summary": {
-    "en": "Multiple vulnerabilities in APOGEE, TALON and Desigo PXC/PXM building automation products could cause denial of service and impact device availability; fixes or mitigations are provided.",
-    "nl": "Meerdere kwetsbaarheden in APOGEE-, TALON- en Desigo PXC/PXM-gebouwautomatiseringsproducten kunnen denial of service veroorzaken en de beschikbaarheid van apparaten aantasten; fixes of mitigaties zijn beschikbaar."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:30Z"
-  }
- },
- {
-  "id": "578172bac43e",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-282044.html",
-  "title": "SSA-282044 V2.0 (Last Update: 2026-10-13): DLL Hijacking Vulnerability in Siemens Web Installer used by the Online Software Delivery",
-  "excerpt": "The installers used to install several Siemens products are affected by a DLL hijacking vulnerability. This could allow an attacker to execute arbitrary code when a legitimate user installs an application that uses the affected installer component. This vulnerability poses a risk only during setup and installation phase of the affected applications downloaded e.g. via OSD (Online Software Delivery). Siemens has released new versions for several affected products and recommends using the latest versions during setup and installation. Siemens is preparing further fix versions and recommends…",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-14T21:44:15Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 35,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Siemens",
-    "Siemens Web Installer"
-   ],
-   "summary": {
-    "en": "Siemens Web Installer used for Online Software Delivery is affected by DLL hijacking that could enable code execution during application setup; new versions are released.",
-    "nl": "De Siemens Web Installer voor Online Software Delivery is getroffen door DLL hijacking die codeuitvoering tijdens de installatie kan mogelijk maken; nieuwe versies zijn uitgebracht."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:30Z"
-  }
- },
- {
-  "id": "52086eff18b8",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-267056.html",
-  "title": "SSA-267056 V1.1 (Last Update: 2026-10-13): Multiple Vulnerabilities in LOGO! 8 BM Devices",
-  "excerpt": "LOGO! 8 BM (incl. SIPLUS variants) contains multiple vulnerabilities. These could allow an attacker to execute code remotely, put the device into a denial of service state, or change the behavior of the device. Siemens has released new versions for the affected products and recommends to update to the latest versions.",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-14T21:44:15Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 55,
-   "category": "advisory",
-   "sectors": [
-    "manufacturing"
-   ],
-   "vendors": [
-    "Siemens",
-    "LOGO! 8 BM"
-   ],
-   "summary": {
-    "en": "Siemens reports multiple LOGO! 8 BM vulnerabilities that could allow remote code execution, denial of service or altered device behavior; updated versions are released.",
-    "nl": "Siemens meldt meerdere kwetsbaarheden in LOGO! 8 BM die externe codeuitvoering, denial of service of gewijzigd apparaatgedrag mogelijk maken; bijgewerkte versies zijn uitgebracht."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:30Z"
-  }
- },
- {
-  "id": "0f88ca6393c2",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-265688.html",
-  "title": "SSA-265688 V2.3 (Last Update: 2026-10-13): Vulnerabilities in the additional GNU/Linux subsystem of the SIMATIC S7-1500 TM MFP V1.1",
-  "excerpt": "Multiple vulnerabilities have been identified in the additional GNU/Linux subsystem of the SIMATIC S7-1500 TM MFP V1.1. Siemens has released a new version for SIMATIC S7-1500 TM MFP - GNU/Linux subsystem and recommends to update to the latest version. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available. SIMATIC S7-1500 TM MFP V1.1 is no longer maintained and there won’t be any update to the CVE list anymore. Please update to the latest version. Note: This SSA advises vulnerabilities for firmware version V1.1 only; for…",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-14T21:44:15Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 40,
-   "category": "advisory",
-   "sectors": [
-    "manufacturing"
-   ],
-   "vendors": [
-    "Siemens",
-    "SIMATIC S7-1500 TM MFP"
-   ],
-   "summary": {
-    "en": "Multiple vulnerabilities were identified in the GNU/Linux subsystem of SIMATIC S7-1500 TM MFP V1.1, which is no longer maintained; a new version is available and updating is advised.",
-    "nl": "Meerdere kwetsbaarheden zijn gevonden in het GNU/Linux-subsysteem van SIMATIC S7-1500 TM MFP V1.1, dat niet meer wordt onderhouden; een nieuwe versie is beschikbaar en updaten wordt geadviseerd."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:30Z"
-  }
- },
- {
-  "id": "b9c30cc1219f",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-159454.html",
-  "title": "SSA-159454 V1.0: Hard-coded Key Vulnerability in SIMATIC IPCs",
-  "excerpt": "The products listed below contain a vulnerability that could allow an attacker to boot an operating system or UEFI application signed with that test key, bypassing UEFI Secure Boot protections even when Secure Boot is enabled. Siemens has released new versions for the affected products and recommends to update to the latest versions.",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-14T21:44:15Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 60,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Siemens",
-    "SIMATIC IPC"
-   ],
-   "summary": {
-    "en": "SIMATIC IPCs contain a hard-coded test key that allows booting operating systems or UEFI applications signed with it, bypassing Secure Boot even when enabled; updates are released.",
-    "nl": "SIMATIC IPC's bevatten een hard-coded testsleutel waarmee besturingssystemen of UEFI-toepassingen met die sleutel kunnen opstarten en Secure Boot wordt omzeild; updates zijn uitgebracht."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:30Z"
-  }
- },
- {
-  "id": "03825ea13e69",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-148322.html",
-  "title": "SSA-148322 V1.0: WibuKey Denial of Service Vulnerability in PSS(R)SINCAL",
-  "excerpt": "PSS(R)SINCAL uses WibuKey third-party product that contains an out-of-bounds write vulnerability. An attacker could exploit this vulnerability to cause a system crash, resulting in a denial-of-service condition. This affects PSS SINCAL only when configured to use the legacy WibuKey dongle license type. Siemens is actively preparing updates and recommends applicable mitigations for products where patches are currently unavailable.",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-14T21:44:15Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 55,
-   "category": "advisory",
-   "sectors": [
-    "energy"
-   ],
-   "vendors": [
-    "Siemens",
-    "WIBU-SYSTEMS"
-   ],
-   "summary": {
-    "en": "Siemens advisory SSA-148322 reports an out-of-bounds write in the WibuKey component of PSS SINCAL, allowing denial of service when the legacy dongle license type is used.",
-    "nl": "Siemens-advisory SSA-148322 meldt een out-of-bounds write in de WibuKey-component van PSS SINCAL, waardoor denial of service mogelijk is bij gebruik van het legacy dongle-licentietype."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:54Z"
-  }
- },
- {
-  "id": "9d69ad316714",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-127084.html",
-  "title": "SSA-127084 V1.1 (Last Update: 2026-10-13): Multiple Vulnerabilities in Fortigate NGFW before V7.6.7 on RUGGEDCOM APE1808 Devices",
-  "excerpt": "Fortinet has published information on vulnerabilities in FortiOS. This advisory lists the related Siemens Industrial products. Siemens recommends to contact customer support for additional information, and follow Fortinet advisory for workarounds and mitigation measures.",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-14T21:44:15Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 60,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Siemens",
-    "Fortinet",
-    "RUGGEDCOM"
-   ],
-   "summary": {
-    "en": "Siemens advisory SSA-127084 lists multiple FortiOS vulnerabilities affecting RUGGEDCOM APE1808 devices running Fortigate NGFW before V7.6.7, with Fortinet workarounds recommended.",
-    "nl": "Siemens-advisory SSA-127084 somt meerdere FortiOS-kwetsbaarheden op die RUGGEDCOM APE1808-apparaten met Fortigate NGFW vóór V7.6.7 raken; Fortinet-workarounds worden aanbevolen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:54Z"
-  }
- },
- {
-  "id": "97ace648d2f2",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-104023.html",
-  "title": "SSA-104023 V1.2 (Last Update: 2026-10-13): Multiple Vulnerabilities in Palo Alto Networks PAN-OS on RUGGEDCOM APE1808 Devices",
-  "excerpt": "Palo Alto Networks has published [1] information on vulnerabilities in PAN-OS. This advisory lists the related Siemens Industrial products affected by these vulnerabilities. Customers are advised to consult and implement the workarounds provided in Palo Alto Networks’ upstream security notifications. [1] https://security.paloaltonetworks.com/",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-14T21:44:15Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 60,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Siemens",
-    "Palo Alto Networks",
-    "RUGGEDCOM"
-   ],
-   "summary": {
-    "en": "Siemens advisory SSA-104023 lists PAN-OS vulnerabilities affecting RUGGEDCOM APE1808 devices, with customers referred to Palo Alto Networks workarounds.",
-    "nl": "Siemens-advisory SSA-104023 somt PAN-OS-kwetsbaarheden op die RUGGEDCOM APE1808-apparaten raken; klanten wordt verwezen naar de workarounds van Palo Alto Networks."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:54Z"
-  }
- },
- {
-  "id": "caab5c6e03de",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-099819.html",
-  "title": "SSA-099819 V1.0: Denial of Service Vulnerability in SENTRON 3NA COM Fuse",
-  "excerpt": "SENTRON 3NA COM Fuse contains a Denial-of-Service vulnerability. Improper handling of a network management message could allow an attacker to trigger a denial-of-service (DoS) condition. Successful exploitation may require the affected network to be re-established to restore normal operation.",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-14T21:44:15Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 45,
-   "category": "advisory",
-   "sectors": [
-    "energy"
-   ],
-   "vendors": [
-    "Siemens"
-   ],
-   "summary": {
-    "en": "Siemens advisory SSA-099819 reports a denial-of-service flaw in SENTRON 3NA COM Fuse caused by improper handling of network management messages, possibly requiring network re-establishment.",
-    "nl": "Siemens-advisory SSA-099819 meldt een denial-of-service-kwetsbaarheid in SENTRON 3NA COM Fuse door onjuiste verwerking van netwerkbeheerberichten; herstel kan vereisen dat het netwerk opnieuw wordt opgebouwd."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:54Z"
-  }
- },
- {
-  "id": "ed2d67e07580",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssb-091449.html",
-  "title": "SSB-091449 V1.0: SIMATIC S7 PLCs and Related Products: Per-Variable HMI/OPC UA/Web API Access Attributes Not Enforced on PG/HMI Communication",
-  "excerpt": "",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-14T21:44:15Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 70,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Siemens"
-   ],
-   "summary": {
-    "en": "Siemens security bulletin SSB-091449 reports that per-variable access attributes for HMI, OPC UA and Web API are not enforced on PG/HMI communication in SIMATIC S7 PLCs.",
-    "nl": "Siemens-beveiligingsbulletin SSB-091449 meldt dat toegangsattributen per variabele voor HMI, OPC UA en Web API niet worden afgedwongen in PG/HMI-communicatie van SIMATIC S7-PLC's."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:54Z"
-  }
- },
- {
-  "id": "60954788450e",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-082556.html",
-  "title": "SSA-082556 V1.7 (Last Update: 2026-10-13): Vulnerabilities in the additional GNU/Linux subsystem of the SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP V3.1.5",
-  "excerpt": "Multiple vulnerabilities have been identified in the additional GNU/Linux subsystem of the firmware version V3.1.5 for the SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP (incl. SIPLUS variant). Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available. SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP V3.1.5 is no longer maintained and there won’t be any update to the CVE list anymore. Please update to the latest version. Note: This…",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-14T21:44:15Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 60,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Siemens",
-    "SIMATIC"
-   ],
-   "summary": {
-    "en": "Siemens advisory SSA-082556 reports multiple vulnerabilities in the GNU/Linux subsystem of SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP firmware V3.1.5, which is no longer maintained.",
-    "nl": "Siemens-advisory SSA-082556 meldt meerdere kwetsbaarheden in het GNU/Linux-subsysteem van de firmware V3.1.5 van de SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP, die niet meer wordt onderhouden."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:54Z"
-  }
- },
- {
-  "id": "f2b7d644eeb7",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-055299.html",
-  "title": "SSA-055299 V1.0: Out-of-bounds Read Vulnerability in Capital Embedded AR Classic",
-  "excerpt": "The products listed below contain an out-of-bounds read vulnerability that could allow an attacker to cause abnormal product behavior, instability, or denial of service. Siemens has released a new version for Capital Embedded AR Classic R20-11 and recommends updating to the latest version. Siemens is preparing further fix versions and recommends specific countermeasures for products where fixes are not, or not yet available.",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-14T21:44:15Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 20,
-   "category": "advisory",
-   "sectors": [],
-   "vendors": [
-    "Siemens"
-   ],
-   "summary": {
-    "en": "Siemens advisory SSA-055299 reports an out-of-bounds read in Capital Embedded AR Classic, an automotive embedded software product, with a fixed version released for R20-11.",
-    "nl": "Siemens-advisory SSA-055299 meldt een out-of-bounds read in Capital Embedded AR Classic, een automotive embedded softwareproduct, waarvoor voor R20-11 een nieuwe versie is uitgebracht."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:54Z"
-  }
- },
- {
-  "id": "ead26fc1820f",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-019113.html",
-  "title": "SSA-019113 V1.2 (Last Update: 2026-10-13): Vulnerabilities in the additional GNU/Linux subsystem of the SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP V3.1.6",
-  "excerpt": "Multiple vulnerabilities have been identified in the additional GNU/Linux subsystem of the firmware version V3.1.6 for the SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP (incl. SIPLUS variant). Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fix versions and recommends specific countermeasures for products where fixes are not, or not yet available. SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP V3.1.6 is no longer maintained and there won’t be any update to the CVE list anymore. Please update to the latest…",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-14T21:44:15Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 60,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Siemens",
-    "SIMATIC"
-   ],
-   "summary": {
-    "en": "Siemens advisory SSA-019113 reports multiple vulnerabilities in the GNU/Linux subsystem of SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP firmware V3.1.6, which is no longer maintained.",
-    "nl": "Siemens-advisory SSA-019113 meldt meerdere kwetsbaarheden in het GNU/Linux-subsysteem van de firmware V3.1.6 van de SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP, die niet meer wordt onderhouden."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:54Z"
-  }
- },
- {
-  "id": "13e5d9ba4285",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-18",
-  "title": "ICSA-26-295-18: Siemens RUGGEDCOM APE1808 Devices",
-  "excerpt": "Nozomi Networks has published information on vulnerabilities in Nozomi Guardian/CMC. This advisory lists the related Siemens Industrial products affected by these vulnerabilities. Siemens recommends to contact customer support to receive patch and update information. Sectors: Critical Manufacturing, Transportation Systems, Energy, Healthcare and Public Health, Financial Services, Government Services and Facilities.",
-  "source_id": "cisa-ics",
-  "source": "CISA ICS Advisories",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-22T20:10:21Z",
-  "cves": [
-   "CVE-2026-33387",
-   "CVE-2026-33388",
-   "CVE-2026-33389",
-   "CVE-2026-33391",
-   "CVE-2026-33920"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 60,
-   "category": "advisory",
-   "sectors": [
-    "manufacturing",
-    "transport",
-    "energy",
-    "healthcare",
-    "government"
-   ],
-   "vendors": [
-    "Siemens",
-    "Nozomi Networks"
-   ],
-   "summary": {
-    "en": "Siemens RUGGEDCOM APE1808 devices are affected by Nozomi Guardian/CMC vulnerabilities; customers should contact support for patches.",
-    "nl": "Siemens RUGGEDCOM APE1808-apparaten worden getroffen door Nozomi Guardian/CMC-kwetsbaarheden; klanten moeten contact opnemen met support voor patches."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T20:10:52Z"
-  }
- },
- {
-  "id": "09796ea75480",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-17",
-  "title": "ICSA-26-295-17: Siemens Industrial Edge Devices",
-  "excerpt": "Siemens Industrial Edge Devices contain multiple path traversal vulnerabilities that could facilitate an authenticated remote attacker to access sensitive internal information. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available. Sectors: Critical Manufacturing, Transportation Systems, Energy, Healthcare and Public Health, Financial Services, Government Services and Facilities.",
-  "source_id": "cisa-ics",
-  "source": "CISA ICS Advisories",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-22T20:10:21Z",
-  "cves": [
-   "CVE-2026-44414",
-   "CVE-2026-44415"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 60,
-   "category": "advisory",
-   "sectors": [
-    "manufacturing",
-    "transport",
-    "energy",
-    "healthcare",
-    "government"
-   ],
-   "vendors": [
-    "Siemens"
-   ],
-   "summary": {
-    "en": "Siemens Industrial Edge devices contain multiple path traversal flaws letting authenticated remote attackers access sensitive internal information; updates are released for several products.",
-    "nl": "Siemens Industrial Edge-apparaten bevatten meerdere path traversal-kwetsbaarheden waarmee geauthenticeerde externe aanvallers gevoelige interne informatie kunnen inzien; updates zijn voor meerdere producten uitgebracht."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T20:10:52Z"
-  }
- },
- {
-  "id": "aff694591894",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-16",
-  "title": "ICSA-26-295-16: Siemens SIMATIC S7-1500 TM MFP",
-  "excerpt": "Multiple vulnerabilities have been identified in the additional GNU/Linux subsystem of the SIMATIC S7-1500 TM MFP V1.1.1. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available. Sectors: Critical Manufacturing, Transportation Systems, Energy, Healthcare and Public Health, Financial Services, Government Services and Facilities.",
-  "source_id": "cisa-ics",
-  "source": "CISA ICS Advisories",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-22T20:10:21Z",
-  "cves": [
-   "CVE-2023-52927",
-   "CVE-2023-53292",
-   "CVE-2023-54271",
-   "CVE-2024-26982",
-   "CVE-2024-36922",
-   "CVE-2024-40945",
-   "CVE-2024-47809",
-   "CVE-2024-49998",
-   "CVE-2024-53166",
-   "CVE-2024-56647",
-   "CVE-2024-56657",
-   "CVE-2024-56719"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 60,
-   "category": "advisory",
-   "sectors": [
-    "manufacturing",
-    "transport",
-    "energy",
-    "healthcare",
-    "government"
-   ],
-   "vendors": [
-    "Siemens"
-   ],
-   "summary": {
-    "en": "Multiple vulnerabilities were identified in the GNU/Linux subsystem of Siemens SIMATIC S7-1500 TM MFP V1.1.1; fixes are being prepared.",
-    "nl": "Meerdere kwetsbaarheden zijn gevonden in het GNU/Linux-subsysteem van Siemens SIMATIC S7-1500 TM MFP V1.1.1; fixes worden voorbereid."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T20:10:52Z"
-  }
- },
- {
-  "id": "39a43ed175db",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-15",
-  "title": "ICSA-26-295-15: Siemens RUGGEDCOM CROSSBOW Station Access Controller",
-  "excerpt": "RUGGEDCOM CROSSBOW Station Access Controller (SAC) contains multiple vulnerabilities in the integrated SQLite component that could allow an attacker to execute arbitrary code, cause a denial of service, or obtain sensitive information. Siemens has released a new version for RUGGEDCOM CROSSBOW Station Access Controller (SAC) and recommends to update to the latest version. Sectors: Critical Manufacturing, Transportation Systems, Energy, Healthcare and Public Health, Financial Services, Government Services and Facilities.",
-  "source_id": "cisa-ics",
-  "source": "CISA ICS Advisories",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-22T20:10:21Z",
-  "cves": [
-   "CVE-2025-6965",
-   "CVE-2025-70873",
-   "CVE-2025-71316",
-   "CVE-2026-11822",
-   "CVE-2026-11824"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 60,
-   "category": "advisory",
-   "sectors": [
-    "manufacturing",
-    "transport",
-    "energy",
-    "healthcare",
-    "government"
-   ],
-   "vendors": [
-    "Siemens"
-   ],
-   "summary": {
-    "en": "Siemens RUGGEDCOM CROSSBOW Station Access Controller has SQLite vulnerabilities enabling code execution, denial of service or information disclosure; a new version is available.",
-    "nl": "Siemens RUGGEDCOM CROSSBOW Station Access Controller bevat SQLite-kwetsbaarheden die codeuitvoering, denial of service of informatielekken mogelijk maken; een nieuwe versie is beschikbaar."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T20:10:52Z"
-  }
- },
- {
-  "id": "756f0f256ef2",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-14",
-  "title": "ICSA-26-295-14: Siemens SIMATIC S7 PLCs Web Server",
-  "excerpt": "SIMATIC S7-1500 devices contain multiple vulnerabilities in the web server that could allow an attacker to execute malicious code in an authorized user’s browser session and perform PLC operations within the scope of that user’s authorization. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available. Sectors: Critical Manufacturing, Transportation Systems, Energy, Healthcare and Public Health, Financial Services, Government Services and Facilities.",
-  "source_id": "cisa-ics",
-  "source": "CISA ICS Advisories",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-22T20:10:21Z",
-  "cves": [
-   "CVE-2026-63350",
-   "CVE-2026-63351",
-   "CVE-2026-63352",
-   "CVE-2026-63353",
-   "CVE-2026-63354",
-   "CVE-2026-63355",
-   "CVE-2026-63356",
-   "CVE-2026-63357"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 65,
-   "category": "advisory",
-   "sectors": [
-    "manufacturing",
-    "transport",
-    "energy",
-    "healthcare",
-    "government"
-   ],
-   "vendors": [
-    "Siemens"
-   ],
-   "summary": {
-    "en": "Flaws in the SIMATIC S7-1500 web server could let attackers run malicious code in a logged-in user's browser and perform PLC operations; fixes are in preparation.",
-    "nl": "Kwetsbaarheden in de webserver van SIMATIC S7-1500 kunnen aanvallers malicieuze code laten draaien in de browser van een ingelogde gebruiker en PLC-handelingen laten uitvoeren; fixes worden voorbereid."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T20:10:52Z"
-  }
- },
- {
-  "id": "66c18d23b2b5",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-13",
-  "title": "ICSA-26-295-13: Siemens WinCC",
-  "excerpt": "Multiple SIMATIC WinCC versions are affected by a database privilege escalation vulnerability that could allow an authenticated user with access to the database to execute commands on the underlying host system. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends mitigations for products where fixes are not or not yet available. Sectors: Critical Manufacturing, Transportation Systems, Energy, Healthcare and Public Health, Financial Services, Government Services and Facilities.",
-  "source_id": "cisa-ics",
-  "source": "CISA ICS Advisories",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-22T20:10:21Z",
-  "cves": [
-   "CVE-2026-59241"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 60,
-   "category": "advisory",
-   "sectors": [
-    "manufacturing",
-    "transport",
-    "energy",
-    "healthcare",
-    "government"
-   ],
-   "vendors": [
-    "Siemens"
-   ],
-   "summary": {
-    "en": "Multiple SIMATIC WinCC versions have a database privilege escalation flaw allowing authenticated users to execute commands on the host; updates are released.",
-    "nl": "Meerdere SIMATIC WinCC-versies hebben een privilege-escalatiekwetsbaarheid in de database waardoor geauthenticeerde gebruikers commando's op het host-systeem kunnen uitvoeren; updates zijn uitgebracht."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T20:10:52Z"
-  }
- },
- {
-  "id": "3d7a4b820165",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-12",
-  "title": "ICSA-26-295-12: Siemens RUGGEDCOM CROSSBOW",
-  "excerpt": "RUGGEDCOM CROSSBOW contains multiple vulnerabilities that could allow an attacker to execute arbitrary SQL commands on the underlying database, retrieve sensitive administrative credentials, escalate privileges, and perform unauthorized operations such as modifying system configurations or causing a denial of service. Siemens has released a new version for RUGGEDCOM CROSSBOW and recommends to update to the latest version. Sectors: Critical Manufacturing, Transportation Systems, Energy, Healthcare and Public Health, Financial Services, Government Services and Facilities.",
-  "source_id": "cisa-ics",
-  "source": "CISA ICS Advisories",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-22T20:10:21Z",
-  "cves": [
-   "CVE-2026-89196",
-   "CVE-2026-89197",
-   "CVE-2026-89198",
-   "CVE-2026-89199",
-   "CVE-2026-89200",
-   "CVE-2026-89201",
-   "CVE-2026-89202",
-   "CVE-2026-89203",
-   "CVE-2026-89204",
-   "CVE-2026-89205",
-   "CVE-2026-89206"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 65,
-   "category": "advisory",
-   "sectors": [
-    "manufacturing",
-    "transport",
-    "energy",
-    "healthcare",
-    "government"
-   ],
-   "vendors": [
-    "Siemens"
-   ],
-   "summary": {
-    "en": "RUGGEDCOM CROSSBOW contains multiple vulnerabilities enabling SQL command execution, credential theft and privilege escalation; a new version is available.",
-    "nl": "RUGGEDCOM CROSSBOW bevat meerdere kwetsbaarheden die SQL-commando's, diefstal van beheerdersgegevens en privilege-escalatie mogelijk maken; een nieuwe versie is beschikbaar."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T20:10:52Z"
-  }
- },
- {
-  "id": "97dcd5420c36",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-11",
-  "title": "ICSA-26-295-11: Siemens SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP",
-  "excerpt": "Multiple vulnerabilities have been identified in the additional GNU/Linux subsystem of the firmware version V3.1.7 for the SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP (incl. SIPLUS variant). Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available. Sectors: Critical Manufacturing, Transportation Systems, Energy, Healthcare and Public Health, Financial Services, Government Services and Facilities.",
-  "source_id": "cisa-ics",
-  "source": "CISA ICS Advisories",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-22T20:10:21Z",
-  "cves": [
-   "CVE-2021-41617",
-   "CVE-2023-28531",
-   "CVE-2023-51384",
-   "CVE-2023-52927",
-   "CVE-2023-53292",
-   "CVE-2024-26783",
-   "CVE-2024-27056",
-   "CVE-2024-28956",
-   "CVE-2024-36903",
-   "CVE-2024-36927",
-   "CVE-2024-42079",
-   "CVE-2024-46786"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 70,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Siemens"
-   ],
-   "summary": {
-    "en": "Siemens reports multiple vulnerabilities in the GNU/Linux subsystem of firmware V3.1.7 for SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP, with fixes or mitigations provided.",
-    "nl": "Siemens meldt meerdere kwetsbaarheden in het GNU/Linux-subsysteem van firmware V3.1.7 voor de SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP, met fixes of mitigaties."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T20:11:03Z"
-  }
- },
- {
-  "id": "84438531ba3c",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-10",
-  "title": "ICSA-26-295-10: Siemens SIMATIC S7 Webserver API",
-  "excerpt": ".NET Client Library for SIMATIC S7 Webserver API contains multiple vulnerabilities that could allow an attacker to obtain sensitive information or write arbitrary files outside the intended download directory. Siemens has released a new version for .NET Client Library for SIMATIC S7 Webserver API and recommends to update to the latest version. Sectors: Critical Manufacturing, Transportation Systems, Energy, Healthcare and Public Health, Financial Services, Government Services and Facilities.",
-  "source_id": "cisa-ics",
-  "source": "CISA ICS Advisories",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-22T20:10:22Z",
-  "cves": [
-   "CVE-2026-85114",
-   "CVE-2026-85115"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 60,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Siemens"
-   ],
-   "summary": {
-    "en": "Siemens reports vulnerabilities in the .NET Client Library for SIMATIC S7 Webserver API that could expose sensitive information or allow arbitrary file writes, and released a new version.",
-    "nl": "Siemens meldt kwetsbaarheden in de .NET Client Library voor de SIMATIC S7 Webserver API die gevoelige informatie kunnen blootleggen of willekeurig bestanden kunnen schrijven, en heeft een nieuwe versie uitgebracht."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T20:11:03Z"
-  }
- },
- {
-  "id": "c12acac589a0",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-09",
-  "title": "ICSA-26-295-09: Siemens Industrial Edge Device Kit",
-  "excerpt": "Users of Industrial Edge Devices are advised to consult the respective Security Advisories for their devices (for Siemens Industrial Edge devices see Additional Information). Industrial Edge Device Kit contains multiple path traversal vulnerabilities that could facilitate an authenticated remote attacker to access sensitive internal information. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens recommends specific countermeasures for products where fixes are not, or not yet available. Sectors: Critical Manufacturing…",
-  "source_id": "cisa-ics",
-  "source": "CISA ICS Advisories",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-22T20:10:22Z",
-  "cves": [
-   "CVE-2026-44414",
-   "CVE-2026-44415"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 55,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Siemens"
-   ],
-   "summary": {
-    "en": "Siemens reports path traversal vulnerabilities in its Industrial Edge Device Kit that could let an authenticated remote attacker access sensitive internal information, with new versions released.",
-    "nl": "Siemens meldt path traversal-kwetsbaarheden in de Industrial Edge Device Kit waardoor een geauthenticeerde externe aanvaller gevoelige interne informatie kan benaderen, en er zijn nieuwe versies uitgebracht."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T20:11:03Z"
-  }
- },
- {
-  "id": "5251b41876d0",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-08",
-  "title": "ICSA-26-295-08: Siemens APOGEE, TALON and Desigo PXC/PXM Products",
-  "excerpt": "The products listed below contain multiple vulnerabilities that could allow an attacker to cause a denial of service and potentially impact the availability of the affected device. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens recommends specific mitigations for products where fixes are not or not yet available. Sectors: Critical Manufacturing, Transportation Systems, Energy, Healthcare and Public Health, Financial Services, Government Services and Facilities.",
-  "source_id": "cisa-ics",
-  "source": "CISA ICS Advisories",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-22T20:10:22Z",
-  "cves": [
-   "CVE-2026-89208",
-   "CVE-2026-102073",
-   "CVE-2026-102074",
-   "CVE-2026-102075",
-   "CVE-2026-102076"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 60,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Siemens"
-   ],
-   "summary": {
-    "en": "Siemens APOGEE, TALON and Desigo PXC/PXM products contain multiple vulnerabilities enabling denial of service, with new versions released for some and mitigations for others.",
-    "nl": "Producten van Siemens APOGEE, TALON en Desigo PXC/PXM bevatten meerdere kwetsbaarheden die denial of service mogelijk maken, met nieuwe versies voor sommige en mitigaties voor andere."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T20:11:03Z"
-  }
- },
- {
-  "id": "4b6fb15e830f",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-07",
-  "title": "ICSA-26-295-07: Siemens SIMATIC IPCs",
-  "excerpt": "The products listed below contain a vulnerability that could allow an attacker to boot an operating system or UEFI application signed with that test key, bypassing UEFI Secure Boot protections even when Secure Boot is enabled. Siemens has released new versions for the affected products and recommends to update to the latest versions. Sectors: Critical Manufacturing, Transportation Systems, Energy, Healthcare and Public Health, Financial Services, Government Services and Facilities.",
-  "source_id": "cisa-ics",
-  "source": "CISA ICS Advisories",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-22T20:10:22Z",
-  "cves": [
-   "CVE-2026-72895"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 65,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Siemens"
-   ],
-   "summary": {
-    "en": "A vulnerability in SIMATIC IPCs allows booting code signed with a test key, bypassing UEFI Secure Boot even when enabled. Siemens released new versions for affected products.",
-    "nl": "Een kwetsbaarheid in SIMATIC IPC's maakt het mogelijk code te starten die is ondertekend met een testsleutel, waardoor UEFI Secure Boot wordt omzeild ook als deze is ingeschakeld. Siemens heeft nieuwe versies uitgebracht."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T20:11:03Z"
-  }
- },
- {
-  "id": "3697cdd759a3",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-06",
-  "title": "ICSA-26-295-06: Siemens PSS(R)SINCAL",
-  "excerpt": "PSS(R)SINCAL uses WibuKey third-party product that contains an out-of-bounds write vulnerability. An attacker could exploit this vulnerability to cause a system crash, resulting in a denial-of-service condition. This affects PSS SINCAL only when configured to use the legacy WibuKey dongle license type. Siemens is actively preparing updates and recommends applicable mitigations for products where patches are currently unavailable. Sectors: Critical Manufacturing, Transportation Systems, Energy, Healthcare and Public Health, Financial Services, Government Services and Facilities.",
-  "source_id": "cisa-ics",
-  "source": "CISA ICS Advisories",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-22T20:10:22Z",
-  "cves": [
-   "CVE-2026-84854"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 45,
-   "category": "advisory",
-   "sectors": [
-    "energy",
-    "cross_sector"
-   ],
-   "vendors": [
-    "Siemens"
-   ],
-   "summary": {
-    "en": "PSS SINCAL uses a WibuKey component with an out-of-bounds write flaw that can crash the system when the legacy dongle license type is configured. Siemens is preparing updates.",
-    "nl": "PSS SINCAL gebruikt een WibuKey-component met een out-of-bounds write-fout die het systeem kan laten crashen bij gebruik van het verouderde dongle-licentietype. Siemens bereidt updates voor."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T20:11:03Z"
-  }
- },
- {
-  "id": "ea68190f530c",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-05",
-  "title": "ICSA-26-295-05: Siemens SENTRON 3NA COM Fuse",
-  "excerpt": "SENTRON 3NA COM Fuse contains a Denial-of-Service vulnerability. Improper handling of a network management message could allow an attacker to trigger a denial-of-service (DoS) condition. Successful exploitation may require the affected network to be re-established to restore normal operation. Sectors: Critical Manufacturing, Transportation Systems, Energy, Healthcare and Public Health, Financial Services, Government Services and Facilities.",
-  "source_id": "cisa-ics",
-  "source": "CISA ICS Advisories",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-22T20:10:22Z",
-  "cves": [
-   "CVE-2024-7322"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 50,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Siemens"
-   ],
-   "summary": {
-    "en": "SENTRON 3NA COM Fuse contains a denial-of-service flaw triggered by improper handling of a network management message, which may require network re-establishment to recover.",
-    "nl": "SENTRON 3NA COM Fuse bevat een denial-of-service-fout veroorzaakt door onjuist verwerken van een netwerkbeheerbericht, waarvoor herstel van het netwerk nodig kan zijn."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T20:11:03Z"
-  }
- },
- {
-  "id": "816c61506309",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-04",
-  "title": "ICSA-26-295-04: Siemens Capital Embedded AR Classic",
-  "excerpt": "The products listed below contain an out-of-bounds read vulnerability that could allow an attacker to cause abnormal product behavior, instability, or denial of service. Siemens has released a new version for Capital Embedded AR Classic R20-11 and recommends updating to the latest version. Siemens is preparing further fix versions and recommends specific countermeasures for products where fixes are not, or not yet available. Sectors: Critical Manufacturing, Transportation Systems, Energy, Healthcare and Public Health, Financial Services, Government Services and Facilities.",
-  "source_id": "cisa-ics",
-  "source": "CISA ICS Advisories",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-22T20:10:22Z",
-  "cves": [
-   "CVE-2026-89208"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 40,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Siemens"
-   ],
-   "summary": {
-    "en": "Siemens Capital Embedded AR Classic contains an out-of-bounds read vulnerability that could cause instability or denial of service. A new version is available for R20-11 and further fixes are planned.",
-    "nl": "Siemens Capital Embedded AR Classic bevat een out-of-bounds read-kwetsbaarheid die instabiliteit of denial of service kan veroorzaken. Voor R20-11 is een nieuwe versie beschikbaar en verdere fixes zijn gepland."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T20:11:03Z"
-  }
- },
- {
-  "id": "4630f745db1c",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-02",
-  "title": "ICSA-26-295-02: Siemens Industrial Edge App Publisher",
-  "excerpt": "The Industrial Edge App Publisher contains a vulnerability chain involving improper certificate validation and the rendering of unescaped data from backend responses. These issues can be combined to allow an attacker on the network to impersonate the management server and execute arbitrary code (RCE) on the local machine through Node.js integration. Siemens has released an update for the Industrial Edge App Publisher and recommends to update to the latest version. Sectors: Critical Manufacturing, Transportation Systems, Energy, Healthcare and Public Health, Financial Services, Government…",
-  "source_id": "cisa-ics",
-  "source": "CISA ICS Advisories",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-10-22T20:10:22Z",
-  "cves": [
-   "CVE-2026-78556",
-   "CVE-2026-78557"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 75,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Siemens"
-   ],
-   "summary": {
-    "en": "Siemens Industrial Edge App Publisher has a vulnerability chain of improper certificate validation and unescaped data rendering that could allow remote code execution. An update is available.",
-    "nl": "De Siemens Industrial Edge App Publisher heeft een kwetsbaarheidsketen van onjuiste certificaatvalidatie en ongeëscapete datarendering die remote code execution mogelijk maakt. Er is een update beschikbaar."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T20:11:03Z"
-  }
- },
- {
-  "id": "e6df5033e4c8",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-02",
-  "title": "ICSA-26-321-02: Siemens .NET Client Library for SIMATIC S7 Webserver API",
-  "excerpt": ".NET Client Library for SIMATIC S7 Webserver API contains multiple vulnerabilities that could allow an attacker to obtain sensitive information or write arbitrary files outside the intended download directory. Siemens has released a new version for .NET Client Library for SIMATIC S7 Webserver API and recommends to update to the latest version. Sectors: Critical Manufacturing.",
-  "source_id": "cisa-ics",
-  "source": "CISA ICS Advisories",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-13T00:00:00Z",
-  "fetched": "2026-11-17T22:54:52Z",
-  "cves": [
-   "CVE-2026-85114",
-   "CVE-2026-85115"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 40,
-   "category": "advisory",
-   "sectors": [
-    "manufacturing"
-   ],
-   "vendors": [
-    "Siemens",
-    ".NET Client Library for SIMATIC S7 Webserver API"
-   ],
-   "summary": {
-    "en": "Siemens advisory reports multiple vulnerabilities in the .NET Client Library for SIMATIC S7 Webserver API that could expose sensitive information or allow writing arbitrary files; an update is available.",
-    "nl": "Siemens-advisory meldt meerdere kwetsbaarheden in de .NET Client Library voor de SIMATIC S7 Webserver API die gevoelige informatie kunnen blootstellen of willekeurige bestanden kunnen laten schrijven; een update is beschikbaar."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-17T22:55:28Z"
-  }
- },
- {
-  "id": "6e33620606a0",
-  "url": "https://thehackernews.com/2026/10/weekly-recap-helpdesk-0-days-rogue.html",
-  "title": "⚡ Weekly Recap: Helpdesk 0-Days, Rogue Certs, ShinyHunters Arrest, AI-Fooling Malware and More",
-  "excerpt": "Some meetings last longer than it took attackers to jump on a newly disclosed security flaw this week. Within hours, they were already testing it. That's not much time to read the warning, let alone do something about it. But speed is only part of the problem. A secure connection didn't always mean a safe destination. People offering to fix a ransomware mess had questions to answer themselves.",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-12T15:16:26Z",
-  "fetched": "2026-10-14T21:44:16Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "The Hacker News weekly recap covers several general cybersecurity stories, including rapid exploitation of a new flaw and ransomware-related incidents.",
-    "nl": "De wekelijkse samenvatting van The Hacker News behandelt diverse algemene cybersecuritynieuws, waaronder snelle exploitatie van een nieuwe kwetsbaarheid en ransomware-incidenten."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:54Z"
-  }
- },
- {
-  "id": "dc18681987fe",
-  "url": "https://security.nl/posting/957217/Distributiecentra+Albert+Heijn+liggen+stil+door+cybersecurity-incident?channel=rss",
-  "title": "Distributiecentra Albert Heijn liggen stil door cybersecurity-incident",
-  "excerpt": "Meerdere distributiecentra van Albert Heijn liggen stil door het cybersecurity-incident dat ook de website, bezorging, ...",
-  "source_id": "securitynl",
-  "source": "Security.NL",
-  "lang": "nl",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-12T15:01:00Z",
-  "fetched": "2026-10-14T21:44:16Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 45,
-   "category": "incident",
-   "sectors": [
-    "food"
-   ],
-   "vendors": [],
-   "summary": {
-    "en": "Several Albert Heijn distribution centres are offline due to a cybersecurity incident that also affects the website and deliveries.",
-    "nl": "Meerdere distributiecentra van Albert Heijn liggen stil door een cybersecurity-incident dat ook de website en bezorging treft."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:54Z"
-  },
-  "title_en": "Albert Heijn distribution centers at a standstill due to cybersecurity incident"
- },
- {
-  "id": "7008f7282a14",
-  "url": "https://security.nl/posting/957175/Koelsystemen+Franse+supermarkten+getroffen+door+cyberaanval?channel=rss",
-  "title": "Koelsystemen Franse supermarkten getroffen door cyberaanval",
-  "excerpt": "Koelsystemen van Franse supermarkten zijn getroffen door een cyberaanval, waarbij de aanvallers de temperatuur van de ...",
-  "source_id": "securitynl",
-  "source": "Security.NL",
-  "lang": "nl",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-12T13:11:00Z",
-  "fetched": "2026-10-14T21:44:16Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 60,
-   "category": "incident",
-   "sectors": [
-    "food"
-   ],
-   "vendors": [],
-   "summary": {
-    "en": "Cooling systems of French supermarkets were hit by a cyberattack in which attackers targeted temperature settings.",
-    "nl": "Koelsystemen van Franse supermarkten zijn getroffen door een cyberaanval waarbij de aanvallers de temperatuurinstellingen doelwit maakten."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:54Z"
-  },
-  "title_en": "Cooling systems of French supermarkets hit by cyberattack"
- },
- {
-  "id": "aee2968c039d",
-  "url": "https://security.nl/posting/957169/Turkije+introduceert+leeftijdsgrens+van+15+jaar+voor+social+media?channel=rss",
-  "title": "Turkije introduceert leeftijdsgrens van 15 jaar voor social media",
-  "excerpt": "De Turkse autoriteiten hebben een leeftijdsgrens van 15 jaar aangekondigd voor het gebruik van social media. Gebruikers onder ...",
-  "source_id": "securitynl",
-  "source": "Security.NL",
-  "lang": "nl",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-12T12:35:00Z",
-  "fetched": "2026-10-14T21:44:16Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 0,
-   "category": "regulation",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Turkish authorities announced a 15-year minimum age requirement for social media use.",
-    "nl": "De Turkse autoriteiten hebben een minimumleeftijd van 15 jaar aangekondigd voor het gebruik van social media."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:54Z"
-  }
- },
- {
-  "id": "70677738fe32",
-  "url": "https://www.ncsc.gov.uk/blogs/help-ncsc-understand-how-organisations-approach-external-attack-surface-risk",
-  "title": "Help the NCSC understand how organisations approach external attack surface risk",
-  "excerpt": "We're looking to hear from people involved in evaluating, selecting or adopting EASM.",
-  "source_id": "ncsc-uk",
-  "source": "NCSC-UK",
-  "lang": "en",
-  "kind": "guidance",
-  "focus": "broad",
-  "published": "2026-10-12T12:00:00Z",
-  "fetched": "2026-10-19T09:38:18Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "NCSC asks organisations to share how they evaluate and adopt external attack surface management tools.",
-    "nl": "Het NCSC vraagt organisaties te delen hoe zij externe attack surface management-tools beoordelen en gebruiken."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-19T09:38:40Z"
-  }
- },
- {
-  "id": "172b933e4740",
-  "url": "https://thehackernews.com/2026/10/bring-your-own-agent-your-employees.html",
-  "title": "Bring Your Own Agent: Your Employees' Assistants Are Already Logged In",
-  "excerpt": "The personal AI agents rollout is going about as smoothly as expected: Amazon now blocks Meta's Muse because it doesn't identify itself as a bot while browsing; Instinct keeps raising privacy concerns; and the horror stories from pretty much every personal AI agent keep piling up. Regardless, the tech world is mesmerized by the capabilities and potential of these services. Less than a year",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-12T11:55:00Z",
-  "fetched": "2026-10-14T21:44:16Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "An article discusses privacy and security concerns around personal AI agents, including Amazon blocking Meta's Muse while browsing.",
-    "nl": "Een artikel bespreekt privacy- en beveiligingszorgen rond persoonlijke AI-agents, waaronder het blokkeren van Meta's Muse door Amazon tijdens browsen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:54Z"
-  }
- },
- {
-  "id": "c758951ef983",
-  "url": "https://security.nl/posting/957157/Ledger+ontdekt+verborgen+chip+in+cryptowallet+van+bestolen+klant?channel=rss",
-  "title": "Ledger ontdekt verborgen chip in cryptowallet van bestolen klant",
-  "excerpt": "Ledger heeft in de cryptowallet van een bestolen klant een verborgen chip aangetroffen, zo laat het bedrijf via X weten. De ...",
-  "source_id": "securitynl",
-  "source": "Security.NL",
-  "lang": "nl",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-12T11:52:17Z",
-  "fetched": "2026-10-14T21:44:16Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Ledger reports finding a hidden chip in the cryptowallet of a customer who suffered theft.",
-    "nl": "Ledger meldt een verborgen chip te hebben aangetroffen in de cryptowallet van een klant die is bestolen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:54Z"
-  }
- },
- {
-  "id": "0edcf3f05234",
-  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0413",
-  "title": "NCSC-2026-0413 [1.01] [M/H] Kwetsbaarheden verholpen in HPE Networking AOS-Switch",
-  "excerpt": "HPE Networking, onder andere bekend als HPE Aruba Networking, heeft meerdere kwetsbaarheden verholpen in de HPE Networking AOS-Switch (AOS-S). De kwetsbaarheden bevinden zich onder andere in de management interface en API van AOS-S. 6 van de verholpen kwetsbaarheden hebben een CVSS-score van 9 tot 9.8. De kwetsbaarheden met kenmerk CVE-2026-76742 en CVE-2026-76743 hebben een CVSS-score van 9.8. De kwetsbaarheden bevinden zich in de managementinterface van AOS-S en maken het mogelijk voor een niet-geauthenticeerde externe aanvaller om authenticatiecontroles te omzeilen en toegang te verkrijgen…",
-  "source_id": "ncsc-nl",
-  "source": "NCSC-NL Advisories",
-  "lang": "nl",
-  "kind": "advisory",
-  "focus": "broad",
-  "published": "2026-10-12T11:47:08Z",
-  "fetched": "2026-10-14T21:44:16Z",
-  "cves": [
-   "CVE-2026-76742",
-   "CVE-2026-76743"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 30,
-   "category": "advisory",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "NCSC-NL reports HPE fixed multiple vulnerabilities in AOS-Switch, including CVE-2026-76742 and CVE-2026-76743 rated CVSS 9.8.",
-    "nl": "Het NCSC-NL meldt dat HPE meerdere kwetsbaarheden in AOS-Switch heeft verholpen, waaronder CVE-2026-76742 en CVE-2026-76743 met CVSS 9.8."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:54Z"
-  }
- },
- {
-  "id": "0f0726687e21",
-  "url": "https://industrialcyber.co/news/stormshield-appoints-christophe-canguilhem-as-president-and-ceo-succeeding-pierre-yves-hentzen",
-  "title": "Stormshield appoints Christophe Canguilhem as president and CEO, succeeding Pierre-Yves Hentzen",
-  "excerpt": "Stormshield, a European player in sovereign cybersecurity, announced that Christophe Canguilhem will succeed Pierre-Yves Hentzen as the company’s...",
-  "source_id": "industrialcyber",
-  "source": "Industrial Cyber",
-  "lang": "en",
-  "kind": "news",
-  "focus": "ot",
-  "published": "2026-10-12T11:30:20Z",
-  "fetched": "2026-10-14T21:44:17Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 10,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Stormshield announced Christophe Canguilhem will succeed Pierre-Yves Hentzen as president and CEO.",
-    "nl": "Stormshield heeft aangekondigd dat Christophe Canguilhem Pierre-Yves Hentzen opvolgt als president en CEO."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:54Z"
-  }
- },
- {
-  "id": "7be825a80966",
-  "url": "https://thehackernews.com/2026/10/ledger-finds-unauthorized-hardware.html",
-  "title": "Ledger Finds Unauthorized Hardware Implant in CryptoBilis-Sold Wallet Amid Fund Theft Reports",
-  "excerpt": "Cryptocurrency hardware maker Ledger has temporarily paused sales of its products via CryptoBilis following reports of stolen funds linked to devices sold by the reseller. On Friday, the company said it was investigating reports of loss of funds from users in Southeast Asia who had purchased products from CryptoBilis. The incident is said to have resulted in losses totaling more than $86",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-12T11:21:48Z",
-  "fetched": "2026-10-14T21:44:16Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Ledger temporarily paused sales via CryptoBilis after reports of stolen funds linked to a hardware implant in sold wallets.",
-    "nl": "Ledger heeft de verkoop via CryptoBilis tijdelijk stilgelegd na meldingen van gestolen geld gekoppeld aan een hardware-implantaat in verkochte wallets."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:54Z"
-  }
- },
- {
-  "id": "8e324f9d462f",
-  "url": "https://security.nl/posting/957154/Europol+waarschuwt%3A+%27Quantumcomputers+gevaar+voor+cryptowallets%27?channel=rss",
-  "title": "Europol waarschuwt: 'Quantumcomputers gevaar voor cryptowallets'",
-  "excerpt": "Quantumcomputers zijn een gevaar voor cryptowallets en kunnen als er geen maatregelen worden getroffen voor diefstal van ...",
-  "source_id": "securitynl",
-  "source": "Security.NL",
-  "lang": "nl",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-12T11:18:05Z",
-  "fetched": "2026-10-14T21:44:16Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "threat",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Europol warns that quantum computers could threaten cryptowallets if no mitigation measures are taken.",
-    "nl": "Europol waarschuwt dat quantumcomputers een bedreiging vormen voor cryptowallets als er geen maatregelen worden genomen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:54Z"
-  }
- },
- {
-  "id": "5124492cfbfb",
-  "url": "https://thehackernews.com/2026/10/critical-sonicwall-sma-1000-flaw.html",
-  "title": "Critical SonicWall SMA 1000 Flaw Targeted in 135 Exploitation Attempts After Patch",
-  "excerpt": "Threat actors have been observed exploiting a recently disclosed critical security flaw in SonicWall Secure Mobile Access (SMA) 1000 appliances within days of public disclosure. The vulnerability, tracked as CVE-2026-102255 (CVSS score: 10.0), is a case of pre-authenticated server-side request forgery (SSRF) that could allow a remote attacker \"to direct the appliance to issue requests on their",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-12T10:36:56Z",
-  "fetched": "2026-10-14T21:44:16Z",
-  "cves": [
-   "CVE-2026-102255"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 30,
-   "category": "threat",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Threat actors exploit critical CVE-2026-102255 in SonicWall SMA 1000 appliances within days of disclosure, with 135 exploitation attempts reported.",
-    "nl": "Dreigingsactoren maken binnen enkele dagen na publicatie misbruik van kritieke CVE-2026-102255 in SonicWall SMA 1000-apparaten; er zijn 135 exploitatiepogingen gemeld."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:10:54Z"
   }
  }
 ]
