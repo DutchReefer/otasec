@@ -1,0 +1,143 @@
+{
+ "date": "2026-12-12",
+ "published": "2026-12-12T19:49:45Z",
+ "model": "claude-sonnet-5-5",
+ "item_count": 5,
+ "i18n": {
+  "en": {
+   "title": "",
+   "intro": "A quiet day for OT news: a serious cyberattack forces the Czech Interior Ministry offline, and Janitza power meters get a firmware advisory. Guidance and market items round out the briefing."
+  },
+  "nl": {
+   "title": "",
+   "intro": "Een rustige dag in OT-nieuws: een zware cyberaanval legt de IT van het Tsjechische ministerie van Binnenlandse Zaken plat en er is een firmware-advisory voor Janitza-energiemeters. Verder aandacht voor richtlijnen en nieuwe producten."
+  }
+ },
+ "stories": [
+  {
+   "sources": [
+    {
+     "id": "00e116a9e471",
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+     "title": "Czech government shuts down IT systems to contain cyberattack"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Czech Interior Ministry takes IT systems offline after cyberattack",
+     "summary": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution. The attack was described as \"very serious and powerful\". No further technical details are given in the report.",
+     "takeaway": "Check that your incident response plan covers isolating IT from OT quickly, and watch for government guidance if you operate in or serve Czechia."
+    },
+    "nl": {
+     "heading": "Tsjechisch ministerie van Binnenlandse Zaken zet IT uit na cyberaanval",
+     "summary": "Het ministerie van Binnenlandse Zaken in Tsjechië heeft zijn IT-systemen uit voorzorg offline gehaald. De aanval werd omschreven als \"very serious and powerful\". Het bericht geeft verder geen technische details.",
+     "takeaway": "Controleer of uw incidentresponsplan voorziet in het snel scheiden van IT en OT, en volg overheidsberichtgeving als u in Tsjechië actief bent of daar klanten bedient."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "6e27ce156998",
+     "name": "CERT@VDE Advisories",
+     "url": "https://certvde.com/en/advisories/VDE-2026-106/",
+     "title": "Janitza: Unauthenticated configuration writes and unsigned firmware updates in UMG 500 and 600 series PRO devices"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Update: Janitza UMG PRO advisory details unauthenticated config writes and unsigned firmware",
+     "summary": "Advisory VDE-2026-106 covers Janitza UMG 512-PRO, UMG 509-PRO, UMG 605-PRO and UMG 604-PRO devices in the energy sector. They allow unauthenticated configuration writes and have insufficient firmware authenticity verification. The issues may be chained to install and run attacker-controlled firmware.",
+     "takeaway": "Identify any UMG PRO meters in your network, restrict access to them through segmentation, and follow the vendor's remediation guidance."
+    },
+    "nl": {
+     "heading": "Update: Janitza UMG PRO-advisory beschrijft ongeauthenticeerde configuratiewijzigingen en niet-ondertekende firmware",
+     "summary": "Advisory VDE-2026-106 betreft de Janitza UMG 512-PRO, UMG 509-PRO, UMG 605-PRO en UMG 604-PRO in de energiesector. De apparaten staan ongeauthenticeerde configuratiewijzigingen toe en controleren de echtheid van firmware onvoldoende. Door de kwetsbaarheden te combineren kan mogelijk door een aanvaller gecontroleerde firmware worden geïnstalleerd en uitgevoerd.",
+     "takeaway": "Breng UMG PRO-meters in uw netwerk in kaart, beperk de toegang via segmentatie en volg de maatregelen van de leverancier."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "b98ba5d78e5f",
+     "name": "Kaspersky ICS CERT",
+     "url": "https://ics-cert.kaspersky.com/publications/reports/2026/12/10/a-brief-overview-of-the-main-incidents-in-industrial-cybersecurity-q3-2026/",
+     "title": "A brief overview of the main incidents in industrial cybersecurity. Q3 2026"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Kaspersky ICS CERT Q3 2026 overview: US water utilities still pay for underinvestment",
+     "summary": "Kaspersky ICS CERT published its overview of the main industrial cybersecurity incidents in Q3 2026. The excerpt highlights that US water utilities continue to pay the price for their reluctance to invest in cybersecurity.",
+     "takeaway": "Use the quarterly incident review to benchmark your own basic controls, especially in water and other under-resourced sectors."
+    },
+    "nl": {
+     "heading": "Kaspersky ICS CERT Q3 2026-overzicht: Amerikaanse watersector betaalt nog steeds voor onderinvestering",
+     "summary": "Kaspersky ICS CERT heeft zijn overzicht van de belangrijkste incidenten in industriële cybersecurity over Q3 2026 gepubliceerd. Uit het fragment blijkt dat Amerikaanse watervoorzieners nog steeds de prijs betalen voor hun terughoudendheid om in cybersecurity te investeren.",
+     "takeaway": "Gebruik het kwartaaloverzicht om uw eigen basismaatregelen te toetsen, zeker in de watersector en andere sectoren met beperkte middelen."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "902690aee915",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/nist/nist-unveils-si-rmf-2-0-draft-to-strengthen-lifecycle-risk-management-through-governance-testing-and-monitoring/",
+     "title": "NIST unveils SI RMF 2.0 draft to strengthen lifecycle risk management through governance, testing and monitoring"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "NIST releases draft SI RMF 2.0 for lifecycle risk management",
+     "summary": "NIST has released a draft update to its voluntary SI RMF. The update aims to strengthen lifecycle risk management through governance, testing and monitoring.",
+     "takeaway": "Review the draft if it is relevant to your environment and consider submitting feedback during the comment period."
+    },
+    "nl": {
+     "heading": "NIST publiceert conceptversie SI RMF 2.0 voor risicobeheer over de levenscyclus",
+     "summary": "NIST heeft een conceptupdate van zijn vrijwillige SI RMF gepubliceerd. De update moet het risicobeheer over de levenscyclus versterken via governance, testen en monitoring.",
+     "takeaway": "Bekijk de conceptversie als die voor uw omgeving relevant is en overweeg input te leveren tijdens de commentaarperiode."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "34dbdf61cd2e",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/news/tosi-adds-passive-discovery-to-ot-platform-to-improve-asset-visibility-across-remote-critical-infrastructure-sites/",
+     "title": "Tosi adds passive discovery to OT platform to improve asset visibility across remote critical infrastructure sites"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Tosi adds passive discovery to its OT platform",
+     "summary": "Tosi has introduced passive discovery as a new capability of the Tosi Platform. It is built for operators who run OT across remote critical infrastructure sites, to improve asset visibility.",
+     "takeaway": "If asset visibility at remote sites is a gap, evaluate passive discovery approaches that do not disturb running processes."
+    },
+    "nl": {
+     "heading": "Tosi voegt passieve discovery toe aan zijn OT-platform",
+     "summary": "Tosi heeft passieve discovery geïntroduceerd als nieuwe functie van het Tosi Platform. Die is bedoeld voor operators met OT op afgelegen kritieke infrastructuurlocaties en moet het zicht op assets verbeteren.",
+     "takeaway": "Is het zicht op assets op afgelegen locaties een knelpunt, bekijk dan passieve discovery-methoden die lopende processen niet verstoren."
+    }
+   }
+  }
+ ]
+}
