@@ -212,39 +212,90 @@ TITLE_SYSTEM = TITLE_SYSTEMS["en"]
 TITLE_MAX = 300
 
 
+TITLE_GIVE_UP = 3   # runs in which a single title failed on its own before we stop trying
+
+
+def _translate_batch(batch: list[dict], api_key: str, model: str, target: str) -> int:
+    """Translate one batch; on failure split it in two and retry, down to single titles.
+
+    One title that the model refuses or mangles must not block the others: on
+    9-13 Dec 2026 a single bad batch of the 40 newest titles failed on every run,
+    so otasec.nl showed new English headlines untranslated for days.
+    """
+    key = f"title_{target}"
+    payload = json.dumps([{"id": i["id"], "lang": i.get("lang"), "title": i["title"]} for i in batch],
+                         ensure_ascii=False)
+    try:
+        result = complete_json(api_key, model, TITLE_SYSTEMS[target], payload, _title_schema(target),
+                               max_tokens=8000)
+    except LLMError as exc:
+        if len(batch) > 1:
+            log.warning("title batch (%s, %d titles) failed, splitting: %s", target, len(batch), exc)
+            half = len(batch) // 2
+            return (_translate_batch(batch[:half], api_key, model, target)
+                    + _translate_batch(batch[half:], api_key, model, target))
+        it = batch[0]
+        fails = it.setdefault("title_fail", {})
+        fails[target] = int(fails.get(target, 0)) + 1
+        log.error("title %s (%s) not translated to %s (attempt %d): %s",
+                  it["id"], it.get("source_id"), target, fails[target], exc)
+        return 0
+    by_id = {r["id"]: r for r in result.get("results", []) if isinstance(r, dict) and "id" in r}
+    done = 0
+    for it in batch:
+        title = scrub_model_text((by_id.get(it["id"]) or {}).get(key), TITLE_MAX)
+        if title:
+            it[key] = title
+            done += 1
+    return done
+
+
 def translate_titles(items: list[dict], api_key: str, model: str, target: str = "en",
-                     batch_size: int = 40, max_items: int = 200, since: str | None = None) -> int:
+                     batch_size: int = 20, max_items: int = 200, since: str | None = None) -> int:
     """Give items from another language a title in `target` (`title_en` / `title_nl`, in place).
 
     otasec.com shows `title_en` for Dutch sources, otasec.nl shows `title_nl` for
-    English sources. Only published (relevant) items need one, and with `since`
-    (ISO time) only items in the live-feed window. The original title is kept.
+    English sources. Only published (relevant) items need one; `since` (ISO time)
+    optionally limits it to newer items. Titles that failed on their own in
+    TITLE_GIVE_UP runs keep their original title. The original title is kept.
     """
     if not api_key or target not in TITLE_SYSTEMS:
         return 0
     key = f"title_{target}"
     pending = [i for i in items if i.get("lang", "en") != target and not i.get(key)
                and (i.get("cls") or {}).get("relevant")
+               and int((i.get("title_fail") or {}).get(target, 0)) < TITLE_GIVE_UP
                and (since is None or (i.get("published") or "") >= since)]
     pending.sort(key=lambda i: i.get("published") or "", reverse=True)
     pending = pending[:max_items]
-    schema = _title_schema(target)
     done = 0
     for start in range(0, len(pending), batch_size):
-        batch = pending[start:start + batch_size]
-        payload = json.dumps([{"id": i["id"], "lang": i.get("lang"), "title": i["title"]} for i in batch],
-                             ensure_ascii=False)
-        try:
-            result = complete_json(api_key, model, TITLE_SYSTEMS[target], payload, schema, max_tokens=4000)
-        except LLMError as exc:
-            log.error("title translation batch (%s) failed: %s", target, exc)
-            continue
-        by_id = {r["id"]: r for r in result.get("results", []) if isinstance(r, dict) and "id" in r}
-        for it in batch:
-            title = scrub_model_text((by_id.get(it["id"]) or {}).get(key), TITLE_MAX)
-            if title:
-                it[key] = title
-                done += 1
+        done += _translate_batch(pending[start:start + batch_size], api_key, model, target)
     if pending:
         log.info("translated %d/%d titles to %s with %s", done, len(pending), target, model)
     return done
+
+
+def annotate_briefing_titles(briefings: list[dict], items: list[dict]) -> list[dict]:
+    """Copy translated titles onto briefing sources (in place); return the changed briefings.
+
+    The briefing pages use them as link tooltips. Stored in the briefing itself,
+    so they survive after the item ages out of data/items.json (retention).
+    """
+    by_id = {i["id"]: i for i in items}
+    changed = []
+    for b in briefings:
+        dirty = False
+        for story in b.get("stories", []):
+            for src in story.get("sources", []):
+                it = by_id.get(src.get("id"))
+                if not it:
+                    continue
+                for target in ("en", "nl"):
+                    key = f"title_{target}"
+                    if it.get("lang", "en") != target and it.get(key) and src.get(key) != it[key]:
+                        src[key] = it[key]
+                        dirty = True
+        if dirty:
+            changed.append(b)
+    return changed

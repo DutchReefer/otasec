@@ -6,7 +6,7 @@ from datetime import timedelta
 
 from . import briefing as briefing_mod
 from . import feeds, xsource
-from .classify import classify_items, translate_titles
+from .classify import annotate_briefing_titles, classify_items, translate_titles
 from .config import Config
 from .store import Store, iso, parse_iso, utcnow
 
@@ -77,15 +77,17 @@ def run(cfg: Config, *, fetch: bool = True, classify: bool = True, do_briefing: 
         classify_items(items, cfg.anthropic_key, cfg.models["classify"],
                        batch_size=cfg.site["classify"]["batch_size"],
                        max_items=cfg.site["classify"]["max_items_per_run"])
-        # Translated headlines for the other site, only for the live-feed window.
-        since = iso(utcnow() - timedelta(days=cfg.site["feed"]["window_days"]))
+        # Translated headlines for the other site, for every published item we
+        # still keep (the whole retention period, so the history is covered too).
         for target in ("en", "nl"):
-            translate_titles(items, cfg.anthropic_key, cfg.models["classify"], target=target, since=since)
+            translate_titles(items, cfg.anthropic_key, cfg.models["classify"], target=target)
     items = store.save_items(items, cfg.site["feed"]["retention_days"])
 
     if do_briefing:
         briefing_mod.generate(store, items, cfg.site, cfg.anthropic_key, cfg.models["briefing"],
                               force=force_briefing)
+    for b in annotate_briefing_titles(store.load_briefings(), items):
+        store.save_briefing(b)
 
     if build:
         from .build import build_site

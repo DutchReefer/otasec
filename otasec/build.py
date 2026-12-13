@@ -106,12 +106,16 @@ def collapse(items: list[dict], min_size: int = GROUP_MIN) -> list[dict]:
     return rows
 
 
-def dedupe_sources(sources: list[dict]) -> list[dict]:
-    """One entry per outlet; extra articles from the same outlet become numbered links."""
+def dedupe_sources(sources: list[dict], lang: str | None = None) -> list[dict]:
+    """One entry per outlet; extra articles from the same outlet become numbered links.
+
+    With `lang`, a translated title (`title_<lang>`, see annotate_briefing_titles)
+    is used for the link tooltip when the briefing data has one."""
     out: dict[str, dict] = {}
     for s in sources:
         entry = out.setdefault(s["name"], {"name": s["name"], "links": []})
-        entry["links"].append({"url": s["url"], "title": s.get("title", "")})
+        title = (s.get(f"title_{lang}") if lang else None) or s.get("title", "")
+        entry["links"].append({"url": s["url"], "title": title})
     return list(out.values())
 
 
@@ -123,7 +127,8 @@ def view_briefing(b: dict, lang: str, tz: ZoneInfo, show_x: bool = True) -> dict
         sl = s["i18n"].get(lang) or s["i18n"].get("en", {})
         stories.append({
             **{k: no_em_dash(v) if isinstance(v, str) else v for k, v in sl.items()},
-            "sources": dedupe_sources([{**x, "url": safe_url(x["url"])} for x in s["sources"] if safe_url(x["url"])]),
+            "sources": dedupe_sources([{**x, "url": safe_url(x["url"])} for x in s["sources"] if safe_url(x["url"])],
+                                      lang),
             "source_count": s.get("source_count", len(s["sources"])),
             "x": s.get("x_mentions", 0) if show_x else 0,
             "cves": s.get("cves", []),
