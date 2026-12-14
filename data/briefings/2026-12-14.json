@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-14",
+ "published": "2026-12-14T09:53:07Z",
+ "model": "claude-sonnet-5-5",
+ "item_count": 2,
+ "i18n": {
+  "en": {
+   "title": "",
+   "intro": "A quiet Monday with two items: the UK attributes a cyberattack on its energy sector to Russia's FSB, and a cyberattack leaves Australian supermarket shelves empty."
+  },
+  "nl": {
+   "title": "",
+   "intro": "Een rustige maandag met twee berichten: het VK schrijft een cyberaanval op de energiesector toe aan de Russische FSB, en een cyberaanval zorgt voor lege schappen bij Australische supermarkten."
+  }
+ },
+ "stories": [
+  {
+   "sources": [
+    {
+     "id": "a02c7138c441",
+     "name": "The Record",
+     "url": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack",
+     "title": "UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit",
+     "title_nl": "Verenigd Koninkrijk legt cyberaanval op energiesector bij Russische FSB, sanctioneert spionageeenheid"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "UK blames Russia's FSB for June cyberattack on energy sector",
+     "summary": "Britain accused the signals intelligence arm of Russia's Federal Security Service (FSB) of carrying out a cyberattack on its energy sector in June. The UK imposed sanctions on the unit it holds responsible for the operation.",
+     "takeaway": "Energy sector operators should review their exposure to state-linked threats and check that monitoring and incident response cover their OT environments."
+    },
+    "nl": {
+     "heading": "VK wijst Russische FSB aan voor cyberaanval op energiesector in juni",
+     "summary": "Het Verenigd Koninkrijk beschuldigt de signals intelligence-tak van de Russische Federale Veiligheidsdienst (FSB) van een cyberaanval op de energiesector in juni. Het VK heeft sancties opgelegd aan de eenheid die als verantwoordelijk wordt gezien.",
+     "takeaway": "Energiebedrijven doen er goed aan hun blootstelling aan statelijke dreigingen te herijken en te controleren of monitoring en incidentrespons ook de OT-omgeving afdekken."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "20853c78a848",
+     "name": "Security.NL",
+     "url": "https://www.security.nl/posting/965669/Australische+supermarkten+kampen+door+cyberaanval+met+lege+schappen?channel=rss",
+     "title": "Australische supermarkten kampen door cyberaanval met lege schappen",
+     "title_en": "Australian supermarkets struggle with cyberattack causing empty shelves"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Cyberattack leaves Australian supermarkets with empty shelves",
+     "summary": "Numerous Australian supermarkets are dealing with empty shelves following a cyberattack. The shortages mainly affect fresh products.",
+     "takeaway": "Food and logistics operators should check how IT incidents at them or their suppliers could disrupt supply chains, and test fallback procedures."
+    },
+    "nl": {
+     "heading": "Cyberaanval zorgt voor lege schappen bij Australische supermarkten",
+     "summary": "Tal van Australische supermarkten kampen door een cyberaanval met lege schappen. Het gaat vooral om verse producten.",
+     "takeaway": "Bedrijven in food en logistiek moeten nagaan hoe een IT-incident bij henzelf of hun leveranciers de keten kan verstoren, en terugvalprocedures testen."
+    }
+   }
+  }
+ ]
+}
