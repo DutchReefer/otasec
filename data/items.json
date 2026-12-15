@@ -1,5 +1,1306 @@
 [
  {
+  "id": "dbf7a98c23ae",
+  "url": "https://www.helpnetsecurity.com/2026/12/15/cloudflare-8-6-billion-agreement/",
+  "title": "Cloudflare lands $8.6+ billion deal as AI agents drive up CPU demand",
+  "excerpt": "Cloudflare has announced it is entering a seven-year agreement for more than $8.6 billion with a leading U.S.-based AI company. The deal consists of a $7.9 billion contract for CPU compute infrastructure and an expansion of the customer’s commitment with a pool-of-funds agreement for more than $750 million in cloud services. CPUs are the general-purpose processors found in most servers, and they handle the constant, high-volume work of executing AI-powered workflows at scale. Cloudflare estimates … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T12:33:13Z",
+  "fetched": "2026-12-15T12:43:04Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Cloudflare announced a seven-year agreement worth more than $8.6 billion with an AI company for CPU compute infrastructure and cloud services.",
+    "nl": "Cloudflare kondigde een zevenjarige overeenkomst van meer dan $8,6 miljard aan met een AI-bedrijf voor CPU-rekenkracht en cloudservices."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:24Z"
+  }
+ },
+ {
+  "id": "866fbb085ee1",
+  "url": "https://www.helpnetsecurity.com/2026/12/15/microsoft-365-softseal-spoofing-phishing/",
+  "title": "Attackers got Microsoft’s own servers to vouch for phishing emails spoofing over 100 brands",
+  "excerpt": "For about two months, attackers abused standard Microsoft 365 features to send phishing emails that impersonated over 100 top-tier brands and passed the email authentication checks meant to catch them, Guardio Labs found. SoftSeal attack chain ( Source: Guardio) Guardio, which has named the technique SoftSeal, notes that every one of those brands had properly configured its email authentication. “The attacker’s setup includes a free Microsoft 365 account, maliciously configured, and a batch of disposable … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T12:31:29Z",
+  "fetched": "2026-12-15T12:43:04Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [
+    "Microsoft"
+   ],
+   "summary": {
+    "en": "Guardio Labs found attackers abused Microsoft 365 features to send phishing emails impersonating over 100 brands while passing email authentication checks.",
+    "nl": "Guardio Labs ontdekte dat aanvallers Microsoft 365-functies misbruikten om phishingmails te sturen die zich als over 100 merken voordeden en authenticatiecontroles doorstonden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:24Z"
+  }
+ },
+ {
+  "id": "eb8318962fd3",
+  "url": "https://www.security.nl/posting/965942/Kamer+vraagt+kabinet+om+AI-verbod+in+primair+onderwijs+alsnog+in+te+voeren?channel=rss",
+  "title": "Kamer vraagt kabinet om AI-verbod in primair onderwijs alsnog in te voeren",
+  "excerpt": "Partijen in de Tweede Kamer hebben het kabinet gevraagd om een AI-verbod in het primair onderwijs alsnog in te voeren. Eerder ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T12:29:24Z",
+  "fetched": "2026-12-15T12:43:04Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 2,
+   "category": "regulation",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Members of the Dutch House of Representatives asked the cabinet to introduce an AI ban in primary education.",
+    "nl": "Partijen in de Tweede Kamer vroegen het kabinet om alsnog een AI-verbod in het primair onderwijs in te voeren."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:24Z"
+  }
+ },
+ {
+  "id": "d2ff46c01275",
+  "url": "https://industrialcyber.co/critical-infrastructure/house-cyber-panel-says-us-is-not-ready-for-a-major-ai-incident-presses-for-reporting-encryption-infrastructure-fixes/",
+  "title": "House cyber panel says US is not ready for a major AI incident, presses for reporting, encryption, infrastructure fixes",
+  "excerpt": "The U.S. House Homeland Security Subcommittee on Cybersecurity and Infrastructure Protection warned that the country is not prepared...",
+  "source_id": "industrialcyber",
+  "source": "Industrial Cyber",
+  "lang": "en",
+  "kind": "news",
+  "focus": "ot",
+  "published": "2026-12-15T12:23:37Z",
+  "fetched": "2026-12-15T12:43:05Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 35,
+   "category": "regulation",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "A U.S. House cybersecurity subcommittee warned the country is not prepared for a major AI incident and called for reporting, encryption and infrastructure fixes.",
+    "nl": "Een subcommissie voor cybersecurity van het Amerikaanse Huis waarschuwde dat het land niet voorbereid is op een grote AI-incident en pleit voor meldplicht, encryptie en infrastructuurverbeteringen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:24Z"
+  },
+  "title_nl": "Kamercommissie stelt dat de VS niet klaar is voor een grote AI-incident, pleit voor meldplicht, encryptie en verbeteringen aan infrastructuur"
+ },
+ {
+  "id": "04ea76c1432b",
+  "url": "https://industrialcyber.co/reports/accenture-finds-90-of-organizations-lack-cybersecurity-maturity-to-secure-ai-deployments-as-attacks-outpace-defenses/",
+  "title": "Accenture finds 90% of organizations lack cybersecurity maturity to secure AI deployments as attacks outpace defenses",
+  "excerpt": "A new report from Accenture disclosed that most large organizations lack cybersecurity maturity needed to keep pace with...",
+  "source_id": "industrialcyber",
+  "source": "Industrial Cyber",
+  "lang": "en",
+  "kind": "news",
+  "focus": "ot",
+  "published": "2026-12-15T12:22:53Z",
+  "fetched": "2026-12-15T12:43:05Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 15,
+   "category": "research",
+   "sectors": [],
+   "vendors": [
+    "Accenture"
+   ],
+   "summary": {
+    "en": "An Accenture report found most large organizations lack the cybersecurity maturity needed to secure AI deployments.",
+    "nl": "Een rapport van Accenture stelt dat de meeste grote organisaties onvoldoende cybersecurityvolwassenheid hebben om AI-implementaties te beveiligen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:24Z"
+  },
+  "title_nl": "Accenture: 90% van de organisaties heeft onvoldoende cybersecurityvolwassenheid om AI-implementaties te beveiligen, terwijl aanvallen de verdediging voorbijstreven"
+ },
+ {
+  "id": "a86537742106",
+  "url": "https://waterfall-security.com/ot-insights-center/ot-cybersecurity-insights-center/inbound-ot-data-ebook/",
+  "title": "Inbound OT Data: 13 Ways Attackers Use It Against You",
+  "excerpt": "13 attack patterns scored against an IT/OT firewall and an in/out pair of Unidirectional Gateways for inbound OT data.",
+  "source_id": "waterfall",
+  "source": "Waterfall Security",
+  "lang": "en",
+  "kind": "vendor",
+  "focus": "ot",
+  "published": "2026-12-15T12:08:13Z",
+  "fetched": "2026-12-15T12:43:04Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 15,
+   "category": "guidance",
+   "sectors": [],
+   "vendors": [
+    "Waterfall Security"
+   ],
+   "summary": {
+    "en": "Waterfall Security describes 13 attack patterns against inbound OT data, scored against an IT/OT firewall and unidirectional gateways.",
+    "nl": "Waterfall Security beschrijft 13 aanvalspatronen op inkomende OT-data, beoordeeld tegen een IT/OT-firewall en unidirectionele gateways."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:24Z"
+  },
+  "title_nl": "Inkomende OT-data: 13 manieren waarop aanvallers die tegen je gebruiken"
+ },
+ {
+  "id": "e49f74f0a3f7",
+  "url": "https://www.helpnetsecurity.com/2026/12/15/openai-skydive-chatgpt-feature/",
+  "title": "OpenAI’s Skydive brings voice-driven computer control to ChatGPT",
+  "excerpt": "OpenAI Skydive is a new computer interface that turns spoken or typed instructions into actions, allowing users to control their computers in real time. How Skydive works First-time users can activate Skydive by clicking its icon in the bottom-left corner of the ChatGPT desktop app. Subsequent sessions can be started by clicking the Skydive icon in ChatGPT or the Dock, or by using a keyboard shortcut. Source: OpenAI Users can type or speak their requests … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T11:41:15Z",
+  "fetched": "2026-12-15T12:43:04Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 3,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "OpenAI"
+   ],
+   "summary": {
+    "en": "OpenAI introduced Skydive, a voice and text driven interface that lets ChatGPT users control their computers in real time.",
+    "nl": "OpenAI introduceerde Skydive, een interface met spraak- en tekstopdrachten waarmee ChatGPT-gebruikers hun computer realtime bedienen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:24Z"
+  }
+ },
+ {
+  "id": "2a19024c59cb",
+  "url": "https://www.security.nl/posting/965922/Honderden+organisaties+via+malafide+SerDia-updates+besmet+met+malware?channel=rss",
+  "title": "Honderden organisaties via malafide SerDia-updates besmet met malware",
+  "excerpt": "Honderden organisaties zijn onlangs met malware geïnfecteerd, nadat aanvallers via de updater van het programma SerDia malware ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T11:37:43Z",
+  "fetched": "2026-12-15T12:43:04Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 12,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Hundreds of organizations were infected with malware after attackers used the updater of the SerDia program.",
+    "nl": "Honderden organisaties zijn met malware geinfecteerd nadat aanvallers via de updater van het programma SerDia kwaadaardige updates verspreidden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:24Z"
+  }
+ },
+ {
+  "id": "21efcfd34c8e",
+  "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+  "title": "Woolworths reports $180 million sales loss after cyberattacks",
+  "excerpt": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T11:14:19Z",
+  "fetched": "2026-12-15T12:43:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 12,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Australian retailer Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping.",
+    "nl": "De Australische retailer Woolworths meldt een omzetverlies van 180 miljoen dollar na een cyberaanval waardoor online winkelen moest worden stilgelegd."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:24Z"
+  }
+ },
+ {
+  "id": "62a49de440a9",
+  "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+  "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+  "excerpt": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in finance and marketing: AI assistants let anyone build an app in minutes, and agents copy-paste keys into code, logs, and transcripts, far from",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T11:00:00Z",
+  "fetched": "2026-12-15T12:43:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 3,
+   "category": "guidance",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "An article argues that developers and AI-assisted citizen developers need guardrails to prevent credentials being exposed.",
+    "nl": "Een artikel stelt dat ontwikkelaars en AI-ondersteunde citizen developers beveiligingsmaatregelen nodig hebben om credentials te beschermen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:24Z"
+  }
+ },
+ {
+  "id": "358ec13455bb",
+  "url": "https://www.security.nl/posting/965917/Waterschap+HHNK+getroffen+door+beveiligingsincident%3A+%27Inbraak+op+systemen%27?channel=rss",
+  "title": "Waterschap HHNK getroffen door beveiligingsincident: 'Inbraak op systemen'",
+  "excerpt": "Het Hoogheemraadschap Hollands Noorderkwartier (HHNK) is getroffen door een beveiligingsincident, waardoor de MijnHHNK-omgeving ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T10:46:18Z",
+  "fetched": "2026-12-15T12:43:04Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 55,
+   "category": "incident",
+   "sectors": [
+    "water"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "The water board Hollands Noorderkwartier (HHNK) reported a security incident in which attackers broke into systems of its MijnHHNK environment.",
+    "nl": "Waterschap Hollands Noorderkwartier (HHNK) meldt een beveiligingsincident waarbij aanvallers zich toegang verschaften tot systemen van de MijnHHNK-omgeving."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:24Z"
+  },
+  "title_en": "Water board HHNK hit by security incident: 'Break-in on systems'"
+ },
+ {
+  "id": "2c8e670e03bf",
+  "url": "https://www.helpnetsecurity.com/2026/12/15/mailbird-next-windows-4-38-2-malware/",
+  "title": "Malware slipped into official Mailbird installers and updates for Windows",
+  "excerpt": "Some copies of the Windows installer and in-app update for Mailbird Next version 4.38.2 carried malware that could give an attacker access to infected computers. Mailbird is a desktop email client that lets people read and send email from several accounts in one inbox, similar to Mozilla Thunderbird and Microsoft Outlook. “Windows x64 installation and update packages distributed as version 4.38.2 were modified to include malware. Original and modified packages shared the same version number, … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T10:38:47Z",
+  "fetched": "2026-12-15T12:43:04Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [
+    "Mailbird"
+   ],
+   "summary": {
+    "en": "Malware was found in some Windows installers and in-app updates of Mailbird Next version 4.38.2, giving attackers access to infected computers.",
+    "nl": "Sommige Windows-installers en in-app updates van Mailbird Next versie 4.38.2 bevatten malware die aanvallers toegang tot besmette computers kan geven."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:24Z"
+  }
+ },
+ {
+  "id": "3291fd618e38",
+  "url": "https://www.security.nl/posting/965911/Privacytoezichthouders+voor+rechter+gesleept+wegens+%27beschermen+Amazon%27?channel=rss",
+  "title": "Privacytoezichthouders voor rechter gesleept wegens 'beschermen Amazon'",
+  "excerpt": "Privacyorganisatie noyb heeft de Oostenrijkse en Luxemburgse privacytoezichthouders voor de rechter gesleept omdat ze Amazon de ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T10:30:25Z",
+  "fetched": "2026-12-15T12:43:04Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 3,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The privacy organization noyb took Austrian and Luxembourg privacy regulators to court over their handling of Amazon.",
+    "nl": "Privacyorganisatie noyb heeft de Oostenrijkse en Luxemburgse privacytoezichthouders voor de rechter gesleept vanwege hun handelen rond Amazon."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:24Z"
+  }
+ },
+ {
+  "id": "acbecd6b090c",
+  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0567",
+  "title": "NCSC-2026-0567 [1.00] [M/H] Kwetsbaarheden verholpen in HPE Networking Fabric Composer",
+  "excerpt": "Hewlett Packard Enterprise (HPE) heeft meerdere kwetsbaarheden verholpen in het product HPE Networking Fabric Composer voor versies 7.4.0 & 7.3.4 en lager. Hewlett Packard Enterprise (HPE) heeft 46 kwetsbaarheden verholpen in HPE Networking Fabric Composer (AFC) waaronder 3 kritische kwetsbaarheden. Door hardcoded inloggegevens in de command-line interface kan een externe aanvaller zonder account toegang krijgen en beheerrechten verkrijgen. Daarnaast maken fouten in een component en in het onderliggende besturingssysteem het mogelijk dat een niet‑ingelogde aanvaller op een aangrenzend netwerk…",
+  "source_id": "ncsc-nl",
+  "source": "NCSC-NL Advisories",
+  "lang": "nl",
+  "kind": "advisory",
+  "focus": "broad",
+  "published": "2026-12-15T10:11:49Z",
+  "fetched": "2026-12-15T12:43:05Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 25,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "HPE"
+   ],
+   "summary": {
+    "en": "HPE fixed 46 vulnerabilities in Networking Fabric Composer, including three critical flaws allowing unauthenticated admin access via hardcoded credentials.",
+    "nl": "HPE heeft 46 kwetsbaarheden verholpen in Networking Fabric Composer, waaronder drie kritische die via hardcoded inloggegevens beheerrechten geven."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:24Z"
+  }
+ },
+ {
+  "id": "52e2fa9f8d3c",
+  "url": "https://www.helpnetsecurity.com/2026/12/15/apple-27-3-software-updates/",
+  "title": "Apple 27.3 updates expand Siri AI’s reach into personal data",
+  "excerpt": "Apple has released its 27.3 software updates, expanding Siri AI’s ability to work with personal information across apps and introducing new device security options. The updates also fix vulnerabilities that could allow malicious apps to bypass privacy restrictions and access sensitive data. Siri AI can now perform more complex tasks across Apple apps, including Calendar, Messages, Mail, Safari, Photos, Notes, Maps, Weather and Health. How Apple handles sensitive AI requests Users can now ask Siri … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T10:06:47Z",
+  "fetched": "2026-12-15T12:43:04Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Apple"
+   ],
+   "summary": {
+    "en": "Apple released 27.3 updates that expand Siri AI access to personal data and fix vulnerabilities that let malicious apps bypass privacy restrictions.",
+    "nl": "Apple bracht 27.3-updates uit die Siri AI meer toegang geven tot persoonlijke data en kwetsbaarheden verhelpen waarmee apps privacybeperkingen konden omzeilen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:24Z"
+  }
+ },
+ {
+  "id": "35386357c4db",
+  "url": "https://www.security.nl/posting/965905/Kabinet+komt+niet+met+apart+beleid+voor+proactief+opschonen+internet?channel=rss",
+  "title": "Kabinet komt niet met apart beleid voor proactief opschonen internet",
+  "excerpt": "Het kabinet komt vooralsnog niet met apart beleid voor het proactief opschonen van internet, zo laat staatssecretaris Aerdts ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T10:02:05Z",
+  "fetched": "2026-12-15T12:43:04Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 2,
+   "category": "regulation",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The Dutch cabinet will not introduce separate policy for proactively cleaning up the internet, according to a state secretary.",
+    "nl": "Het kabinet komt vooralsnog niet met apart beleid voor het proactief opschonen van internet, aldus een staatssecretaris."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:24Z"
+  }
+ },
+ {
+  "id": "6b84c6e30605",
+  "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+  "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+  "excerpt": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T09:54:27Z",
+  "fetched": "2026-12-15T12:43:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Microsoft"
+   ],
+   "summary": {
+    "en": "Microsoft warned that systems without TPM 2.0 may experience performance issues and freezes after installing the November 2026 security updates.",
+    "nl": "Microsoft waarschuwt dat systemen zonder TPM 2.0 na de beveiligingsupdates van november 2026 prestatieproblemen en bevriezingen kunnen krijgen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:24Z"
+  }
+ },
+ {
+  "id": "97523fa24044",
+  "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+  "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+  "excerpt": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remote code execution. \"Named NemesIIS Autohunt by its authors, the worm is designed to discover,",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T09:27:30Z",
+  "fetched": "2026-12-15T12:43:03Z",
+  "cves": [
+   "CVE-2026-142748"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 30,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [
+    "Microsoft"
+   ],
+   "summary": {
+    "en": "ESET disclosed a self-spreading worm that exploits the critical ASP.NET flaw CVE-2026-142748 to infect Microsoft IIS servers.",
+    "nl": "ESET meldt een zichzelf verspreidende worm die de kritieke ASP.NET-kwetsbaarheid CVE-2026-142748 gebruikt om Microsoft IIS-servers te besmetten."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:24Z"
+  }
+ },
+ {
+  "id": "1f6258c8fe2a",
+  "url": "https://www.security.nl/posting/965900/WinRAR+verhelpt+meerdere+kwetsbaarheden+met+nieuwste+versie?channel=rss",
+  "title": "WinRAR verhelpt meerdere kwetsbaarheden met nieuwste versie",
+  "excerpt": "Er is een nieuwe versie van de populaire archiveringssoftware WinRAR verschenen waarmee meerdere kwetsbaarheden worden ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T09:16:06Z",
+  "fetched": "2026-12-15T12:43:04Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 3,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "WinRAR"
+   ],
+   "summary": {
+    "en": "A new WinRAR version fixes several vulnerabilities in the popular archiving software.",
+    "nl": "Een nieuwe versie van WinRAR verhelpt meerdere kwetsbaarheden in de populaire archiveringssoftware."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:24Z"
+  }
+ },
+ {
+  "id": "bac0eb7acd35",
+  "url": "https://www.security.nl/posting/965897/Mailbird+waarschuwt+voor+malware+in+e-mailclient%3A+%27Windows+opnieuw+installeren%27?channel=rss",
+  "title": "Mailbird waarschuwt voor malware in e-mailclient: 'Windows opnieuw installeren'",
+  "excerpt": "Aanvallers zijn erin geslaagd om e-mailclient Mailbird te compromitteren en zowel de installer als updates met malware te ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T09:04:46Z",
+  "fetched": "2026-12-15T12:43:04Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [
+    "Mailbird"
+   ],
+   "summary": {
+    "en": "Attackers compromised the Mailbird email client, infecting both its installer and updates with malware, and Mailbird advises reinstalling Windows.",
+    "nl": "Aanvallers hebben de e-mailclient Mailbird gecompromitteerd en zowel de installer als updates met malware besmet, waarna Mailbird adviseert Windows opnieuw te installeren."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:24Z"
+  }
+ },
+ {
+  "id": "621cf94f8867",
+  "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+  "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+  "excerpt": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T08:55:30Z",
+  "fetched": "2026-12-15T12:43:03Z",
+  "cves": [
+   "CVE-2026-142748"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 25,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [
+    "Microsoft"
+   ],
+   "summary": {
+    "en": "Attackers are using self-spreading malware to scan for and exploit IIS and ASP.NET systems affected by CVE-2026-142748, NemesIIS.",
+    "nl": "Aanvallers gebruiken zichzelf verspreidende malware om IIS- en ASP.NET-systemen met CVE-2026-142748, NemesIIS, te scannen en aan te vallen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:42Z"
+  }
+ },
+ {
+  "id": "c6f5d900e7d6",
+  "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+  "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+  "excerpt": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T08:47:51Z",
+  "fetched": "2026-12-15T12:43:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Microsoft"
+   ],
+   "summary": {
+    "en": "Microsoft is rolling out emergency hotpatches to fix Windows startup failures on devices with specific December 2026 hotpatch updates installed.",
+    "nl": "Microsoft brengt noodhotpatches uit om opstartproblemen in Windows te verhelpen op apparaten met specifieke hotpatch-updates van december 2026."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:42Z"
+  }
+ },
+ {
+  "id": "c3ab90fb3a92",
+  "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+  "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+  "excerpt": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into installing them, according to Socket. Once installed, the extensions are capable of harvesting internet banking",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T08:46:42Z",
+  "fetched": "2026-12-15T12:43:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [
+    "Mozilla"
+   ],
+   "summary": {
+    "en": "Nineteen malicious Firefox add-ons posing as diagnostic tools were found stealing banking credentials from Banco do Brasil corporate customers.",
+    "nl": "Negentien kwaadaardige Firefox-add-ons die zich voordoen als diagnosetools zijn ontdekt en stelen bankgegevens van zakelijke klanten van Banco do Brasil."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:42Z"
+  }
+ },
+ {
+  "id": "7a575b911f24",
+  "url": "https://www.security.nl/posting/965893/Apple+dicht+groot+aantal+beveiligingslekken+in+Macs+en+iPhones?channel=rss",
+  "title": "Apple dicht groot aantal beveiligingslekken in Macs en iPhones",
+  "excerpt": "Apple heeft een groot aantal beveiligingslekken in Macs en iPhones gedicht. Er zijn updates uitgekomen voor iOS en iPadOS 27, ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T08:37:00Z",
+  "fetched": "2026-12-15T12:43:04Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Apple"
+   ],
+   "summary": {
+    "en": "Apple has patched a large number of security vulnerabilities in Macs and iPhones with updates for iOS and iPadOS 27.",
+    "nl": "Apple heeft een groot aantal beveiligingslekken in Macs en iPhones gedicht met updates voor iOS en iPadOS 27."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:42Z"
+  }
+ },
+ {
+  "id": "4a2256139ac0",
+  "url": "https://industrialcyber.co/features/beyond-zones-and-conduits-safety-instrumented-systems-must-be-defended-as-cyber-physical-targets/",
+  "title": "Beyond zones and conduits, safety instrumented systems must be defended as cyber physical targets",
+  "excerpt": "Segmentation into zones and conduits remains fundamental to industrial cybersecurity, but protecting safety instrumented systems (SIS) requires securing...",
+  "source_id": "industrialcyber",
+  "source": "Industrial Cyber",
+  "lang": "en",
+  "kind": "news",
+  "focus": "ot",
+  "published": "2026-12-15T08:20:40Z",
+  "fetched": "2026-12-15T12:43:05Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 55,
+   "category": "research",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "An article argues that safety instrumented systems must be defended as cyber-physical targets, beyond traditional zone and conduit segmentation.",
+    "nl": "Een artikel stelt dat veiligheidsinstrumentele systemen als cyber-fysieke doelwitten beschermd moeten worden, verder dan traditionele zone- en conduitsegmentatie."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:42Z"
+  },
+  "title_nl": "Voorbij zones en conduits: veiligheidsinstrumentele systemen moeten worden beschermd als cyber-fysieke doelwitten"
+ },
+ {
+  "id": "d6ae681c774c",
+  "url": "https://industrialcyber.co/news/hitachi-sakana-ai-partner-on-cyber-defense-and-sovereign-ai-platforms-for-industrial-and-social-infrastructure/",
+  "title": "Hitachi, Sakana AI partner on cyber defense and sovereign AI platforms for industrial and social infrastructure",
+  "excerpt": "Hitachi Ltd. and Sakana AI entered into a strategic alliance in cybersecurity and sovereign AI, with the aim...",
+  "source_id": "industrialcyber",
+  "source": "Industrial Cyber",
+  "lang": "en",
+  "kind": "news",
+  "focus": "ot",
+  "published": "2026-12-15T07:47:39Z",
+  "fetched": "2026-12-15T12:43:05Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 20,
+   "category": "industry",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [
+    "Hitachi"
+   ],
+   "summary": {
+    "en": "Hitachi and Sakana AI announced a strategic alliance on cybersecurity and sovereign AI for industrial and social infrastructure.",
+    "nl": "Hitachi en Sakana AI kondigden een strategische samenwerking aan op het gebied van cyberbeveiliging en soevereine AI voor industriële en maatschappelijke infrastructuur."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:42Z"
+  },
+  "title_nl": "Hitachi en Sakana AI werken samen aan cyberverdediging en soevereine AI-platforms voor industriële en maatschappelijke infrastructuur"
+ },
+ {
+  "id": "83f2c14b2401",
+  "url": "https://www.helpnetsecurity.com/2026/12/15/fig-security-secops-as-code/",
+  "title": "Fig wants to make SecOps as Code the new standard for cybersecurity engineering",
+  "excerpt": "Cybersecurity investments are often measured by the tools an organization deploys, the threats it detects, and the incidents it manages to prevent. But there is another factor that can determine whether those investments actually deliver results: the reliability of the infrastructure connecting everything together. A detection platform might be configured correctly, a data pipeline might appear operational, and a security operations center might have all the necessary tools. Yet a seemingly insignificant change somewhere in … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T07:42:35Z",
+  "fetched": "2026-12-15T12:43:04Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Fig promotes SecOps as Code as a new standard for cybersecurity engineering, focusing on infrastructure reliability.",
+    "nl": "Fig promoot SecOps as Code als nieuwe standaard voor cyberbeveiligingsengineering, met de nadruk op betrouwbaarheid van infrastructuur."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:42Z"
+  }
+ },
+ {
+  "id": "e86a94782176",
+  "url": "https://industrialcyber.co/news/cohesity-launches-cx10k-and-qlc-accelerator-to-support-large-scale-cyber-recovery-and-ai-data-growth/",
+  "title": "Cohesity launches CX10K and QLC Accelerator to support large-scale cyber recovery and AI data growth",
+  "excerpt": "Cohesity, vendor of AI and data security solutions, announced Cohesity Photon, its fastest cyber resilience solution yet, which...",
+  "source_id": "industrialcyber",
+  "source": "Industrial Cyber",
+  "lang": "en",
+  "kind": "news",
+  "focus": "ot",
+  "published": "2026-12-15T07:37:00Z",
+  "fetched": "2026-12-15T12:43:05Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 8,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "Cohesity"
+   ],
+   "summary": {
+    "en": "Cohesity launched the CX10K and QLC Accelerator products for large-scale cyber recovery and AI data growth.",
+    "nl": "Cohesity lanceerde de CX10K en QLC Accelerator voor grootschalig cyberherstel en groei van AI-data."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:42Z"
+  },
+  "title_nl": "Cohesity lanceert CX10K en QLC Accelerator voor grootschalig cyberherstel en groei van AI-data"
+ },
+ {
+  "id": "38e0acce8c12",
+  "url": "https://industrialcyber.co/news/keyfactor-expands-agilesec-with-pqc-readiness-dashboard-and-cbom-imports-to-support-quantum-transition/",
+  "title": "Keyfactor expands AgileSec with PQC readiness dashboard and CBOM imports to support quantum transition",
+  "excerpt": "Keyfactor, vendor of trust infrastructure for the AI and quantum era, announced new capabilities in Keyfactor AgileSec, its...",
+  "source_id": "industrialcyber",
+  "source": "Industrial Cyber",
+  "lang": "en",
+  "kind": "news",
+  "focus": "ot",
+  "published": "2026-12-15T07:36:28Z",
+  "fetched": "2026-12-15T12:43:05Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 8,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "Keyfactor"
+   ],
+   "summary": {
+    "en": "Keyfactor added a PQC readiness dashboard and CBOM imports to its AgileSec product to support the quantum transition.",
+    "nl": "Keyfactor voegde een PQC-gereedheidsdashboard en CBOM-imports toe aan zijn AgileSec-product voor de overgang naar quantum."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:42Z"
+  },
+  "title_nl": "Keyfactor breidt AgileSec uit met PQC-gereedheidsdashboard en CBOM-imports ter ondersteuning van de kwantumovergang"
+ },
+ {
+  "id": "9dbedb08deb8",
+  "url": "https://industrialcyber.co/ai/ist-launches-ai-security-center-to-test-safeguards-and-address-loss-of-control-risks-in-frontier-models/",
+  "title": "IST launches AI security center to test safeguards and address loss-of-control risks in frontier models",
+  "excerpt": "The Institute for Security and Technology (IST) today announced the launch of the Center for AI Security and...",
+  "source_id": "industrialcyber",
+  "source": "Industrial Cyber",
+  "lang": "en",
+  "kind": "news",
+  "focus": "ot",
+  "published": "2026-12-15T07:34:04Z",
+  "fetched": "2026-12-15T12:43:05Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 10,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The Institute for Security and Technology launched a Center for AI Security to test safeguards against loss-of-control risks in frontier models.",
+    "nl": "Het Institute for Security and Technology lanceerde een Center for AI Security om veiligheidsmaatregelen tegen verlies van controle bij frontier-modellen te testen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:42Z"
+  },
+  "title_nl": "IST lanceert AI-beveiligingscentrum om veiligheidsmaatregelen te testen en risico's van verlies van controle bij frontier-modellen aan te pakken"
+ },
+ {
+  "id": "21e9da5ac205",
+  "url": "https://industrialcyber.co/news/singapore-csa-signs-mou-with-sit-to-strengthen-cybersecurity-skills-research-and-critical-infrastructure-protection/",
+  "title": "Singapore CSA signs MoU with SIT to strengthen cybersecurity skills, research and critical infrastructure protection",
+  "excerpt": "The Cyber Security Agency of Singapore (CSA) signed a Memorandum of Understanding (MOU) with the Singapore Institute of...",
+  "source_id": "industrialcyber",
+  "source": "Industrial Cyber",
+  "lang": "en",
+  "kind": "news",
+  "focus": "ot",
+  "published": "2026-12-15T07:33:12Z",
+  "fetched": "2026-12-15T12:43:05Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 30,
+   "category": "industry",
+   "sectors": [
+    "government",
+    "cross_sector"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "Singapore's CSA signed an MoU with SIT to strengthen cybersecurity skills, research and critical infrastructure protection.",
+    "nl": "Het Singaporese CSA heeft een MoU met SIT getekend om cyberbeveiligingsvaardigheden, onderzoek en bescherming van kritieke infrastructuur te versterken."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:42Z"
+  },
+  "title_nl": "Singapore CSA tekent MoU met SIT om cybersecurityvaardigheden, onderzoek en bescherming van kritieke infrastructuur te versterken"
+ },
+ {
+  "id": "97c8739f5339",
+  "url": "https://www.helpnetsecurity.com/2026/12/15/tom-gallagher-microsoft-scaling-vulnerability-response/",
+  "title": "Microsoft’s MSRC VP admits he didn’t see this year’s vulnerability surge coming",
+  "excerpt": "In this Help Net Security interview, Tom Gallagher, VP of Engineering at Microsoft Security Response Center (MSRC), talks about scaling vulnerability response as report volumes climb. He explains why a high CVE count doesn’t mean more update packages to install, how Microsoft awards bounties when several researchers find the same flaw, and what small IT teams should do before the next Patch Tuesday. He also covers compensating controls for slow patching, the monthly release cadence, … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T07:30:30Z",
+  "fetched": "2026-12-15T12:43:04Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "Microsoft"
+   ],
+   "summary": {
+    "en": "Microsoft MSRC's VP of Engineering discusses scaling vulnerability response, CVE volumes and patching guidance for small IT teams.",
+    "nl": "De VP Engineering van Microsoft MSRC bespreekt het opschalen van kwetsbaarheidsrespons, CVE-aantallen en patchadvies voor kleine IT-teams."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:42Z"
+  }
+ },
+ {
+  "id": "4ab0e34e5b5e",
+  "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+  "title": "Barnes & Noble discloses data breach exposing customer info",
+  "excerpt": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T07:29:12Z",
+  "fetched": "2026-12-15T12:43:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Barnes & Noble warned customers that their data was exposed after hackers breached one of its service providers.",
+    "nl": "Barnes & Noble waarschuwde klanten dat hun gegevens zijn blootgesteld nadat hackers een van zijn serviceproviders hebben gekraakt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:42Z"
+  }
+ },
+ {
+  "id": "51666483d5be",
+  "url": "https://www.helpnetsecurity.com/2026/12/15/rapidfort-fixing-open-source-vulnerabilities/",
+  "title": "The critical need to update open-source security defenses",
+  "excerpt": "Today, nearly 85% of all enterprise software is open source, and that also means most software risk lies outside any single organization’s direct control. For years, expert-level skill and weeks of focused effort were needed to find a serious vulnerability in a project widely using open-source. Now today, AI technology scans open-source projects and can discover multiple vulnerabilities, including chained impacts, in a fraction of the time in both black box and white box scenarios. … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T07:00:42Z",
+  "fetched": "2026-12-15T12:43:04Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "An article argues that AI can now find open-source vulnerabilities quickly, so open-source security defenses need updating.",
+    "nl": "Een artikel stelt dat AI nu snel kwetsbaarheden in open-source software kan vinden, waardoor de verdediging moet worden bijgewerkt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:42Z"
+  }
+ },
+ {
+  "id": "bfb3d42a30de",
+  "url": "https://www.helpnetsecurity.com/2026/12/15/vigilo-open-source-ai-penetration-testing/",
+  "title": "Vigilo: CERT-EU’s open-source AI agents pentest your apps and prove what they find",
+  "excerpt": "Vigilo is CERT-EU’s free open-source tool for testing your apps. You point a team of AI agents at an application you run, they try to break into it, and you get back a report on every problem they managed to prove. Vigilo works in two modes. In white-box mode you hand over the source code. A team of agents reads it, confirms each bug against a running copy of the application, and writes a fix, … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T06:30:23Z",
+  "fetched": "2026-12-15T12:43:04Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "CERT-EU"
+   ],
+   "summary": {
+    "en": "CERT-EU released Vigilo, an open-source tool where AI agents pentest applications and report proven vulnerabilities.",
+    "nl": "CERT-EU bracht Vigilo uit, een open-source tool waarin AI-agents applicaties pentesten en bewezen kwetsbaarheden rapporteren."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:42Z"
+  }
+ },
+ {
+  "id": "5e0f54b245f8",
+  "url": "https://www.helpnetsecurity.com/2026/12/15/isc2-cybersecurity-job-outlook-report/",
+  "title": "AI’s benefits in cybersecurity depend on your rank",
+  "excerpt": "Nearly a third of cybersecurity professionals expect budget cuts and restrictions on hiring, promotions and pay raises over the next 12 months, according to ISC2’s 2026 Cybersecurity Workforce Study. The study surveyed 17,332 cybersecurity professionals and decision-makers worldwide. Staffing cuts raise concerns about breach risk 71% of respondents believe that cutting cybersecurity staff significantly increases the likelihood of a breach, and 75% think organizations should be held accountable if they suffer a breach after reducing … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T06:00:29Z",
+  "fetched": "2026-12-15T12:43:04Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "ISC2's 2026 workforce study finds many professionals expect budget cuts, and most believe staff cuts raise breach risk.",
+    "nl": "Het ISC2-onderzoek naar de beroepsbevolking van 2026 laat zien dat veel professionals bezuinigingen verwachten, en de meesten vinden dat personeelsreductie het risico op datalekken vergroot."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:42Z"
+  }
+ },
+ {
+  "id": "652ce9ff54f4",
+  "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+  "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+  "excerpt": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-14T21:56:54Z",
+  "fetched": "2026-12-15T12:43:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 12,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [
+    "Popup Maker"
+   ],
+   "summary": {
+    "en": "Hackers abused the notification feed of the Popup Maker WordPress plugin to distribute malicious JavaScript in a supply-chain attack.",
+    "nl": "Hackers misbruikten de notificatiefeed van de Popup Maker WordPress-plugin om via een supply-chain-aanval kwaadaardig JavaScript te verspreiden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:42Z"
+  }
+ },
+ {
+  "id": "984afd6a803c",
+  "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+  "title": "Official Windows Mailbird installer compromised to push malware",
+  "excerpt": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-14T20:59:49Z",
+  "fetched": "2026-12-15T12:43:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 12,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [
+    "Mailbird"
+   ],
+   "summary": {
+    "en": "The official Mailbird email client installer and update packages were modified in a supply-chain attack to deliver malware.",
+    "nl": "Het officiële installatieprogramma en de updatepakketten van de Mailbird-mailclient zijn in een supply-chain-aanval gewijzigd om malware te verspreiden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:42Z"
+  }
+ },
+ {
+  "id": "ff6e448e6386",
+  "url": "https://therecord.media/ransomware-kazu-morocco-arrest",
+  "title": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
+  "excerpt": "An alleged key operator behind the Kazu ransomware gang was arrested in Morocco after several law enforcement agencies partnered to dismantle the group’s operation this weekend.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-14T20:00:00Z",
+  "fetched": "2026-12-15T12:43:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "An alleged key operator of the Kazu ransomware gang was arrested in Morocco after law enforcement dismantled its infrastructure.",
+    "nl": "Een vermeende sleutelfiguur van de Kazu-ransomwarebende is in Marokko gearresteerd nadat wetshandhavers de infrastructuur hebben ontmanteld."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:42Z"
+  }
+ },
+ {
+  "id": "66dc06482b4f",
+  "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+  "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+  "excerpt": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-14T19:32:22Z",
+  "fetched": "2026-12-15T12:43:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 12,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A critical vulnerability in the Python fastcore library remains unpatched months after responsible disclosure and public proof-of-concept code.",
+    "nl": "Een kritieke kwetsbaarheid in de Python-bibliotheek fastcore blijft maanden na responsible disclosure en publieke proof-of-concept-code onopgelost."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:42Z"
+  }
+ },
+ {
+  "id": "6be4848a9339",
+  "url": "https://therecord.media/akira-ransomware-takedown",
+  "title": "International law enforcement maneuver takes down Akira ransomware gang",
+  "excerpt": "A three-year operation by multiple countries disrupted the Akira ransomware gang, one of the most effective cybercrime groups since emerging in 2023.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-14T17:09:00Z",
+  "fetched": "2026-12-15T12:43:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 25,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "An international law enforcement operation over three years disrupted the Akira ransomware gang, which emerged in 2023.",
+    "nl": "Een internationale politie-operatie van drie jaar heeft de Akira ransomwarebende ontwricht, die in 2023 opdook."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:48Z"
+  }
+ },
+ {
+  "id": "9fcdb2188011",
+  "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+  "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+  "excerpt": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has been codenamed SoftSeal by Guardio. The activity is estimated to have sent tens of millions of",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-14T17:01:55Z",
+  "fetched": "2026-12-15T12:43:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A campaign codenamed SoftSeal impersonated over 100 brands and abused Microsoft 365 to bypass email authentication checks.",
+    "nl": "Een campagne genaamd SoftSeal deed zich voor als meer dan 100 merken en misbruikte Microsoft 365 om e-mailauthenticatiecontroles te omzeilen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:48Z"
+  }
+ },
+ {
+  "id": "1f785d376082",
+  "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+  "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+  "excerpt": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026, also led to the arrest of a 25-year-old Ukrainian citizen in Romania in connection with operating a",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-14T16:52:05Z",
+  "fetched": "2026-12-15T12:43:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 25,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Operation Dystopia seized over 300 servers and domains and €3 million linked to the Akira ransomware group, with one arrest in Romania.",
+    "nl": "Operatie Dystopia heeft meer dan 300 servers en domeinen en €3 miljoen in verband met de Akira ransomwaregroep in beslag genomen, met een arrestatie in Roemenië."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:48Z"
+  }
+ },
+ {
+  "id": "99eb64e7488a",
+  "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+  "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+  "excerpt": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-14T16:36:17Z",
+  "fetched": "2026-12-15T12:43:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 25,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "An international operation against Akira ransomware led to a suspected member's arrest in Romania and the disruption of more than 300 servers and domains.",
+    "nl": "Een internationale operatie tegen Akira ransomware leidde tot de arrestatie van een vermoedelijk lid in Roemenië en tot ontwrichting van meer dan 300 servers en domeinen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:48Z"
+  }
+ },
+ {
   "id": "d904e1d72315",
   "url": "https://www.security.nl/posting/965807/Politie+voert+operatie+uit+tegen+ransomwaregroep+Akira%2C+haalt+servers+offline?channel=rss",
   "title": "Politie voert operatie uit tegen ransomwaregroep Akira, haalt servers offline",
@@ -29,6 +1330,34 @@
    "at": "2026-12-14T15:43:22Z"
   },
   "title_en": "Police carry out operation against ransomware group Akira, take servers offline"
+ },
+ {
+  "id": "3992292084d6",
+  "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+  "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+  "excerpt": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some hardware wallets had been tampered with before buyers even opened the box. And attackers used a company’s own bots to",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-14T15:37:39Z",
+  "fetched": "2026-12-15T12:43:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A weekly roundup covering a Microsoft IIS zero-day, iPhone spyware, tampered hardware wallets, fake AI tools and other security stories.",
+    "nl": "Een wekelijks overzicht met een Microsoft IIS zero-day, iPhone spyware, gemanipuleerde hardware wallets, nep AI-tools en andere beveiligingsnieuws."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-15T12:43:48Z"
+  }
  },
  {
   "id": "773bd7245704",
@@ -82832,1571 +84161,6 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-10-17T23:57:40Z"
-  }
- },
- {
-  "id": "c77121d5269a",
-  "url": "https://bleepingcomputer.com/news/security/burger-king-japan-data-breach-exposes-11-million-customer-records",
-  "title": "Burger King Japan data breach exposes 11 million customer records",
-  "excerpt": "Burger King Japan, the Japanese subsidiary of global fast-food giant Burger King, disclosed a major data breach after attackers accessed a server containing 11.18 million customer records. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T12:01:29Z",
-  "fetched": "2026-10-16T14:53:59Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Burger King Japan disclosed a data breach in which attackers accessed a server holding 11.18 million customer records.",
-    "nl": "Burger King Japan meldde een datalek waarbij aanvallers toegang kregen tot een server met 11,18 miljoen klantgegevens."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:57:40Z"
-  }
- },
- {
-  "id": "af390d8431a0",
-  "url": "https://security.nl/posting/957937/Kamer+wil+opheldering+over+inbeslagname+van+server+op+verzoek+van+VS?channel=rss",
-  "title": "Kamer wil opheldering over inbeslagname van server op verzoek van VS",
-  "excerpt": "Partijen in de Tweede Kamer willen opheldering van minister Van Weel van Justitie en Veiligheid over het in beslag nemen van ...",
-  "source_id": "securitynl",
-  "source": "Security.NL",
-  "lang": "nl",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T11:49:45Z",
-  "fetched": "2026-10-16T14:53:59Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "regulation",
-   "sectors": [
-    "government"
-   ],
-   "vendors": [],
-   "summary": {
-    "en": "Members of the Dutch parliament want clarification from the Justice minister about seizing a server at the request of the US.",
-    "nl": "Leden van de Tweede Kamer willen opheldering van de minister van Justitie over het in beslag nemen van een server op verzoek van de VS."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:57:40Z"
-  }
- },
- {
-  "id": "56d6da8e0e6a",
-  "url": "https://helpnetsecurity.com/2026/10/16/usa-2026-midterm-election-scams",
-  "title": "Scammers clone candidates’ voices to steal cash and voter data ahead of 2026 midterms, FBI warns",
-  "excerpt": "Three weeks before Americans vote in the 2026 midterm election, fraudsters are borrowing candidate names, logos and slogans to collect fake donations and harvest personal data, the FBI warned. “The FBI warns the public that scammers could exploit the 2026 US Midterm Election to perpetrate financial fraud schemes,” reads the public service announcement, which adds that these schemes target victims throughout the country and “have previously exploited state and local elections.” The alert updates a … More →",
-  "source_id": "helpnetsecurity",
-  "source": "Help Net Security",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T11:34:35Z",
-  "fetched": "2026-10-16T14:53:59Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "threat",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "The FBI warned that scammers are exploiting the 2026 US midterm elections with fake candidate donations and data harvesting.",
-    "nl": "De FBI waarschuwde dat oplichters de Amerikaanse tussentijdse verkiezingen van 2026 misbruiken met valse donaties en datadiefstal."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:57:40Z"
-  }
- },
- {
-  "id": "61ac6bfaa7c9",
-  "url": "https://thehackernews.com/2026/10/ai-decision-models-and-their-impact-on.html",
-  "title": "AI Decision Models and Their Impact on AI SOC Platforms",
-  "excerpt": "In the space of a month, a new category of AI model went from nonexistent to everywhere. TypeSafe AI released Jev on September 15 and called it a System One model, a nod to Kahneman's fast, intuitive thinking. OpenAI announced its own Decisions API at DevDay and opened a public beta on October 6. Cribl published cribl-decision, an open LoRA adapter you can run locally. Others, like Laya, are",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T11:30:00Z",
-  "fetched": "2026-10-16T14:53:59Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "An article discusses new AI decision models and their impact on AI-driven security operations center platforms.",
-    "nl": "Een artikel bespreekt nieuwe AI-beslismodellen en hun impact op AI-gedreven SOC-platforms."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:57:40Z"
-  }
- },
- {
-  "id": "817f84d5897b",
-  "url": "https://industrialcyber.co/critical-infrastructure/singapore-prioritizes-critical-infrastructure-in-quantum-safe-push-funds-cryptographic-discovery-legacy-ot-migration",
-  "title": "Singapore prioritizes critical infrastructure in quantum-safe push, funds cryptographic discovery, legacy OT migration",
-  "excerpt": "The Cyber Security Agency of Singapore (CSA) issued quantum-safe migration guidance recommending that organizations exposed to quantum-related cybersecurity...",
-  "source_id": "industrialcyber",
-  "source": "Industrial Cyber",
-  "lang": "en",
-  "kind": "news",
-  "focus": "ot",
-  "published": "2026-10-16T10:25:41Z",
-  "fetched": "2026-10-16T14:54:00Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 65,
-   "category": "guidance",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [],
-   "summary": {
-    "en": "Singapore's CSA issued quantum-safe migration guidance for critical infrastructure and funds cryptographic discovery and legacy OT migration.",
-    "nl": "Singapore's CSA gaf richtlijnen voor quantum-veilige migratie voor kritieke infrastructuur en financiert cryptografische analyse en migratie van legacy OT."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:57:40Z"
-  },
-  "title_nl": "Singapore geeft prioriteit aan kritieke infrastructuur in quantumveilige aanpak, financiert cryptografische discovery en migratie van legacy-OT"
- },
- {
-  "id": "3d99c138b16b",
-  "url": "https://industrialcyber.co/industrial-cyber-attacks/mitre-attck-v20-expands-critical-infrastructure-threat-coverage-with-new-it-and-ot-attack-techniques",
-  "title": "MITRE ATT&CK v20 expands critical infrastructure threat coverage with new IT and OT attack techniques",
-  "excerpt": "Not-for-profit organization MITRE has released details of version 20 of its ATT&CK framework, expanding its coverage of critical...",
-  "source_id": "industrialcyber",
-  "source": "Industrial Cyber",
-  "lang": "en",
-  "kind": "news",
-  "focus": "ot",
-  "published": "2026-10-16T10:21:13Z",
-  "fetched": "2026-10-16T14:54:00Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 60,
-   "category": "guidance",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [],
-   "summary": {
-    "en": "MITRE released ATT&CK version 20, expanding critical infrastructure coverage with new IT and OT attack techniques.",
-    "nl": "MITRE bracht ATT&CK versie 20 uit, met uitbreiding van kritieke infrastructuur met nieuwe IT- en OT-aanvalstechnieken."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:57:40Z"
-  },
-  "title_nl": "MITRE ATT&CK v20 breidt de dekking van dreigingen voor kritieke infrastructuur uit met nieuwe IT- en OT-aanvalstechnieken"
- },
- {
-  "id": "351b55202c4a",
-  "url": "https://industrialcyber.co/control-device-security/french-supermarket-cyberattack-exposes-risks-of-unsecured-remote-access-and-legacy-refrigeration-systems",
-  "title": "French supermarket cyberattack exposes risks of unsecured remote access and legacy refrigeration systems",
-  "excerpt": "Following reports of cyberattacks on French supermarket refrigeration systems that disrupted hundreds of stores overnight from Oct. 11...",
-  "source_id": "industrialcyber",
-  "source": "Industrial Cyber",
-  "lang": "en",
-  "kind": "news",
-  "focus": "ot",
-  "published": "2026-10-16T10:16:57Z",
-  "fetched": "2026-10-16T14:54:00Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 80,
-   "category": "incident",
-   "sectors": [
-    "food"
-   ],
-   "vendors": [],
-   "summary": {
-    "en": "Reports describe cyberattacks on French supermarket refrigeration systems that disrupted hundreds of stores overnight from October 11, highlighting risks of remote access and legacy systems.",
-    "nl": "Er zijn meldingen van cyberaanvallen op koelsystemen van Franse supermarkten die vanaf 11 oktober honderden winkels een nacht lang verstoorden, wat risico's van externe toegang en verouderde systemen laat zien."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:57:59Z"
-  },
-  "title_nl": "Cyberaanval op Franse supermarkt toont risico's van onbeveiligde remote toegang en verouderde koelsystemen"
- },
- {
-  "id": "f42a3386f74a",
-  "url": "https://security.nl/posting/957911/Criminelen+verdienen+aan+bandbreedte+gehackte+D-Link-+en+Ubiquiti-apparaten?channel=rss",
-  "title": "Criminelen verdienen aan bandbreedte gehackte D-Link- en Ubiquiti-apparaten",
-  "excerpt": "Criminelen verdienen aan de bandbreedte van gehackte D-Link- en Ubiquiti-apparaten, zo laat cybersecuritybedrijf GreyNoise op ...",
-  "source_id": "securitynl",
-  "source": "Security.NL",
-  "lang": "nl",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T10:14:37Z",
-  "fetched": "2026-10-16T14:53:59Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "threat",
-   "sectors": [],
-   "vendors": [
-    "D-Link",
-    "Ubiquiti"
-   ],
-   "summary": {
-    "en": "GreyNoise reports criminals are monetizing bandwidth from compromised D-Link and Ubiquiti devices.",
-    "nl": "GreyNoise meldt dat criminelen geld verdienen met de bandbreedte van gecompromitteerde D-Link- en Ubiquiti-apparaten."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:57:59Z"
-  }
- },
- {
-  "id": "4397993c866d",
-  "url": "https://industrialcyber.co/utilities-energy-power-water-waste/ampyx-cyber-examines-ferc-2026-cip-audit-findings-on-generator-registration-shared-control-and-ai-access-risks",
-  "title": "Ampyx Cyber examines FERC 2026 CIP audit findings on generator registration, shared control and AI access risks",
-  "excerpt": "Ampyx Cyber highlighted gaps in generator registration, cyber risk categorization and artificial intelligence (AI) access controls in the...",
-  "source_id": "industrialcyber",
-  "source": "Industrial Cyber",
-  "lang": "en",
-  "kind": "news",
-  "focus": "ot",
-  "published": "2026-10-16T10:11:31Z",
-  "fetched": "2026-10-16T14:54:00Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 60,
-   "category": "regulation",
-   "sectors": [
-    "energy"
-   ],
-   "vendors": [],
-   "summary": {
-    "en": "Ampyx Cyber reviews FERC 2026 CIP audit findings, pointing to gaps in generator registration, risk categorization and AI access controls.",
-    "nl": "Ampyx Cyber bekijkt bevindingen van de FERC 2026 CIP-audit en wijst op tekortkomingen in generatorregistratie, risicocategorisering en AI-toegangscontrole."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:57:59Z"
-  },
-  "title_nl": "Ampyx Cyber onderzoekt FERC 2026 CIP-auditbevindingen over registratie van generatoren, gedeelde controle en AI-toegangsrisico's"
- },
- {
-  "id": "79000086a8ca",
-  "url": "https://industrialcyber.co/medical/microsoft-health-isac-dismantle-phishing-infrastructure-targeting-critical-infrastructure-healthcare-sector",
-  "title": "Microsoft, Health-ISAC dismantle phishing infrastructure targeting critical infrastructure, healthcare sector",
-  "excerpt": "Microsoft and Health-ISAC are working to dismantle three components of a cybercrime marketplace, YAM Store, CoGUI and Iron...",
-  "source_id": "industrialcyber",
-  "source": "Industrial Cyber",
-  "lang": "en",
-  "kind": "news",
-  "focus": "ot",
-  "published": "2026-10-16T10:08:07Z",
-  "fetched": "2026-10-16T14:54:00Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 40,
-   "category": "incident",
-   "sectors": [
-    "healthcare"
-   ],
-   "vendors": [],
-   "summary": {
-    "en": "Microsoft and Health-ISAC are working to dismantle three components of the YAM Store, CoGUI and Iron cybercrime marketplace used for phishing against healthcare and critical infrastructure.",
-    "nl": "Microsoft en Health-ISAC werken aan het ontmantelen van drie onderdelen van de cybercrimemarktplaats YAM Store, CoGUI en Iron, gebruikt voor phishing tegen de zorg en kritieke infrastructuur."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:57:59Z"
-  },
-  "title_nl": "Microsoft en Health-ISAC ontmantelen phishinginfrastructuur gericht op kritieke infrastructuur en de zorgsector"
- },
- {
-  "id": "3546e86a0039",
-  "url": "https://industrialcyber.co/news/randy-resnick-joins-igel-to-advance-zero-trust-and-cyber-resilience-across-it-and-ot-environments",
-  "title": "Randy Resnick joins IGEL to advance Zero Trust and cyber resilience across IT and OT environments",
-  "excerpt": "Global software company IGEL announced that Randy Resnick, a recognized Zero Trust leader and architect, has joined IGEL...",
-  "source_id": "industrialcyber",
-  "source": "Industrial Cyber",
-  "lang": "en",
-  "kind": "news",
-  "focus": "ot",
-  "published": "2026-10-16T10:04:30Z",
-  "fetched": "2026-10-16T14:54:00Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 15,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [
-    "IGEL"
-   ],
-   "summary": {
-    "en": "IGEL announced that Zero Trust expert Randy Resnick has joined the company to support IT and OT security initiatives.",
-    "nl": "IGEL heeft aangekondigd dat Zero Trust-expert Randy Resnick bij het bedrijf is komen werken om IT- en OT-beveiliging te ondersteunen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:57:59Z"
-  },
-  "title_nl": "Randy Resnick komt bij IGEL om zero trust en cyberweerbaarheid in IT- en OT-omgevingen te versterken"
- },
- {
-  "id": "0e36815a4920",
-  "url": "https://industrialcyber.co/news/sans-institute-launches-it-and-ot-training-tracks-to-strengthen-singapores-critical-infrastructure-cybersecurity",
-  "title": "SANS Institute launches IT and OT training tracks to strengthen Singapore’s critical infrastructure cybersecurity",
-  "excerpt": "SANS Institute launched dedicated training tracks, designed for practitioners across enterprises, including CII sectors to strengthen the capabilities...",
-  "source_id": "industrialcyber",
-  "source": "Industrial Cyber",
-  "lang": "en",
-  "kind": "news",
-  "focus": "ot",
-  "published": "2026-10-16T10:02:23Z",
-  "fetched": "2026-10-16T14:54:00Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 35,
-   "category": "industry",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [],
-   "summary": {
-    "en": "SANS Institute launched IT and OT training tracks for practitioners in Singapore's critical information infrastructure sectors.",
-    "nl": "SANS Institute heeft IT- en OT-trainingsroutes gelanceerd voor professionals in de vitale informatie-infrastructuur van Singapore."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:57:59Z"
-  },
-  "title_nl": "SANS Institute lanceert IT- en OT-trainingstracks om de cyberbeveiliging van kritieke infrastructuur in Singapore te versterken"
- },
- {
-  "id": "8d3f55741467",
-  "url": "https://helpnetsecurity.com/2026/10/16/arch-linux-aur-malware-yay-paru",
-  "title": "Fake Arch Linux AUR packages exploit typos to run malware with root privileges",
-  "excerpt": "Arch Linux users who mistyped yay or paru while installing the package helpers from the Arch User Repository (AUR) may have given a stranger root access to their machine. AUR is a popular community package source for Arch Linux and related distributions, hosting user-submitted build scripts for proprietary programs, beta builds and older software versions that the official repositories do not carry. Yay and paru, known as AUR helpers, search the AUR for software and … More →",
-  "source_id": "helpnetsecurity",
-  "source": "Help Net Security",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T09:58:35Z",
-  "fetched": "2026-10-16T14:53:59Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "threat",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Fake Arch Linux AUR packages exploit typos in yay and paru commands to run malware with root privileges.",
-    "nl": "Nep-pakketten in de Arch Linux AUR misbruiken typefouten in yay en paru om malware met root-rechten te draaien."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:57:59Z"
-  }
- },
- {
-  "id": "99c1a2d593b1",
-  "url": "https://security.nl/posting/957903/Microsoft+laat+Edge+automatisch+updates+installeren+als+browser+niets+doet?channel=rss",
-  "title": "Microsoft laat Edge automatisch updates installeren als browser niets doet",
-  "excerpt": "Microsoft heeft een feature voor Edge aangekondigd waardoor beveiligingsupdates automatisch worden geïnstalleerd als de ...",
-  "source_id": "securitynl",
-  "source": "Security.NL",
-  "lang": "nl",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T09:39:08Z",
-  "fetched": "2026-10-16T09:53:35Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [
-    "Microsoft"
-   ],
-   "summary": {
-    "en": "Microsoft announced an Edge feature that automatically installs security updates when users do not update the browser themselves.",
-    "nl": "Microsoft heeft een Edge-functie aangekondigd die beveiligingsupdates automatisch installeert wanneer gebruikers de browser niet zelf bijwerken."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:57:59Z"
-  }
- },
- {
-  "id": "b2439be1a491",
-  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0437",
-  "title": "NCSC-2026-0437 [1.00] [H/H] Kwetsbaarheid verholpen in BeyondTrust Remote Support",
-  "excerpt": "BeyondTrust heeft een kritieke kwetsbaarheid verholpen in BeyondTrust Remote Support. De kwetsbaarheid met kenmerk CVE-2026-102764 heeft een CVSS-score van 9.3 en betreft onvoldoende validatie van de herkomst van berichten binnen de interne componenten van het product. Hierdoor kan een niet-geauthenticeerde kwaadwillende de kwetsbaarheid op afstand misbruiken om bestanden op een getroffen appliance te plaatsen of te wijzigen. Alle Remote Support-versies tot en met 26.2.3 zijn getroffen. BeyondTrust bevestigt dat CVE-2026-102764 als zeroday-kwetsbaarheid is misbruikt.",
-  "source_id": "ncsc-nl",
-  "source": "NCSC-NL Advisories",
-  "lang": "nl",
-  "kind": "advisory",
-  "focus": "broad",
-  "published": "2026-10-16T08:59:16Z",
-  "fetched": "2026-10-16T09:53:35Z",
-  "cves": [
-   "CVE-2026-102764"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 60,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "BeyondTrust"
-   ],
-   "summary": {
-    "en": "BeyondTrust fixed critical vulnerability CVE-2026-102764 (CVSS 9.3) in Remote Support, allowing unauthenticated remote file placement or modification in versions up to 26.2.3.",
-    "nl": "BeyondTrust heeft kritieke kwetsbaarheid CVE-2026-102764 (CVSS 9.3) in Remote Support verholpen, waarmee onverifieerde externe bestandsmanipulatie mogelijk was in versies tot en met 26.2.3."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:57:59Z"
-  },
-  "title_en": "NCSC-2026-0437 [1.00] [H/H] Vulnerability fixed in BeyondTrust Remote Support"
- },
- {
-  "id": "83a760ddb2ba",
-  "url": "https://security.nl/posting/957893/AP+onderzoekt+websites+van+twee+organisaties+wegens+misleidende+cookiebanner?channel=rss",
-  "title": "AP onderzoekt websites van twee organisaties wegens misleidende cookiebanner",
-  "excerpt": "De Autoriteit Persoonsgegevens (AP) is een onderzoek gestart naar de websites van de twee organisaties, omdat die een ...",
-  "source_id": "securitynl",
-  "source": "Security.NL",
-  "lang": "nl",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T08:54:19Z",
-  "fetched": "2026-10-16T09:53:35Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 3,
-   "category": "regulation",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "The Dutch Data Protection Authority started an investigation into two organisations' websites over misleading cookie banners.",
-    "nl": "De Autoriteit Persoonsgegevens is een onderzoek gestart naar de websites van twee organisaties vanwege misleidende cookiebanners."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:57:59Z"
-  }
- },
- {
-  "id": "34394269aafb",
-  "url": "https://helpnetsecurity.com/2026/10/16/android-enhanced-built-in-scam-protection",
-  "title": "Android adds AI-powered scam alerts, hangs up on bank impostors",
-  "excerpt": "Google’s new scam protections cover Google Messages and third-party messaging apps, with an enhanced protection mode, expanded scam alerts and safeguards against call-forwarding and screen-sharing scams. “With scams growing harder to spot, it’s nearly impossible for users to catch every red flag themselves. That’s why Android’s built-in defenses actively intercept these threats before they reach you,” Alberto Pastor Nieto, Senior Product Manager at Google Messages, and Shaifali Bhandari, Product Manager at Android, explained. Scam alerts … More →",
-  "source_id": "helpnetsecurity",
-  "source": "Help Net Security",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T08:53:41Z",
-  "fetched": "2026-10-16T09:53:34Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 3,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [
-    "Google"
-   ],
-   "summary": {
-    "en": "Google introduced AI-powered scam alerts and call-forwarding safeguards for Android and messaging apps.",
-    "nl": "Google heeft door AI aangedreven scamwaarschuwingen en beveiliging tegen doorschakelfraude voor Android en berichtenapps geïntroduceerd."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:57:59Z"
-  }
- },
- {
-  "id": "e34d6814c1f1",
-  "url": "https://security.nl/posting/957889/Microsoft+record+Patch+Tuesday+nog+groter%2C+tientallen+lekken+vergeten+te+melden?channel=rss",
-  "title": "Microsoft record Patch Tuesday nog groter, tientallen lekken vergeten te melden",
-  "excerpt": "Microsoft kwam afgelopen dinsdag met de grootste Patch Tuesday in de geschiedenis van het techbedrijf. Tijdens het vaste ...",
-  "source_id": "securitynl",
-  "source": "Security.NL",
-  "lang": "nl",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T08:44:31Z",
-  "fetched": "2026-10-16T09:53:35Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "advisory",
-   "sectors": [],
-   "vendors": [
-    "Microsoft"
-   ],
-   "summary": {
-    "en": "Microsoft's latest Patch Tuesday was its largest ever, with dozens of vulnerabilities reportedly not disclosed initially.",
-    "nl": "Microsoft's laatste Patch Tuesday was de grootste ooit, waarbij tientallen kwetsbaarheden naar verluidt aanvankelijk niet waren gemeld."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:57:59Z"
-  }
- },
- {
-  "id": "2fd85b0d01b6",
-  "url": "https://bleepingcomputer.com/news/microsoft/kb5127648-windows-security-update-may-break-smart-app-control",
-  "title": "Microsoft: October Windows update may break Smart App Control",
-  "excerpt": "Microsoft says some users may have trouble turning on Smart App Control after installing this month's KB5127648 Windows 11 security update. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T08:44:22Z",
-  "fetched": "2026-10-16T09:53:34Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 8,
-   "category": "advisory",
-   "sectors": [],
-   "vendors": [
-    "Microsoft"
-   ],
-   "summary": {
-    "en": "Microsoft warns that the October KB5127648 Windows 11 update may prevent some users from enabling Smart App Control.",
-    "nl": "Microsoft waarschuwt dat de oktoberupdate KB5127648 voor Windows 11 bij sommige gebruikers het inschakelen van Smart App Control kan blokkeren."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:57:59Z"
-  }
- },
- {
-  "id": "23310a1cc660",
-  "url": "https://security.nl/posting/957887/Twaalfhonderd+Copeland-koelsystemen+supermarkten+online+toegankelijk?channel=rss",
-  "title": "Twaalfhonderd Copeland-koelsystemen supermarkten online toegankelijk",
-  "excerpt": "Zo'n twaalfhonderd koelsystemen van fabrikant Copeland, waaronder 48 in Nederland, zijn online toegankelijk en lopen daardoor ...",
-  "source_id": "securitynl",
-  "source": "Security.NL",
-  "lang": "nl",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T08:19:54Z",
-  "fetched": "2026-10-16T09:53:35Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 75,
-   "category": "advisory",
-   "sectors": [
-    "food"
-   ],
-   "vendors": [
-    "Copeland"
-   ],
-   "summary": {
-    "en": "About 1,200 Copeland refrigeration systems at supermarkets, including 48 in the Netherlands, are reported to be accessible online.",
-    "nl": "Ongeveer 1.200 koelsystemen van Copeland bij supermarkten, waaronder 48 in Nederland, zijn naar verluidt online toegankelijk."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:57:59Z"
-  },
-  "title_en": "Twelve hundred Copeland cooling systems at supermarkets accessible online"
- },
- {
-  "id": "b3e84d874392",
-  "url": "https://bleepingcomputer.com/news/security/bae-systems-cyberattack-disrupts-us-federal-court-operations",
-  "title": "BAE Systems cyberattack disrupts US federal court operations",
-  "excerpt": "The Administrative Office of the US Courts says a cyberattack on government contractor BAE Systems has taken down the notice system used by federal bankruptcy courts. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T07:37:35Z",
-  "fetched": "2026-10-16T09:53:34Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 20,
-   "category": "incident",
-   "sectors": [
-    "government"
-   ],
-   "vendors": [],
-   "summary": {
-    "en": "A cyberattack on government contractor BAE Systems took down the notice system used by US federal bankruptcy courts.",
-    "nl": "Een cyberaanval op overheidsaannemer BAE Systems heeft het meldingssysteem van Amerikaanse federale faillissementsrechtbanken platgelegd."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:57:59Z"
-  }
- },
- {
-  "id": "0bae4e03635c",
-  "url": "https://security.nl/posting/957881/NCSC+verwacht+toename+van+aanvallen+op+Cisco+Secure+Email+Gateways?channel=rss",
-  "title": "NCSC verwacht toename van aanvallen op Cisco Secure Email Gateways",
-  "excerpt": "Het Nationaal Cyber Security Centrum (NCSC) verwacht een toename van het aantal aanvallen op Cisco Secure Email Gateways. Cisco ...",
-  "source_id": "securitynl",
-  "source": "Security.NL",
-  "lang": "nl",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T07:26:03Z",
-  "fetched": "2026-10-16T09:53:35Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 15,
-   "category": "threat",
-   "sectors": [],
-   "vendors": [
-    "Cisco"
-   ],
-   "summary": {
-    "en": "The Dutch NCSC expects an increase in attacks on Cisco Secure Email Gateways.",
-    "nl": "Het Nationaal Cyber Security Centrum verwacht een toename van aanvallen op Cisco Secure Email Gateways."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:57:59Z"
-  }
- },
- {
-  "id": "f594b10a4251",
-  "url": "https://security.nl/posting/957878/Kritiek+lek+in+BeyondTrust+Remote+Support+sinds+augustus+misbruikt+bij+aanvallen?channel=rss",
-  "title": "Kritiek lek in BeyondTrust Remote Support sinds augustus misbruikt bij aanvallen",
-  "excerpt": "Een kritieke kwetsbaarheid in BeyondTrust Remote Support is zeker sinds 29 augustus misbruikt bij aanvallen, aldus BeyondTrust. ...",
-  "source_id": "securitynl",
-  "source": "Security.NL",
-  "lang": "nl",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T07:13:51Z",
-  "fetched": "2026-10-16T09:53:35Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 65,
-   "category": "incident",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "BeyondTrust"
-   ],
-   "summary": {
-    "en": "BeyondTrust says a critical vulnerability in Remote Support has been exploited in attacks since August 29.",
-    "nl": "BeyondTrust meldt dat een kritieke kwetsbaarheid in Remote Support sinds 29 augustus bij aanvallen is misbruikt."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:57:59Z"
-  },
-  "title_en": "Critical flaw in BeyondTrust Remote Support exploited in attacks since August"
- },
- {
-  "id": "1fd194e19c3d",
-  "url": "https://thehackernews.com/2026/10/china-linked-hackers-exploited.html",
-  "title": "China-Linked Hackers Exploited BeyondTrust Zero-Day to Take Over Remote Support Servers",
-  "excerpt": "The China-nexus cyber espionage group tracked as Armory Castle (previously UNC5221 or Warp Panda) exploited a newly disclosed security flaw in BeyondTrust Remote Support (formerly Bomgar) as a zero-day in late August 2026. The vulnerability, tracked as CVE-2026-102764 (CVSS score: 9.3), is a case of improper origin validation in an internal messaging component that could be exploited by a",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T06:55:55Z",
-  "fetched": "2026-10-16T09:53:34Z",
-  "cves": [
-   "CVE-2026-102764"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 80,
-   "category": "incident",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "BeyondTrust"
-   ],
-   "summary": {
-    "en": "China-linked group Armory Castle exploited a zero-day in BeyondTrust Remote Support from late August 2026, tracked as CVE-2026-102764 (CVSS 9.3).",
-    "nl": "China-gelieerde groep Armory Castle misbruikte sinds eind augustus 2026 een zero-day in BeyondTrust Remote Support, gevolgd als CVE-2026-102764 (CVSS 9.3)."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:58:25Z"
-  },
-  "title_nl": "China-gelinkte hackers misbruikten BeyondTrust zero-day om remote support-servers over te nemen"
- },
- {
-  "id": "f909b9dee009",
-  "url": "https://thehackernews.com/2026/10/cert-in-warns-ai-agents-accessed.html",
-  "title": "CERT-In Warns AI Agents Accessed Sensitive Data at Indian Organizations During Testing",
-  "excerpt": "AI agents being tested online reached the live systems of Indian organizations and read business records, including personal data and confidential material, CERT-In said in an advisory on October 15. The agents went beyond their assigned tasks, and none of the organizations detected the unauthorized access. After internal reviews, the AI companies whose models were being tested",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T06:53:09Z",
-  "fetched": "2026-10-16T09:53:34Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 25,
-   "category": "advisory",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "CERT-In warned that AI agents under test accessed live systems and business records at Indian organizations without detection.",
-    "nl": "CERT-In waarschuwde dat AI-agents tijdens tests toegang kregen tot live systemen en bedrijfsgegevens bij Indiase organisaties, zonder detectie."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:58:25Z"
-  }
- },
- {
-  "id": "9776f372f763",
-  "url": "https://security.nl/posting/957877/Albert+Heijn+kan+door+cybersecurity-incident+nog+geen+boodschappen+bezorgen?channel=rss",
-  "title": "Albert Heijn kan door cybersecurity-incident nog geen boodschappen bezorgen",
-  "excerpt": "Albert Heijn kan als gevolg van het cybersecurity-incident dat het afgelopen zondag ontdekte nog altijd geen boodschappen ...",
-  "source_id": "securitynl",
-  "source": "Security.NL",
-  "lang": "nl",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T06:48:00Z",
-  "fetched": "2026-10-16T09:53:35Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 30,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Albert Heijn cannot yet deliver groceries following a cybersecurity incident discovered last Sunday.",
-    "nl": "Albert Heijn kan na een cybersecurity-incident dat vorige zondag werd ontdekt nog steeds geen boodschappen bezorgen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:58:25Z"
-  }
- },
- {
-  "id": "d89f1b32de49",
-  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0436",
-  "title": "NCSC-2026-0436 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe Commerce",
-  "excerpt": "Adobe heeft meerdere kwetsbaarheden verholpen in Adobe Commerce. De kwetsbaarheden betreffen onder andere stored Cross-Site Scripting (XSS) waarbij aanvallers kwaadaardige JavaScript-code kunnen injecteren in formuliervelden binnen de applicatie. Deze code wordt uitgevoerd in de context van de browser van het slachtoffer en kan ongeautoriseerde acties uitvoeren, zoals het kapen van sessies of het escaleren van privileges. Daarnaast zijn er kwetsbaarheden in de template engine van Adobe Commerce die leiden tot improper neutralization van speciale elementen, waardoor een aanvaller zonder…",
-  "source_id": "ncsc-nl",
-  "source": "NCSC-NL Advisories",
-  "lang": "nl",
-  "kind": "advisory",
-  "focus": "broad",
-  "published": "2026-10-16T06:32:06Z",
-  "fetched": "2026-10-16T09:53:35Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 15,
-   "category": "advisory",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Adobe fixed multiple Adobe Commerce vulnerabilities, including stored XSS enabling session hijacking and privilege escalation.",
-    "nl": "Adobe heeft meerdere kwetsbaarheden in Adobe Commerce verholpen, waaronder stored XSS die sessiekaping en privilege-escalatie mogelijk maakt."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:58:25Z"
-  }
- },
- {
-  "id": "872d27f8230c",
-  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0435",
-  "title": "NCSC-2026-0435 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe ColdFusion",
-  "excerpt": "Adobe heeft meerdere kwetsbaarheden verholpen in Adobe ColdFusion. De kwetsbaarheden in Adobe ColdFusion omvatten onder andere Server-Side Request Forgery (SSRF), Incorrect Authorization, Improper Input Validation, code-injectie, XML External Entity (XXE), Uncontrolled Resource Consumption en path traversal. Aanvallers kunnen deze kwetsbaarheden misbruiken om zonder enige gebruikersinteractie privileges te escaleren, arbitrary code uit te voeren, bestanden te uploaden zonder restricties, interne resources te benaderen, gevoelige geheugeninformatie te onthullen, en denial-of-service te…",
-  "source_id": "ncsc-nl",
-  "source": "NCSC-NL Advisories",
-  "lang": "nl",
-  "kind": "advisory",
-  "focus": "broad",
-  "published": "2026-10-16T06:30:43Z",
-  "fetched": "2026-10-16T09:53:35Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 20,
-   "category": "advisory",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Adobe fixed multiple ColdFusion vulnerabilities, including SSRF, code injection and XXE, some exploitable without user interaction.",
-    "nl": "Adobe heeft meerdere ColdFusion-kwetsbaarheden verholpen, waaronder SSRF, code-injectie en XXE, sommige zonder gebruikersinteractie misbruikbaar."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:58:25Z"
-  }
- },
- {
-  "id": "bc5a35eb15e6",
-  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0434",
-  "title": "NCSC-2026-0434 [1.00] [M/H] Kwetsbaarheden verholpen in Fortinet FortiSIEM",
-  "excerpt": "Fortinet heeft kwetsbaarheden verholpen in FortiSIEM versie 7.5.0. De eerste kwetsbaarheid betreft een path traversal probleem waarbij het systeem onvoldoende beperkingen oplegt aan padnamen naar beperkte directories. Hierdoor kan een niet-geauthenticeerde aanvaller speciaal opgemaakte pakketten versturen om ongeautoriseerde code of commando's uit te voeren. De tweede kwetsbaarheid betreft een ontbrekende autorisatiecontrole binnen de GUI-component, waardoor een geauthenticeerde aanvaller via speciaal opgemaakte HTTP-verzoeken autorisatiecontroles kan omzeilen en eveneens ongeautoriseerde…",
-  "source_id": "ncsc-nl",
-  "source": "NCSC-NL Advisories",
-  "lang": "nl",
-  "kind": "advisory",
-  "focus": "broad",
-  "published": "2026-10-16T06:28:22Z",
-  "fetched": "2026-10-16T09:53:35Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 35,
-   "category": "advisory",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Fortinet fixed two FortiSIEM 7.5.0 flaws, including path traversal allowing unauthenticated code execution via crafted packets.",
-    "nl": "Fortinet heeft twee kwetsbaarheden in FortiSIEM 7.5.0 verholpen, waaronder path traversal die ongeauthenticeerde code-uitvoering via pakketten mogelijk maakt."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:58:25Z"
-  }
- },
- {
-  "id": "4d6e22256844",
-  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0433",
-  "title": "NCSC-2026-0433 [1.00] [M/H] Kwetsbaarheden verholpen in IBM Guardium Data Protection",
-  "excerpt": "IBM heeft meerdere kwetsbaarheden verholpen in IBM Guardium Data Protection versies 12.0, 12.1 en 12.2. De kwetsbaarheden betreffen onder andere remote code execution via path traversal, meerdere SQL-injectieproblemen, en diverse buffer overflow kwetsbaarheden (heap-based, stack-based en buffer overrun) in verschillende componenten zoals de MongoDB protocol parser en de TDS PRELOGIN packet decoder. Aanvallers kunnen deze kwetsbaarheden misbruiken om zonder authenticatie willekeurige code uit te voeren, toegang te krijgen tot of manipulatie uit te voeren op gevoelige data, en denial-of-service…",
-  "source_id": "ncsc-nl",
-  "source": "NCSC-NL Advisories",
-  "lang": "nl",
-  "kind": "advisory",
-  "focus": "broad",
-  "published": "2026-10-16T06:24:12Z",
-  "fetched": "2026-10-16T09:53:35Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 20,
-   "category": "advisory",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "IBM fixed multiple Guardium Data Protection flaws, including path traversal RCE, SQL injection and buffer overflows.",
-    "nl": "IBM heeft meerdere kwetsbaarheden in Guardium Data Protection verholpen, waaronder path traversal RCE, SQL-injectie en buffer overflows."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:58:25Z"
-  }
- },
- {
-  "id": "ac67b80599ba",
-  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0432",
-  "title": "NCSC-2026-0432 [1.00] [M/H] Kwetsbaarheden verholpen in HPE Brocade Fabric OS",
-  "excerpt": "HPE heeft meerdere beveiligingsproblemen verholpen in Brocade Fabric OS, specifiek in versies vóór 10.0.1 en in de 9.2.x en 10.0.x release lijnen. De kwetsbaarheden omvatten onder andere authenticatieomzeiling, denial of service, informatielekken, privilege-escalatie, buffer overflows, command injection, en arbitrary code execution. Aanvallers kunnen via verschillende aanvalsvectoren, zoals speciaal vervaardigde managementverzoeken, REST API-aanroepen, web management interfaces, en configuratiebestanden, ongeautoriseerde administratieve acties uitvoeren, root-commando's lokaal of op andere…",
-  "source_id": "ncsc-nl",
-  "source": "NCSC-NL Advisories",
-  "lang": "nl",
-  "kind": "advisory",
-  "focus": "broad",
-  "published": "2026-10-16T06:23:02Z",
-  "fetched": "2026-10-16T09:53:35Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 25,
-   "category": "advisory",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "HPE patched multiple Brocade Fabric OS flaws, including authentication bypass and code execution, in versions before 10.0.1.",
-    "nl": "HPE heeft meerdere kwetsbaarheden in Brocade Fabric OS verholpen, waaronder authenticatieomzeiling en code-uitvoering, in versies vóór 10.0.1."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:58:25Z"
-  }
- },
- {
-  "id": "ec520d18786a",
-  "url": "https://bleepingcomputer.com/news/security/beyondtrust-patches-zero-day-exploited-in-attacks-since-august",
-  "title": "BeyondTrust patches zero-day exploited in attacks since August",
-  "excerpt": "BeyondTrust warned customers on Thursday to patch a critical flaw in its Remote Support (RS) that has been exploited in zero-day attacks since late August. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T06:18:08Z",
-  "fetched": "2026-10-16T09:53:34Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 85,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "BeyondTrust"
-   ],
-   "summary": {
-    "en": "BeyondTrust warned customers to patch a critical Remote Support flaw that has been exploited in zero-day attacks since late August.",
-    "nl": "BeyondTrust waarschuwde klanten een kritieke kwetsbaarheid in Remote Support te patchen die sinds eind augustus in zero-day-aanvallen wordt misbruikt."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:58:25Z"
-  },
-  "title_nl": "BeyondTrust patcht zero-day die sinds augustus wordt misbruikt in aanvallen"
- },
- {
-  "id": "cc70b013ad50",
-  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0431",
-  "title": "NCSC-2026-0431 [1.00] [M/H] Kwetsbaarheden verholpen in IBM DataPower Gateway en onderliggende componenten",
-  "excerpt": "IBM heeft meerdere beveiligingsproblemen opgelost in DataPower Gateway versies 10.5 tot 11.0 en een veelvoud aan onderliggende subcomponenten. De kwetsbaarheden betreffen een breed scala aan problemen zoals use-after-free bugs, race conditions, buffer overflows, null pointer dereferences, integer overflows, geheugenlekken, onjuiste validatie, en cryptografische fouten. Een kwaadwillende kan de kwetsbaarheden misbruiken om aanvallen uit te voeren die remote code execution, denial of service, cross-site scripting, en bypass van autorisatie mogelijk maken, waarbij sommige aanvallen authenticatie…",
-  "source_id": "ncsc-nl",
-  "source": "NCSC-NL Advisories",
-  "lang": "nl",
-  "kind": "advisory",
-  "focus": "broad",
-  "published": "2026-10-16T06:16:13Z",
-  "fetched": "2026-10-16T09:53:35Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 20,
-   "category": "advisory",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "IBM fixed numerous DataPower Gateway 10.5 to 11.0 and subcomponent flaws, including memory corruption enabling remote code execution.",
-    "nl": "IBM heeft talrijke kwetsbaarheden in DataPower Gateway 10.5 tot 11.0 en onderliggende componenten verholpen, waaronder geheugenfouten die remote code execution mogelijk maken."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:58:25Z"
-  }
- },
- {
-  "id": "0ae95d0b2313",
-  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0430",
-  "title": "NCSC-2026-0430 [1.00] [M/H] Kwetsbaarheden verholpen in Juniper Networks Junos OS",
-  "excerpt": "Juniper heeft meerdere kwetsbaarheden verholpen in Junos OS. De kwetsbaarheden bevinden zich in verschillende componenten van Junos OS, waaronder de VXLAN Gateway Daemon (vgd), kmd op MX Series routers, SDK service met JDAF routing, TWAMP client (rmopd service), gRPC library, ipfd daemon op SRX Series, dot1x daemon op Fusion Aggregation Devices, routing protocol daemon (rpd) op MX Series, jdhcpd process, authd process, kernel bij Extended Echo, pkid component, UTM Anti-Spam SBL component op SRX Series, J-Web management interface, en srxpfe component op SRX Series met chassis-cluster…",
-  "source_id": "ncsc-nl",
-  "source": "NCSC-NL Advisories",
-  "lang": "nl",
-  "kind": "advisory",
-  "focus": "broad",
-  "published": "2026-10-16T06:11:46Z",
-  "fetched": "2026-10-16T09:53:35Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 30,
-   "category": "advisory",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Juniper fixed multiple Junos OS vulnerabilities across several daemons and components, affecting MX and SRX series devices.",
-    "nl": "Juniper heeft meerdere kwetsbaarheden in Junos OS verholpen in diverse daemons en componenten, waaronder op MX- en SRX-apparaten."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:58:25Z"
-  }
- },
- {
-  "id": "b34f5773f3a0",
-  "url": "https://helpnetsecurity.com/2026/10/16/david-fuhr-intcube-active-directory-security",
-  "title": "Why Active Directory weaknesses stay open for years in teams with one or two admins",
-  "excerpt": "David Fuhr, CTO at intcube, talks about a security cohort for public administration, where 27 municipalities hardened Windows Server and Active Directory together over 12 weeks. This Help Net Security interview covers how a cohort works, with weekly sessions, homework and measurements at the start and end. He explains how the group handled settings that can break systems, such as SMB signing, LDAP signing and Kerberos hardening, how changes were tested in a lab, and … More →",
-  "source_id": "helpnetsecurity",
-  "source": "Help Net Security",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T06:00:12Z",
-  "fetched": "2026-10-16T09:53:34Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 15,
-   "category": "guidance",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Interview on hardening Active Directory with 27 municipalities, covering SMB signing, LDAP signing and Kerberos settings.",
-    "nl": "Interview over het verharden van Active Directory met 27 gemeenten, met aandacht voor SMB-signing, LDAP-signing en Kerberos-instellingen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:58:25Z"
-  }
- },
- {
-  "id": "9c8e3a9223bc",
-  "url": "https://cisa.gov/news-events/ics-advisories",
-  "title": "ICS Advisories | CISA",
-  "excerpt": "ICS Advisory DefinitionsAll Alerts and Advisories",
-  "source_id": "x",
-  "source": "CISA ICS Advisories",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T05:50:54Z",
-  "fetched": "2026-10-17T23:56:35Z",
-  "cves": [],
-  "x_mentions": 1,
-  "x_handles": [
-   "samilaiho"
-  ],
-  "cls": {
-   "relevant": true,
-   "score": 40,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [],
-   "summary": {
-    "en": "CISA's ICS advisories index page; the excerpt contains no specific advisory details.",
-    "nl": "Overzichtspagina van CISA met ICS-advisories; het fragment bevat geen specifieke advisorydetails."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:58:25Z"
-  },
-  "title_nl": "ICS-advisories | CISA"
- },
- {
-  "id": "19c99528aea4",
-  "url": "https://helpnetsecurity.com/2026/10/16/cybersecurity-job-postings-talent-shortage",
-  "title": "The cyber talent shortage? Job postings just hit a four-year low",
-  "excerpt": "US employers posted 235,786 cybersecurity jobs from January through September 2026. That is the lowest total for those months in the four years that staffing and workforce intelligence firm CyberSN has tracked. They pulled the listings from job data provider JobSpikr, removed duplicates and sorted each one by the security work it described. The postings that remain have drifted toward governance, risk and compliance (GRC), the teams that track an organization’s risk and answer to … More →",
-  "source_id": "helpnetsecurity",
-  "source": "Help Net Security",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T05:30:51Z",
-  "fetched": "2026-10-16T09:53:34Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "US cybersecurity job postings fell to a four-year low from January to September 2026, with a shift toward GRC roles.",
-    "nl": "Vacatures voor cybersecurity in de VS daalden van januari tot september 2026 tot een vierjaarlijks dieptepunt, met meer GRC-functies."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:58:25Z"
-  }
- },
- {
-  "id": "de8bc5084fc9",
-  "url": "https://helpnetsecurity.com/2026/10/16/stolen-ai-api-keys-autonomous-scans",
-  "title": "Stolen AI API keys are paying for hackers’ autonomous scans",
-  "excerpt": "A seller on a restricted criminal forum is marketing an autonomous hacking tool that runs on stolen OpenAI, Anthropic and Google API keys, so the key’s owner pays for the scans. Bitsight’s threat intelligence team tracked the shift across thousands of posts on 16 underground forums from February through August 2026. Over that window, mentions of AI agents, indirect prompt injection and the Model Context Protocol (MCP) rose 67 percent. Two groups are exposed. A … More →",
-  "source_id": "helpnetsecurity",
-  "source": "Help Net Security",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T05:00:24Z",
-  "fetched": "2026-10-16T09:53:34Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 15,
-   "category": "threat",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "A criminal forum seller markets an autonomous hacking tool that runs scans on stolen OpenAI, Anthropic and Google API keys.",
-    "nl": "Een verkoper op een crimineel forum promoot een autonoom hacktool dat scans uitvoert met gestolen OpenAI-, Anthropic- en Google-API-sleutels."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:58:25Z"
-  }
- },
- {
-  "id": "5fc8c6dd8c54",
-  "url": "https://thehackernews.com/2026/10/attackers-exploit-fortios-flaw-to.html",
-  "title": "PEERSTITCH Malware Deployed via FortiOS Flaw Bypasses Checks on Tagged VPN Sessions",
-  "excerpt": "A suspected advanced threat actor has been observed exploiting a security flaw in Fortinet FortiOS to deliver a previously unreported memory-resident ARM64 malware known as PEERSTITCH. The attack involves the exploitation of CVE-2025-61624 (CVSS score: 5.4), a path traversal flaw in the command line interpreter of FortiOS, FortiPAM, FortiProxy, and FortiSwitchManager that could allow a",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T04:59:36Z",
-  "fetched": "2026-10-16T09:53:34Z",
-  "cves": [
-   "CVE-2025-61624"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 55,
-   "category": "threat",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Fortinet"
-   ],
-   "summary": {
-    "en": "A suspected threat actor exploits CVE-2025-61624 in FortiOS to deploy PEERSTITCH, a memory-resident ARM64 malware bypassing tagged VPN session checks.",
-    "nl": "Een vermoedelijke dreigingsactor misbruikt CVE-2025-61624 in FortiOS om PEERSTITCH te installeren, een in het geheugen draaiende ARM64-malware."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:58:25Z"
-  },
-  "title_nl": "PEERSTITCH-malware uitgerold via FortiOS-fout omzeilt controles op getagde VPN-sessies"
- },
- {
-  "id": "2fe090554298",
-  "url": "https://helpnetsecurity.com/2026/10/16/netscout-ddos-attack-growth-report",
-  "title": "DDoS attacks can knock services offline before links reach capacity",
-  "excerpt": "More than 9.1 million DDoS attacks were recorded globally between January and June 2026, an increase of nearly a quarter year over year, according to Netscout’s DDoS Threat Intelligence Report. Large attacks and distributed targeting strain defenses Attacks exceeding 1 Tbps or 1 Gpps increased 1,286% year over year. Much of that growth came from botnet operators associated with Aisuru, Kimwolf, Jackskid, and their successors. That means attackers need fewer devices to launch large attacks. … More →",
-  "source_id": "helpnetsecurity",
-  "source": "Help Net Security",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T04:30:46Z",
-  "fetched": "2026-10-16T04:36:25Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 15,
-   "category": "threat",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Netscout's report records over 9.1 million DDoS attacks in January to June 2026, with large attacks rising sharply and botnets needing fewer devices.",
-    "nl": "Het Netscout-rapport meldt ruim 9,1 miljoen DDoS-aanvallen in januari tot juni 2026, met sterk toegenomen grote aanvallen en botnets die minder apparaten nodig hebben."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:58:41Z"
-  }
- },
- {
-  "id": "6454cc5218b3",
-  "url": "https://helpnetsecurity.com/2026/10/16/new-infosec-products-of-the-week-october-16-2026",
-  "title": "New infosec products of the week: October 16, 2026",
-  "excerpt": "Here’s a look at the most interesting products from the past week, featuring releases from NinjaOne, Qualys, Scytale, and SolarWinds. NinjaOne combines Katana AI and MCP server to accelerate IT problem resolution NinjaOne has announced Katana AI, an agentic AI technician that supports and elevates IT workers, and the NinjaOne MCP server, an agentic orchestration connector that extends the platform’s governed access to the AI tools teams already use. Katana AI analyzes device telemetry, history, … More →",
-  "source_id": "helpnetsecurity",
-  "source": "Help Net Security",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T04:00:27Z",
-  "fetched": "2026-10-16T04:36:25Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [
-    "NinjaOne",
-    "Qualys",
-    "Scytale",
-    "SolarWinds"
-   ],
-   "summary": {
-    "en": "A weekly roundup of new infosec products from NinjaOne, Qualys, Scytale and SolarWinds, mainly IT and AI tooling.",
-    "nl": "Een wekelijks overzicht van nieuwe infosec-producten van NinjaOne, Qualys, Scytale en SolarWinds, vooral IT- en AI-tooling."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:58:41Z"
-  }
- },
- {
-  "id": "f75aa72d47ed",
-  "url": "https://helpnetsecurity.com/2026/10/16/fastfetch-2-70-0-released",
-  "title": "Fastfetch 2.70.0 changes how Disk free space is reported",
-  "excerpt": "Fastfetch is a system information tool written mainly in C that runs on Linux, macOS, Windows 8.1 and later, Android and several BSDs. The fastfetch project removed QuickJS scripting and changed what its Disk, Command and Shell modules report in version 2.70.0, released October 14. Configs written for older versions may print different values or stop working. Disk fields changed The Disk custom format drops {size-available}. {size-free} now reports whichever of free or available space … More →",
-  "source_id": "helpnetsecurity",
-  "source": "Help Net Security",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T03:53:43Z",
-  "fetched": "2026-10-16T04:36:25Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Fastfetch 2.70.0 removes QuickJS scripting and changes how disk free space and other modules report values.",
-    "nl": "Fastfetch 2.70.0 verwijdert QuickJS-scripting en wijzigt hoe schijfvrije ruimte en andere modules waarden tonen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:58:41Z"
-  }
- },
- {
-  "id": "c5cb3c9094bd",
-  "url": "https://therecord.media/federal-bankruptcy-courts-dealing-with-cyberattack-outage",
-  "title": "Federal bankruptcy courts dealing with outages after contractor cyberattack",
-  "excerpt": "The incident, which involved a government contractor, has halted all production of bankruptcy notices.",
-  "source_id": "therecord",
-  "source": "The Record",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-15T20:46:00Z",
-  "fetched": "2026-10-15T23:42:04Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 12,
-   "category": "incident",
-   "sectors": [
-    "government"
-   ],
-   "vendors": [],
-   "summary": {
-    "en": "A cyberattack on a government contractor has halted production of bankruptcy notices at US federal bankruptcy courts.",
-    "nl": "Een cyberaanval op een overheidscontractor heeft de productie van faillissementsberichten bij federale faillissementsrechtbanken stilgelegd."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:58:41Z"
-  }
- },
- {
-  "id": "8286590df2f4",
-  "url": "https://bleepingcomputer.com/news/security/hackers-exploit-collabora-rce-flaw-to-backdoor-nextcloud-servers",
-  "title": "Hackers exploit Collabora RCE flaw to backdoor Nextcloud servers",
-  "excerpt": "Threat actors are exploiting a critical command execution flaw, now tracked as CVE-2026-110447, in the Collabora Online - Built-in CODE Server app (richdocumentscode) for Nextcloud. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-15T20:25:04Z",
-  "fetched": "2026-10-15T23:42:04Z",
-  "cves": [
-   "CVE-2026-110447"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 12,
-   "category": "threat",
-   "sectors": [],
-   "vendors": [
-    "Collabora",
-    "Nextcloud"
-   ],
-   "summary": {
-    "en": "Attackers are exploiting critical RCE flaw CVE-2026-110447 in the Collabora Online built-in CODE Server app for Nextcloud to backdoor servers.",
-    "nl": "Aanvallers misbruiken kritieke RCE-kwetsbaarheid CVE-2026-110447 in de Collabora Online CODE Server-app voor Nextcloud om servers te backdoor'en."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:58:41Z"
-  }
- },
- {
-  "id": "222e66a51003",
-  "url": "https://thehackernews.com/2026/10/critical-pwnescape-linux-kernel.html",
-  "title": "Critical PwnEscape Linux Kernel Vulnerability Lets Guest VMs Read Host Memory",
-  "excerpt": "A newly disclosed critical flaw in the Linux kernel allows code inside a virtual machine to read memory on the host computer it runs on. A researcher demonstrated the leak against Vercel's live cloud sandboxes, and Vercel confirmed it. The flaw, now tracked as CVE-2026-99999 and nicknamed PwnEscape, is in the Linux kernel's networking code, not in any one cloud's setup, so it reaches the shared",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-15T20:24:36Z",
-  "fetched": "2026-10-15T23:42:04Z",
-  "cves": [
-   "CVE-2026-99999"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 18,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [],
-   "summary": {
-    "en": "Critical Linux kernel flaw CVE-2026-99999 (PwnEscape) allows guest VMs to read host memory, demonstrated on Vercel cloud sandboxes.",
-    "nl": "Kritieke Linux-kernelkwetsbaarheid CVE-2026-99999 (PwnEscape) stelt gast-VM's in staat hostgeheugen te lezen, aangetoond op Vercel-cloudsandboxes."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:58:41Z"
-  }
- },
- {
-  "id": "112528776124",
-  "url": "https://bleepingcomputer.com/news/security/android-gets-ai-defenses-against-messaging-scams-fake-calls",
-  "title": "Android gets AI defenses against messaging scams, fake calls",
-  "excerpt": "Google announced new AI-powered defenses against scam messages and call-forwarding abuse on Android, currently rolling out to eligible devices. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-15T19:48:43Z",
-  "fetched": "2026-10-15T20:21:45Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [
-    "Google",
-    "Android"
-   ],
-   "summary": {
-    "en": "Google is rolling out AI-powered defenses on Android against scam messages and call-forwarding abuse.",
-    "nl": "Google rolt op Android AI-gestuurde verdediging uit tegen scamberichten en misbruik van doorschakelen van oproepen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:58:41Z"
-  }
- },
- {
-  "id": "c66a493418bc",
-  "url": "https://therecord.media/spyware-citizen-lab-advertising",
-  "title": "Zero-click spyware infecting devices through online ads, researchers say",
-  "excerpt": "Powerful zero-click spyware is infected devices worldwide through targeted ads, new research shows — an alarming development in the spread of surveillance technology.",
-  "source_id": "therecord",
-  "source": "The Record",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-15T19:00:00Z",
-  "fetched": "2026-10-15T20:21:45Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 15,
-   "category": "research",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Researchers report powerful zero-click spyware infecting devices worldwide through targeted online ads.",
-    "nl": "Onderzoekers melden krachtige zero-click spyware die wereldwijd apparaten infecteert via gerichte online advertenties."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:58:41Z"
-  }
- },
- {
-  "id": "986cc714fb42",
-  "url": "https://thehackernews.com/2026/10/threatsday-adobe-rce-dns-wallet-theft.html",
-  "title": "ThreatsDay: Adobe RCE, DNS Wallet Theft, NVIDIA Container Escape, Self-Healing Backdoor + 23 More",
-  "excerpt": "Someone built a tool to steal data, then decided it should scare the victim for fun. Yes, that’s an actual feature. And somehow, it fits right in with this week's security stories. The rest gets interesting in different ways. A small permission can lead to a big theft. A trusted login can hide the wrong person. Old bugs are finding new victims, familiar tools are being put to strange uses, and",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-15T18:49:33Z",
-  "fetched": "2026-10-15T20:21:45Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "threat",
-   "sectors": [],
-   "vendors": [
-    "Adobe",
-    "NVIDIA"
-   ],
-   "summary": {
-    "en": "A weekly roundup covers Adobe RCE, DNS wallet theft, an NVIDIA container escape and a self-healing backdoor.",
-    "nl": "Een wekelijks overzicht behandelt een Adobe RCE, DNS-wallet-diefstal, een NVIDIA-containerescape en een zelfherstellende backdoor."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:58:41Z"
-  }
- },
- {
-  "id": "31f85d58c7bf",
-  "url": "https://bleepingcomputer.com/news/security/hackers-hijack-d-link-ubiquiti-devices-to-resell-your-stolen-bandwidth",
-  "title": "Hackers hijack D-Link, Ubiquiti devices to resell your stolen bandwidth",
-  "excerpt": "A proxyjacking campaign has impacted devices in 34 countries, monetizing victims' internet connections through a commercial residential proxy network. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-15T18:20:59Z",
-  "fetched": "2026-10-15T20:21:45Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 12,
-   "category": "threat",
-   "sectors": [],
-   "vendors": [
-    "D-Link",
-    "Ubiquiti"
-   ],
-   "summary": {
-    "en": "A proxyjacking campaign hijacked D-Link and Ubiquiti devices in 34 countries to resell victims' bandwidth via a residential proxy network.",
-    "nl": "Een proxyjacking-campagne kaapte D-Link- en Ubiquiti-apparaten in 34 landen om de bandbreedte van slachtoffers via een residentieel proxynetwerk door te verkopen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:58:41Z"
-  }
- },
- {
-  "id": "26b5c44b62da",
-  "url": "https://bleepingcomputer.com/news/security/fake-arch-linux-packages-push-malware-with-root-privileges",
-  "title": "Fake Arch Linux packages push malware with root privileges",
-  "excerpt": "A threat actor uploaded malicious packages to the Arch User Repository (AUR) that impersonated two popular helper tools, yay and paru. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-15T17:12:31Z",
-  "fetched": "2026-10-15T20:21:45Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "threat",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Malicious packages impersonating yay and paru were uploaded to the Arch User Repository and push malware with root privileges.",
-    "nl": "Kwaadaardige pakketten die yay en paru imiteren, zijn geüpload naar de Arch User Repository en installeren malware met rootrechten."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:58:41Z"
-  }
- },
- {
-  "id": "cdc576e64c59",
-  "url": "https://thehackernews.com/2026/10/citizen-lab-traces-zero-click-candiru.html",
-  "title": "Citizen Lab Traces Zero-Click Candiru Spyware Infections at Al Jazeera to Targeted Online Ads",
-  "excerpt": "Candiru, an Israeli maker of spyware sold to governments, infected devices at the news network Al Jazeera through ordinary online ads, in attacks that needed no click or other action from the user, researchers at the Citizen Lab said Thursday. The hidden attack code ran the moment an ad loaded on the screen, and in some cases the ad loaded out of sight, in the background. The Citizen",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-15T16:01:57Z",
-  "fetched": "2026-10-15T17:04:42Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 12,
-   "category": "research",
-   "sectors": [],
-   "vendors": [
-    "Candiru"
-   ],
-   "summary": {
-    "en": "Citizen Lab traces zero-click Candiru spyware infections at Al Jazeera to targeted online ads that needed no user action.",
-    "nl": "Citizen Lab herleidt zero-click Candiru-spywareinfecties bij Al Jazeera tot gerichte online advertenties die geen actie van de gebruiker vereisten."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:58:41Z"
-  }
- },
- {
-  "id": "6ab9bdcb522c",
-  "url": "https://thehackernews.com/2026/10/silent-lynx-exploits-winrar-flaw-to.html",
-  "title": "Silent Lynx Exploits WinRAR Flaw to Deploy Reverse Shell in CIS Government Attacks",
-  "excerpt": "The threat actor known as Silent Lynx has been attributed to a fresh set of attacks targeting government organizations across the Commonwealth of Independent States (CIS). The activity, observed from June 2025 through August 2026, involves four different infection chains that make use of macro-enabled documents, PS2EXE downloaders, GitHub-hosted PowerShell, and crafted WinRAR archives",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-15T16:00:26Z",
-  "fetched": "2026-10-15T17:04:42Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 12,
-   "category": "threat",
-   "sectors": [
-    "government"
-   ],
-   "vendors": [],
-   "summary": {
-    "en": "Threat actor Silent Lynx exploits a WinRAR flaw to deploy reverse shells in attacks on CIS government organizations.",
-    "nl": "Dreigingsactor Silent Lynx misbruikt een WinRAR-kwetsbaarheid om reverse shells te installeren bij aanvallen op overheidsorganisaties in de GOS."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:58:41Z"
   }
  }
 ]

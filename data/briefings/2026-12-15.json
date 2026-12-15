@@ -1,0 +1,223 @@
+{
+ "date": "2026-12-15",
+ "published": "2026-12-15T12:44:21Z",
+ "model": "claude-sonnet-5-5",
+ "item_count": 13,
+ "i18n": {
+  "en": {
+   "title": "",
+   "intro": "A Europol-coordinated blow against Akira ransomware, EU sanctions over the French supermarket refrigeration attacks and a security incident at a Dutch water board lead a day heavy on AI policy and OT defense guidance."
+  },
+  "nl": {
+   "title": "",
+   "intro": "Een door Europol gecoördineerde actie tegen Akira-ransomware, EU-sancties vanwege de aanvallen op koelsystemen van Franse supermarkten en een beveiligingsincident bij een Nederlands waterschap openen een dag vol AI-beleid en OT-beveiligingsadvies."
+  }
+ },
+ "stories": [
+  {
+   "sources": [
+    {
+     "id": "d8dc4f245a72",
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/14/akira-ransomware-takedown-europol/",
+     "title": "Police disrupt over 300 servers and domains used by Akira ransomware",
+     "title_nl": "Politie verstoort meer dan 300 servers en domeinen die door Akira ransomware werden gebruikt"
+    },
+    {
+     "id": "d904e1d72315",
+     "name": "Security.NL",
+     "url": "https://www.security.nl/posting/965807/Politie+voert+operatie+uit+tegen+ransomwaregroep+Akira%2C+haalt+servers+offline?channel=rss",
+     "title": "Politie voert operatie uit tegen ransomwaregroep Akira, haalt servers offline",
+     "title_en": "Police carry out operation against ransomware group Akira, take servers offline"
+    }
+   ],
+   "source_count": 2,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Police disrupt Akira ransomware infrastructure",
+     "summary": "Europol announced the first broadly coordinated police action against Akira, a group linked to thousands of attacks on businesses, schools, healthcare and government bodies. The 9 December operation seized or disrupted over 300 servers and domains and led to an arrest in Romania. Dutch police took part together with agencies from other countries.",
+     "takeaway": "A takedown does not remove existing intrusions, so check for Akira indicators, review remote access exposure and confirm that offline backups of OT-adjacent systems work."
+    },
+    "nl": {
+     "heading": "Politie verstoort infrastructuur van ransomwaregroep Akira",
+     "summary": "Europol maakte de eerste breed gecoördineerde politieactie tegen Akira bekend, een groep die wordt gelinkt aan duizenden aanvallen op bedrijven, scholen, zorginstellingen en overheden. De operatie van 9 december nam ruim 300 servers en domeinen in beslag of legde ze plat en leidde tot een arrestatie in Roemenië. De Nederlandse politie werkte mee, samen met diensten uit andere landen.",
+     "takeaway": "Een takedown haalt bestaande inbraken niet weg, dus controleer op Akira-indicatoren, bekijk de blootstelling van remote access en verifieer dat offline back-ups van OT-nabije systemen werken."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "f205f8addb90",
+     "name": "The Record",
+     "url": "https://therecord.media/iran-cyberattacks-france-eu",
+     "title": "EU sanctions Iranian cyber unit over fridge sabotage attacks in France",
+     "title_nl": "EU legt sancties op aan Iraanse cyber-eenheid na sabotage van koelkasten bij aanvallen in Frankrijk"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "EU sanctions Iranian IRGC cyber unit over French fridge sabotage",
+     "summary": "The European Union sanctioned a military cyber unit of Iran's Islamic Revolutionary Guard Corps and three of its officers. The unit is blamed for attacks that disrupted refrigeration systems at about 700 French supermarkets.",
+     "takeaway": "Asset owners with networked refrigeration or building systems should check that these are segmented from IT and not reachable from the internet."
+    },
+    "nl": {
+     "heading": "EU sanctioneert Iraanse IRGC-cybereenheid na sabotage van koelsystemen in Frankrijk",
+     "summary": "De Europese Unie heeft een militaire cybereenheid van de Iraanse Islamitische Revolutionaire Garde en drie van haar officieren gesanctioneerd. De eenheid wordt verantwoordelijk gehouden voor aanvallen die de koeling bij circa 700 Franse supermarkten verstoorden.",
+     "takeaway": "Beheerders van gekoppelde koel- of gebouwsystemen moeten nagaan of deze gesegmenteerd zijn van IT en niet vanaf internet bereikbaar zijn."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "358ec13455bb",
+     "name": "Security.NL",
+     "url": "https://www.security.nl/posting/965917/Waterschap+HHNK+getroffen+door+beveiligingsincident%3A+%27Inbraak+op+systemen%27?channel=rss",
+     "title": "Waterschap HHNK getroffen door beveiligingsincident: 'Inbraak op systemen'",
+     "title_en": "Water board HHNK hit by security incident: 'Break-in on systems'"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Dutch water board HHNK hit by security incident",
+     "summary": "The Hoogheemraadschap Hollands Noorderkwartier (HHNK) reported a security incident that Security.NL describes as an intrusion into systems. The MijnHHNK environment is affected. No further details are given in the item.",
+     "takeaway": "Water and wastewater operators should verify separation between customer-facing and IT environments and the process control network, and watch for updates from HHNK."
+    },
+    "nl": {
+     "heading": "Waterschap HHNK getroffen door beveiligingsincident",
+     "summary": "Het Hoogheemraadschap Hollands Noorderkwartier (HHNK) meldt een beveiligingsincident, door Security.NL omschreven als een inbraak op systemen. De MijnHHNK-omgeving wordt erdoor geraakt. Verdere details zijn in het bericht niet opgenomen.",
+     "takeaway": "Water- en afvalwaterbeheerders moeten de scheiding controleren tussen klantgerichte omgevingen, IT en het procesnetwerk, en de updates van HHNK volgen."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "8ca9ebb8051b",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/threats-attacks/white-house-issues-nspm-19-to-address-super-intelligence-enabled-cyber-threats-strengthen-critical-infrastructure-defenses/",
+     "title": "White House issues NSPM-19 to address super intelligence-enabled cyber threats, strengthen critical infrastructure defenses",
+     "title_nl": "Witte Huis publiceert NSPM-19 om cyberdreigingen door superintelligentie aan te pakken en verdediging van kritieke infrastructuur te versterken"
+    },
+    {
+     "id": "d2ff46c01275",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/critical-infrastructure/house-cyber-panel-says-us-is-not-ready-for-a-major-ai-incident-presses-for-reporting-encryption-infrastructure-fixes/",
+     "title": "House cyber panel says US is not ready for a major AI incident, presses for reporting, encryption, infrastructure fixes",
+     "title_nl": "Kamercommissie stelt dat de VS niet klaar is voor een grote AI-incident, pleit voor meldplicht, encryptie en verbeteringen aan infrastructuur"
+    },
+    {
+     "id": "04ea76c1432b",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/reports/accenture-finds-90-of-organizations-lack-cybersecurity-maturity-to-secure-ai-deployments-as-attacks-outpace-defenses/",
+     "title": "Accenture finds 90% of organizations lack cybersecurity maturity to secure AI deployments as attacks outpace defenses",
+     "title_nl": "Accenture: 90% van de organisaties heeft onvoldoende cybersecurityvolwassenheid om AI-implementaties te beveiligen, terwijl aanvallen de verdediging voorbijstreven"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "AI-related cyber risk drives US policy and new maturity warnings",
+     "summary": "The White House issued NSPM-19, directing federal civilian agencies to strengthen defenses against AI-enabled cyber threats. A US House cybersecurity subcommittee warned the country is not prepared for a major AI incident and pressed for reporting, encryption and infrastructure fixes. An Accenture report says 90% of organizations lack the cybersecurity maturity to secure AI deployments.",
+     "takeaway": "Before connecting AI tools to OT data or operations, assess the security governance around them and track how these US requirements may reach suppliers."
+    },
+    "nl": {
+     "heading": "AI-gerelateerd cyberrisico stuurt Amerikaans beleid en nieuwe waarschuwingen over volwassenheid",
+     "summary": "Het Witte Huis publiceerde NSPM-19, dat federale civiele instanties opdraagt de verdediging tegen AI-gedreven cyberdreigingen te versterken. Een Amerikaanse subcommissie van het Huis waarschuwde dat het land niet is voorbereid op een grote AI-incident en pleitte voor meldplicht, encryptie en verbeteringen aan infrastructuur. Een rapport van Accenture stelt dat 90% van de organisaties onvoldoende cybersecurity-volwassenheid heeft om AI-toepassingen te beveiligen.",
+     "takeaway": "Beoordeel voordat u AI-tools aan OT-data of -processen koppelt de beveiligingsgovernance eromheen, en volg hoe deze Amerikaanse eisen leveranciers kunnen bereiken."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "4a2256139ac0",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/features/beyond-zones-and-conduits-safety-instrumented-systems-must-be-defended-as-cyber-physical-targets/",
+     "title": "Beyond zones and conduits, safety instrumented systems must be defended as cyber physical targets",
+     "title_nl": "Voorbij zones en conduits: veiligheidsinstrumentele systemen moeten worden beschermd als cyber-fysieke doelwitten"
+    },
+    {
+     "id": "a86537742106",
+     "name": "Waterfall Security",
+     "url": "https://waterfall-security.com/ot-insights-center/ot-cybersecurity-insights-center/inbound-ot-data-ebook/",
+     "title": "Inbound OT Data: 13 Ways Attackers Use It Against You",
+     "title_nl": "Inkomende OT-data: 13 manieren waarop aanvallers die tegen je gebruiken"
+    }
+   ],
+   "source_count": 2,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Guidance: protecting safety systems and inbound OT data",
+     "summary": "Industrial Cyber argues that zones and conduits remain fundamental, but safety instrumented systems (SIS) must also be defended as cyber-physical targets. Waterfall Security scores 13 attack patterns that use inbound OT data against an IT/OT firewall and a pair of Unidirectional Gateways.",
+     "takeaway": "Review how your SIS is isolated beyond basic segmentation and which inbound data flows into OT are truly necessary."
+    },
+    "nl": {
+     "heading": "Advies: beveiliging van safety-systemen en inkomende OT-data",
+     "summary": "Industrial Cyber stelt dat zones en conduits fundamenteel blijven, maar dat safety instrumented systems (SIS) ook als cyberfysieke doelwitten moeten worden verdedigd. Waterfall Security scoort 13 aanvalspatronen via inkomende OT-data tegen een IT/OT-firewall en een paar Unidirectional Gateways.",
+     "takeaway": "Bekijk hoe uw SIS geïsoleerd is voorbij basale segmentatie en welke inkomende datastromen naar OT echt nodig zijn."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "e7bf0c3a0928",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/news/xage-security-raises-65-million-to-expand-identity-security-for-critical-infrastructure-and-ai/",
+     "title": "Xage Security raises $65 million to expand identity security for critical infrastructure and AI",
+     "title_nl": "Xage Security haalt 65 miljoen dollar op om identiteitsbeveiliging voor kritieke infrastructuur en AI uit te breiden"
+    },
+    {
+     "id": "d6ae681c774c",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/news/hitachi-sakana-ai-partner-on-cyber-defense-and-sovereign-ai-platforms-for-industrial-and-social-infrastructure/",
+     "title": "Hitachi, Sakana AI partner on cyber defense and sovereign AI platforms for industrial and social infrastructure",
+     "title_nl": "Hitachi en Sakana AI werken samen aan cyberverdediging en soevereine AI-platforms voor industriële en maatschappelijke infrastructuur"
+    },
+    {
+     "id": "21e9da5ac205",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/news/singapore-csa-signs-mou-with-sit-to-strengthen-cybersecurity-skills-research-and-critical-infrastructure-protection/",
+     "title": "Singapore CSA signs MoU with SIT to strengthen cybersecurity skills, research and critical infrastructure protection",
+     "title_nl": "Singapore CSA tekent MoU met SIT om cybersecurityvaardigheden, onderzoek en bescherming van kritieke infrastructuur te versterken"
+    },
+    {
+     "id": "9dbedb08deb8",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/ai/ist-launches-ai-security-center-to-test-safeguards-and-address-loss-of-control-risks-in-frontier-models/",
+     "title": "IST launches AI security center to test safeguards and address loss-of-control risks in frontier models",
+     "title_nl": "IST lanceert AI-beveiligingscentrum om veiligheidsmaatregelen te testen en risico's van verlies van controle bij frontier-modellen aan te pakken"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Other news: funding, partnerships and new AI security center",
+     "summary": "Xage Security raised $65 million led by GI Partners for identity security in critical infrastructure and AI. Hitachi and Sakana AI formed an alliance on cybersecurity and sovereign AI, and Singapore's CSA signed an MoU with SIT on skills, research and critical infrastructure protection. The Institute for Security and Technology launched a center for AI security.",
+     "takeaway": "No immediate action needed, but note supplier and market shifts when planning OT security and identity roadmaps."
+    },
+    "nl": {
+     "heading": "Overig nieuws: financiering, samenwerkingen en nieuw AI-beveiligingscentrum",
+     "summary": "Xage Security haalde $65 miljoen op onder leiding van GI Partners voor identiteitsbeveiliging in kritieke infrastructuur en AI. Hitachi en Sakana AI sloten een alliantie op het gebied van cybersecurity en sovereign AI, en de Singaporese CSA tekende een MoU met SIT over vaardigheden, onderzoek en bescherming van kritieke infrastructuur. Het Institute for Security and Technology lanceerde een centrum voor AI-beveiliging.",
+     "takeaway": "Geen directe actie nodig, maar houd rekening met deze verschuivingen bij leveranciers en markt in uw OT-beveiligings- en identiteitsroadmap."
+    }
+   }
+  }
+ ]
+}
