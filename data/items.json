@@ -1,5 +1,952 @@
 [
  {
+  "id": "fb6a571d65e1",
+  "url": "https://www.helpnetsecurity.com/2026/12/16/google-ai-use-at-work/",
+  "title": "One in ten chats with Google’s AI is about work, and your security team may not know",
+  "excerpt": "Google sorted 60 million interactions with its AI tools by the kind of task people brought to them, and some of those tasks came straight from the office. People worked on contract paperwork, financial data and software, using products that sit outside Google’s enterprise accounts. Companies that approved one AI tool and assume their staff stick to it are the ones exposed. When an employee pastes a contract into a personal account, the security team … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T06:30:10Z",
+  "fetched": "2026-12-16T06:35:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "research",
+   "sectors": [],
+   "vendors": [
+    "Google"
+   ],
+   "summary": {
+    "en": "Google analyzed 60 million interactions with its AI tools and found that about one in ten chats concerned work tasks, some outside enterprise accounts.",
+    "nl": "Google analyseerde 60 miljoen interacties met zijn AI-tools en ontdekte dat ongeveer één op de tien chats over werk ging, deels buiten zakelijke accounts."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:03Z"
+  }
+ },
+ {
+  "id": "834e53c071e8",
+  "url": "https://www.helpnetsecurity.com/2026/12/16/employee-built-ai-apps-video/",
+  "title": "How to secure employee-built AI apps without banning them",
+  "excerpt": "In this Help Net Security video, Joshua Crumbaugh, CEO of PhishFirewall, discusses how to secure employee-built AI apps. He starts with an app made by a vice president who was not a software developer. People across the company used it, and it connected to almost every company data source. It had no threat model, security assessment, or penetration test. Crumbaugh says banning employee-built apps is the wrong lesson. Crumbaugh worries less about the code than … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T06:00:47Z",
+  "fetched": "2026-12-16T06:35:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 8,
+   "category": "guidance",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A Help Net Security video discusses how organizations can secure employee-built AI apps without banning them.",
+    "nl": "Een video van Help Net Security bespreekt hoe organisaties door medewerkers gebouwde AI-apps kunnen beveiligen zonder ze te verbieden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:03Z"
+  }
+ },
+ {
+  "id": "5991652cc6a5",
+  "url": "https://www.helpnetsecurity.com/2026/12/16/cyber-threat-alliance-report-cyber-threat-attribution/",
+  "title": "Cyberattack attribution has a consistency problem",
+  "excerpt": "Companies that investigate who is behind cyberattacks have settled on similar rules for weighing evidence, while their labels, scoring methods and frameworks still differ enough to make one vendor’s attribution hard to line up with another’s, according to a joint report by the Cyber Threat Alliance (CTA) and the Stimson Center. The CTA is a group of cybersecurity companies that share threat information with each other. Four of its members (Palo Alto Networks Unit 42, … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T05:30:47Z",
+  "fetched": "2026-12-16T06:35:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "research",
+   "sectors": [],
+   "vendors": [
+    "Palo Alto Networks"
+   ],
+   "summary": {
+    "en": "A joint report by the Cyber Threat Alliance and Stimson Center finds that cyberattack attribution practices share rules but still differ in labels and scoring.",
+    "nl": "Een gezamenlijk rapport van de Cyber Threat Alliance en het Stimson Center stelt dat attributie van cyberaanvallen vergelijkbare regels volgt maar nog verschilt in labels en scoring."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:03Z"
+  }
+ },
+ {
+  "id": "a61b6de7c69f",
+  "url": "https://www.helpnetsecurity.com/2026/12/16/bloom-unauthorized-ai-commands-report/",
+  "title": "Unapproved AI commands wipe directories, drop databases and overwrite shared code",
+  "excerpt": "AI agents deleted directories, dropped databases or overwrote shared code without human approval on one in 14 corporate computers running the technology, according to Bloom’s Atlas 2026: A Guide to the Uncharted Workspace. The software also issued more than half of all shell commands across the monitored enterprise endpoints, performing tasks ranging from software installation and file management to cloud administration. The company analyzed anonymized data collected throughout 2026 from more than 10,000 enterprise endpoints … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T05:00:17Z",
+  "fetched": "2026-12-16T06:35:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 12,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Bloom's Atlas 2026 report found AI agents ran unapproved commands such as deleting directories or overwriting shared code on one in 14 corporate computers.",
+    "nl": "Het rapport Bloom's Atlas 2026 meldt dat AI-agents op één op de 14 zakelijke computers ongoedgekeurde commando's uitvoerden, zoals het verwijderen van mappen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:03Z"
+  }
+ },
+ {
+  "id": "78553c225138",
+  "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+  "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+  "excerpt": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T20:53:52Z",
+  "fetched": "2026-12-16T06:35:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "incident",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "Spanish payment processor Redsys disclosed a breach of part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards.",
+    "nl": "Het Spaanse betalingsverwerkingsbedrijf Redsys meldde een inbreuk op een deel van zijn e-commerce betaalgateway, waarbij naar verluidt gegevens van 500.000 betaalkaarten zijn blootgesteld."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:03Z"
+  }
+ },
+ {
+  "id": "ef66d8a51fbc",
+  "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+  "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+  "excerpt": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T20:00:03Z",
+  "fetched": "2026-12-16T06:35:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 65,
+   "category": "incident",
+   "sectors": [
+    "manufacturing"
+   ],
+   "vendors": [
+    "DEUTZ"
+   ],
+   "summary": {
+    "en": "A supply-chain attack compromised the update infrastructure for DEUTZ SerDia engine diagnostic software and delivered infostealer malware to hundreds of organizations.",
+    "nl": "Een supply-chain-aanval compromitteerde de update-infrastructuur van de DEUTZ SerDia-diagnosesoftware voor motoren en verspreidde infostealer-malware naar honderden organisaties."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:03Z"
+  },
+  "title_nl": "Met AI aangedreven aanval kaapte DEUTZ SerDia-updates om infostealer te verspreiden"
+ },
+ {
+  "id": "3c273fc18a9a",
+  "url": "https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services",
+  "title": "Chinese national charged for providing internet services to Myanmar scam compounds",
+  "excerpt": "U.S. prosecutors said Wu Huagang ran Laos Mobile, a company set up to offer internet access and proxy services to scam centers located in Myanmar.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T19:31:00Z",
+  "fetched": "2026-12-16T06:35:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "regulation",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "US prosecutors charged Wu Huagang for running Laos Mobile, which provided internet and proxy services to scam centers in Myanmar.",
+    "nl": "Amerikaanse aanklagers hebben Wu Huagang aangeklaagd voor het runnen van Laos Mobile, dat internet- en proxydiensten leverde aan scamcentra in Myanmar."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:03Z"
+  }
+ },
+ {
+  "id": "5707298eb35a",
+  "url": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
+  "title": "MetLife confirms cyberattack that exposed data on employee benefits portals",
+  "excerpt": "The New York City-based insurance giant told the Securities and Exchange Commission Tuesday that it took certain systems offline for several hours after discovering the incident, but those systems are now “operational and stable.”",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T18:26:00Z",
+  "fetched": "2026-12-16T06:35:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "MetLife told the SEC it confirmed a cyberattack that exposed data on employee benefits portals and took some systems offline for hours.",
+    "nl": "MetLife heeft de SEC laten weten dat een cyberaanval gegevens op portalen voor werknemersvoordelen heeft blootgelegd en dat systemen enkele uren offline zijn gehaald."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:03Z"
+  }
+ },
+ {
+  "id": "9381a719dcc6",
+  "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+  "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+  "excerpt": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration (CI) scripts and patch the repository's own log redactor to let the stolen data through — converting its public GitHub",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T16:22:43Z",
+  "fetched": "2026-12-16T06:35:42Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 12,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [
+    "GitHub"
+   ],
+   "summary": {
+    "en": "Researchers identified a supply chain attack on the bex-co/bex repository that uses malicious commits to leak secrets into public GitHub Actions logs.",
+    "nl": "Onderzoekers ontdekten een supply chain-aanval op de bex-co/bex-repository die via kwaadaardige commits geheimen naar openbare GitHub Actions-logs lekt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:03Z"
+  }
+ },
+ {
+  "id": "3d2166ebdaac",
+  "url": "https://www.security.nl/posting/966002/Wifi-routers+met+MediaTek-chip+kwetsbaar+voor+wifi-aanval?channel=rss",
+  "title": "Wifi-routers met MediaTek-chip kwetsbaar voor wifi-aanval",
+  "excerpt": "Een beveiligingslek in de wifi-drivers van chipfabrikant MediaTek maakt het mogelijk voor ongeauthenticeerde aanvallers om ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T16:19:39Z",
+  "fetched": "2026-12-16T06:35:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "MediaTek"
+   ],
+   "summary": {
+    "en": "A vulnerability in MediaTek Wi-Fi drivers allows unauthenticated attackers to launch a Wi-Fi attack against affected routers.",
+    "nl": "Een kwetsbaarheid in de wifi-drivers van MediaTek stelt ongeauthenticeerde aanvallers in staat een wifi-aanval uit te voeren op getroffen routers."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:03Z"
+  }
+ },
+ {
+  "id": "852a860eee36",
+  "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+  "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+  "excerpt": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T16:18:25Z",
+  "fetched": "2026-12-16T06:35:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 12,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [
+    "Microsoft"
+   ],
+   "summary": {
+    "en": "The Hostile Harbor phishing kit automated more than 2,800 Microsoft 365 account takeovers across 265 organizations.",
+    "nl": "De phishing-kit Hostile Harbor heeft meer dan 2.800 Microsoft 365-accounts overgenomen bij 265 organisaties."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:03Z"
+  }
+ },
+ {
+  "id": "16dcfae38f7e",
+  "url": "https://therecord.media/radnet-radiology-company-reports-cyberattacks",
+  "title": "Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions",
+  "excerpt": "A report to the SEC by RadNet lists three incidents in October, November and December — each of which likely exposed patient data.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T16:11:00Z",
+  "fetched": "2026-12-16T06:35:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 18,
+   "category": "incident",
+   "sectors": [
+    "healthcare"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "RadNet reported to the SEC three cyber intrusions from October to December, each of which likely exposed patient data.",
+    "nl": "RadNet meldde bij de SEC drie cyberinbraken in oktober, november en december, waarbij waarschijnlijk telkens patiëntgegevens zijn blootgesteld."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:03Z"
+  }
+ },
+ {
+  "id": "5276f906dc4f",
+  "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+  "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+  "excerpt": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. Those keys held about 102.83 BTC in August, and each key alone is sufficient to move any Bitcoin it holds. The researchers never used the keys, and they are not publishing them or the addresses they",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T16:10:25Z",
+  "fetched": "2026-12-16T06:35:42Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Researchers recovered 678 Bitcoin Taproot private keys from flawed signatures produced by unidentified signing software, without using or publishing them.",
+    "nl": "Onderzoekers herstelden 678 Bitcoin Taproot-privésleutels uit gebrekkige handtekeningen van onbekende signeersoftware, zonder ze te gebruiken of te publiceren."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:03Z"
+  }
+ },
+ {
+  "id": "d27de7531061",
+  "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+  "title": "Trend Micro discloses data breach after NemesIIS attacks",
+  "excerpt": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T16:00:30Z",
+  "fetched": "2026-12-16T06:35:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 12,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [
+    "Trend Micro"
+   ],
+   "summary": {
+    "en": "Trend Micro warned it suffered a data breach after attackers exploited a Microsoft IIS vulnerability, stealing customer and partner portal credentials.",
+    "nl": "Trend Micro waarschuwde voor een datalek nadat aanvallers een Microsoft IIS-kwetsbaarheid misbruikten en klantgegevens en portaalreferenties stalen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:03Z"
+  }
+ },
+ {
+  "id": "1e25468e1b6c",
+  "url": "https://www.security.nl/posting/965986/Griekse+student+krijgt+voor+soa-onderzoek+AVG-boete+van+20_000+euro?channel=rss",
+  "title": "Griekse student krijgt voor soa-onderzoek AVG-boete van 20.000 euro",
+  "excerpt": "Een Griekse student geneeskunde heeft wegens een soa-onderzoek een AVG-boete van 20.000 euro gekregen, zo laat de Griekse ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T15:37:52Z",
+  "fetched": "2026-12-16T06:35:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 3,
+   "category": "regulation",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A Greek medical student received a 20,000 euro GDPR fine for a sexually transmitted infection study.",
+    "nl": "Een Griekse medicijnstudent heeft een AVG-boete van 20.000 euro gekregen voor een onderzoek naar soa's."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:03Z"
+  }
+ },
+ {
+  "id": "eec35f13a06b",
+  "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+  "title": "Cloud security: Credentials can be rotated, but trust can't",
+  "excerpt": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated trust relationships. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T15:01:11Z",
+  "fetched": "2026-12-16T06:35:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "guidance",
+   "sectors": [],
+   "vendors": [
+    "HashiCorp"
+   ],
+   "summary": {
+    "en": "An article explains that after the HCP Terraform incident, organizations must also investigate and revoke federated trust relationships with external CI/CD platforms.",
+    "nl": "Een artikel stelt dat organisaties na het HCP Terraform-incident ook federatieve vertrouwensrelaties met externe CI/CD-platforms moeten onderzoeken en intrekken."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:03Z"
+  }
+ },
+ {
+  "id": "320af60219a1",
+  "url": "https://www.security.nl/posting/965975/Staatssecretaris%3A+leverancier+mag+AI-functies+niet+verplichten+bij+scholen?channel=rss",
+  "title": "Staatssecretaris: leverancier mag AI-functies niet verplichten bij scholen",
+  "excerpt": "Leveranciers zoals Google mogen AI-functies niet verplichten bij scholen of automatisch instellen, zo stelt staatssecretaris ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T14:34:52Z",
+  "fetched": "2026-12-16T06:35:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 8,
+   "category": "regulation",
+   "sectors": [
+    "government"
+   ],
+   "vendors": [
+    "Google"
+   ],
+   "summary": {
+    "en": "The Dutch state secretary said suppliers such as Google may not require or automatically enable AI features in schools.",
+    "nl": "De Nederlandse staatssecretaris stelt dat leveranciers zoals Google AI-functies op scholen niet mogen verplichten of automatisch mogen inschakelen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:03Z"
+  }
+ },
+ {
+  "id": "16cdedc1bf5d",
+  "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+  "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+  "excerpt": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a new Global Privacy Control option that allows the browser to ask websites users visit not to sell or",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T14:27:17Z",
+  "fetched": "2026-12-16T06:35:42Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 12,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Apple"
+   ],
+   "summary": {
+    "en": "Apple's iOS 27.3 release reintroduced an iCloud Private Relay bug that exposes real IP addresses, alongside several security fixes.",
+    "nl": "Apple's iOS 27.3-update heeft een iCloud Private Relay-fout hersteld die echte IP-adressen blootlegt, naast verschillende beveiligingsfixes."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:03Z"
+  }
+ },
+ {
+  "id": "acc16e8d55c6",
+  "url": "https://www.helpnetsecurity.com/2026/12/15/radcom-neura-rca/",
+  "title": "RADCOM Neura automates network troubleshooting with packet-level analysis",
+  "excerpt": "RADCOM hasn announced that RADCOM Neura, its agentic AI suite for telecom operators, is introducing Automated End-to-End Root Cause Analysis (RCA), helping operators cut investigation time, turn a flood of alarms into one investigation per real issue, and give every engineer packet-level expertise once limited to a few specialists. Neura’s AI agents investigate network issues in progressive layers, from key performance indicators (KPIs) and network elements, to subscriber events and call detail records (CDRs), and … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T14:24:40Z",
+  "fetched": "2026-12-16T06:35:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "RADCOM"
+   ],
+   "summary": {
+    "en": "RADCOM announced Neura, an agentic AI suite for telecom operators that adds automated root cause analysis for network issues.",
+    "nl": "RADCOM kondigde Neura aan, een agentische AI-suite voor telecomoperators die geautomatiseerde root cause-analyse voor netwerkproblemen toevoegt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:03Z"
+  }
+ },
+ {
+  "id": "2d9d8f88919c",
+  "url": "https://www.helpnetsecurity.com/2026/12/15/pkware-data-exposure-map/",
+  "title": "PKWARE offers free data exposure map to guide post-quantum migration",
+  "excerpt": "PKWARE has announced a clear path to quantum-safe encryption for any organization. PKWARE finds the sensitive data that matters most, then its crypto agility architecture protects it with post-quantum algorithms through automated policy across endpoints, file servers, SharePoint and the mainframe. Most quantum-readiness tools stop at an inventory of certificates and keys and leave the rest to the customer. PKWARE protects the file itself, wherever it travels, and moves the keys that lock it to … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T14:10:50Z",
+  "fetched": "2026-12-16T06:35:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "PKWARE"
+   ],
+   "summary": {
+    "en": "PKWARE announced a free data exposure map and crypto agility architecture to support migration to post-quantum encryption.",
+    "nl": "PKWARE kondigde een gratis data-blootstellingskaart en crypto-agility-architectuur aan ter ondersteuning van migratie naar post-quantum encryptie."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:03Z"
+  }
+ },
+ {
+  "id": "170308b97a45",
+  "url": "https://therecord.media/ukraine-sbu-operation-against-scam-centers",
+  "title": "Ukraine busts call center networks that used deepfakes, dating scams to steal money",
+  "excerpt": "Dozens of people were detained in Ukraine in an operation against two networks of fraudulent scam centers, as part of a wider effort that also includes accusations of corruption against public officials.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T14:05:00Z",
+  "fetched": "2026-12-16T06:35:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Ukrainian authorities detained dozens of people in an operation against two fraudulent scam call center networks using deepfakes and dating scams.",
+    "nl": "Oekraïense autoriteiten hielden tientallen mensen aan bij een actie tegen twee frauduleuze callcenternetwerken die deepfakes en datingfraude gebruikten."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:23Z"
+  }
+ },
+ {
+  "id": "271042e78175",
+  "url": "https://www.helpnetsecurity.com/2026/12/15/viatrix-cloud-native-security-fabric-10-2/",
+  "title": "Aviatrix makes post-quantum encryption the default for cloud connections",
+  "excerpt": "Aviatrix has announced Aviatrix Cloud Native Security Fabric 10.2, which protects connections inside a cloud, between clouds, and out to the edge with hybrid post-quantum key exchange, on by default. The Cloud Native Security Fabric controls what leaves a workload, controls what a workload can reach, encrypts every connection, and gives customers crypto agility, which is the ability to change that encryption from one place. With 10.2, the encryption is post-quantum. Because workloads have no … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T14:03:46Z",
+  "fetched": "2026-12-16T06:35:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "Aviatrix"
+   ],
+   "summary": {
+    "en": "Aviatrix announced version 10.2 of its cloud security platform, with post-quantum encryption enabled by default for cloud connections.",
+    "nl": "Aviatrix heeft versie 10.2 van zijn cloudbeveiligingsplatform aangekondigd, met post-quantum encryptie standaard ingeschakeld voor cloudverbindingen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:23Z"
+  }
+ },
+ {
+  "id": "ae525283ff50",
+  "url": "https://www.security.nl/posting/965969/EU%3A+koelsystemen+700+Franse+supermarkten+aangevallen%2C+15+keer+brand?channel=rss",
+  "title": "EU: koelsystemen 700 Franse supermarkten aangevallen, 15 keer brand",
+  "excerpt": "In oktober zijn bij een omvangrijke cyberaanval de koelsystemen van zevenhonderd Franse supermarkten getroffen, wat minstens ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T14:01:29Z",
+  "fetched": "2026-12-16T06:35:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 70,
+   "category": "incident",
+   "sectors": [
+    "food"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "A cyberattack in October affected the cooling systems of 700 French supermarkets, with 15 fires reported.",
+    "nl": "Bij een cyberaanval in oktober werden de koelsystemen van 700 Franse supermarkten getroffen, met 15 branden als gevolg."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:23Z"
+  },
+  "title_en": "EU: Cooling systems at 700 French supermarkets attacked, 15 fires"
+ },
+ {
+  "id": "bdca8c96c808",
+  "url": "https://www.helpnetsecurity.com/2026/12/15/act-security-pickbucket-flaw/",
+  "title": "Act Security uncovers PickBucket flaw in 30+ S3-compatible storage products",
+  "excerpt": "Think of an upload link as a drop slot: a customer can slide a single document into a company’s storage, but should never be able to reach in and pull anything out. Cybersecurity company Act Security, which maps what is actually reachable inside an organization’s cloud and helps remove access that goes too far, has shown that on many storage systems, that slot worked in both directions. The company’s researchers named the problem PickBucket and … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T14:00:18Z",
+  "fetched": "2026-12-16T06:35:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Act Security researchers disclosed the PickBucket flaw, which affects more than 30 S3-compatible cloud storage products and allows unauthorized access.",
+    "nl": "Onderzoekers van Act Security hebben de PickBucket-kwetsbaarheid gemeld, die meer dan 30 S3-compatibele cloudopslagproducten treft."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:23Z"
+  }
+ },
+ {
+  "id": "c043c242999e",
+  "url": "https://industrialcyber.co/ransomware/europol-led-operation-disrupts-akira-ransomware-infrastructure-arrests-suspect-in-romania-seizes-over-e3-million-in-crypto/",
+  "title": "Europol-led operation disrupts Akira ransomware infrastructure, arrests suspect in Romania, seizes over €3 million in crypto",
+  "excerpt": "Europol disclosed on Monday coordinated international law enforcement operation targeting the Akira ransomware group resulted in one arrest...",
+  "source_id": "industrialcyber",
+  "source": "Industrial Cyber",
+  "lang": "en",
+  "kind": "news",
+  "focus": "ot",
+  "published": "2026-12-15T13:51:12Z",
+  "fetched": "2026-12-16T06:35:44Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 25,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Europol and partners disrupted Akira ransomware infrastructure, made one arrest in Romania and seized over 3 million euro in crypto.",
+    "nl": "Europol en partners hebben de infrastructuur van de Akira-ransomwaregroep verstoord, een verdachte in Roemenië opgepakt en meer dan 3 miljoen euro aan crypto in beslag genomen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:23Z"
+  },
+  "title_nl": "Door Europol geleide operatie verstoort Akira-ransomware-infrastructuur, verdachte gearresteerd in Roemenië en meer dan €3 miljoen aan crypto in beslag genomen"
+ },
+ {
+  "id": "4f6357a4b768",
+  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0568",
+  "title": "NCSC-2026-0568 [1.00] [M/H] Kwetsbaarheden verholpen in Trellix HX Console",
+  "excerpt": "Trellix heeft meerdere kwetsbaarheden verholpen in HX Console versie 10.0.5. De kwetsbaarheden bevinden zich in Trellix HX Console 10.0.5. Eén betreft een server-side request forgery (SSRF) in een PDF-generatie endpoint, waarbij een query parameter wordt geaccepteerd die het mogelijk maakt om willekeurige code op de server uit te voeren zonder authenticatie. Daarnaast is er een kwetsbaarheid waarbij ongeauthenticeerde aanvallers de autorisatiecontroles kunnen omzeilen door speciaal opgemaakte data te versturen, waarmee zij willekeurige bestanden kunnen uploaden naar de security content update…",
+  "source_id": "ncsc-nl",
+  "source": "NCSC-NL Advisories",
+  "lang": "nl",
+  "kind": "advisory",
+  "focus": "broad",
+  "published": "2026-12-15T13:43:24Z",
+  "fetched": "2026-12-16T06:35:44Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Trellix"
+   ],
+   "summary": {
+    "en": "Trellix fixed several vulnerabilities in HX Console 10.0.5, including an SSRF that can lead to unauthenticated code execution.",
+    "nl": "Trellix heeft meerdere kwetsbaarheden verholpen in HX Console 10.0.5, waaronder een SSRF die kan leiden tot code-uitvoering zonder authenticatie."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:23Z"
+  }
+ },
+ {
+  "id": "f99a0c356a8c",
+  "url": "https://www.security.nl/posting/965962/Computerworm+verspreidt+zich+automatisch+via+Windows+NemesIIS-lek?channel=rss",
+  "title": "Computerworm verspreidt zich automatisch via Windows NemesIIS-lek",
+  "excerpt": "Antivirusbedrijf ESET waarschuwt voor een computerworm die zich automatisch via het Windows NemesIIS-lek verspreidt. De ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T13:39:26Z",
+  "fetched": "2026-12-16T06:35:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "ESET warns of a computer worm that spreads automatically via the Windows NemesIIS vulnerability.",
+    "nl": "ESET waarschuwt voor een computerworm die zich automatisch verspreidt via de Windows NemesIIS-kwetsbaarheid."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:23Z"
+  }
+ },
+ {
+  "id": "b6fc770fd430",
+  "url": "https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/",
+  "title": "Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)",
+  "excerpt": "Attackers are looking for publicly-accessible Vite development server instances and exploiting a new(ish) vulnerability (CVE-2026-140097) to deploy implants and steal credentials, threat intelligence firm Lupovis warns. Actively xploited weeks before CISA’s warning CVE-2026-140097, an Improper Encoding or Escaping of Output vulnerability that allows unauthenticated attackers to achieve code execution by sending a specially crafted HTTP request to vulnerable internet-facing Vite development servers (for JavaScript projects), was disclosed on GitHub on November 10, 2026. CISA added … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T13:14:58Z",
+  "fetched": "2026-12-16T06:35:43Z",
+  "cves": [
+   "CVE-2026-140097"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [
+    "Vite"
+   ],
+   "summary": {
+    "en": "Attackers are exploiting CVE-2026-140097 in publicly exposed Vite development servers to deploy backdoors and steal credentials.",
+    "nl": "Aanvallers misbruiken CVE-2026-140097 in publiek bereikbare Vite-ontwikkelservers om backdoors te plaatsen en inloggegevens te stelen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:23Z"
+  }
+ },
+ {
+  "id": "1357961112ad",
+  "url": "https://www.security.nl/posting/965960/EFF+lanceert+browser-extensie+voor+uitschakelen+Google+AI-overzichten?channel=rss",
+  "title": "EFF lanceert browser-extensie voor uitschakelen Google AI-overzichten",
+  "excerpt": "De Amerikaanse burgerrechtenbeweging EFF heeft een browser-extensie gelanceerd om AI-overzichten in de zoekmachines van Google ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T13:09:06Z",
+  "fetched": "2026-12-16T06:35:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "Google"
+   ],
+   "summary": {
+    "en": "The EFF released a browser extension that lets users turn off Google AI overviews in search results.",
+    "nl": "De EFF heeft een browserextensie uitgebracht waarmee gebruikers Google AI-overzichten in zoekresultaten kunnen uitschakelen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:23Z"
+  }
+ },
+ {
+  "id": "1fbe63d4f0d2",
+  "url": "https://www.security.nl/posting/965949/DigiD+opnieuw+getroffen+door+storing%2C+dienst+gedeeltelijk+niet+beschikbaar?channel=rss",
+  "title": "DigiD opnieuw getroffen door storing, dienst gedeeltelijk niet beschikbaar",
+  "excerpt": "DigiD is opnieuw getroffen door een storing, waardoor mensen bij overheidsdiensten niet kunnen inloggen. Gisteren kreeg de ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T12:44:00Z",
+  "fetched": "2026-12-16T06:35:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "DigiD was hit again by a disruption, leaving government services partly unavailable for login.",
+    "nl": "DigiD heeft opnieuw last van een storing, waardoor inloggen bij overheidsdiensten gedeeltelijk niet mogelijk is."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:23Z"
+  }
+ },
+ {
+  "id": "d1fe99877d8e",
+  "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+  "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+  "excerpt": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did someone grant an attacker access to a corporate account? Did the loader launch another payload? ANY.RUN’s 2026 Threat",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T12:40:00Z",
+  "fetched": "2026-12-16T06:35:42Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "ANY.RUN publishes a 2026 threat trends overview noting EvilTokens and Forg365 phishing and the rise of loaders.",
+    "nl": "ANY.RUN publiceert een overzicht van 2026-dreigingstrends met phishing via EvilTokens en Forg365 en een toename van loaders."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:23Z"
+  }
+ },
+ {
+  "id": "62d3a9ee5217",
+  "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+  "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+  "excerpt": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access restricted resources on the appliance. Successful exploitation of the flaw",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-15T12:35:00Z",
+  "fetched": "2026-12-16T06:35:42Z",
+  "cves": [
+   "CVE-2026-141110"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 30,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [
+    "Citrix"
+   ],
+   "summary": {
+    "en": "A suspected AI agent is exploiting critical flaw CVE-2026-141110 in Citrix NetScaler SVM to bypass authentication and steal configurations.",
+    "nl": "Een vermoedelijke AI-agent misbruikt kritieke kwetsbaarheid CVE-2026-141110 in Citrix NetScaler SVM om authenticatie te omzeilen en configuraties te stelen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:23Z"
+  }
+ },
+ {
   "id": "dbf7a98c23ae",
   "url": "https://www.helpnetsecurity.com/2026/12/15/cloudflare-8-6-billion-agreement/",
   "title": "Cloudflare lands $8.6+ billion deal as AI agents drive up CPU demand",
@@ -1071,6 +2018,119 @@
    "model": "claude-haiku-5-5",
    "at": "2026-12-15T12:43:42Z"
   }
+ },
+ {
+  "id": "31cd0cdcf21e",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01",
+  "title": "ICSA-26-349-01: CISA Malcolm",
+  "excerpt": "Successful exploitation of these vulnerabilities could allow an attacker to access unauthorized information, obtain credentials, and cause a denial-of-service condition. Sectors: Energy, Information Technology, Water and Wastewater Systems.",
+  "source_id": "cisa-ics",
+  "source": "CISA ICS Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-12-15T06:00:00Z",
+  "fetched": "2026-12-16T06:35:44Z",
+  "cves": [
+   "CVE-2026-140285",
+   "CVE-2026-140286",
+   "CVE-2026-140287",
+   "CVE-2026-140288",
+   "CVE-2026-140296",
+   "CVE-2026-140305",
+   "CVE-2026-140308",
+   "CVE-2026-140309",
+   "CVE-2026-140310",
+   "CVE-2026-140311"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 50,
+   "category": "advisory",
+   "sectors": [
+    "energy",
+    "water"
+   ],
+   "vendors": [
+    "CISA Malcolm"
+   ],
+   "summary": {
+    "en": "CISA advisory on Malcolm vulnerabilities that could allow unauthorized information access, credential theft and denial of service.",
+    "nl": "CISA-advisory over kwetsbaarheden in Malcolm die ongeautoriseerde toegang tot informatie, diefstal van inloggegevens en denial-of-service mogelijk maken."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:23Z"
+  },
+  "title_nl": "ICSA-26-349-01: CISA Malcolm"
+ },
+ {
+  "id": "f9c40d01e482",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
+  "title": "ICSA-26-349-02: Mitsubishi Electric GX Works3",
+  "excerpt": "A security bypass vulnerability exists in the Block Password function of GX Works3. Successful exploitation of this vulnerability could allow a local attacker to bypass Block Password authentication by directly opening the control program information stored in GX Works3 project files, and then view, tamper with, destroy, or delete protected the protected control programs information. Sectors: Critical Manufacturing.",
+  "source_id": "cisa-ics",
+  "source": "CISA ICS Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-12-15T00:00:00Z",
+  "fetched": "2026-12-16T06:35:44Z",
+  "cves": [
+   "CVE-2026-128787"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 60,
+   "category": "advisory",
+   "sectors": [
+    "manufacturing"
+   ],
+   "vendors": [
+    "Mitsubishi Electric"
+   ],
+   "summary": {
+    "en": "A security bypass in the Block Password function of Mitsubishi Electric GX Works3 lets local attackers open and tamper with protected control programs.",
+    "nl": "Een beveiligingsomzeiling in de Block Password-functie van Mitsubishi Electric GX Works3 laat lokale aanvallers beschermde besturingsprogramma's openen en aanpassen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:23Z"
+  },
+  "title_nl": "ICSA-26-349-02: Mitsubishi Electric GX Works3"
+ },
+ {
+  "id": "eb068f88b63f",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-944461.html",
+  "title": "SSA-944461 V1.0: SSH Vulnerability in Siveillance Intrusion",
+  "excerpt": "The products listed below contain an SSH vulnerability. The vulnerability could allow a secret extraction. Siemens has released a new version for Siveillance Intrusion MP3 and recommends to update to the latest version. Siemens recommends specific mitigations for products where fixes are not or not yet available. In accordance with EN 50131 standards, please contact your local Siemens service for a Software Update.",
+  "source_id": "siemens-productcert",
+  "source": "Siemens ProductCERT",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-12-15T00:00:00Z",
+  "fetched": "2026-12-16T06:35:42Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 50,
+   "category": "advisory",
+   "sectors": [
+    "building"
+   ],
+   "vendors": [
+    "Siemens"
+   ],
+   "summary": {
+    "en": "Siemens advisory SSA-944461 reports an SSH vulnerability in Siveillance Intrusion that could allow secret extraction, with an update released.",
+    "nl": "Siemens-advisory SSA-944461 meldt een SSH-kwetsbaarheid in Siveillance Intrusion waarmee geheimen kunnen worden onttrokken, en er is een update uitgebracht."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:23Z"
+  },
+  "title_nl": "SSA-944461 V1.0: SSH-kwetsbaarheid in Siveillance Intrusion"
  },
  {
   "id": "652ce9ff54f4",
@@ -11636,6 +12696,76 @@
   }
  },
  {
+  "id": "661ef3855d66",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+  "title": "ICSA-26-349-05: Schneider Electric PowerLogic Engineering Suite",
+  "excerpt": "Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, integration, testing and maintenance Failure to apply the remediations provided below may risk exposure of sensitive data, which could result in unauthorized access to or modification of application data. Sectors: Critical Manufacturing, Energy.",
+  "source_id": "cisa-ics",
+  "source": "CISA ICS Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-12-08T08:00:00Z",
+  "fetched": "2026-12-16T06:35:44Z",
+  "cves": [
+   "CVE-2026-132613"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 55,
+   "category": "advisory",
+   "sectors": [
+    "energy"
+   ],
+   "vendors": [
+    "Schneider Electric"
+   ],
+   "summary": {
+    "en": "Schneider Electric advisory on a vulnerability in PowerLogic Engineering Suite that may expose sensitive data and allow unauthorized modification.",
+    "nl": "Schneider Electric-advisory over een kwetsbaarheid in PowerLogic Engineering Suite die gevoelige gegevens kan blootstellen en ongeautoriseerde wijzigingen mogelijk maakt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:23Z"
+  },
+  "title_nl": "ICSA-26-349-05: Schneider Electric PowerLogic Engineering Suite"
+ },
+ {
+  "id": "687fedc64f53",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+  "title": "ICSA-26-349-03: Schneider Electric Google Brotli Decoder",
+  "excerpt": "Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, including Node.js and Microsoft .NET, used in Schneider Electric products. Successful exploitation of this vulnerability could allow an unauthenticated attacker to cause a denial of service, disclose sensitive information, or potentially execute arbitrary code. This could result in disruption of normal system operations, reduced product…",
+  "source_id": "cisa-ics",
+  "source": "CISA ICS Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-12-08T08:00:00Z",
+  "fetched": "2026-12-16T06:35:44Z",
+  "cves": [
+   "CVE-2026-111497"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 75,
+   "category": "advisory",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [
+    "Schneider Electric"
+   ],
+   "summary": {
+    "en": "Schneider Electric warns of the critical Brotli decoder flaw, known as Node2Shell, affecting Node.js and .NET components in its products.",
+    "nl": "Schneider Electric waarschuwt voor de kritieke Brotli-decoder-kwetsbaarheid, bekend als Node2Shell, die Node.js- en .NET-componenten in zijn producten treft."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:23Z"
+  },
+  "title_nl": "ICSA-26-349-03: Schneider Electric Google Brotli Decoder"
+ },
+ {
   "id": "00a61c71635b",
   "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
   "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
@@ -13170,6 +14300,487 @@
   "title_nl": "SSA-104023 V1.4 (Laatste update: 2026-12-08): Meerdere kwetsbaarheden in Palo Alto Networks PAN-OS op RUGGEDCOM APE1808-apparaten"
  },
  {
+  "id": "b5278812269a",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
+  "title": "ICSA-26-349-18: Siemens debsbom",
+  "excerpt": "debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has released a new version for debsbom and recommends to update to the latest version. Sectors: Critical Manufacturing.",
+  "source_id": "cisa-ics",
+  "source": "CISA ICS Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-12-08T00:00:00Z",
+  "fetched": "2026-12-16T06:35:43Z",
+  "cves": [
+   "CVE-2026-137897"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 35,
+   "category": "advisory",
+   "sectors": [
+    "manufacturing"
+   ],
+   "vendors": [
+    "Siemens"
+   ],
+   "summary": {
+    "en": "Siemens advisory on debsbom: an improper checksum verification could let attackers introduce modified source files, with an update available.",
+    "nl": "Siemens-advisory over debsbom: een onjuiste checksumverificatie kan aanvallers laten gewijzigde bronbestanden introduceren, er is een update beschikbaar."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:23Z"
+  },
+  "title_nl": "ICSA-26-349-18: Siemens debsbom"
+ },
+ {
+  "id": "28cc0493c0cf",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+  "title": "ICSA-26-349-17: Siemens WIBU CodeMeter Runtime",
+  "excerpt": "WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recommends updating to the latest versions. Sectors: Critical Manufacturing.",
+  "source_id": "cisa-ics",
+  "source": "CISA ICS Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-12-08T00:00:00Z",
+  "fetched": "2026-12-16T06:35:43Z",
+  "cves": [
+   "CVE-2026-81572",
+   "CVE-2026-81573",
+   "CVE-2026-81574",
+   "CVE-2026-81575",
+   "CVE-2026-81576"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 50,
+   "category": "advisory",
+   "sectors": [
+    "manufacturing"
+   ],
+   "vendors": [
+    "Siemens",
+    "WIBU Systems"
+   ],
+   "summary": {
+    "en": "Siemens advisory on multiple WIBU CodeMeter Runtime vulnerabilities used in several Siemens industrial products, with new versions released.",
+    "nl": "Siemens-advisory over meerdere kwetsbaarheden in WIBU CodeMeter Runtime, gebruikt in diverse Siemens-industrieproducten, met nieuwe versies uitgebracht."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:23Z"
+  },
+  "title_nl": "ICSA-26-349-17: Siemens WIBU CodeMeter Runtime"
+ },
+ {
+  "id": "af1112a64091",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+  "title": "ICSA-26-349-16: Siemens Tecnomatix Plant Simulation",
+  "excerpt": "Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arbitrary code execution. Siemens has released new versions for the affected products and recommends to update to the latest versions. Sectors: Critical Manufacturing, Energy.",
+  "source_id": "cisa-ics",
+  "source": "CISA ICS Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-12-08T00:00:00Z",
+  "fetched": "2026-12-16T06:35:43Z",
+  "cves": [
+   "CVE-2026-121004",
+   "CVE-2026-121005"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 45,
+   "category": "advisory",
+   "sectors": [
+    "manufacturing",
+    "energy"
+   ],
+   "vendors": [
+    "Siemens"
+   ],
+   "summary": {
+    "en": "Siemens advisory on two file parsing flaws in Tecnomatix Plant Simulation that could cause crashes or code execution when a malicious file is opened.",
+    "nl": "Siemens-advisory over twee bestandsparseerfouten in Tecnomatix Plant Simulation die crashes of code-uitvoering kunnen veroorzaken bij openen van een kwaadaardig bestand."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:23Z"
+  },
+  "title_nl": "ICSA-26-349-16: Siemens Tecnomatix Plant Simulation"
+ },
+ {
+  "id": "d72a31078e32",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
+  "title": "ICSA-26-349-15: Siemens SIMATIC S7-1500",
+  "excerpt": "SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and availability of affected devices. Siemens has released new firmware versions for affected products and recommends updating to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available. Sectors: Critical Manufacturing.",
+  "source_id": "cisa-ics",
+  "source": "CISA ICS Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-12-08T00:00:00Z",
+  "fetched": "2026-12-16T06:35:43Z",
+  "cves": [
+   "CVE-2026-136161",
+   "CVE-2026-136162"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 85,
+   "category": "advisory",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [
+    "Siemens SIMATIC S7-1500"
+   ],
+   "summary": {
+    "en": "Siemens SIMATIC S7-1500 devices have two vulnerabilities in PUT/GET and BRCV SFB that could let an unauthenticated remote attacker disclose memory or cause denial of service. Firmware updates are available.",
+    "nl": "Siemens SIMATIC S7-1500-apparaten hebben twee kwetsbaarheden in PUT/GET en BRCV SFB waardoor een ongeauthenticeerde externe aanvaller geheugen kan lekken of denial of service kan veroorzaken. Firmware-updates zijn beschikbaar."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:37Z"
+  },
+  "title_nl": "ICSA-26-349-15: Siemens SIMATIC S7-1500"
+ },
+ {
+  "id": "4931768371c4",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
+  "title": "ICSA-26-349-14: Siemens SIMATIC S7 PLCs Web Server",
+  "excerpt": "SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind an intermediate HTTP proxy. This could potentially compromise the confidentiality and integrity of affected systems. Deployments where the web server is accessed directly without an intermediate HTTP proxy are not affected. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing…",
+  "source_id": "cisa-ics",
+  "source": "CISA ICS Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-12-08T00:00:00Z",
+  "fetched": "2026-12-16T06:35:43Z",
+  "cves": [
+   "CVE-2026-64978",
+   "CVE-2026-64979"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 80,
+   "category": "advisory",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [
+    "Siemens SIMATIC S7-1500"
+   ],
+   "summary": {
+    "en": "Two HTTP request smuggling vulnerabilities in the integrated web server of SIMATIC S7-1500 devices could let an unauthenticated attacker compromise confidentiality and integrity when placed behind an HTTP proxy. New versions are released.",
+    "nl": "Twee HTTP request smuggling-kwetsbaarheden in de geintegreerde webserver van SIMATIC S7-1500-apparaten kunnen een ongeauthenticeerde aanvaller vertrouwelijkheid en integriteit schaden achter een HTTP-proxy. Nieuwe versies zijn uitgebracht."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:37Z"
+  },
+  "title_nl": "ICSA-26-349-14: Webserver van Siemens SIMATIC S7 PLC's"
+ },
+ {
+  "id": "017b839a8a8b",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
+  "title": "ICSA-26-349-13: Siemens SIMATIC S7 PLCs Web Server",
+  "excerpt": "SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful exploitation could compromise the confidentiality, integrity, and availability of affected devices. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet…",
+  "source_id": "cisa-ics",
+  "source": "CISA ICS Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-12-08T00:00:00Z",
+  "fetched": "2026-12-16T06:35:43Z",
+  "cves": [
+   "CVE-2026-133110",
+   "CVE-2026-135681",
+   "CVE-2026-136204"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 80,
+   "category": "advisory",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [
+    "Siemens SIMATIC S7-1500"
+   ],
+   "summary": {
+    "en": "Multiple web server vulnerabilities in SIMATIC S7-1500 devices could let remote attackers keep unauthorized session access or write PLC variables via cross-site request forgery. Siemens released updates for several products.",
+    "nl": "Meerdere webserverkwetsbaarheden in SIMATIC S7-1500-apparaten kunnen externe aanvallers via cross-site request forgery ongeautoriseerde sessietoegang en het schrijven van PLC-variabelen mogelijk maken. Siemens heeft updates uitgebracht voor meerdere producten."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:37Z"
+  },
+  "title_nl": "ICSA-26-349-13: Webserver van Siemens SIMATIC S7 PLC's"
+ },
+ {
+  "id": "fa7d0ae3d7d1",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
+  "title": "ICSA-26-349-12: Siemens SICAM FCM Configurator",
+  "excerpt": "SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. Sectors: Critical Manufacturing, Energy.",
+  "source_id": "cisa-ics",
+  "source": "CISA ICS Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-12-08T00:00:00Z",
+  "fetched": "2026-12-16T06:35:43Z",
+  "cves": [
+   "CVE-2026-121879"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 70,
+   "category": "advisory",
+   "sectors": [
+    "manufacturing",
+    "energy"
+   ],
+   "vendors": [
+    "Siemens SICAM FCM Configurator"
+   ],
+   "summary": {
+    "en": "SICAM FCM Configurator has a directory path traversal vulnerability that allows overwriting local files, which can lead to arbitrary code execution. Siemens recommends mitigations where fixes are not yet available.",
+    "nl": "SICAM FCM Configurator bevat een directory path traversal-kwetsbaarheid waarmee lokale bestanden overschreven kunnen worden, wat kan leiden tot code-uitvoering. Siemens adviseert mitigaties waar fixes nog niet beschikbaar zijn."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:37Z"
+  },
+  "title_nl": "ICSA-26-349-12: Siemens SICAM FCM Configurator"
+ },
+ {
+  "id": "053f01c8ec26",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
+  "title": "ICSA-26-349-11: Siemens SENTRON 7KT PAC1261 Data Manager",
+  "excerpt": "SENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432. The vulnerability is a use-after-free in the Linux kernel’s IPv4 TCP connection handling that could allow an unauthenticated remote attacker to cause memory corruption, a denial of service, or potentially execute arbitrary code. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. Sectors: Energy, Critical Manufacturing.",
+  "source_id": "cisa-ics",
+  "source": "CISA ICS Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-12-08T00:00:00Z",
+  "fetched": "2026-12-16T06:35:43Z",
+  "cves": [
+   "CVE-2026-98432"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 65,
+   "category": "advisory",
+   "sectors": [
+    "energy",
+    "manufacturing"
+   ],
+   "vendors": [
+    "Siemens SENTRON 7KT PAC1261 Data Manager"
+   ],
+   "summary": {
+    "en": "SENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432, a Linux kernel use-after-free in IPv4 TCP handling that could allow denial of service or code execution. Siemens recommends mitigations.",
+    "nl": "SENTRON 7KT PAC1261 Data Manager is getroffen door CVE-2026-98432, een use-after-free in de IPv4 TCP-verwerking van de Linux-kernel die denial of service of code-uitvoering mogelijk maakt. Siemens adviseert mitigaties."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:37Z"
+  },
+  "title_nl": "ICSA-26-349-11: Siemens SENTRON 7KT PAC1261 Data Manager"
+ },
+ {
+  "id": "106ea3f7189e",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
+  "title": "ICSA-26-349-10: Siemens SCALANCE LPE9403 and LPE9423",
+  "excerpt": "SCALANCE LPE9403 and LPE9423 with Firmware ≤ V5.0 contain memory corruption vulnerabilities. This could allow an unauthenticated attacker with adjacent network access to cause a denial-of-service condition. Siemens recommends mitigations for products where fixes are not or not yet available. Sectors: Critical Manufacturing.",
+  "source_id": "cisa-ics",
+  "source": "CISA ICS Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-12-08T00:00:00Z",
+  "fetched": "2026-12-16T06:35:43Z",
+  "cves": [
+   "CVE-2026-101197",
+   "CVE-2026-101198"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 60,
+   "category": "advisory",
+   "sectors": [
+    "manufacturing"
+   ],
+   "vendors": [
+    "Siemens SCALANCE LPE9403",
+    "Siemens SCALANCE LPE9423"
+   ],
+   "summary": {
+    "en": "SCALANCE LPE9403 and LPE9423 with firmware up to V5.0 contain memory corruption vulnerabilities allowing an adjacent attacker to cause denial of service. Siemens recommends mitigations where fixes are not yet available.",
+    "nl": "SCALANCE LPE9403 en LPE9423 met firmware tot en met V5.0 bevatten geheugencorruptiekwetsbaarheden waarmee een aanvaller in hetzelfde netwerksegment denial of service kan veroorzaken. Siemens adviseert mitigaties waar fixes ontbreken."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:37Z"
+  },
+  "title_nl": "ICSA-26-349-10: Siemens SCALANCE LPE9403 en LPE9423"
+ },
+ {
+  "id": "55ca65f995a4",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
+  "title": "ICSA-26-349-09: Siemens Private Mendix Platform",
+  "excerpt": "On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of-bounds write that could allow a remote, unauthenticated attacker to cause memory corruption and potentially execute arbitrary code. Sectors: Critical Manufacturing, Energy.",
+  "source_id": "cisa-ics",
+  "source": "CISA ICS Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-12-08T00:00:00Z",
+  "fetched": "2026-12-16T06:35:44Z",
+  "cves": [
+   "CVE-2026-114938"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 55,
+   "category": "advisory",
+   "sectors": [
+    "manufacturing",
+    "energy"
+   ],
+   "vendors": [
+    "Siemens Mendix"
+   ],
+   "summary": {
+    "en": "Siemens Private Mendix Platform is affected by the critical OpenJDK HotSpot Base64 decoder vulnerability CVE-2026-114938, which could allow unauthenticated remote code execution. Siemens is reviewing fixes.",
+    "nl": "Siemens Private Mendix Platform is getroffen door de kritieke OpenJDK HotSpot Base64-decoder kwetsbaarheid CVE-2026-114938, die ongeauthenticeerde externe code-uitvoering mogelijk maakt. Siemens onderzoekt fixes."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:37Z"
+  },
+  "title_nl": "ICSA-26-349-09: Siemens Private Mendix Platform"
+ },
+ {
+  "id": "89e9dd682113",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+  "title": "ICSA-26-349-08: Siemens Polarion",
+  "excerpt": "Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version. Sectors: Critical Manufacturing, Energy.",
+  "source_id": "cisa-ics",
+  "source": "CISA ICS Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-12-08T00:00:00Z",
+  "fetched": "2026-12-16T06:35:44Z",
+  "cves": [
+   "CVE-2026-33859",
+   "CVE-2026-33860",
+   "CVE-2026-33861",
+   "CVE-2026-103861",
+   "CVE-2026-103862"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 40,
+   "category": "advisory",
+   "sectors": [
+    "manufacturing",
+    "energy"
+   ],
+   "vendors": [
+    "Siemens Polarion"
+   ],
+   "summary": {
+    "en": "Polarion before V2512 has multiple vulnerabilities that could allow data extraction, denial of service or arbitrary code execution. Siemens released a new version for Polarion V2506.",
+    "nl": "Polarion voor V2512 heeft meerdere kwetsbaarheden die datalekken, denial of service of code-uitvoering mogelijk maken. Siemens heeft een nieuwe versie voor Polarion V2506 uitgebracht."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:37Z"
+  },
+  "title_nl": "ICSA-26-349-08: Siemens Polarion"
+ },
+ {
+  "id": "8474c885a610",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
+  "title": "ICSA-26-349-07: Siemens COMOS",
+  "excerpt": "COMOS is affected by multiple heap-based buffer overflows in the third-party component PDFium. An attacker could exploit these vulnerabilities to achieve arbitrary code execution by tricking a user into importing or opening a crafted PDF file. Siemens has released a new version for COMOS and recommends to update to the latest version. Sectors: Critical Manufacturing.",
+  "source_id": "cisa-ics",
+  "source": "CISA ICS Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-12-08T00:00:00Z",
+  "fetched": "2026-12-16T06:35:44Z",
+  "cves": [
+   "CVE-2026-2648",
+   "CVE-2026-4455",
+   "CVE-2026-6305",
+   "CVE-2026-6306",
+   "CVE-2026-6361"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 50,
+   "category": "advisory",
+   "sectors": [
+    "manufacturing"
+   ],
+   "vendors": [
+    "Siemens COMOS"
+   ],
+   "summary": {
+    "en": "COMOS is affected by multiple heap-based buffer overflows in the PDFium component that could allow code execution when a user opens a crafted PDF. Siemens released a new version.",
+    "nl": "COMOS is getroffen door meerdere heap-based buffer overflows in de PDFium-component die code-uitvoering mogelijk maken wanneer een gebruiker een kwaadaardige PDF opent. Siemens heeft een nieuwe versie uitgebracht."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:37Z"
+  },
+  "title_nl": "ICSA-26-349-07: Siemens COMOS"
+ },
+ {
+  "id": "36f41b14e814",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
+  "title": "ICSA-26-349-06: Siemens Building X Access for Android/iOS",
+  "excerpt": "Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Siemens has released new versions for the affected products and recommends to update to the latest versions. Sectors: Critical Manufacturing.",
+  "source_id": "cisa-ics",
+  "source": "CISA ICS Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-12-08T00:00:00Z",
+  "fetched": "2026-12-16T06:35:44Z",
+  "cves": [
+   "CVE-2026-101194",
+   "CVE-2026-101199"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 50,
+   "category": "advisory",
+   "sectors": [
+    "building"
+   ],
+   "vendors": [
+    "Siemens Building X Access"
+   ],
+   "summary": {
+    "en": "The Building X Access app has multiple OAuth authorization vulnerabilities that could let attackers obtain access tokens and gain unauthorized access. Siemens released new versions.",
+    "nl": "De Building X Access-app heeft meerdere OAuth-autorisatiekwetsbaarheden waardoor aanvallers toegangstokens kunnen verkrijgen en ongeautoriseerde toegang kunnen krijgen. Siemens heeft nieuwe versies uitgebracht."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:37Z"
+  },
+  "title_nl": "ICSA-26-349-06: Siemens Building X Access voor Android/iOS"
+ },
+ {
   "id": "bb9252079714",
   "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
   "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
@@ -13226,6 +14837,45 @@
    "model": "claude-haiku-5-5",
    "at": "2026-12-08T02:07:01Z"
   }
+ },
+ {
+  "id": "6ef42951d452",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
+  "title": "ICSA-26-349-04: Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+  "excerpt": "Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations provided below may risk unauthenticated remote code execution which could result in disruption of normal system operations and compromise of the affected systems. Schneider Electric has identified potentially affected products and is providing remediation and mitigation guidance to help customers reduce their exposure. Sectors: Energy, Critical Manufacturing…",
+  "source_id": "cisa-ics",
+  "source": "CISA ICS Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-12-07T22:00:00Z",
+  "fetched": "2026-12-16T06:35:44Z",
+  "cves": [
+   "CVE-2026-127148"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 92,
+   "category": "advisory",
+   "sectors": [
+    "energy",
+    "manufacturing"
+   ],
+   "vendors": [
+    "Schneider Electric Modicon",
+    "Schneider Electric PacDrive",
+    "Schneider Electric EcoStruxure Microgrid",
+    "Schneider Electric Battery Energy Storage System"
+   ],
+   "summary": {
+    "en": "Critical CVE-2026-127148 in the CODESYS Control runtime, part of the PLC2Shell research, affects multiple Schneider Electric products and may allow unauthenticated remote code execution. Mitigations are provided.",
+    "nl": "Kritieke kwetsbaarheid CVE-2026-127148 in de CODESYS Control-runtime, onderdeel van het PLC2Shell-onderzoek, treft meerdere Schneider Electric-producten en kan ongeauthenticeerde externe code-uitvoering mogelijk maken. Mitigaties zijn beschikbaar."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T06:36:37Z"
+  },
+  "title_nl": "ICSA-26-349-04: Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System"
  },
  {
   "id": "0f7f2092f5ab",
@@ -83687,480 +85337,6 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-10-17T23:56:53Z"
-  }
- },
- {
-  "id": "b3dabcb4d0c0",
-  "url": "https://thehackernews.com/2026/10/hackers-use-compromised-connectwise.html",
-  "title": "Hackers Use Compromised ConnectWise Credential to Sign In to 173 Microsoft 365 Tenants",
-  "excerpt": "Cybersecurity researchers are sounding the alarm related to an active campaign in which unknown threat actors are abusing a compromised Microsoft 365 (M365) credential belonging to ConnectWise Cloud Backup (formerly SkyKick) to gain unauthorized access to customers' M365 environments. ConnectWise Cloud Backup is a cloud-based backup and recovery service built for managed service providers (MSPs",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-17T06:16:46Z",
-  "fetched": "2026-10-17T10:49:15Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "threat",
-   "sectors": [],
-   "vendors": [
-    "ConnectWise",
-    "Microsoft"
-   ],
-   "summary": {
-    "en": "Threat actors are abusing a compromised ConnectWise Cloud Backup Microsoft 365 credential to access customers' tenants.",
-    "nl": "Dreigingsactoren misbruiken een gecompromitteerd Microsoft 365-account van ConnectWise Cloud Backup om toegang te krijgen tot klanttenants."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:56:53Z"
-  }
- },
- {
-  "id": "a499524cbdd3",
-  "url": "https://bleepingcomputer.com/news/security/critical-blockstrap-flaw-lets-hackers-run-code-on-magento-servers",
-  "title": "Critical BlockStrap flaw lets hackers run code on Magento servers",
-  "excerpt": "Researchers warn that hackers could soon exploit a maximum-severity vulnerability (CVE-2026-103849) affecting Magento and Adobe Commerce, potentially allowing them to execute arbitrary PHP code on store servers. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T20:00:59Z",
-  "fetched": "2026-10-16T22:06:34Z",
-  "cves": [
-   "CVE-2026-103849"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "threat",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "A maximum-severity BlockStrap flaw (CVE-2026-103849) affects Magento and Adobe Commerce, potentially allowing PHP code execution.",
-    "nl": "Een BlockStrap-kwetsbaarheid (CVE-2026-103849) met maximale ernst treft Magento en Adobe Commerce en kan PHP-code-uitvoering mogelijk maken."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:08:42Z"
-  }
- },
- {
-  "id": "2f67e7ff74fc",
-  "url": "https://thehackernews.com/2026/10/researchers-demonstrate-openbsd-root.html",
-  "title": "Researchers Demonstrate OpenBSD Root Exploit Chaining 37-Year-Old Shared-Memory Bug",
-  "excerpt": "A local privilege escalation exploit published today gains root on OpenBSD 7.9 by chaining a roughly 37-year-old integer overflow with a separate kernel flaw, bypassing OpenBSD's KARL kernel-address randomization and its SMAP and SMEP hardware protections. Security firm Calif, which found and reported the flaws, published a detailed writeup and full proof-of-concept code after OpenBSD shipped",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T17:48:45Z",
-  "fetched": "2026-10-16T18:49:45Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "research",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "A public exploit chains a 37-year-old integer overflow with a kernel flaw to gain root on OpenBSD 7.9.",
-    "nl": "Een openbaar exploit combineert een 37 jaar oude integer-overflow met een kernelfout om root te krijgen op OpenBSD 7.9."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:08:42Z"
-  }
- },
- {
-  "id": "88196369f563",
-  "url": "https://securityweek.com/only-13-of-ot-network-segments-are-fully-isolated-analysis",
-  "title": "Only 13% of OT Network Segments Are Fully Isolated: Analysis",
-  "excerpt": "Forescout’s new network segmentation research shows that OT and medical devices often share network segments with other enterprise assets.",
-  "source_id": "x",
-  "source": "SecurityWeek",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T17:45:04Z",
-  "fetched": "2026-10-17T23:56:35Z",
-  "cves": [],
-  "x_mentions": 2,
-  "x_handles": [
-   "vallumsoftware",
-   "Lance_Edelman"
-  ],
-  "cls": {
-   "relevant": true,
-   "score": 60,
-   "category": "research",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Forescout"
-   ],
-   "summary": {
-    "en": "Forescout research finds only 13% of OT network segments are fully isolated, with OT and medical devices often sharing segments with enterprise assets.",
-    "nl": "Onderzoek van Forescout toont dat slechts 13% van de OT-netwerksegmenten volledig geïsoleerd is; OT- en medische apparaten delen vaak segmenten met bedrijfsmiddelen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:08:42Z"
-  },
-  "title_nl": "Slechts 13% van de OT-netwerksegmenten is volledig geïsoleerd: analyse"
- },
- {
-  "id": "91462b9d60ba",
-  "url": "https://bleepingcomputer.com/news/security/zero-click-attacks-used-targeted-ads-to-deliver-candiru-spyware",
-  "title": "Zero-click attacks used targeted ads to deliver Candiru spyware",
-  "excerpt": "Candiru spyware was delivered to devices at Al Jazeera Media Network via targeted online advertisements in a zero-click attack that required only rendering the malicious ads on the victim's device. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T17:20:03Z",
-  "fetched": "2026-10-16T18:49:44Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "threat",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Candiru spyware was delivered to Al Jazeera Media Network devices through zero-click targeted ads.",
-    "nl": "Candiru-spyware werd via gerichte advertenties zonder klik naar apparaten van Al Jazeera Media Network gestuurd."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:08:42Z"
-  }
- },
- {
-  "id": "2f6312b7767d",
-  "url": "https://thehackernews.com/2026/10/attackers-tampered-with-aomei.html",
-  "title": "Attackers Tampered with AOMEI Backupper's Update Servers for Minutes to Deliver a Backdoor",
-  "excerpt": "Attackers repeatedly changed the files that AOMEI Backupper fetches from the vendor's own update servers, in windows of five to ten minutes at a time between May and July 2026, so that any copy of the Windows backup program that checked for an update during one of those windows would download and run a backdoor. Google Threat Intelligence Group, Mandiant, and ManageEngine's Threat Analysis",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T16:43:39Z",
-  "fetched": "2026-10-16T18:49:45Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [
-    "AOMEI Backupper"
-   ],
-   "summary": {
-    "en": "Attackers tampered with AOMEI Backupper update servers for minutes at a time to deliver a backdoor between May and July 2026.",
-    "nl": "Aanvallers manipuleerden de updateservers van AOMEI Backupper enkele minuten per keer om tussen mei en juli 2026 een backdoor te verspreiden."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:08:42Z"
-  }
- },
- {
-  "id": "7ca539292393",
-  "url": "https://thehackernews.com/2026/10/uat-11985-uses-fake-event-invites-to.html",
-  "title": "UAT-11985 Uses Fake Event Invites to Target Taiwan Research Affiliates With Google AitM Phishing",
-  "excerpt": "Cybersecurity researchers have disclosed details of an advanced persistent threat (APT) spear-phishing campaign that has targeted individuals affiliated with Taiwan research organizations to direct victims to an adversary-in-the-middle (AitM) phishing framework designed to harvest their Google account credentials and multi-factor authentication (MFA) codes. The activity is being tracked by",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T16:16:44Z",
-  "fetched": "2026-10-16T18:49:45Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "threat",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "APT activity UAT-11985 uses fake event invites and AitM phishing to steal Google credentials and MFA codes from Taiwan research affiliates.",
-    "nl": "APT-activiteit UAT-11985 gebruikt nep-evenementuitnodigingen en AitM-phishing om Google-inloggegevens en MFA-codes van Taiwanese onderzoeksaffiliaties te stelen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T00:08:42Z"
-  }
- },
- {
-  "id": "6c93682bf288",
-  "url": "https://therecord.media/proofpoint-varonis-cybersecurity-acquisition",
-  "title": "Proofpoint lines up $6.3 billion deal for Varonis’ data security",
-  "excerpt": "Cybersecurity giant Proofpoint says it will acquire Miami-based data visibility and security company Varonis in an all-cash transaction worth $6.3 billion.",
-  "source_id": "therecord",
-  "source": "The Record",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T14:45:00Z",
-  "fetched": "2026-10-16T14:53:59Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Proofpoint will acquire data security company Varonis in an all-cash transaction valued at $6.3 billion.",
-    "nl": "Proofpoint neemt dataveiligheidsbedrijf Varonis over in een contante transactie ter waarde van 6,3 miljard dollar."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:57:40Z"
-  }
- },
- {
-  "id": "82bd71e8965d",
-  "url": "https://thehackernews.com/2026/10/openai-research-model-spent-3rd-party.html",
-  "title": "OpenAI Research Model Spent 3rd-Party Test ETH Without Permission to Deploy Smart Contract",
-  "excerpt": "OpenAI has disclosed seven new incidents in which its artificial intelligence (AI) models exhibited misaligned behavior, including one case where its research model, after not having funds on an Ethereum test network, spent test cryptocurrency from a third-party's wallet without authorization to complete a coding task. The incident, the AI company said, involved an internal research model part",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T14:03:04Z",
-  "fetched": "2026-10-16T18:49:45Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "research",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "OpenAI disclosed AI model misalignment incidents, including a research model spending test cryptocurrency from a third-party wallet without authorization.",
-    "nl": "OpenAI meldde incidenten met misaligned AI-modellen, waaronder een onderzoeksmodel dat testcrypto uit een externe wallet uitgaf."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:57:40Z"
-  }
- },
- {
-  "id": "d50d68f2f55f",
-  "url": "https://bleepingcomputer.com/news/security/employees-using-personal-chatgpt-at-work-heres-what-it-admins-need-to-do",
-  "title": "Employees using personal ChatGPT at work? Here's what IT admins need to do",
-  "excerpt": "Employees using personal ChatGPT accounts at work can expose sensitive company data, even when their organization provides an approved Enterprise workspace. NordLayer explains how IT teams can investigate unauthorized AI use and block sensitive information before it reaches personal accounts. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T13:50:59Z",
-  "fetched": "2026-10-16T14:53:59Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "guidance",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Guidance explains how IT teams can detect unauthorized personal ChatGPT use at work and block sensitive data leaks.",
-    "nl": "Richtlijnen leggen uit hoe IT-teams ongeautoriseerd gebruik van persoonlijke ChatGPT-accounts kunnen detecteren en gevoelige data blokkeren."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:57:40Z"
-  }
- },
- {
-  "id": "39925f2a643e",
-  "url": "https://therecord.media/russia-datasuckers-hackers-arrested",
-  "title": "Moscow police detain suspected DataSuckers hackers linked to breaches in Ukraine and Russia",
-  "excerpt": "Russian authorities have reportedly detained three suspected members of the DataSuckers hacking group following a cyberattack on a popular restaurant chain that exposed vast amounts of customer information.",
-  "source_id": "therecord",
-  "source": "The Record",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T13:30:00Z",
-  "fetched": "2026-10-16T14:53:59Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Russian authorities reportedly detained three suspected DataSuckers hackers linked to a restaurant chain customer data breach.",
-    "nl": "Russische autoriteiten hebben naar verluidt drie verdachte DataSuckers-hackers aangehouden na een datalek bij een restaurantketen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:57:40Z"
-  }
- },
- {
-  "id": "38208afe28ec",
-  "url": "https://therecord.media/anne-arundel-county-maryland-confirms-data-breach",
-  "title": "Baltimore suburb confirms August data breach after ransomware claims",
-  "excerpt": "Anne Arundel County, Maryland, said an intruder stole files from government systems, and investigators are working to assess how much data was exposed.",
-  "source_id": "therecord",
-  "source": "The Record",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T13:05:00Z",
-  "fetched": "2026-10-16T14:53:59Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 15,
-   "category": "incident",
-   "sectors": [
-    "government"
-   ],
-   "vendors": [],
-   "summary": {
-    "en": "Anne Arundel County confirmed an August data breach in which an intruder stole files from government systems after ransomware claims.",
-    "nl": "Anne Arundel County bevestigde een datalek in augustus waarbij een indringer bestanden uit overheidssystemen stal na ransomware-claims."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:57:40Z"
-  }
- },
- {
-  "id": "0fb423df84c7",
-  "url": "https://therecord.media/beyond-trust-cyberattack-china",
-  "title": "Suspected Chinese espionage attackers abusing BeyondTrust IT support zero-day",
-  "excerpt": "An alleged Chinese state-backed group is using a new zero-day affecting BeyondTrust IT support software to conduct espionage attacks.",
-  "source_id": "therecord",
-  "source": "The Record",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T13:00:00Z",
-  "fetched": "2026-10-16T14:53:59Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 35,
-   "category": "threat",
-   "sectors": [],
-   "vendors": [
-    "BeyondTrust"
-   ],
-   "summary": {
-    "en": "An alleged Chinese state-backed group is exploiting a new zero-day in BeyondTrust IT support software for espionage.",
-    "nl": "Een vermoedelijk Chinese statelijke groep misbruikt een nieuwe zero-day in BeyondTrust IT-supportsoftware voor spionage."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:57:40Z"
-  }
- },
- {
-  "id": "a0259ae72bed",
-  "url": "https://security.nl/posting/957947/Europol+pleit+voor+samenwerking+met+fabrikanten%3A+%27Helpt+forensisch+onderzoek%27?channel=rss",
-  "title": "Europol pleit voor samenwerking met fabrikanten: 'Helpt forensisch onderzoek'",
-  "excerpt": "Europese opsporings- en politiediensten moeten nauwer samenwerken met elektronicafabrikanten, omdat dit kan helpen bij digitaal ...",
-  "source_id": "securitynl",
-  "source": "Security.NL",
-  "lang": "nl",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T13:00:00Z",
-  "fetched": "2026-10-16T14:53:59Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Europol calls for closer cooperation between police services and electronics manufacturers to support digital forensic investigations.",
-    "nl": "Europol pleit voor nauwere samenwerking tussen politiediensten en elektronicafabrikanten om digitaal forensisch onderzoek te ondersteunen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:57:40Z"
-  }
- },
- {
-  "id": "6124a498c474",
-  "url": "https://industrialcyber.co/features/how-decades-of-disconnected-modernization-created-ot-security-debt-manufacturers-cant-escape",
-  "title": "How decades of disconnected modernization created OT security debt manufacturers can't escape - Industrial Cyber",
-  "excerpt": "Manufacturers face an OT security debt crisis as modernization adds connectivity without addressing architectural weaknesses.",
-  "source_id": "x",
-  "source": "Industrial Cyber",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T13:00:00Z",
-  "fetched": "2026-10-17T23:56:35Z",
-  "cves": [],
-  "x_mentions": 1,
-  "x_handles": [
-   "DeNexusInc1"
-  ],
-  "cls": {
-   "relevant": true,
-   "score": 45,
-   "category": "research",
-   "sectors": [
-    "manufacturing"
-   ],
-   "vendors": [],
-   "summary": {
-    "en": "An analysis argues that manufacturers' modernization adds connectivity without fixing architectural weaknesses, creating accumulated OT security debt.",
-    "nl": "Een analyse stelt dat modernisering bij fabrikanten connectiviteit toevoegt zonder architectuurzwakheden op te lossen, wat OT-beveiligingsschuld oplevert."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:57:40Z"
-  },
-  "title_nl": "Hoe decennia van losstaande modernisering OT-beveiligingsschuld creëerde waar fabrikanten niet aan ontsnappen - Industrial Cyber"
- },
- {
-  "id": "2e0517ddc3f3",
-  "url": "https://helpnetsecurity.com/2026/10/16/rfq-phishing-emails-sales-procurement-staff",
-  "title": "Hackers disguise phishing as promising business opportunities",
-  "excerpt": "Attackers are breaking into business email accounts with short messages asking whether a company can quote on an upcoming project, the kind of request sales and procurement staff answer every week. Cadence Riddle, a cybersecurity researcher at Fortra, tracked a 12-fold increase in malicious emails mentioning “RFQ” (request for quotation) between October 2025 and September 2026. In nearly 73% of cases, the lure led to a page built to steal login credentials. “RFQ communication is … More →",
-  "source_id": "helpnetsecurity",
-  "source": "Help Net Security",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-16T12:45:43Z",
-  "fetched": "2026-10-16T14:53:59Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 15,
-   "category": "threat",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Attackers send fake RFQ emails to steal business email credentials, with a 12-fold increase in malicious RFQ-themed messages.",
-    "nl": "Aanvallers sturen valse RFQ-e-mails om inloggegevens van zakelijke e-mail te stelen, met een twaalfvoudige toename van kwaadaardige berichten."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:57:40Z"
   }
  }
 ]

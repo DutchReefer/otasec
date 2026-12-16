@@ -1,0 +1,174 @@
+{
+ "date": "2026-12-16",
+ "published": "2026-12-16T06:37:09Z",
+ "model": "claude-sonnet-5-5",
+ "item_count": 7,
+ "i18n": {
+  "en": {
+   "title": "",
+   "intro": "A supply-chain attack on DEUTZ engine diagnostic software leads today, alongside new details on the French supermarket cooling sabotage and the Akira takedown. Three routine ICS advisories round out the day."
+  },
+  "nl": {
+   "title": "",
+   "intro": "Een supply-chain-aanval op diagnosesoftware voor DEUTZ-motoren staat vandaag bovenaan, naast nieuwe details over het sabotage van koelsystemen bij Franse supermarkten en de aanpak van Akira. Drie reguliere ICS-advisories completeren de dag."
+  }
+ },
+ "stories": [
+  {
+   "sources": [
+    {
+     "id": "ef66d8a51fbc",
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+     "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+     "title_nl": "Met AI aangedreven aanval kaapte DEUTZ SerDia-updates om infostealer te verspreiden"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "DEUTZ SerDia update infrastructure hijacked to deliver infostealer",
+     "summary": "A supply-chain attack compromised the update infrastructure of SerDia, software used to diagnose DEUTZ engines. Hundreds of organizations were affected and received information-stealing malware. The report describes the attack as AI-powered.",
+     "takeaway": "Check whether SerDia is installed on service or engineering laptops, and if so, treat those machines as potentially compromised and rotate credentials stored on them."
+    },
+    "nl": {
+     "heading": "Update-infrastructuur van DEUTZ SerDia gekaapt voor verspreiding van infostealer",
+     "summary": "Een supply-chain-aanval compromitteerde de update-infrastructuur van SerDia, software voor het diagnosticeren van DEUTZ-motoren. Honderden organisaties zijn getroffen en kregen informatie-stelende malware binnen. Het bericht omschrijft de aanval als AI-gedreven.",
+     "takeaway": "Controleer of SerDia op service- of engineeringlaptops staat en beschouw die systemen zo ja als mogelijk gecompromitteerd, en vervang de daarop opgeslagen inloggegevens."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "ae525283ff50",
+     "name": "Security.NL",
+     "url": "https://www.security.nl/posting/965969/EU%3A+koelsystemen+700+Franse+supermarkten+aangevallen%2C+15+keer+brand?channel=rss",
+     "title": "EU: koelsystemen 700 Franse supermarkten aangevallen, 15 keer brand",
+     "title_en": "EU: Cooling systems at 700 French supermarkets attacked, 15 fires"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Update: EU details cooling-system attack on 700 French supermarkets",
+     "summary": "Following the earlier EU sanctions on an Iranian IRGC cyber unit, the EU now states that the October attack hit the cooling systems of 700 French supermarkets. The attack reportedly led to fires on 15 occasions.",
+     "takeaway": "Review how refrigeration and building control systems are connected and remotely accessible, and confirm that physical safety limits operate independently of the network."
+    },
+    "nl": {
+     "heading": "Update: EU geeft details over aanval op koelsystemen van 700 Franse supermarkten",
+     "summary": "Na de eerdere EU-sancties tegen een Iraanse IRGC-cybereenheid meldt de EU nu dat de aanval in oktober de koelsystemen van 700 Franse supermarkten trof. Volgens het bericht leidde dit 15 keer tot brand.",
+     "takeaway": "Beoordeel hoe koel- en gebouwbeheersystemen gekoppeld en op afstand bereikbaar zijn, en controleer dat fysieke veiligheidsbeperkingen onafhankelijk van het netwerk werken."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "e34b5d44f350",
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/14/uk-atomic-energy-authority-cyber-incident-microsoft-services/",
+     "title": "Cyber incident disrupts Microsoft services at UK’s nuclear fusion research agency",
+     "title_nl": "Cyberincident verstoort Microsoft-diensten bij Britse onderzoeksorganisatie voor kernfusie"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "UKAEA switches off Microsoft services after cyber incident",
+     "summary": "The UK Atomic Energy Authority, the national fusion research laboratory based at Culham, confirmed it closed some Microsoft services following a cyber security incident. No further details on the cause or impact were given in the item.",
+     "takeaway": "Make sure your incident plan covers shutting down IT and cloud services without affecting OT operations, and that the dependencies between them are documented."
+    },
+    "nl": {
+     "heading": "UKAEA schakelt Microsoft-diensten uit na cyberincident",
+     "summary": "De UK Atomic Energy Authority, het nationale onderzoekslab voor kernfusie in Culham, bevestigt dat een deel van de Microsoft-diensten is afgesloten na een cyberincident. Het bericht noemt geen verdere details over oorzaak of impact.",
+     "takeaway": "Zorg dat je incidentplan het uitschakelen van IT- en clouddiensten dekt zonder de OT-operatie te raken, en dat de afhankelijkheden daartussen zijn vastgelegd."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "c043c242999e",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/ransomware/europol-led-operation-disrupts-akira-ransomware-infrastructure-arrests-suspect-in-romania-seizes-over-e3-million-in-crypto/",
+     "title": "Europol-led operation disrupts Akira ransomware infrastructure, arrests suspect in Romania, seizes over €3 million in crypto",
+     "title_nl": "Door Europol geleide operatie verstoort Akira-ransomware-infrastructuur, verdachte gearresteerd in Roemenië en meer dan €3 miljoen aan crypto in beslag genomen"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Update: Europol-led Akira operation yields arrest in Romania and crypto seizure",
+     "summary": "Europol disclosed that the coordinated operation against the Akira ransomware group resulted in one arrest in Romania. Authorities also seized more than 3 million euro in cryptocurrency.",
+     "takeaway": "Do not relax defenses because of the takedown; keep reviewing remote access, backups and segmentation, since ransomware groups can regroup."
+    },
+    "nl": {
+     "heading": "Update: Europol-operatie tegen Akira leidt tot arrestatie in Roemenië en inbeslagname van crypto",
+     "summary": "Europol maakte bekend dat de gecoördineerde operatie tegen de ransomwaregroep Akira leidde tot een arrestatie in Roemenië. Daarnaast is voor meer dan 3 miljoen euro aan cryptovaluta in beslag genomen.",
+     "takeaway": "Verslap de verdediging niet vanwege deze actie; blijf remote access, back-ups en segmentatie beoordelen, want ransomwaregroepen kunnen zich herpakken."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "f9c40d01e482",
+     "name": "CISA ICS Advisories",
+     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
+     "title": "ICSA-26-349-02: Mitsubishi Electric GX Works3",
+     "title_nl": "ICSA-26-349-02: Mitsubishi Electric GX Works3"
+    },
+    {
+     "id": "31cd0cdcf21e",
+     "name": "CISA ICS Advisories",
+     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01",
+     "title": "ICSA-26-349-01: CISA Malcolm",
+     "title_nl": "ICSA-26-349-01: CISA Malcolm"
+    },
+    {
+     "id": "eb068f88b63f",
+     "name": "Siemens ProductCERT",
+     "url": "https://cert-portal.siemens.com/productcert/html/ssa-944461.html",
+     "title": "SSA-944461 V1.0: SSH Vulnerability in Siveillance Intrusion",
+     "title_nl": "SSA-944461 V1.0: SSH-kwetsbaarheid in Siveillance Intrusion"
+    }
+   ],
+   "source_count": 2,
+   "x_mentions": 0,
+   "cves": [
+    "CVE-2026-128787",
+    "CVE-2026-140285",
+    "CVE-2026-140286",
+    "CVE-2026-140287",
+    "CVE-2026-140288",
+    "CVE-2026-140296",
+    "CVE-2026-140305",
+    "CVE-2026-140308",
+    "CVE-2026-140309",
+    "CVE-2026-140310",
+    "CVE-2026-140311"
+   ],
+   "i18n": {
+    "en": {
+     "heading": "Other advisories: Mitsubishi Electric GX Works3, CISA Malcolm, Siemens Siveillance Intrusion",
+     "summary": "Mitsubishi Electric GX Works3 has a Block Password bypass (CVE-2026-128787) that lets a local attacker open project files and view or tamper with protected control programs. CISA Malcolm has several vulnerabilities (including CVE-2026-140285 through CVE-2026-140309) that could allow unauthorized information access, credential theft and denial of service. Siemens reports an SSH vulnerability in Siveillance Intrusion that could allow secret extraction, with an update available for Siveillance Intrusion MP3.",
+     "takeaway": "Check whether these products are in use, apply the available Siemens update, and restrict access to GX Works3 project files and Malcolm instances."
+    },
+    "nl": {
+     "heading": "Overige advisories: Mitsubishi Electric GX Works3, CISA Malcolm, Siemens Siveillance Intrusion",
+     "summary": "Mitsubishi Electric GX Works3 kent een bypass van Block Password (CVE-2026-128787) waarmee een lokale aanvaller projectbestanden kan openen en beveiligde besturingsprogramma's kan inzien of manipuleren. CISA Malcolm heeft meerdere kwetsbaarheden (waaronder CVE-2026-140285 tot en met CVE-2026-140309) die ongeautoriseerde toegang tot informatie, het verkrijgen van inloggegevens en denial-of-service mogelijk maken. Siemens meldt een SSH-kwetsbaarheid in Siveillance Intrusion waarmee geheimen kunnen worden uitgelezen; voor Siveillance Intrusion MP3 is een update beschikbaar.",
+     "takeaway": "Controleer of deze producten in gebruik zijn, installeer de beschikbare Siemens-update en beperk de toegang tot GX Works3-projectbestanden en Malcolm-omgevingen."
+    }
+   }
+  }
+ ]
+}
