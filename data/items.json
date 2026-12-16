@@ -1,5 +1,2137 @@
 [
  {
+  "id": "ac2df13326ee",
+  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0585",
+  "title": "NCSC-2026-0585 [1.00] [M/H] Kwetsbaarheid verholpen in Cisco Secure Firewall ASA en FTD VPN webservers",
+  "excerpt": "Cisco heeft een kwetsbaarheid verholpen in de Secure Firewall ASA en FTD VPN webservercomponenten. CVE-2026-131524 is een kritieke kwetsbaarheid in de VPN-webserver van Cisco Secure Firewall Adaptive Security Appliance (ASA) en Secure Firewall Threat Defense (FTD). De kwetsbaarheid treft systemen die een kwetsbare softwareversie draaien en waarop SSL VPN of IKEv2 Remote Access VPN met client services is ingeschakeld. Cisco kent een CVSS 3.1-basisscore van 10.0 toe en bevestigt in zijn advies van 16 december 2026 dat het in november op de hoogte kwam van actief misbruik. Een aanvaller kan…",
+  "source_id": "ncsc-nl",
+  "source": "NCSC-NL Advisories",
+  "lang": "nl",
+  "kind": "advisory",
+  "focus": "broad",
+  "published": "2026-12-16T17:35:08Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [
+   "CVE-2026-131524"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 55,
+   "category": "advisory",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [
+    "Cisco"
+   ],
+   "summary": {
+    "en": "Cisco fixed critical vulnerability CVE-2026-131524 with CVSS 10.0 in the VPN web server of Secure Firewall ASA and FTD, affecting systems with SSL VPN or IKEv2 remote access enabled.",
+    "nl": "Cisco heeft de kritieke kwetsbaarheid CVE-2026-131524 (CVSS 10.0) verholpen in de VPN-webserver van Secure Firewall ASA en FTD, bij systemen met SSL VPN of IKEv2 remote access."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T17:59:44Z"
+  },
+  "title_en": "NCSC-2026-0585 [1.00] [M/H] Vulnerability fixed in Cisco Secure Firewall ASA and FTD VPN web servers"
+ },
+ {
+  "id": "d98356197d2b",
+  "url": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
+  "title": "City of Omaha and surrounding county government offices closed after cyberattack",
+  "excerpt": "On Tuesday night, officials with Douglas County and the city of Omaha — the county seat — said its Health Department, General Assistance and Veterans Service offices will be closed on Wednesday due to the cyberattack.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T17:24:00Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [
+    "government"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "Douglas County and the City of Omaha closed several government offices after a cyberattack, according to officials.",
+    "nl": "Douglas County en de stad Omaha hebben na een cyberaanval meerdere gemeentelijke kantoren gesloten, meldden functionarissen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T17:59:44Z"
+  }
+ },
+ {
+  "id": "9aeecdebea99",
+  "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+  "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+  "excerpt": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T17:00:55Z",
+  "fetched": "2026-12-16T17:59:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 8,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Germany's BSI shows warnings on Android tablets infected with the Keenadu backdoor by sending commands to the malware.",
+    "nl": "Het Duitse BSI toont waarschuwingen op Android-tablets met de Keenadu-backdoor door opdrachten naar de malware zelf te sturen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T17:59:44Z"
+  }
+ },
+ {
+  "id": "6d181fbae688",
+  "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+  "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+  "excerpt": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not believe users need to take any action. The project's own checks have turned up no tampered artifacts",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T16:56:17Z",
+  "fetched": "2026-12-16T17:59:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Attackers stole AWS access keys and PyPI tokens from the CI systems of the Julia programming language project.",
+    "nl": "Aanvallers hebben AWS-toegangssleutels en PyPI-tokens gestolen uit de CI-systemen van het Julia-programmeertaalproject."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T17:59:44Z"
+  }
+ },
+ {
+  "id": "808edc57c0ce",
+  "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+  "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+  "excerpt": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T16:46:07Z",
+  "fetched": "2026-12-16T17:59:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The RandReaper UEFI wiper was used against an Israeli company, disguising drive erasure as a Windows CHKDSK operation.",
+    "nl": "De RandReaper UEFI-wiper is ingezet tegen een Israelisch bedrijf en wiste schijven terwijl hij zich als Windows CHKDSK voordeed."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T17:59:44Z"
+  }
+ },
+ {
+  "id": "3b5c72b15e28",
+  "url": "https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/",
+  "title": "Attackers use FortiWeb flaw to steal configs, break into internal apps (CVE-2026-142383)",
+  "excerpt": "Attackers are accessing Fortinet FortiWeb instances via a recently patched authentication bypass vulnerability (CVE-2026-142383) and are trying to reach and take over internal servers, cybersecurity startup Lava Security warned today. The company detected the attacks on a FortiWeb honeypot they put online on December 15, and documented what they’ve seen from this vantage point. A bypass of a previous fix FortiWeb is Fortinet’s web application firewall (WAF), used for shielding internet-facing web apps and APIs … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T16:36:21Z",
+  "fetched": "2026-12-16T17:59:21Z",
+  "cves": [
+   "CVE-2026-142383"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 45,
+   "category": "threat",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [
+    "Fortinet"
+   ],
+   "summary": {
+    "en": "Attackers exploit the patched authentication bypass CVE-2026-142383 in Fortinet FortiWeb to steal configurations and reach internal servers, according to Lava Security.",
+    "nl": "Aanvallers misbruiken de gepatchte authenticatiebypass CVE-2026-142383 in Fortinet FortiWeb om configuraties te stelen en interne servers te bereiken, meldt Lava Security."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T17:59:44Z"
+  },
+  "title_nl": "Aanvallers misbruiken FortiWeb-kwetsbaarheid om configuraties te stelen en in interne apps in te breken (CVE-2026-142383)"
+ },
+ {
+  "id": "fc4dc7708aed",
+  "url": "https://www.security.nl/posting/966172/Gemeente+Almelo+waarschuwt+voor+datalek+met+gegevens+inwoners?channel=rss",
+  "title": "Gemeente Almelo waarschuwt voor datalek met gegevens inwoners",
+  "excerpt": "De gemeente Almelo waarschuwt voor een datalek, waarbij de gegevens van inwoners twee maanden lang voor iedereen op internet ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T16:15:57Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 8,
+   "category": "incident",
+   "sectors": [
+    "government"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "The municipality of Almelo warns of a data breach in which residents' data was publicly accessible online for two months.",
+    "nl": "De gemeente Almelo waarschuwt voor een datalek waarbij gegevens van inwoners twee maanden lang publiek op internet stonden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T17:59:44Z"
+  }
+ },
+ {
+  "id": "ecfdc77a5272",
+  "url": "https://www.security.nl/posting/966163/EU-cyberdienst%3A+AI-aanvallen+misbruiken+bekende%2C+simpele+fouten?channel=rss",
+  "title": "EU-cyberdienst: AI-aanvallen misbruiken bekende, simpele fouten",
+  "excerpt": "De laatste weken wordt er veel geschreven over AI-aanvallen, maar hierbij worden geen nieuwe technieken toegepast. In bijna ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T15:51:51Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 8,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "An EU cybersecurity agency reports that AI-enabled attacks mainly exploit known, simple weaknesses rather than new techniques.",
+    "nl": "Een Europese cyberdienst meldt dat AI-aanvallen vooral bekende, simpele fouten misbruiken en geen nieuwe technieken gebruiken."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T17:59:44Z"
+  }
+ },
+ {
+  "id": "c05af5d9a1c2",
+  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0569",
+  "title": "NCSC-2026-0569 [1.01] [M/H] Kwetsbaarheden verholpen in Apple MacOS",
+  "excerpt": "Apple heeft meerdere kwetsbaarheden verholpen in macOS Golden Gate 27.3, macOS Sequoia 15.8.4 en macOS Tahoe 26.7.4. Daarnaast zijn beveiligingsproblemen aangepakt in Safari 27.3. De beveiligingsupdates verhelpen uiteenlopende kwetsbaarheden in verschillende systeemonderdelen en applicaties, waaronder onvoldoende validatie van symbolische koppelingen, onjuiste autorisatie- en permissiecontroles, out-of-bounds lees- en schrijfbewerkingen, buffer overflows, integer overflows, use-after-free-fouten, double-free-fouten, race conditions, type confusion en fouten in de validatie en verwerking van…",
+  "source_id": "ncsc-nl",
+  "source": "NCSC-NL Advisories",
+  "lang": "nl",
+  "kind": "advisory",
+  "focus": "broad",
+  "published": "2026-12-16T15:39:18Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 8,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Apple"
+   ],
+   "summary": {
+    "en": "Apple fixed multiple vulnerabilities in macOS and Safari, including memory corruption and authorization flaws.",
+    "nl": "Apple heeft meerdere kwetsbaarheden in macOS en Safari verholpen, waaronder geheugenfouten en autorisatieproblemen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T17:59:44Z"
+  }
+ },
+ {
+  "id": "303338511deb",
+  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0584",
+  "title": "NCSC-2026-0584 [1.00] [M/H] Kwetsbaarheden verholpen in Apple iOS en iPadOS",
+  "excerpt": "Apple heeft meerdere kwetsbaarheden verholpen in iOS 27.3 en iPadOS 27.3. Daarnaast zijn beveiligingsproblemen aangepakt in iOS 26.7.4 en iPadOS 26.7.4. De beveiligingsupdates verhelpen uiteenlopende kwetsbaarheden in verschillende systeemonderdelen, waaronder autorisatie- en permissieproblemen, out-of-bounds lees- en schrijfbewerkingen, buffer- en stack overflows, integer overflows en underflows, use-after-free-fouten, double-free-fouten, race conditions en type confusion. Afhankelijk van de kwetsbaarheid kunnen deze problemen leiden tot geheugenbeschadiging, het uitlekken van gevoelige…",
+  "source_id": "ncsc-nl",
+  "source": "NCSC-NL Advisories",
+  "lang": "nl",
+  "kind": "advisory",
+  "focus": "broad",
+  "published": "2026-12-16T15:31:07Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Apple"
+   ],
+   "summary": {
+    "en": "Apple fixed multiple vulnerabilities in iOS and iPadOS 27.3 and backported fixes to iOS 26.7.4 and iPadOS 26.7.4.",
+    "nl": "Apple heeft meerdere kwetsbaarheden in iOS en iPadOS 27.3 verholpen en fixes teruggezet naar iOS 26.7.4 en iPadOS 26.7.4."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T17:59:44Z"
+  }
+ },
+ {
+  "id": "ff6e83d94e22",
+  "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+  "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+  "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T15:28:51Z",
+  "fetched": "2026-12-16T17:59:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "VMware",
+    "ONLYOFFICE"
+   ],
+   "summary": {
+    "en": "CISA warns that attackers exploit critical flaws in VMware vCenter Server and ONLYOFFICE Workspace to run commands without authentication.",
+    "nl": "CISA waarschuwt dat aanvallers kritieke kwetsbaarheden in VMware vCenter Server en ONLYOFFICE Workspace misbruiken om zonder authenticatie commando's uit te voeren."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T17:59:44Z"
+  }
+ },
+ {
+  "id": "e6870311d610",
+  "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+  "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+  "excerpt": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026. \"The stager fingerprints the host and waits as the server holds it in 'pending,' and",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T15:16:11Z",
+  "fetched": "2026-12-16T17:59:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 12,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Bitdefender disclosed the Pendlock Rust backdoor, which runs only on attacker-approved machines and was seen in two intrusions.",
+    "nl": "Bitdefender heeft de Pendlock Rust-backdoor beschreven, die alleen draait op door de aanvaller goedgekeurde machines en in twee inbraken is gezien."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T17:59:44Z"
+  }
+ },
+ {
+  "id": "55e73a450db4",
+  "url": "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/",
+  "title": "Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017)",
+  "excerpt": "Attackers are exploiting CVE-2026-120017, a maximum-severity SAML 2.0 authentication bypass in SAP NetWeaver AS ABAP, Onapsis has warned. Exploitable by remote, unauthenticated attackers, the vulnerability allows them to forge a SAML authentication response and log on as any user of this platform for running business applications. The attackers are using the vulnerability to log in as SAP*, the SAP system super user, and DDIC, the ABAP Dictionary and software logistics super user, according to Onapsis. … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T15:05:35Z",
+  "fetched": "2026-12-16T17:59:21Z",
+  "cves": [
+   "CVE-2026-120017"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "SAP"
+   ],
+   "summary": {
+    "en": "Attackers exploit the maximum-severity SAML bypass CVE-2026-120017 in SAP NetWeaver AS ABAP to log in as super users.",
+    "nl": "Aanvallers misbruiken de SAML-bypass CVE-2026-120017 met maximale ernst in SAP NetWeaver AS ABAP om in te loggen als superuser."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T17:59:44Z"
+  }
+ },
+ {
+  "id": "6d842a6d6e39",
+  "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+  "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+  "excerpt": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T15:00:10Z",
+  "fetched": "2026-12-16T17:59:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 3,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "RapidFort"
+   ],
+   "summary": {
+    "en": "RapidFort promotes runtime visibility and container hardening to help teams prioritize CISA KEV vulnerabilities.",
+    "nl": "RapidFort promoot runtime-zichtbaarheid en container-hardening om teams te helpen KEV-kwetsbaarheden te prioriteren."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T17:59:44Z"
+  }
+ },
+ {
+  "id": "b9aa3a40afd4",
+  "url": "https://www.security.nl/posting/966156/%27Fraudeurs+verspreiden+app+via+nagemaakte+NCSC-website%27?channel=rss",
+  "title": "'Fraudeurs verspreiden app via nagemaakte NCSC-website'",
+  "excerpt": "Fraudeurs gebruiken een nagemaakte website van het Nationaal Cyber Security Centrum (NCSC) voor het verspreiden van een app. ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T14:58:28Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 8,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Fraudsters distribute an app through a copied website of the Dutch NCSC.",
+    "nl": "Fraudeurs verspreiden een app via een nagemaakte website van het Nederlandse NCSC."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T17:59:44Z"
+  }
+ },
+ {
+  "id": "493a749f10e1",
+  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0583",
+  "title": "NCSC-2026-0583 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Hospitality Applications",
+  "excerpt": "Oracle heeft 7 kwetsbaarheden verholpen in Oracle Hospitality Applications. Twee daarvan kunnen zonder inloggegevens op afstand worden misbruikt, deze zitten in OPERA 5 Property Services en in Cruise Shipboard Property Management (SPMS). Kwetsbaar zijn OPERA 5 versie 5.6.27.0 tot en met 5.6.28.3 en SPMS versie 23.3.4 tot en met 23.3.6 Van de 7 kwetsbaarheden heeft er 1 een CVSS-score van 9.0 of hoger, namelijk 9.0, en 2 een CVSS-score van 8.0 tot 9.0. 2 van deze kwetsbaarheden kunnen zonder authenticatie op afstand via het netwerk worden misbruikt. De Oracle-publicatie bevat geen specifieke…",
+  "source_id": "ncsc-nl",
+  "source": "NCSC-NL Advisories",
+  "lang": "nl",
+  "kind": "advisory",
+  "focus": "broad",
+  "published": "2026-12-16T14:57:04Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Oracle"
+   ],
+   "summary": {
+    "en": "Oracle fixed seven vulnerabilities in Hospitality Applications, two of which are remotely exploitable without credentials.",
+    "nl": "Oracle heeft zeven kwetsbaarheden in Hospitality Applications verholpen, waarvan er twee op afstand zonder inloggegevens misbruikbaar zijn."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T17:59:44Z"
+  }
+ },
+ {
+  "id": "8efd5fddd5cc",
+  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0582",
+  "title": "NCSC-2026-0582 [1.00] [M/H] Kwetsbaarheden verholpen in diverse Oracle producten",
+  "excerpt": "Oracle heeft 6 kwetsbaarheden verholpen in Oracle Autonomous Database Serverless, Oracle Application Testing Suite en Oracle Utilities Applications. Daarvan kunnen 4 kwetsbaarheden zonder authenticatie op afstand via het netwerk worden misbruikt. Het gaat om de volgende producten en versies: - Oracle Autonomous Database Serverless 26.9.4.1-26ai en 26.9.4.2 - Oracle Application Testing Suite 13.3.0.1 - Utilities Framework 4.4.0.2.0 tot en met 4.5.0.2.0, 25.4, 26.4 en 26.10 Van de 6 kwetsbaarheden hebben er drie een CVSS-score van 9.0 of hoger, variërend van 9.1 tot 9.8, en twee een CVSS-score…",
+  "source_id": "ncsc-nl",
+  "source": "NCSC-NL Advisories",
+  "lang": "nl",
+  "kind": "advisory",
+  "focus": "broad",
+  "published": "2026-12-16T14:55:31Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 40,
+   "category": "advisory",
+   "sectors": [
+    "energy",
+    "water"
+   ],
+   "vendors": [
+    "Oracle"
+   ],
+   "summary": {
+    "en": "Oracle fixed six vulnerabilities in Autonomous Database, Application Testing Suite and Utilities Applications, four exploitable remotely without authentication.",
+    "nl": "Oracle heeft zes kwetsbaarheden verholpen in Autonomous Database, Application Testing Suite en Utilities Applications, waarvan vier zonder authenticatie op afstand misbruikbaar zijn."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T17:59:44Z"
+  },
+  "title_en": "NCSC-2026-0582 [1.00] [M/H] Vulnerabilities fixed in various Oracle products"
+ },
+ {
+  "id": "ceb0ac7e12d5",
+  "url": "https://www.security.nl/posting/966151/Bunq-klant+die+door+fraude+81_000+euro+verloor+vangt+bot+bij+klachteninstituut?channel=rss",
+  "title": "Bunq-klant die door fraude 81.000 euro verloor vangt bot bij klachteninstituut",
+  "excerpt": "Een klant van bunq die als gevolg van bankhelpdeskfraude 81.000 euro verloor heeft tevergeefs bij het financiële ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T14:46:26Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [
+    "bunq"
+   ],
+   "summary": {
+    "en": "A bunq customer who lost 81,000 euro to bank helpdesk fraud was denied a complaint by a financial complaints body.",
+    "nl": "Een bunq-klant die 81.000 euro verloor aan bankhelpdeskfraude kreeg bij een klachteninstituut geen gelijk."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T17:59:44Z"
+  }
+ },
+ {
+  "id": "077d449a00e8",
+  "url": "https://therecord.media/czech-republic-cyberattack-babis",
+  "title": "Czech PM blames years of security failures for Interior Ministry cyberattack",
+  "excerpt": "Czech Prime Minister Andrej Babiš said a cyberattack last week on the country's Interior Ministry was a “systemic failure” that could have inflicted major damage.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T14:45:00Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 12,
+   "category": "industry",
+   "sectors": [
+    "government"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "Czech Prime Minister Andrej Babiš called last week's cyberattack on the Interior Ministry a systemic failure.",
+    "nl": "De Tsjechische premier Andrej Babiš noemde de cyberaanval op het ministerie van Binnenlandse Zaken een systemisch falen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T17:59:44Z"
+  }
+ },
+ {
+  "id": "d65cb5deadf8",
+  "url": "https://www.helpnetsecurity.com/2026/12/16/broadcom-truesource-data-services/",
+  "title": "Broadcom expands TrueSource Data Services with risk-based vulnerability management",
+  "excerpt": "Broadcom has announced new continuous security capabilities for TrueSource Data Services, which provides curated, enterprise-grade distributions of Postgres, DocumentDB, MySQL, Valkey, and RabbitMQ, backed by 24×7 engine support from Broadcom engineers. TrueSource Data Services is part of the TrueSource portfolio, offerings from Broadcom designed to increase the security of the open source ecosystem that enterprise applications are built with and run on. The new capabilities help IT and security teams better secure the open source … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T14:33:20Z",
+  "fetched": "2026-12-16T17:59:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 3,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "Broadcom"
+   ],
+   "summary": {
+    "en": "Broadcom announced new continuous security capabilities for its TrueSource Data Services open source distributions.",
+    "nl": "Broadcom heeft nieuwe continue beveiligingsfuncties aangekondigd voor zijn TrueSource Data Services open source-distributies."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T17:59:44Z"
+  }
+ },
+ {
+  "id": "173c1339521e",
+  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0581",
+  "title": "NCSC-2026-0581 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Virtualization",
+  "excerpt": "Oracle heeft 15 kwetsbaarheden verholpen in Oracle Virtualization. Daarvan kunnen 4 kwetsbaarheden zonder authenticatie op afstand via het netwerk worden misbruikt. Alle kwetsbaarheden bevinden zich in de component Core van Oracle VM VirtualBox. Het gaat om Oracle VM VirtualBox 7.2.22. De 4 kwetsbaarheden die zonder authenticatie op afstand misbruikt kunnen worden, zijn CVE-2026-127413, CVE-2026-127427 en CVE-2026-127572 via RDP en CVE-2026-127426 via TFTP. Zij hebben een CVSS-score van 7.4 tot en met 7.5. Van de 15 kwetsbaarheden hebben er 3 een CVSS-score van 8.0 tot 9.0. Geen van deze…",
+  "source_id": "ncsc-nl",
+  "source": "NCSC-NL Advisories",
+  "lang": "nl",
+  "kind": "advisory",
+  "focus": "broad",
+  "published": "2026-12-16T14:16:28Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [
+   "CVE-2026-127413",
+   "CVE-2026-127427",
+   "CVE-2026-127572",
+   "CVE-2026-127426"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Oracle"
+   ],
+   "summary": {
+    "en": "Oracle fixed 15 vulnerabilities in Oracle VM VirtualBox 7.2.22, four of which can be exploited remotely without authentication.",
+    "nl": "Oracle heeft 15 kwetsbaarheden verholpen in Oracle VM VirtualBox 7.2.22, waarvan vier zonder authenticatie op afstand misbruikt kunnen worden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:02Z"
+  }
+ },
+ {
+  "id": "aa88e0e9e25d",
+  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0580",
+  "title": "NCSC-2026-0580 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Siebel CRM",
+  "excerpt": "Oracle heeft 19 kwetsbaarheden verholpen in Oracle Siebel CRM. Daarvan kunnen 12 kwetsbaarheden zonder authenticatie op afstand via het netwerk worden misbruikt. De zwaarste kwetsbaarheden bevinden zich onder meer in Siebel CRM Deployment en Siebel CRM Development. Het gaat om Siebel CRM Deployment en Siebel CRM Development 17.0 tot en met 26.10. Van de 19 kwetsbaarheden hebben er 2 een CVSS-score van 9.0 of hoger, namelijk 9.8, en 3 een CVSS-score van 8.0 tot 9.0. Vier van deze kwetsbaarheden kunnen zonder authenticatie op afstand via het netwerk worden misbruikt. De Oracle-publicatie bevat…",
+  "source_id": "ncsc-nl",
+  "source": "NCSC-NL Advisories",
+  "lang": "nl",
+  "kind": "advisory",
+  "focus": "broad",
+  "published": "2026-12-16T14:13:46Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Oracle"
+   ],
+   "summary": {
+    "en": "Oracle fixed 19 vulnerabilities in Oracle Siebel CRM, twelve of which can be exploited remotely without authentication.",
+    "nl": "Oracle heeft 19 kwetsbaarheden verholpen in Oracle Siebel CRM, waarvan twaalf zonder authenticatie op afstand misbruikt kunnen worden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:02Z"
+  }
+ },
+ {
+  "id": "9691ebea7c5c",
+  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0579",
+  "title": "NCSC-2026-0579 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle PeopleSoft Enterprise",
+  "excerpt": "Oracle heeft 13 kwetsbaarheden verholpen in Oracle PeopleSoft. Daarvan kunnen 4 kwetsbaarheden zonder authenticatie op afstand via het netwerk worden misbruikt. Het gaat om PeopleSoft Enterprise PeopleTools 8.61 tot en met 8.63. De kwetsbaarheden hebben een CVSS-score van 2.3 tot en met 8.1. De hoogste score is toegekend aan CVE-2026-133949 en CVE-2026-114938. De Oracle-publicatie bevat geen specifieke informatie over waargenomen actief misbruik van deze kwetsbaarheden. De kwetsbaarheden met kenmerk CVE-2026-133949 en CVE-2026-114938 hebben beide een CVSS-score van 8.1 en bevinden zich in…",
+  "source_id": "ncsc-nl",
+  "source": "NCSC-NL Advisories",
+  "lang": "nl",
+  "kind": "advisory",
+  "focus": "broad",
+  "published": "2026-12-16T14:08:07Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [
+   "CVE-2026-133949",
+   "CVE-2026-114938"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Oracle"
+   ],
+   "summary": {
+    "en": "Oracle fixed 13 vulnerabilities in PeopleSoft Enterprise PeopleTools, four of which can be exploited remotely without authentication.",
+    "nl": "Oracle heeft 13 kwetsbaarheden verholpen in PeopleSoft Enterprise PeopleTools, waarvan vier zonder authenticatie op afstand misbruikt kunnen worden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:02Z"
+  }
+ },
+ {
+  "id": "c2212bc86016",
+  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0578",
+  "title": "NCSC-2026-0578 [1.00] [M/H] Kwetsbaarheid verholpen in Oracle Financial Services",
+  "excerpt": "Oracle heeft een kwetsbaarheid verholpen in Oracle Financial Services Enterprise Case Management. De kwetsbaarheid treft versie 8.1.2.10 en kan zonder authenticatie op afstand via het netwerk worden misbruikt. De kwetsbaarheid met kenmerk CVE-2026-127510 heeft een CVSS-score van 7.5 en bevindt zich in de Web UI-component. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid op afstand via HTTP misbruiken om ongeautoriseerde toegang te verkrijgen tot gevoelige gegevens. Succesvol misbruik kan leiden tot volledige toegang tot de gegevens die via de kwetsbare applicatie toegankelijk zijn.",
+  "source_id": "ncsc-nl",
+  "source": "NCSC-NL Advisories",
+  "lang": "nl",
+  "kind": "advisory",
+  "focus": "broad",
+  "published": "2026-12-16T14:04:03Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [
+   "CVE-2026-127510"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 4,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Oracle"
+   ],
+   "summary": {
+    "en": "Oracle fixed one vulnerability in Oracle Financial Services Enterprise Case Management 8.1.2.10 that can be exploited remotely without authentication.",
+    "nl": "Oracle heeft een kwetsbaarheid verholpen in Oracle Financial Services Enterprise Case Management 8.1.2.10 die zonder authenticatie op afstand misbruikt kan worden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:02Z"
+  }
+ },
+ {
+  "id": "f7392666eae7",
+  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0577",
+  "title": "NCSC-2026-0577 [1.00] [M/H] Kwetsbaarheid verholpen in JD Edwards EnterpriseOne",
+  "excerpt": "Oracle heeft 1 kwetsbaarheid verholpen in Oracle JD Edwards. De kwetsbaarheid bevindt zich in de component One-Click Provisioning (Node.js) van JD Edwards EnterpriseOne Tools. Het gaat om JD Edwards EnterpriseOne Tools 9.2.0.0 tot en met 9.2.26.6. De kwetsbaarheid met kenmerk CVE-2026-111497 heeft een CVSS-score van 9.8 en kan zonder authenticatie op afstand via het netwerk worden misbruikt. De Oracle-publicatie bevat geen specifieke informatie over waargenomen actief misbruik van deze kwetsbaarheden. Deze bevindt zich in One-Click Provisioning (Node.js) van JD Edwards EnterpriseOne Tools…",
+  "source_id": "ncsc-nl",
+  "source": "NCSC-NL Advisories",
+  "lang": "nl",
+  "kind": "advisory",
+  "focus": "broad",
+  "published": "2026-12-16T14:02:59Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [
+   "CVE-2026-111497"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 4,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Oracle"
+   ],
+   "summary": {
+    "en": "Oracle fixed one vulnerability in JD Edwards EnterpriseOne Tools with a CVSS score of 9.8 that can be exploited remotely without authentication.",
+    "nl": "Oracle heeft een kwetsbaarheid verholpen in JD Edwards EnterpriseOne Tools met een CVSS-score van 9.8 die zonder authenticatie op afstand misbruikt kan worden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:02Z"
+  }
+ },
+ {
+  "id": "466c1dbcdc6e",
+  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0576",
+  "title": "NCSC-2026-0576 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Enterprise Manager",
+  "excerpt": "Oracle heeft vijf kwetsbaarheden verholpen in Oracle Enterprise Manager. De kwetsbaarheden treffen versies 13.5 en 24.1 van Oracle Enterprise Manager en versie 24.1.1.0.0 van Oracle Enterprise Manager for Miscellaneous Plug-ins. Van de vijf kwetsbaarheden hebben er vier een CVSS-score van 8.8. De vijfde kwetsbaarheid heeft een CVSS-score van 7.8. De kwetsbaarheid met kenmerk CVE-2026-127484 heeft een CVSS-score van 8.8 en bevindt zich in de WebLogic Discovery-component van Oracle Enterprise Manager for Fusion Middleware. Een kwaadwillende met beperkte gebruikersrechten kan de kwetsbaarheid op…",
+  "source_id": "ncsc-nl",
+  "source": "NCSC-NL Advisories",
+  "lang": "nl",
+  "kind": "advisory",
+  "focus": "broad",
+  "published": "2026-12-16T14:02:37Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [
+   "CVE-2026-127484"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 4,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Oracle"
+   ],
+   "summary": {
+    "en": "Oracle fixed five vulnerabilities in Oracle Enterprise Manager versions 13.5 and 24.1, four of them rated CVSS 8.8.",
+    "nl": "Oracle heeft vijf kwetsbaarheden verholpen in Oracle Enterprise Manager versies 13.5 en 24.1, waarvan er vier een CVSS-score van 8.8 hebben."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:02Z"
+  }
+ },
+ {
+  "id": "c8656fc1565e",
+  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0575",
+  "title": "NCSC-2026-0575 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle E-Business Suite",
+  "excerpt": "Oracle heeft 27 kwetsbaarheden verholpen in Oracle E-Business Suite, waarvan er vijf zonder authenticatie op afstand via het netwerk kunnen worden misbruikt. De kwetsbaarheden treffen versies 12.2.3 tot en met 12.2.15. De Oracle-publicatie bevat geen specifieke informatie over waargenomen actief misbruik van deze kwetsbaarheden. Van de 27 kwetsbaarheden hebben tien een CVSS-score van 8.1 of hoger, variërend van 8.1 tot 8.8. De kwetsbaarheden met kenmerk CVE-2026-127534, CVE-2026-127525, CVE-2026-127543 en CVE-2026-127540 hebben alle vier een CVSS-score van 8.8. Deze kwetsbaarheden bevinden…",
+  "source_id": "ncsc-nl",
+  "source": "NCSC-NL Advisories",
+  "lang": "nl",
+  "kind": "advisory",
+  "focus": "broad",
+  "published": "2026-12-16T13:59:59Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [
+   "CVE-2026-127534",
+   "CVE-2026-127525",
+   "CVE-2026-127543",
+   "CVE-2026-127540"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 4,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Oracle"
+   ],
+   "summary": {
+    "en": "Oracle fixed 27 vulnerabilities in Oracle E-Business Suite 12.2.3 to 12.2.15, five of which can be exploited remotely without authentication.",
+    "nl": "Oracle heeft 27 kwetsbaarheden verholpen in Oracle E-Business Suite 12.2.3 tot en met 12.2.15, waarvan vijf zonder authenticatie op afstand misbruikt kunnen worden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:02Z"
+  }
+ },
+ {
+  "id": "e71e2b67a9d7",
+  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0574",
+  "title": "NCSC-2026-0574 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Communications",
+  "excerpt": "Oracle heeft 110 beveiligingspatches uitgebracht voor kwetsbaarheden in Oracle Communications, waarvan volgens Oracle 90 kwetsbaarheden zonder authenticatie op afstand via het netwerk kunnen worden misbruikt. De kwetsbaarheden bevinden zich onder meer in Oracle Communications Unified Assurance, EAGLE Application Processor, Operations Monitor, Performance Intelligence Center, Session Border Controller en ASAP. Van de 110 kwetsbaarheden hebben 18 een CVSS-score van 9.0 of hoger. Het betreft 15 verschillende CVE's, omdat één kwetsbaarheid meerdere producten treft. Alle 15 kunnen zonder…",
+  "source_id": "ncsc-nl",
+  "source": "NCSC-NL Advisories",
+  "lang": "nl",
+  "kind": "advisory",
+  "focus": "broad",
+  "published": "2026-12-16T13:57:22Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Oracle"
+   ],
+   "summary": {
+    "en": "Oracle released 110 security patches for Oracle Communications products, 90 of which can be exploited remotely without authentication.",
+    "nl": "Oracle heeft 110 beveiligingspatches uitgebracht voor Oracle Communications producten, waarvan er 90 zonder authenticatie op afstand misbruikt kunnen worden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:02Z"
+  }
+ },
+ {
+  "id": "9a2e630d4f6a",
+  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0573",
+  "title": "NCSC-2026-0573 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Hyperion",
+  "excerpt": "Oracle heeft 2 kwetsbaarheden verholpen in Oracle Hyperion. De kwetsbaarheden bevinden zich in Oracle Hyperion Calculation Manager en Oracle Hyperion Financial Data Quality Management, Enterprise Edition. Het gaat om Oracle Hyperion Calculation Manager 11.2.26 en Oracle Hyperion Financial Data Quality Management, Enterprise Edition 11.2.27. Van de 2 kwetsbaarheden hebben er 2 een CVSS-score van 8.0 of hoger, variërend van 8.8 tot 9.9. Geen van beide kan zonder authenticatie op afstand via het netwerk worden misbruikt. De kwetsbaarheid met kenmerk CVE-2026-127583 heeft een CVSS-score van 9.9…",
+  "source_id": "ncsc-nl",
+  "source": "NCSC-NL Advisories",
+  "lang": "nl",
+  "kind": "advisory",
+  "focus": "broad",
+  "published": "2026-12-16T13:57:01Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [
+   "CVE-2026-127583"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 4,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Oracle"
+   ],
+   "summary": {
+    "en": "Oracle fixed two vulnerabilities in Oracle Hyperion Calculation Manager and Financial Data Quality Management, both rated CVSS 8.0 or higher.",
+    "nl": "Oracle heeft twee kwetsbaarheden verholpen in Oracle Hyperion Calculation Manager en Financial Data Quality Management, beide met een CVSS-score van 8.0 of hoger."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:02Z"
+  }
+ },
+ {
+  "id": "464719d77248",
+  "url": "https://www.security.nl/posting/966137/VodafoneZiggo+meldt+datalek+met+persoonlijke+gegevens+148_000+klanten?channel=rss",
+  "title": "VodafoneZiggo meldt datalek met persoonlijke gegevens 148.000 klanten",
+  "excerpt": "VodafoneZiggo heeft te maken gekregen met een datalek, waarbij de persoonlijke gegevens van 148.000 klanten en medewerkers in ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T13:57:00Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 3,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "VodafoneZiggo reported a data breach exposing personal data of 148,000 customers and employees.",
+    "nl": "VodafoneZiggo meldt een datalek met persoonlijke gegevens van 148.000 klanten en medewerkers."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:02Z"
+  }
+ },
+ {
+  "id": "7df883c5bc52",
+  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0572",
+  "title": "NCSC-2026-0572 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Commerce",
+  "excerpt": "Oracle heeft drie kwetsbaarheden verholpen in Oracle Commerce Guided Search en Oracle Commerce Experience Manager, waarvan er twee zonder authenticatie op afstand via het netwerk kunnen worden misbruikt. De kwetsbaarheden treffen versie 11.4.0. Twee kwetsbaarheden hebben een hoge ernstscore, met CVSS-scores van 8.1 en 7.5. De derde kwetsbaarheid heeft een CVSS-score van 6.5. De kwetsbaarheid met kenmerk CVE-2026-114938 heeft een CVSS-score van 8.1 en bevindt zich in het Content Acquisition System. Een niet-geauthenticeerde kwaadwillende kan de kwetsbaarheid onder specifieke omstandigheden op…",
+  "source_id": "ncsc-nl",
+  "source": "NCSC-NL Advisories",
+  "lang": "nl",
+  "kind": "advisory",
+  "focus": "broad",
+  "published": "2026-12-16T13:55:45Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [
+   "CVE-2026-114938"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 4,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Oracle"
+   ],
+   "summary": {
+    "en": "Oracle fixed three vulnerabilities in Oracle Commerce Guided Search and Experience Manager version 11.4.0, two exploitable remotely without authentication.",
+    "nl": "Oracle heeft drie kwetsbaarheden verholpen in Oracle Commerce Guided Search en Experience Manager versie 11.4.0, waarvan er twee zonder authenticatie op afstand misbruikt kunnen worden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:02Z"
+  }
+ },
+ {
+  "id": "6fe46eafe8c4",
+  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0571",
+  "title": "NCSC-2026-0571 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle Analytics",
+  "excerpt": "Oracle heeft 15 kwetsbaarheden verholpen in Oracle Analytics. Daarvan kunnen 6 kwetsbaarheden zonder authenticatie op afstand via het netwerk worden misbruikt. Alle kwetsbaarheden bevinden zich in Oracle Business Intelligence Enterprise Edition versies 8.2.0.0.0, 12.2.1.4.0 en 26.01.0.0.0, de zwaarste in de component BI Platform Security. Van de 15 kwetsbaarheden heeft er 1 een CVSS-score van 9.0 of hoger, namelijk 9.1. Deze kwetsbaarheid kan zonder authenticatie op afstand via het netwerk worden misbruikt. De kwetsbaarheid met kenmerk CVE-2026-127566 heeft een CVSS-score van 9.1 en bevindt…",
+  "source_id": "ncsc-nl",
+  "source": "NCSC-NL Advisories",
+  "lang": "nl",
+  "kind": "advisory",
+  "focus": "broad",
+  "published": "2026-12-16T13:53:58Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [
+   "CVE-2026-127566"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 4,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Oracle"
+   ],
+   "summary": {
+    "en": "Oracle fixed 15 vulnerabilities in Oracle Analytics Business Intelligence Enterprise Edition, six of which can be exploited remotely without authentication.",
+    "nl": "Oracle heeft 15 kwetsbaarheden verholpen in Oracle Analytics Business Intelligence Enterprise Edition, waarvan zes zonder authenticatie op afstand misbruikt kunnen worden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:02Z"
+  }
+ },
+ {
+  "id": "49c6acefb6f0",
+  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0570",
+  "title": "NCSC-2026-0570 [1.00] [H/H] Kwetsbaarheden verholpen in Oracle Database Server",
+  "excerpt": "Oracle heeft 3 kwetsbaarheden verholpen in Oracle Database Server, waaronder in Oracle Text & XML Database. Van de 3 kwetsbaarheden hebben er 2 een CVSS-score van 9.0 of hoger, variërend van 9.8 tot 9.9. Één van deze 2 kwetsbaarheden kan zonder authenticatie op afstand via het netwerk worden misbruikt. Op dit moment is er publieke proof-of-concept voor CVE-2026-127507. NCSC kan de werking hiervan niet verifiëren. De kwetsbaarheid met kenmerk CVE-2026-127506 heeft een CVSS-score van 9.9 en bevindt zich in Oracle Text van Oracle Database Server. Een kwaadwillende met beperkte gebruikersrechten…",
+  "source_id": "ncsc-nl",
+  "source": "NCSC-NL Advisories",
+  "lang": "nl",
+  "kind": "advisory",
+  "focus": "broad",
+  "published": "2026-12-16T13:42:09Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [
+   "CVE-2026-127507",
+   "CVE-2026-127506"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Oracle"
+   ],
+   "summary": {
+    "en": "Oracle fixed three vulnerabilities in Oracle Database Server, two rated CVSS 9.0 or higher, with public proof-of-concept for CVE-2026-127507.",
+    "nl": "Oracle heeft drie kwetsbaarheden verholpen in Oracle Database Server, waarvan er twee een CVSS-score van 9.0 of hoger hebben, en er is publieke proof-of-concept voor CVE-2026-127507."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:02Z"
+  }
+ },
+ {
+  "id": "030ea7ed3a45",
+  "url": "https://www.security.nl/posting/966132/Oracle+publiceert+ruim+600+patches+voor+allerlei+kritieke+kwetsbaarheden?channel=rss",
+  "title": "Oracle publiceert ruim 600 patches voor allerlei kritieke kwetsbaarheden",
+  "excerpt": "Tijdens de laatste geplande patchronde van 2026 heeft Oracle ruim zeshonderd patches voor kritieke kwetsbaarheden in allerlei ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T13:35:52Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 3,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Oracle"
+   ],
+   "summary": {
+    "en": "Oracle published over 600 patches in its last scheduled patch round of 2026, covering critical vulnerabilities across its products.",
+    "nl": "Oracle heeft in de laatste geplande patchronde van 2026 ruim 600 patches uitgebracht voor kritieke kwetsbaarheden in zijn producten."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:02Z"
+  }
+ },
+ {
+  "id": "358afb00df00",
+  "url": "https://therecord.media/nhs-cyberattack-scotland-ransomware",
+  "title": "Scottish health board warned twice before hackers stole two decades of patient data",
+  "excerpt": "Britain’s data protection regulator fined a Scottish health board over a ransomware attack in 2024 that compromised personal information on hundreds of thousands of people — including children’s mental health records, genetic test results and sexual health information.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T13:30:00Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 12,
+   "category": "incident",
+   "sectors": [
+    "healthcare"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "The UK data protection regulator fined a Scottish health board after a 2024 ransomware attack compromised patient data of hundreds of thousands of people.",
+    "nl": "De Britse toezichthouder op gegevensbescherming heeft een Schotse gezondheidsinstelling beboet na een ransomware-aanval in 2024 waarbij patiëntgegevens zijn gestolen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:02Z"
+  }
+ },
+ {
+  "id": "db92007245d4",
+  "url": "https://www.security.nl/posting/966090/Zweedse+privacytoezichthouder+meldt+explosieve+stijging+van+datalekken?channel=rss",
+  "title": "Zweedse privacytoezichthouder meldt explosieve stijging van datalekken",
+  "excerpt": "Het aantal datalekken is deze maand explosief gestegen ten opzichte van de rest van het jaar, zo meldt de Zweedse ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T13:07:36Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 3,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The Swedish privacy regulator reports a sharp increase in personal data breaches this month compared with the rest of the year.",
+    "nl": "De Zweedse privacytoezichthouder meldt deze maand een sterke stijging van het aantal datalekken ten opzichte van de rest van het jaar."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:02Z"
+  }
+ },
+ {
+  "id": "8b1ec7aa7d6b",
+  "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+  "title": "Webinar: How browser-based attacks bypass traditional security defenses",
+  "excerpt": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T13:01:09Z",
+  "fetched": "2026-12-16T17:59:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 1,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A promotional webinar on how browser-based attacks bypass EDR and SSE defenses.",
+    "nl": "Een promotionele webinar over hoe browsergebaseerde aanvallen EDR- en SSE-beveiliging omzeilen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:02Z"
+  }
+ },
+ {
+  "id": "d0b6930b6246",
+  "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+  "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+  "excerpt": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages. Whether the attacker obtained any secret is unresolved. No tampered software release has turned",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T12:54:08Z",
+  "fetched": "2026-12-16T17:59:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [
+    "Redis"
+   ],
+   "summary": {
+    "en": "An attacker hijacked two Redis engineers' GitHub accounts and pushed secret-dumping workflows to nine Redis repositories, including the Linux package-signing key build path.",
+    "nl": "Een aanvaller heeft de GitHub-accounts van twee Redis-engineers gekaapt en secret-dumping workflows naar negen Redis-repositories gepusht, inclusief het build-onderdeel voor het pakketsigneringssleutel."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:02Z"
+  }
+ },
+ {
+  "id": "2d5eca2cef41",
+  "url": "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography",
+  "title": "Supporting the UK through the migration to post-quantum cryptography",
+  "excerpt": "How the NCSC will help organisations renew focus on PQC migration.",
+  "source_id": "ncsc-uk",
+  "source": "NCSC-UK",
+  "lang": "en",
+  "kind": "guidance",
+  "focus": "broad",
+  "published": "2026-12-16T12:00:00Z",
+  "fetched": "2026-12-16T17:59:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "guidance",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The UK NCSC describes how it will help organisations renew focus on migration to post-quantum cryptography.",
+    "nl": "Het Britse NCSC beschrijft hoe het organisaties helpt hun focus op migratie naar post-quantum cryptografie te vernieuwen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:02Z"
+  }
+ },
+ {
+  "id": "c4b28e8edcea",
+  "url": "https://www.helpnetsecurity.com/2026/12/16/aurascape-zero-bypass-ai-security-platform/",
+  "title": "Aurascape extends security policies to shadow AI and autonomous agents",
+  "excerpt": "Aurascape has unveiled the Zero Bypass AI Security Platform, built so that no user or AI agent can evade enterprise AI security policy. The platform secures the AI applications and agents enterprises use and build. The company also announced $55 million in Series B funding co-led by new investor Seligman Ventures and existing investor Mayfield, with continued participation from Menlo Ventures, Celesta and CrossPoint Capital. The new round brings Aurascape’s total funding to more than … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T11:46:15Z",
+  "fetched": "2026-12-16T17:59:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 2,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "Aurascape"
+   ],
+   "summary": {
+    "en": "Aurascape launched a Zero Bypass AI Security Platform and announced $55 million in Series B funding.",
+    "nl": "Aurascape heeft het Zero Bypass AI Security Platform gelanceerd en 55 miljoen dollar Series B-financiering aangekondigd."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:02Z"
+  }
+ },
+ {
+  "id": "0c4016648d80",
+  "url": "https://thehackernews.com/2026/12/rebuild-planet.html",
+  "title": "Rebuild the planet",
+  "excerpt": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person and company I’ve talked to with frontier access is staring at a wall. We are too. We’re finding more terrible vulnerabilities than we know how to upstream, and they’re coming in",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T11:46:04Z",
+  "fetched": "2026-12-16T17:59:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "An opinion piece says AI frontier models are finding many serious vulnerabilities faster than they can be disclosed. It does not address industrial systems.",
+    "nl": "Een opinieartikel stelt dat AI-modellen veel ernstige kwetsbaarheden vinden, sneller dan die gemeld kunnen worden. Industriële systemen worden niet behandeld."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:20Z"
+  }
+ },
+ {
+  "id": "6d38b4c34a0a",
+  "url": "https://www.helpnetsecurity.com/2026/12/16/acronis-backup-plugin-cpanel-vulnerabilities-exploited/",
+  "title": "Two more Acronis Backup plugin vulnerabilities exploited in targeted attacks",
+  "excerpt": "Less than two weeks after CISA flagged one Acronis Backup plugin flaw as exploited, attackers have gone after two more vulnerabilities in the same software. Web hosts and server administrators use cPanel & WHM, a control panel, to manage Linux servers and websites. Acronis’ plugin connects it to the company’s cloud platform so that admins can back up their servers and restore individual sites, databases and mailboxes. “Exploitation of SEC-12765 and SEC-12778 has been detected … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T11:40:32Z",
+  "fetched": "2026-12-16T17:59:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [
+    "Acronis"
+   ],
+   "summary": {
+    "en": "Attackers are exploiting two more vulnerabilities in an Acronis Backup plugin for cPanel & WHM, used for web hosting servers.",
+    "nl": "Aanvallers misbruiken twee extra kwetsbaarheden in een Acronis Backup-plugin voor cPanel en WHM, gebruikt voor webhostingservers."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:20Z"
+  }
+ },
+ {
+  "id": "0f75b6a2a4d4",
+  "url": "https://www.helpnetsecurity.com/2026/12/16/harbormind-private-console/",
+  "title": "HarborMind launches self-hosted platform to trace attack paths to sensitive data",
+  "excerpt": "HarborMind has announced the release of its patent-pending Private Console and Neural Fleet. Together they let security teams find their sensitive data, see who has access to it, and trace the attack paths that lead to it, across AWS, Azure, Microsoft 365, GitHub and Google Workspace. Every component runs inside the customer’s own environment, so no vendor ever holds a map of the routes to their most sensitive data. AI has changed the speed of … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T11:36:03Z",
+  "fetched": "2026-12-16T17:59:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "HarborMind"
+   ],
+   "summary": {
+    "en": "HarborMind launched a self-hosted platform for tracing attack paths to sensitive data in cloud and Microsoft 365 environments.",
+    "nl": "HarborMind heeft een zelf te hosten platform gelanceerd om aanvalsroutes naar gevoelige data in cloud- en Microsoft 365-omgevingen in kaart te brengen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:20Z"
+  }
+ },
+ {
+  "id": "385032cd0080",
+  "url": "https://www.helpnetsecurity.com/2026/12/16/airia-governance-action-center/",
+  "title": "Airia automates routine AI assessments and flags overdue reviews",
+  "excerpt": "Airia has launched its Governance Action Center, a single inbox that ranks outstanding governance items by risk, explains why they require attention, and identifies the steps to resolve them. Teams address their most pressing risks first while automating routine assessments. AI inventories are growing faster than governance teams can review them. Teams must register AI assets, assess risks, assign ownership, and meet review deadlines. Disconnected tools, spreadsheets, and manual processes slow these decisions and create … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T11:26:25Z",
+  "fetched": "2026-12-16T17:59:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "Airia"
+   ],
+   "summary": {
+    "en": "Airia launched a Governance Action Center that ranks AI governance items by risk and automates routine AI assessments.",
+    "nl": "Airia heeft een Governance Action Center gelanceerd dat AI-governance-items op risico rangschikt en routinematige AI-beoordelingen automatiseert."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:20Z"
+  }
+ },
+ {
+  "id": "bcce8936e7bf",
+  "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+  "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+  "excerpt": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 before 13.68 for Perl. \"This release addresses the security issue CVE-2026-151084, a vulnerability",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T11:24:34Z",
+  "fetched": "2026-12-16T17:59:21Z",
+  "cves": [
+   "CVE-2026-151084"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 25,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "GitLab"
+   ],
+   "summary": {
+    "en": "GitLab released updates for a critical Image::ExifTool flaw, CVE-2026-151084, that could allow arbitrary Perl code execution via crafted images.",
+    "nl": "GitLab heeft updates uitgebracht voor een kritieke Image::ExifTool-kwetsbaarheid, CVE-2026-151084, waarmee via gemanipuleerde afbeeldingen willekeurige Perl-code kan worden uitgevoerd."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:20Z"
+  }
+ },
+ {
+  "id": "85e01b21b60e",
+  "url": "https://www.security.nl/posting/966072/Kabinet+wil+inzet+gezichtsherkenning+door+politie+wettelijk+vastleggen?channel=rss",
+  "title": "Kabinet wil inzet gezichtsherkenning door politie wettelijk vastleggen",
+  "excerpt": "De politie maakt al jaren gebruik van software om gezichten mee te herkennen en dat moet nu specifiek wettelijk worden ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T11:24:24Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "regulation",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The Dutch cabinet wants to legally regulate police use of facial recognition software. This concerns policing, not industrial systems.",
+    "nl": "Het Nederlandse kabinet wil het gebruik van gezichtsherkenning door de politie wettelijk vastleggen. Dit betreft politiewerk, niet industriële systemen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:20Z"
+  }
+ },
+ {
+  "id": "a9ccbddeec92",
+  "url": "https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/",
+  "title": "NemesIIS hits Trend Micro; self-spreading worm hunts for vulnerable IIS servers",
+  "excerpt": "Attackers exploited the NemesIIS vulnerability (CVE-2026-142748) to breach one of Trend Micro’s IIS servers and steal partner portal login data, the security company has confirmed. The compromised data includes partners’ first and last names, company names, email addresses, usernames, and partner portal login passwords. The disclosure was published on Tuesday on Trend Micro’s Japanese website. The notice doesn’t say how the passwords were stored or whether they were hashed or encrypted. Trend Micro says it … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T11:04:57Z",
+  "fetched": "2026-12-16T17:59:21Z",
+  "cves": [
+   "CVE-2026-142748"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 35,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [
+    "Trend Micro",
+    "Microsoft"
+   ],
+   "summary": {
+    "en": "Attackers exploited the NemesIIS flaw, CVE-2026-142748, in IIS to breach a Trend Micro server and steal partner portal login data.",
+    "nl": "Aanvallers misbruikten de NemesIIS-kwetsbaarheid, CVE-2026-142748, in IIS om een Trend Micro-server te compromitteren en inloggegevens van het partnerportaal te stjelen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:20Z"
+  }
+ },
+ {
+  "id": "f52831b73035",
+  "url": "https://therecord.media/nemesiis-autohunt",
+  "title": "Microsoft confirms self-spreading worm is exploiting NemesIIS flaw",
+  "excerpt": "Unidentified hackers have developed a computer worm that exploits the critical Microsoft vulnerability NemesIIS, allowing the malware to spread automatically between vulnerable web servers, Microsoft said Tuesday.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T11:02:00Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 35,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [
+    "Microsoft"
+   ],
+   "summary": {
+    "en": "Microsoft confirmed that a self-spreading worm is exploiting the NemesIIS flaw to spread between vulnerable IIS web servers.",
+    "nl": "Microsoft bevestigde dat een zichzelf verspreidende worm de NemesIIS-kwetsbaarheid misbruikt om zich tussen kwetsbare IIS-webservers te verspreiden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:20Z"
+  }
+ },
+ {
+  "id": "2b6baa710018",
+  "url": "https://www.security.nl/posting/966077/Kan+mijn+werkgever+me+verplichten+om+met+mijn+volledige+naam+op+de+bedrijfssite+genoemd+te+worden%3F?channel=rss",
+  "title": "Kan mijn werkgever me verplichten om met mijn volledige naam op de bedrijfssite genoemd te worden?",
+  "excerpt": "Juridische vraag: Ik werk sinds kort als kapper bij een grote kapperszaak. Klanten kunnen online een afspraak maken en daarbij ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T10:59:34Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 2,
+   "category": "guidance",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A legal question asks whether an employer can require an employee's full name on the company website. It has no security angle.",
+    "nl": "Een juridische vraag gaat over of een werkgever verplicht kan stellen dat een volledige naam op de bedrijfssite staat. Er is geen beveiligingsaspect."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:20Z"
+  }
+ },
+ {
+  "id": "a4d9491c2cee",
+  "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+  "title": "Microsoft fixes Windows Hello issues caused by December updates",
+  "excerpt": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T10:54:04Z",
+  "fetched": "2026-12-16T17:59:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Microsoft"
+   ],
+   "summary": {
+    "en": "Microsoft fixed a known issue that caused Windows Hello sign-in problems after the December 2026 Windows security updates.",
+    "nl": "Microsoft heeft een bekend probleem opgelost dat na de Windows-beveiligingsupdates van december 2026 aanmeldproblemen met Windows Hello veroorzaakte."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:20Z"
+  }
+ },
+ {
+  "id": "dce1004068ab",
+  "url": "https://www.security.nl/posting/966066/Antivirusbedrijf+Trend+Micro+getroffen+door+datalek+na+hack+van+IIS-server?channel=rss",
+  "title": "Antivirusbedrijf Trend Micro getroffen door datalek na hack van IIS-server",
+  "excerpt": "Antivirusbedrijf Trend Micro waarschuwt klanten voor een datalek, nadat aanvallers via de NemesIIS-kwetsbaarheid toegang tot ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T10:36:00Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 30,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [
+    "Trend Micro"
+   ],
+   "summary": {
+    "en": "Trend Micro warns customers of a data leak after attackers used the NemesIIS flaw to access data on an IIS server.",
+    "nl": "Trend Micro waarschuwt klanten voor een datalek nadat aanvallers via de NemesIIS-kwetsbaarheid toegang kregen tot data op een IIS-server."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:20Z"
+  }
+ },
+ {
+  "id": "3749dfefdf53",
+  "url": "https://therecord.media/trend-micro-nemesiis-breach",
+  "title": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability",
+  "excerpt": "Hackers exploited the critical Microsoft vulnerability NemesIIS to steal passwords and other personal information from Trend Micro’s partner portal, the Japanese cybersecurity company said Tuesday.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T10:32:00Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 35,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [
+    "Trend Micro",
+    "Microsoft"
+   ],
+   "summary": {
+    "en": "Hackers used the NemesIIS Microsoft vulnerability to steal passwords and personal data from Trend Micro's partner portal.",
+    "nl": "Hackers gebruikten de NemesIIS-kwetsbaarheid in Microsoft om wachtwoorden en persoonsgegevens van het partnerportaal van Trend Micro te stelen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:20Z"
+  }
+ },
+ {
+  "id": "33b1db43646d",
+  "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+  "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+  "excerpt": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform. It was patched by SAP last month. \"SAP NetWeaver AS ABAP and ABAP",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T10:24:02Z",
+  "fetched": "2026-12-16T17:59:21Z",
+  "cves": [
+   "CVE-2026-120017"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 40,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "SAP"
+   ],
+   "summary": {
+    "en": "Threat actors are actively exploiting now-patched CVE-2026-120017 (CVSS 10.0), a missing authentication flaw in SAP NetWeaver AS ABAP, to target privileged accounts.",
+    "nl": "Dreigactoren misbruiken actief het inmiddels gepatchte CVE-2026-120017 (CVSS 10.0), een ontbrekende authenticatie in SAP NetWeaver AS ABAP, om bevoorrechte accounts aan te vallen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:20Z"
+  }
+ },
+ {
+  "id": "17fbbd56f035",
+  "url": "https://www.security.nl/posting/966060/Meta%2C+ministers+en+uitzendbureaus+genomineerd+voor+Big+Brother+Award?channel=rss",
+  "title": "Meta, ministers en uitzendbureaus genomineerd voor Big Brother Award",
+  "excerpt": "Techbedrijf Meta, ministers Heerma van Binnenlandse Zaken, Yesilgoz van Defensie en Van Weel van Justitie en Veiligheid en ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T09:53:00Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 2,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "Meta"
+   ],
+   "summary": {
+    "en": "Meta, several Dutch ministers and staffing agencies are nominated for a Big Brother Award for privacy-related conduct.",
+    "nl": "Meta, meerdere Nederlandse ministers en uitzendbureaus zijn genomineerd voor een Big Brother Award vanwege privacykwesties."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:20Z"
+  }
+ },
+ {
+  "id": "ed983e2ad315",
+  "url": "https://www.helpnetsecurity.com/2026/12/16/allstate-ai-driven-cyberattacks-outage/",
+  "title": "Allstate blames AI-driven cyberattacks for widespread system outages",
+  "excerpt": "The system disruptions that cut Allstate customers and agents off from email, payments and quoting tools in November followed what the insurer believes were AI-driven cyberattacks. Allstate is a personal lines insurer headquartered in Northbrook, Illinois. Its shares trade on the New York Stock Exchange, and besides property and liability policies, it sells protection services to customers. In an 8-K filing with the US Securities and Exchange Commission (SEC), Allstate says it identified “periods of … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T09:45:54Z",
+  "fetched": "2026-12-16T17:59:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [
+    "Allstate"
+   ],
+   "summary": {
+    "en": "Allstate says AI-driven cyberattacks caused system outages in November that cut customers and agents off from email and payments.",
+    "nl": "Allstate stelt dat AI-gedreven cyberaanvallen in november systeemstoringen veroorzaakten waardoor klanten en agenten geen e-mail en betalingen meer konden gebruiken."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:20Z"
+  }
+ },
+ {
+  "id": "1a6282d81d25",
+  "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+  "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+  "excerpt": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T09:34:00Z",
+  "fetched": "2026-12-16T17:59:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [
+    "Allstate"
+   ],
+   "summary": {
+    "en": "Allstate Corporation blamed service disruptions starting in mid-November on artificial intelligence-driven cyberattacks.",
+    "nl": "Allstate Corporation schrijft servicestoringen vanaf half november toe aan cyberaanvallen met kunstmatige intelligentie."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:20Z"
+  }
+ },
+ {
+  "id": "f6867dd3defe",
+  "url": "https://www.security.nl/posting/966058/GGD%27en+voeren+wegens+mogelijke+hack+voorlopig+geen+soa-tests+uit?channel=rss",
+  "title": "GGD'en voeren wegens mogelijke hack voorlopig geen soa-tests uit",
+  "excerpt": "GGD'en in verschillende regio's voeren wegens een mogelijke hack voorlopig geen soa-tests uit. \"Het systeem waarmee we ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T09:21:25Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "incident",
+   "sectors": [
+    "healthcare"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "Several Dutch GGD regions suspended STI testing due to a possible hack of the system used for these tests.",
+    "nl": "Verschillende GGD-regio's hebben de soa-tests voorlopig stopgezet vanwege een mogelijke hack van het systeem dat daarvoor wordt gebruikt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:20Z"
+  }
+ },
+ {
+  "id": "fd0b8d92ef4e",
+  "url": "https://industrialcyber.co/reports/enisa-warns-of-firewall-vulnerabilities-as-european-market-expands-amid-ai-adoption-and-regulatory-pressures/",
+  "title": "ENISA warns of firewall vulnerabilities as European market expands amid AI adoption and regulatory pressures",
+  "excerpt": "The European Union Agency for Cybersecurity (ENISA) identified growing security risks affecting firewall products, warning that sophisticated exploitation...",
+  "source_id": "industrialcyber",
+  "source": "Industrial Cyber",
+  "lang": "en",
+  "kind": "news",
+  "focus": "ot",
+  "published": "2026-12-16T09:09:42Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 40,
+   "category": "threat",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "ENISA warns of security risks and exploitation of firewall products as the European market expands with AI adoption and regulatory pressure.",
+    "nl": "ENISA waarschuwt voor beveiligingsrisico's en misbruik van firewallproducten nu de Europese markt groeit door AI-adoptie en regeldruk."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:20Z"
+  },
+  "title_nl": "ENISA waarschuwt voor firewallkwetsbaarheden terwijl de Europese markt groeit door AI-adoptie en regeldruk"
+ },
+ {
+  "id": "c7114f2e524c",
+  "url": "https://industrialcyber.co/industrial-cyber-attacks/censys-validates-turntag-attacks-against-industrial-plcs-traces-exposed-rockwell-controller-targets-across-countries/",
+  "title": "Censys validates TURNTAG attacks against industrial PLCs, traces exposed Rockwell controller targets across countries",
+  "excerpt": "Censys found that the TURNTAG malware campaign targeting internet-connected industrial control systems (ICS) used in water and wastewater...",
+  "source_id": "industrialcyber",
+  "source": "Industrial Cyber",
+  "lang": "en",
+  "kind": "news",
+  "focus": "ot",
+  "published": "2026-12-16T09:09:01Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 85,
+   "category": "threat",
+   "sectors": [
+    "water"
+   ],
+   "vendors": [
+    "Rockwell Automation"
+   ],
+   "summary": {
+    "en": "Censys validated TURNTAG malware attacks against internet-exposed industrial PLCs used in water and wastewater, tracing targeted Rockwell controllers across countries.",
+    "nl": "Censys heeft TURNTAG-malwareaanvallen op internet-blootgestelde industriële PLC's in water- en afvalwatersystemen gevalideerd en gerichte Rockwell-controllers in meerdere landen in kaart gebracht."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:20Z"
+  },
+  "title_nl": "Censys bevestigt TURNTAG-aanvallen op industriële PLC's en traceert blootgestelde Rockwell-controllers over landen heen"
+ },
+ {
+  "id": "e69afc40b682",
+  "url": "https://www.helpnetsecurity.com/2026/12/16/askeal-starter/",
+  "title": "Askeal Starter brings AI and curated OSINT to security teams",
+  "excerpt": "As artificial intelligence becomes increasingly integrated into the daily workflows of IT and cybersecurity professionals, the relevance, technical accuracy and traceability of its outputs remain critical. In cybersecurity, understanding the origin of information is essential to making informed operational decisions. To address this challenge, Askeal has developed a platform that combines artificial intelligence with the expertise of its community of cybersecurity researchers, practitioners and solution providers, as well as curated open-source intelligence (OSINT). Following nine … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T09:08:17Z",
+  "fetched": "2026-12-16T17:59:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 3,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "Askeal"
+   ],
+   "summary": {
+    "en": "Askeal launched Starter, a platform combining AI with curated OSINT for IT and cybersecurity teams.",
+    "nl": "Askeal heeft Starter gelanceerd, een platform dat AI combineert met samengestelde OSINT voor IT- en cybersecurityteams."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:20Z"
+  }
+ },
+ {
+  "id": "a974d911473f",
+  "url": "https://industrialcyber.co/news/uk-civil-nuclear-constabulary-seeks-cyber-threat-risk-and-recurit-specialists-to-strengthen-nuclear-infrastructure-defensesuk-civil-nuclear-constabulary-seeks-cyber-threat-risk-and-recruit-specialist/",
+  "title": "UK Civil Nuclear Constabulary seeks cyber threat, risk and recruit specialists to strengthen nuclear infrastructure defenses",
+  "excerpt": "The U.K.’s Civil Nuclear Constabulary (CNC) is recruiting cybersecurity specialists to strengthen its defenses against increasingly sophisticated threats...",
+  "source_id": "industrialcyber",
+  "source": "Industrial Cyber",
+  "lang": "en",
+  "kind": "news",
+  "focus": "ot",
+  "published": "2026-12-16T09:06:19Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 10,
+   "category": "industry",
+   "sectors": [
+    "energy"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "The UK Civil Nuclear Constabulary is recruiting cybersecurity specialists to strengthen its defenses against increasingly sophisticated threats.",
+    "nl": "De Britse Civil Nuclear Constabulary werft cyberbeveiligingsspecialisten aan om de verdediging tegen steeds geavanceerdere dreigingen te versterken."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:38Z"
+  },
+  "title_nl": "UK Civil Nuclear Constabulary zoekt specialisten voor cyberdreigingen, risico en recruitment om de verdediging van nucleaire infrastructuur te versterken"
+ },
+ {
+  "id": "bd2129dbffd3",
+  "url": "https://www.security.nl/posting/966056/Consumentenbond+klaagt+bij+AP+over+cookiebeleid+DPG+Media+en+Mediahuis?channel=rss",
+  "title": "Consumentenbond klaagt bij AP over cookiebeleid DPG Media en Mediahuis",
+  "excerpt": "De Consumentenbond heeft bij de Autoriteit Persoonsgegevens (AP) een klacht ingediend over het cookiebeleid van DPG Media en ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T09:04:24Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 0,
+   "category": "regulation",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The Consumentenbond has filed a complaint with the Dutch Data Protection Authority about cookie policies at DPG Media and Mediahuis.",
+    "nl": "De Consumentenbond heeft bij de Autoriteit Persoonsgegevens een klacht ingediend over het cookiebeleid van DPG Media en Mediahuis."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:38Z"
+  }
+ },
+ {
+  "id": "e04109b55fc3",
+  "url": "https://industrialcyber.co/news/booz-allen-warns-widening-gap-between-autonomous-ai-cyberattacks-and-enterprise-defense-readiness/",
+  "title": "Booz Allen warns widening gap between autonomous AI cyberattacks and enterprise defense readiness",
+  "excerpt": "Booz Allen published a research report titled ‘The Defensive Frontier: AI as the Defender,’ introducing the Booz Allen...",
+  "source_id": "industrialcyber",
+  "source": "Industrial Cyber",
+  "lang": "en",
+  "kind": "news",
+  "focus": "ot",
+  "published": "2026-12-16T09:02:56Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 5,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Booz Allen published a report on the growing gap between autonomous AI cyberattacks and enterprise defense readiness.",
+    "nl": "Booz Allen publiceerde een rapport over de groeiende kloof tussen autonome AI-cyberaanvallen en de verdedigingsgereedheid van bedrijven."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:38Z"
+  },
+  "title_nl": "Booz Allen waarschuwt voor een groeiende kloof tussen autonome AI-cyberaanvallen en de paraatheid van bedrijfsverdediging"
+ },
+ {
+  "id": "59a97f2965c3",
+  "url": "https://industrialcyber.co/news/bt-and-ciena-introduce-quantum-safe-connectivity-to-protect-uk-critical-infrastructure-against-future-cyber-threats/",
+  "title": "BT and Ciena introduce quantum-safe connectivity to protect UK critical infrastructure against future cyber threats",
+  "excerpt": "BT has established the UK’s first intercity quantum-safe connection on its fixed network, spanning a 510-kilometer fiber route...",
+  "source_id": "industrialcyber",
+  "source": "Industrial Cyber",
+  "lang": "en",
+  "kind": "news",
+  "focus": "ot",
+  "published": "2026-12-16T09:02:02Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 15,
+   "category": "industry",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [
+    "BT",
+    "Ciena"
+   ],
+   "summary": {
+    "en": "BT and Ciena established a quantum-safe intercity fiber connection in the UK spanning 510 kilometers.",
+    "nl": "BT en Ciena hebben in het Verenigd Koninkrijk een quantum-veilige verbinding tussen steden van 510 kilometer glasvezel opgezet."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:38Z"
+  },
+  "title_nl": "BT en Ciena introduceren quantum-veilige connectiviteit om kritieke infrastructuur in het VK te beschermen tegen toekomstige cyberdreigingen"
+ },
+ {
+  "id": "00d4314fe415",
+  "url": "https://industrialcyber.co/threat-landscape/sainsburys-data-breach-adds-to-uk-cyber-threat-concerns-as-government-warns-of-rising-state-backed-attacks/",
+  "title": "Sainsbury’s data breach adds to UK cyber threat concerns as government warns of rising state-backed attacks",
+  "excerpt": "U.K.’s second-largest supermarket chain Sainsbury’s disclosed a data breach affecting its Food to Order website, with criminals potentially...",
+  "source_id": "industrialcyber",
+  "source": "Industrial Cyber",
+  "lang": "en",
+  "kind": "news",
+  "focus": "ot",
+  "published": "2026-12-16T09:01:06Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Sainsbury's disclosed a data breach affecting its Food to Order website, with customer data potentially accessed by criminals.",
+    "nl": "Sainsbury's heeft een datalek gemeld dat de Food to Order-website treft, waarbij criminelen mogelijk toegang kregen tot gegevens."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:38Z"
+  },
+  "title_nl": "Datalek bij Sainsbury's voegt zich bij zorgen over cyberdreigingen in het VK, nu de overheid waarschuwt voor toenemende staatgesteunde aanvallen"
+ },
+ {
+  "id": "8e8e2c6538c7",
+  "url": "https://www.security.nl/posting/966054/Google+dicht+grootste+aantal+kritieke+Chrome-lekken+tot+nu+toe?channel=rss",
+  "title": "Google dicht grootste aantal kritieke Chrome-lekken tot nu toe",
+  "excerpt": "Google heeft met de nieuwste Chrome-update het grootste aantal kritieke kwetsbaarheden in de browser tot nu toe gedicht. In ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T08:42:57Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Google"
+   ],
+   "summary": {
+    "en": "Google fixed the largest number of critical Chrome vulnerabilities to date with its latest browser update.",
+    "nl": "Google heeft met de nieuwste Chrome-update het grootste aantal kritieke kwetsbaarheden in de browser tot nu toe gedicht."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:38Z"
+  }
+ },
+ {
+  "id": "fd43d3130c7e",
+  "url": "https://www.security.nl/posting/966053/Kabinet+start+onderzoek+naar+risico%27s+van+AI-speelgoed+voor+kinderen?channel=rss",
+  "title": "Kabinet start onderzoek naar risico's van AI-speelgoed voor kinderen",
+  "excerpt": "Het kabinet gaat onderzoek doen naar de risico's van AI-speelgoed voor kinderen en zal daarbij kijken via welke wetgeving de ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T08:29:15Z",
+  "fetched": "2026-12-16T17:59:22Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 3,
+   "category": "regulation",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The Dutch cabinet will investigate the risks of AI toys for children and examine which legislation applies.",
+    "nl": "Het Nederlandse kabinet onderzoekt de risico's van AI-speelgoed voor kinderen en bekijkt welke wetgeving van toepassing is."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:38Z"
+  }
+ },
+ {
+  "id": "b445249d8d7a",
+  "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+  "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+  "excerpt": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T08:29:14Z",
+  "fetched": "2026-12-16T17:59:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 50,
+   "category": "threat",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [
+    "VMware"
+   ],
+   "summary": {
+    "en": "CISA warned that ransomware gangs are actively exploiting a VMware Tools authentication bypass flaw.",
+    "nl": "CISA waarschuwt dat ransomwarebendes actief een authenticatie-omzeilingskwetsbaarheid in VMware Tools misbruiken."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:38Z"
+  },
+  "title_nl": "CISA: ransomwaregroepen misbruiken nu VMware-authenticatiebypass-kwetsbaarheid"
+ },
+ {
+  "id": "e49b2b19ade2",
+  "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+  "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+  "excerpt": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T07:19:18Z",
+  "fetched": "2026-12-16T17:59:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "MetLife took some systems offline after a breach of its US group benefits portals.",
+    "nl": "MetLife heeft enkele systemen offline gehaald na een inbreuk op zijn Amerikaanse portalen voor collectieve arbeidsvoorwaardenregelingen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:38Z"
+  }
+ },
+ {
+  "id": "c8ae27052736",
+  "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+  "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+  "excerpt": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable. According to ESET, the target of the attack was an Israeli construction and device manufacturing company with connections to the defense industry. The",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T07:14:09Z",
+  "fetched": "2026-12-16T17:59:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 55,
+   "category": "incident",
+   "sectors": [
+    "manufacturing"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "An Iran-aligned group used a Rust-based UEFI wiper, RandReaper, against an Israeli defense-linked manufacturing firm to render systems inoperable.",
+    "nl": "Een met Iran gelieerde groep zette de Rust-gebaseerde UEFI-wiper RandReaper in tegen een Israelisch bedrijf met defensiebanden om systemen onbruikbaar te maken."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:38Z"
+  },
+  "title_nl": "Nieuwe RandReaper UEFI-wiper richt zich op Israëlisch defensiegerelateerd bedrijf om schijfgegevens te vernietigen"
+ },
+ {
   "id": "fb6a571d65e1",
   "url": "https://www.helpnetsecurity.com/2026/12/16/google-ai-use-at-work/",
   "title": "One in ten chats with Google’s AI is about work, and your security team may not know",
@@ -30,6 +2162,38 @@
   }
  },
  {
+  "id": "14465fb702c6",
+  "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+  "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+  "excerpt": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it \"Oracle24Shell\". It lives in XML DB, a built-in part of the database that handles web requests and",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T06:26:32Z",
+  "fetched": "2026-12-16T17:59:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 25,
+   "category": "advisory",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [
+    "Oracle"
+   ],
+   "summary": {
+    "en": "A flaw in Oracle Database's XML DB component allows operating-system commands on the host without database credentials, fixed in the monthly update.",
+    "nl": "Een kwetsbaarheid in de XML DB-component van Oracle Database maakt het mogelijk om besturingssysteemcommando's op de server uit te voeren zonder databaseaccount."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:38Z"
+  }
+ },
+ {
   "id": "834e53c071e8",
   "url": "https://www.helpnetsecurity.com/2026/12/16/employee-built-ai-apps-video/",
   "title": "How to secure employee-built AI apps without banning them",
@@ -56,6 +2220,42 @@
    "model": "claude-haiku-5-5",
    "at": "2026-12-16T06:36:03Z"
   }
+ },
+ {
+  "id": "7241a00f6fb4",
+  "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+  "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+  "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-123903 (CVSS score: 9.8) - An improper authentication vulnerability in vCenter Server's",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T05:46:48Z",
+  "fetched": "2026-12-16T17:59:21Z",
+  "cves": [
+   "CVE-2026-123903"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 50,
+   "category": "advisory",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [
+    "VMware",
+    "ONLYOFFICE"
+   ],
+   "summary": {
+    "en": "CISA added critical VMware vCenter and ONLYOFFICE Workspace flaws to its Known Exploited Vulnerabilities catalog, citing active exploitation.",
+    "nl": "CISA heeft kritieke kwetsbaarheden in VMware vCenter en ONLYOFFICE Workspace aan de KEV-catalogus toegevoegd vanwege actieve misbruik."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:38Z"
+  },
+  "title_nl": "CISA markeert kritieke VMware vCenter- en ONLYOFFICE-kwetsbaarheden die in echte aanvallen worden misbruikt"
  },
  {
   "id": "5991652cc6a5",
@@ -114,6 +2314,106 @@
    "model": "claude-haiku-5-5",
    "at": "2026-12-16T06:36:03Z"
   }
+ },
+ {
+  "id": "b06a6e943f93",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-750527.html",
+  "title": "SSA-750527 V1.0: DLL Sideloading Vulnerability in Siemens Software Center Installer",
+  "excerpt": "The installer of Siemens Software Center loads dynamic-link libraries (DLLs) from an uncontrolled search path. This could allow an authenticated local attacker to place a specially crafted DLL in a directory that the application searches, leading to arbitrary code execution with the privileges of the affected application. Siemens has released a new version for Siemens Software Center and recommends to update to the latest version.",
+  "source_id": "siemens-productcert",
+  "source": "Siemens ProductCERT",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-12-16T00:00:00Z",
+  "fetched": "2026-12-16T17:59:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 60,
+   "category": "advisory",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [
+    "Siemens"
+   ],
+   "summary": {
+    "en": "Siemens Software Center's installer loads DLLs from an uncontrolled path, allowing local attackers with credentials to execute code. Siemens released an update.",
+    "nl": "Het installatieprogramma van Siemens Software Center laadt DLL's uit een ongecontroleerd pad, waardoor lokale aanvallers met inloggegevens code kunnen uitvoeren. Siemens heeft een update uitgebracht."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:38Z"
+  },
+  "title_nl": "SSA-750527 V1.0: DLL-sideloadingkwetsbaarheid in Siemens Software Center Installer"
+ },
+ {
+  "id": "9db4eb50ccf7",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-376555.html",
+  "title": "SSA-376555 V1.0: Hard-Coded Credentials Authentication Bypass in SICAM FSI Manager Before V1.5.0",
+  "excerpt": "SICAM FSI Manager before V1.5.0 contains a Hard-Coded Authentication Bypass that could allow an attacker to remotely execute arbitrary code. Siemens has released a new version for SICAM FSI Manager and recommends to update to the latest version.",
+  "source_id": "siemens-productcert",
+  "source": "Siemens ProductCERT",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-12-16T00:00:00Z",
+  "fetched": "2026-12-16T17:59:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 80,
+   "category": "advisory",
+   "sectors": [
+    "energy"
+   ],
+   "vendors": [
+    "Siemens"
+   ],
+   "summary": {
+    "en": "SICAM FSI Manager before V1.5.0 contains a hard-coded authentication bypass that could allow remote code execution. Siemens released a fixed version.",
+    "nl": "SICAM FSI Manager vóór V1.5.0 bevat een hardcoded authenticatie-omzeiling waarmee op afstand code kan worden uitgevoerd. Siemens heeft een nieuwe versie uitgebracht."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:38Z"
+  },
+  "title_nl": "SSA-376555 V1.0: Hard-gecodeerde credentials leiden tot authenticatiebypass in SICAM FSI Manager vóór V1.5.0"
+ },
+ {
+  "id": "62fc2242892e",
+  "url": "https://cert-portal.siemens.com/productcert/html/ssa-282898.html",
+  "title": "SSA-282898 V1.0: Insufficiently Protected Credential Vulnerability in Mendix Forgot Password Module",
+  "excerpt": "Mendix Forgot Password Module contains an insufficiently protected credential vulnerability that could allow an attacker to take over the account of a user who is completing a password reset. Siemens has released a new version for Mendix Forgot Password and recommends to update to the latest version.",
+  "source_id": "siemens-productcert",
+  "source": "Siemens ProductCERT",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-12-16T00:00:00Z",
+  "fetched": "2026-12-16T17:59:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 35,
+   "category": "advisory",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [
+    "Siemens",
+    "Mendix"
+   ],
+   "summary": {
+    "en": "The Mendix Forgot Password module has an insufficiently protected credential flaw that could allow account takeover during password reset. Siemens released an update.",
+    "nl": "De Mendix Forgot Password-module heeft een onvoldoende beveiligde credential-kwetsbaarheid waardoor accounts tijdens het resetten van wachtwoorden kunnen worden overgenomen. Siemens heeft een update uitgebracht."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-16T18:00:38Z"
+  },
+  "title_nl": "SSA-282898 V1.0: Onvoldoende beveiligde credentials-kwetsbaarheid in Mendix Forgot Password-module"
  },
  {
   "id": "78553c225138",
@@ -85128,215 +87428,6 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-10-18T11:12:31Z"
-  }
- },
- {
-  "id": "09b8ae247912",
-  "url": "https://security.nl/posting/958045/Supplychain-aanval+via+ConnectWise+Cloud+Backup+raakt+tal+van+bedrijven?channel=rss",
-  "title": "Supplychain-aanval via ConnectWise Cloud Backup raakt tal van bedrijven",
-  "excerpt": "Een supplychain-aanval via ConnectWise Cloud Backup, eerder nog bekend als SkyKick, heeft tal van bedrijven en andere ...",
-  "source_id": "securitynl",
-  "source": "Security.NL",
-  "lang": "nl",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-17T16:32:55Z",
-  "fetched": "2026-10-17T17:16:51Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "A supply chain attack via ConnectWise Cloud Backup, formerly SkyKick, has affected many companies and other organisations.",
-    "nl": "Een supplychain-aanval via ConnectWise Cloud Backup, voorheen SkyKick, heeft veel bedrijven en andere organisaties getroffen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:56:53Z"
-  }
- },
- {
-  "id": "d570f3dc4158",
-  "url": "https://security.nl/posting/958042/Drupal+waarschuwt+voor+kritieke+RCE-lekken+waardoor+sites+zijn+over+te+nemen?channel=rss",
-  "title": "Drupal waarschuwt voor kritieke RCE-lekken waardoor sites zijn over te nemen",
-  "excerpt": "De makers van Drupal waarschuwen voor twee kritieke kwetsbaarheden die remote code execution mogelijk maken, waardoor ...",
-  "source_id": "securitynl",
-  "source": "Security.NL",
-  "lang": "nl",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-17T15:38:00Z",
-  "fetched": "2026-10-17T17:16:51Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "advisory",
-   "sectors": [],
-   "vendors": [
-    "Drupal"
-   ],
-   "summary": {
-    "en": "Drupal warns of two critical vulnerabilities enabling remote code execution that could let attackers take over websites.",
-    "nl": "Drupal waarschuwt voor twee kritieke kwetsbaarheden die remote code execution mogelijk maken, waardoor websites overgenomen kunnen worden."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:56:53Z"
-  }
- },
- {
-  "id": "9aa3530d2f67",
-  "url": "https://bleepingcomputer.com/news/security/hackers-breach-microsoft-365-tenants-via-connectwise-supply-chain-attack",
-  "title": "Hackers breach Microsoft 365 tenants via ConnectWise supply-chain attack",
-  "excerpt": "ConnectWise has shut down customer access to its Cloud Backup service (formerly SkyKick Cloud Backup) after hackers accessed application identities and compromised Microsoft 365 tenants. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-17T15:18:51Z",
-  "fetched": "2026-10-17T17:16:50Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [
-    "ConnectWise",
-    "Microsoft"
-   ],
-   "summary": {
-    "en": "Hackers compromised Microsoft 365 tenants after abusing application identities in a ConnectWise Cloud Backup supply-chain attack.",
-    "nl": "Hackers hebben Microsoft 365-tenants gecompromitteerd na misbruik van applicatie-identiteiten in een supplychain-aanval op ConnectWise Cloud Backup."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:56:53Z"
-  }
- },
- {
-  "id": "344516473c75",
-  "url": "https://bleepingcomputer.com/news/security/drupal-patches-critical-rce-flaws-warns-exploits-may-emerge-soon",
-  "title": "Drupal patches critical RCE flaws, warns exploits may emerge soon",
-  "excerpt": "Drupal has patched two critical vulnerabilities that could allow attackers to execute code remotely on websites running any supported version of the content management system. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-17T14:32:48Z",
-  "fetched": "2026-10-17T17:16:50Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "advisory",
-   "sectors": [],
-   "vendors": [
-    "Drupal"
-   ],
-   "summary": {
-    "en": "Drupal patched two critical flaws allowing remote code execution on sites running supported versions, and warns exploits may emerge.",
-    "nl": "Drupal heeft twee kritieke lekken gepatcht die remote code execution mogelijk maken op sites met ondersteunde versies, en waarschuwt voor mogelijke exploits."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:56:53Z"
-  }
- },
- {
-  "id": "a58c58e6ddcc",
-  "url": "https://csrc.nist.gov/pubs/sp/800/82/r4/ipd",
-  "title": "NIST Special Publication (SP) 800-82 Rev. 4 (Draft), Guide to Operational Technology (OT) Security",
-  "excerpt": "This document provides guidelines on how to secure operational technology (OT) while addressing their unique performance, reliability, and safety requirements. OT encompasses a broad range of programmable systems and devices that interact with the physical environment, such as industrial control systems, building automation and control systems (BACS), freight railroad, maritime vessels, water and wastewater systems (WWS), Industrial Internet of Things (IIoT), and cloud environments. This document provides an overview of OT and typical system topologies, identifies common threats and…",
-  "source_id": "x",
-  "source": "NIST",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-17T12:49:08Z",
-  "fetched": "2026-10-17T23:56:35Z",
-  "cves": [],
-  "x_mentions": 1,
-  "x_handles": [
-   "kghaynes"
-  ],
-  "cls": {
-   "relevant": true,
-   "score": 70,
-   "category": "guidance",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [],
-   "summary": {
-    "en": "NIST released a draft revision 4 of SP 800-82, a guide to securing operational technology across industrial and critical infrastructure systems.",
-    "nl": "NIST heeft een conceptversie 4 van SP 800-82 uitgebracht, een gids voor het beveiligen van operationele technologie in industriële en kritieke infrastructuur."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:56:53Z"
-  },
-  "title_nl": "NIST Special Publication (SP) 800-82 Rev. 4 (concept), Gids voor operationele technologie (OT)-beveiliging"
- },
- {
-  "id": "1fae9cde44bf",
-  "url": "https://thehackernews.com/2026/10/malfex-npm-package-imgdecode-hides.html",
-  "title": "MALFEX npm Package 'imgdecode' Hides Shellcode Loader in Windows Native Addon",
-  "excerpt": "Cybersecurity researchers have discovered a malicious npm package that's part of a recently disclosed software supply chain attack campaign dubbed MALFEX. The package, named \"imgdecode,\" was uploaded to the package registry on September 30, 2026, by a user named \"malfexteste8.\" It has been downloaded 979 times as of writing and is still available on npm as of writing. The latest version of",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-17T11:11:56Z",
-  "fetched": "2026-10-17T14:13:46Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "threat",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "A malicious npm package named imgdecode hides a shellcode loader and is part of the MALFEX supply chain campaign.",
-    "nl": "Een kwaadaardig npm-pakket genaamd imgdecode verbergt een shellcode-loader en maakt deel uit van de MALFEX-supplychaincampagne."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:56:53Z"
-  }
- },
- {
-  "id": "1378bb537acb",
-  "url": "https://security.nl/posting/957998/Albert+Heijn%3A+onderzoek+naar+oorzaak+cybersecurity-incident+loopt+nog?channel=rss",
-  "title": "Albert Heijn: onderzoek naar oorzaak cybersecurity-incident loopt nog",
-  "excerpt": "Het onderzoek naar de aard en oorzaak van het cybersecurity-incident bij Albert Heijn is nog altijd gaande, zo heeft de ...",
-  "source_id": "securitynl",
-  "source": "Security.NL",
-  "lang": "nl",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-17T08:22:35Z",
-  "fetched": "2026-10-17T10:49:16Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Albert Heijn's investigation into the cause and nature of a cybersecurity incident is still ongoing.",
-    "nl": "Het onderzoek naar de aard en oorzaak van een cybersecurityincident bij Albert Heijn loopt nog steeds."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-17T23:56:53Z"
   }
  }
 ]
