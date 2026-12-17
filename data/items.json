@@ -1,5 +1,345 @@
 [
  {
+  "id": "e75b2bb73faf",
+  "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+  "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+  "excerpt": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T22:32:21Z",
+  "fetched": "2026-12-17T00:09:46Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Swiss watchmaker OMEGA disclosed a data breach in which hackers exploited a third-party component to access customers' personal data.",
+    "nl": "Zwitserse horlogemaker OMEGA meldde een datalek waarbij hackers via een externe component persoonlijke klantgegevens benaderden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T00:10:02Z"
+  }
+ },
+ {
+  "id": "355b36037db9",
+  "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+  "title": "Hostelworld data breach exposes guest bookings, contact details",
+  "excerpt": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T21:37:40Z",
+  "fetched": "2026-12-17T00:09:46Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Hostelworld is notifying customers of a data breach in which attackers exploited an IT system vulnerability to access guest booking information.",
+    "nl": "Hostelworld informeert klanten over een datalek waarbij aanvallers een kwetsbaarheid in IT-systemen misbruikten om reserveringsgegevens van gasten in te zien."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T00:10:02Z"
+  }
+ },
+ {
+  "id": "404e8f36cebf",
+  "url": "https://therecord.media/warner-senate-intelligence-ai",
+  "title": "Warner plans AI focus as Senate Intel Committee chair",
+  "excerpt": "The incoming chair of the Senate Intelligence Committee is eyeing a broad agenda for next year centered on artificial intelligence, rejuvenating a beleaguered spy community and refocusing U.S. national security posture towards adversaries like Iran and Russia.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T21:00:00Z",
+  "fetched": "2026-12-17T00:09:47Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 3,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The incoming Senate Intelligence Committee chair plans a broad agenda focused on artificial intelligence and national security priorities.",
+    "nl": "De aankomende voorzitter van de Senaatscommissie Inlichtingen plant een brede agenda met nadruk op kunstmatige intelligentie en nationale veiligheid."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T00:10:02Z"
+  }
+ },
+ {
+  "id": "ab60c85c03ff",
+  "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+  "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
+  "excerpt": "Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the NemesIIS bug.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T20:52:00Z",
+  "fetched": "2026-12-17T00:09:47Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 30,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "CISA and researchers warn that ransomware groups deploy ransomware within a minute of intrusion by exploiting the NemesIIS bug.",
+    "nl": "CISA en onderzoekers waarschuwen dat ransomwaregroepen via de NemesIIS-kwetsbaarheid binnen een minuut na inbraak ransomware uitrollen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T00:10:02Z"
+  }
+ },
+ {
+  "id": "f26315eff8d9",
+  "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+  "title": "Resy dining reservation service taken offline after security incident",
+  "excerpt": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T20:46:03Z",
+  "fetched": "2026-12-17T00:09:46Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Resy took its restaurant booking service offline for over seven hours after investigating suspicious activity on its systems.",
+    "nl": "Resy haalde zijn restaurantreserveringsdienst meer dan zeven uur offline na onderzoek naar verdachte activiteit op de systemen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T00:10:02Z"
+  }
+ },
+ {
+  "id": "341b9d0a6d95",
+  "url": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
+  "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
+  "excerpt": "A national cabinet meeting that will be convened next week will involve discussions about artificial intelligence and the recent cyber incidents, the prime minister said.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T20:43:00Z",
+  "fetched": "2026-12-17T00:09:47Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Australia's prime minister links recent dozens of cyberattacks to AI, with a national cabinet meeting planned to discuss the incidents.",
+    "nl": "De Australische premier koppelt tientallen recente cyberaanvallen aan AI, en er staat een nationale kabinetsvergadering gepland over de incidenten."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T00:10:02Z"
+  }
+ },
+ {
+  "id": "f2ca3f45283c",
+  "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+  "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+  "excerpt": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T20:42:34Z",
+  "fetched": "2026-12-17T00:09:46Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 45,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass to create backdoor administrator accounts and steal device configurations.",
+    "nl": "Hackers misbruiken een kritieke authenticatiebypass in Fortinet FortiWeb om backdoor-beheerdersaccounts aan te maken en apparaatconfiguraties te stelen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T00:10:02Z"
+  }
+ },
+ {
+  "id": "69f115acb15e",
+  "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+  "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+  "excerpt": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T19:26:51Z",
+  "fetched": "2026-12-17T00:09:46Z",
+  "cves": [
+   "CVE-2026-145930"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 25,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A newly disclosed Linux kernel flaw, tracked as CVE-2026-145930, lets unprivileged local users gain root and may enable Docker container escapes.",
+    "nl": "Een nieuw bekendgemaakte Linux-kernelkwetsbaarheid, CVE-2026-145930, stelt lokale gebruikers zonder rechten in staat root te worden en mogelijk uit Docker-containers te ontsnappen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T00:10:02Z"
+  }
+ },
+ {
+  "id": "400b58046a9f",
+  "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+  "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+  "excerpt": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T19:04:36Z",
+  "fetched": "2026-12-17T00:09:46Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 40,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Cisco warns that a maximum-severity remote code execution flaw in Secure Firewall ASA and FTD software is being actively exploited.",
+    "nl": "Cisco waarschuwt dat een remote code execution-kwetsbaarheid met maximale ernst in Secure Firewall ASA- en FTD-software actief wordt misbruikt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T00:10:02Z"
+  }
+ },
+ {
+  "id": "d6014188e611",
+  "url": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
+  "title": "States sue AI giants to halt development of new models",
+  "excerpt": "The 110-page lawsuit filed in Rhode Island district court by the attorneys general of Rhode Island, New Mexico, Kentucky and New Mexico accuses companies like OpenAI and Anthropic of failing to heed the warnings of their own executives about the dangers of artificial intelligence.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T18:54:00Z",
+  "fetched": "2026-12-17T00:09:47Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 3,
+   "category": "regulation",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "State attorneys general filed a lawsuit in Rhode Island seeking to halt development of new AI models by OpenAI and Anthropic.",
+    "nl": "Staten hebben in Rhode Island een rechtszaak aangespannen om de ontwikkeling van nieuwe AI-modellen van OpenAI en Anthropic te stoppen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T00:10:02Z"
+  }
+ },
+ {
+  "id": "85e7263061ac",
+  "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+  "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+  "excerpt": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-access VPN is turned on. The company said it learned of the attacks in",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T18:49:03Z",
+  "fetched": "2026-12-17T00:09:46Z",
+  "cves": [
+   "CVE-2026-131524"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 40,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Cisco disclosed that CVE-2026-131524, a CVSS 10.0 VPN web server flaw in ASA and FTD firewalls, is being exploited in the wild.",
+    "nl": "Cisco meldde dat CVE-2026-131524, een VPN-webserverkwetsbaarheid met CVSS 10.0 in ASA- en FTD-firewalls, actief wordt misbruikt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T00:10:02Z"
+  }
+ },
+ {
+  "id": "05adc58b2554",
+  "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+  "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+  "excerpt": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-16T18:15:05Z",
+  "fetched": "2026-12-17T00:09:46Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A critical pre-authentication remote code execution flaw hidden for 24 years in Oracle Database's default configuration allows execution of commands with system privileges.",
+    "nl": "Een kritieke pre-authenticatie remote code execution-kwetsbaarheid, 24 jaar verborgen in de standaardconfiguratie van Oracle Database, maakt commando's met systeemrechten mogelijk."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T00:10:02Z"
+  }
+ },
+ {
   "id": "ac2df13326ee",
   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0585",
   "title": "NCSC-2026-0585 [1.00] [M/H] Kwetsbaarheid verholpen in Cisco Secure Firewall ASA en FTD VPN webservers",
