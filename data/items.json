@@ -1,5 +1,121 @@
 [
  {
+  "id": "640e746f101f",
+  "url": "https://www.helpnetsecurity.com/2026/12/17/fastly-vulnerability-exploitation-attempts-report/",
+  "title": "Security advisories aren’t always the starting gun for exploitation",
+  "excerpt": "Exploitation attempts targeting newly disclosed vulnerabilities can begin within hours of vendors publishing security advisories, according to Fastly’s 2026 Threat Insights Report. In one case, widespread probing began within 40 minutes of researchers publishing technical details about an Atlassian vulnerability. Share of organizations probed per month, top 15 vulnerabilities, Q3 2026 (Source: Fastly) Researchers examined six web application vulnerabilities disclosed between late August and late October 2026. Two attracted activity before vendors published their advisories. … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-17T05:30:41Z",
+  "fetched": "2026-12-17T05:57:16Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Fastly's 2026 Threat Insights Report says exploitation attempts against newly disclosed web application vulnerabilities can begin within hours of advisories being published.",
+    "nl": "Fastly's Threat Insights Report 2026 stelt dat pogingen tot misbruik van nieuw gemelde webapplicatiekwetsbaarheden binnen enkele uren na advisering kunnen beginnen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T05:57:26Z"
+  }
+ },
+ {
+  "id": "f50c4531d896",
+  "url": "https://www.helpnetsecurity.com/2026/12/17/itrc-small-business-cyberattacks/",
+  "title": "You may be paying for a small business’s last hack",
+  "excerpt": "Small businesses that get hacked often pass part of the bill to their customers. Of those breached in the past year, 44% raised prices to help cover the cost, the same share as the year before. The Identity Theft Resource Center (ITRC), a U.S. nonprofit that helps victims of identity crime, calls this a “cyber tax.” This fall it surveyed 556 owners and leaders of businesses with fewer than 500 employees, and seven in 10 … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-17T05:00:26Z",
+  "fetched": "2026-12-17T05:57:16Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 8,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "An ITRC survey finds 44% of small businesses breached in the past year raised prices to cover breach costs, a practice it calls a cyber tax.",
+    "nl": "Een ITRC-onderzoek toont dat 44% van de kleine bedrijven met een datalek in het afgelopen jaar de prijzen verhoogde om de kosten te dekken, een praktijk die zij een cyber tax noemt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T05:57:26Z"
+  }
+ },
+ {
+  "id": "09747436f156",
+  "url": "https://www.helpnetsecurity.com/2026/12/17/google-ai-agent-testing/",
+  "title": "Google’s new test for AI agents: Don’t take their word for it",
+  "excerpt": "Ask an AI agent to audit an expense report and it might tell you everything checks out. But did it get the total right? That’s the problem Google is tackling with a new feature on its Gemini platform. Now in public preview, it lets companies run AI agents in isolated environments, then check both how they worked and what they left behind. Checking the end result is important because agents do hands-on work: they edit … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-17T04:40:24Z",
+  "fetched": "2026-12-17T05:57:16Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "Google"
+   ],
+   "summary": {
+    "en": "Google has launched a public preview of a Gemini feature that runs AI agents in isolated environments and checks their end results and side effects.",
+    "nl": "Google heeft een publieke preview gelanceerd van een Gemini-functie die AI-agents in geïsoleerde omgevingen laat draaien en hun eindresultaten en bijeffecten controleert."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T05:57:26Z"
+  }
+ },
+ {
+  "id": "7f2defb0adf2",
+  "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+  "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+  "excerpt": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-17T01:34:34Z",
+  "fetched": "2026-12-17T05:57:15Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 30,
+   "category": "incident",
+   "sectors": [
+    "government"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "The US Department of Justice is investigating a data breach in which hackers compromised its emergency communications system via the NemesIIS vulnerability.",
+    "nl": "Het Amerikaanse ministerie van Justitie onderzoekt een datalek waarbij hackers via de NemesIIS-kwetsbaarheid zijn systeem voor noodcommunicatie compromitteerden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T05:57:26Z"
+  }
+ },
+ {
   "id": "e75b2bb73faf",
   "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
