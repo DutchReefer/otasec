@@ -1,0 +1,236 @@
+{
+ "date": "2026-12-17",
+ "published": "2026-12-17T13:14:42Z",
+ "model": "claude-sonnet-5-5",
+ "item_count": 12,
+ "i18n": {
+  "en": {
+   "title": "",
+   "intro": "A Cisco firewall flaw under active exploitation leads today, alongside a Siemens advisory on IIS vulnerabilities and fresh warnings about AI-assisted attacks on critical infrastructure."
+  },
+  "nl": {
+   "title": "",
+   "intro": "Een actief misbruikte Cisco-firewallkwetsbaarheid staat vandaag bovenaan, naast een Siemens-advisory over IIS-kwetsbaarheden en nieuwe waarschuwingen over AI-ondersteunde aanvallen op vitale infrastructuur."
+  }
+ },
+ "stories": [
+  {
+   "sources": [
+    {
+     "id": "39b1fcc8857d",
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/",
+     "title": "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)",
+     "title_nl": "Maximaal-ernstige RCE-kwetsbaarheid in Cisco-firewalls wordt actief aangevallen (CVE-2026-131524)"
+    },
+    {
+     "id": "289f59d146a2",
+     "name": "Security.NL",
+     "url": "https://www.security.nl/posting/966238/Cisco-lek+dat+controle+over+firewalls+geeft+misbruikt+bij+aanvallen?channel=rss",
+     "title": "Cisco-lek dat controle over firewalls geeft misbruikt bij aanvallen",
+     "title_en": "Cisco flaw that gives control over firewalls exploited in attacks"
+    },
+    {
+     "id": "ac2df13326ee",
+     "name": "NCSC-NL Advisories",
+     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0585",
+     "title": "NCSC-2026-0585 [1.00] [M/H] Kwetsbaarheid verholpen in Cisco Secure Firewall ASA en FTD VPN webservers",
+     "title_en": "NCSC-2026-0585 [1.00] [M/H] Vulnerability fixed in Cisco Secure Firewall ASA and FTD VPN web servers"
+    }
+   ],
+   "source_count": 3,
+   "x_mentions": 0,
+   "cves": [
+    "CVE-2026-131524"
+   ],
+   "i18n": {
+    "en": {
+     "heading": "Critical Cisco ASA and FTD VPN flaw CVE-2026-131524 exploited in attacks",
+     "summary": "Cisco warned that CVE-2026-131524, a maximum-severity remote code execution flaw in the VPN web server of Secure Firewall ASA and FTD, is being exploited via crafted HTTP requests. Security.NL reports the abuse has been going on since at least November. NCSC-NL rates the issue as critical and notes it affects systems running SSL VPN or IKEv2 Remote Access VPN on vulnerable versions.",
+     "takeaway": "Check whether ASA/FTD devices that provide remote access to OT networks run affected versions, patch urgently and review logs for signs of compromise going back to November."
+    },
+    "nl": {
+     "heading": "Kritieke Cisco ASA- en FTD-vpn-kwetsbaarheid CVE-2026-131524 actief misbruikt",
+     "summary": "Cisco waarschuwt dat CVE-2026-131524, een kwetsbaarheid met maximale ernst voor remote code execution in de vpn-webserver van Secure Firewall ASA en FTD, wordt misbruikt via speciaal opgestelde HTTP-verzoeken. Volgens Security.NL gebeurt dat al sinds minstens november. Het NCSC-NL beoordeelt de kwetsbaarheid als kritiek en meldt dat systemen met SSL VPN of IKEv2 Remote Access VPN op kwetsbare versies zijn getroffen.",
+     "takeaway": "Controleer of ASA/FTD-apparaten die toegang op afstand tot OT-netwerken bieden kwetsbare versies draaien, patch met spoed en zoek in logbestanden naar tekenen van compromittering vanaf november."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "8afcfb34714d",
+     "name": "Siemens ProductCERT",
+     "url": "https://cert-portal.siemens.com/productcert/html/ssa-135195.html",
+     "title": "SSA-135195 V1.0: Multiple IIS Vulnerabilities in Siemens Industrial Products",
+     "title_nl": "SSA-135195 V1.0: meerdere IIS-kwetsbaarheden in industriële producten van Siemens"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [
+    "CVE-2026-105519",
+    "CVE-2026-142748",
+    "CVE-2026-145705"
+   ],
+   "i18n": {
+    "en": {
+     "heading": "Siemens: NemesIIS, iis2bleed and another IIS flaw affect industrial products",
+     "summary": "Siemens ProductCERT published SSA-135195 covering three vulnerabilities in Microsoft components commonly used with IIS: NemesIIS (CVE-2026-142748), iis2bleed (CVE-2026-145705) and CVE-2026-105519. NemesIIS is a code injection flaw in the .NET Framework that could allow an unauthenticated remote attacker to execute code.",
+     "takeaway": "Identify Siemens industrial products and Windows servers running IIS in your environment, and follow the Siemens advisory for affected products and mitigations."
+    },
+    "nl": {
+     "heading": "Siemens: NemesIIS, iis2bleed en nog een IIS-kwetsbaarheid raken industriële producten",
+     "summary": "Siemens ProductCERT publiceerde SSA-135195 over drie kwetsbaarheden in Microsoft-componenten die vaak met IIS worden gebruikt: NemesIIS (CVE-2026-142748), iis2bleed (CVE-2026-145705) en CVE-2026-105519. NemesIIS is een code-injectiekwetsbaarheid in het .NET Framework waarmee een ongeauthenticeerde aanvaller op afstand code zou kunnen uitvoeren.",
+     "takeaway": "Breng Siemens-producten en Windows-servers met IIS in uw omgeving in kaart en volg de Siemens-advisory voor getroffen producten en mitigaties."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "36f091734c97",
+     "name": "The Record",
+     "url": "https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure",
+     "title": "Switzerland warns of surge in cyberattacks on its critical infrastructure",
+     "title_nl": "Zwitserland waarschuwt voor sterke stijging van cyberaanvallen op zijn kritieke infrastructuur"
+    },
+    {
+     "id": "1e90fe306c94",
+     "name": "Kaspersky ICS CERT",
+     "url": "https://ics-cert.kaspersky.com/publications/reports/2026/12/17/apt-and-financial-attacks-on-industrial-organizations-in-q3-2026/",
+     "title": "APT and financial attacks on industrial organizations in Q3 2026",
+     "title_nl": "APT- en financiële aanvallen op industriële organisaties in Q3 2026"
+    }
+   ],
+   "source_count": 2,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Switzerland sees surge in attacks on critical infrastructure; Kaspersky reports on Q3 APT activity",
+     "summary": "Swiss critical infrastructure operators reported more cyberattacks in the first two weeks of December than in all of November, with the government attributing the rise at least partly to hackers using AI agents. Separately, Kaspersky ICS CERT's Q3 2026 report on APT and financial attacks on industrial organizations highlights AI-automated attack stages and a previously unknown backdoor that operated alongside a rootkit in a victim network for about 13 years.",
+     "takeaway": "Review monitoring and detection coverage at IT/OT boundaries, including for long-dwelling implants, and make sure incident response plans cover faster, automated attacks."
+    },
+    "nl": {
+     "heading": "Zwitserland ziet piek in aanvallen op vitale infrastructuur; Kaspersky rapporteert over APT-activiteit in Q3",
+     "summary": "Beheerders van vitale infrastructuur in Zwitserland meldden in de eerste twee weken van december meer cyberaanvallen dan in heel november, wat de overheid minstens deels toeschrijft aan hackers die AI-agents inzetten. Daarnaast belicht het Q3-2026-rapport van Kaspersky ICS CERT over APT- en financiële aanvallen op industriële organisaties de inzet van AI om aanvalsstappen te automatiseren en een tot dan toe onbekende backdoor die ongeveer 13 jaar samen met een rootkit in een slachtoffernetwerk actief was.",
+     "takeaway": "Beoordeel monitoring en detectie op de grens tussen IT en OT, ook voor langdurig aanwezige implants, en controleer of incidentresponsplannen rekening houden met snellere, geautomatiseerde aanvallen."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "3b5c72b15e28",
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/",
+     "title": "Attackers use FortiWeb flaw to steal configs, break into internal apps (CVE-2026-142383)",
+     "title_nl": "Aanvallers misbruiken FortiWeb-kwetsbaarheid om configuraties te stelen en in interne apps in te breken (CVE-2026-142383)"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [
+    "CVE-2026-142383"
+   ],
+   "i18n": {
+    "en": {
+     "heading": "Attackers exploit patched FortiWeb authentication bypass CVE-2026-142383",
+     "summary": "Lava Security warned that attackers are using the recently patched authentication bypass CVE-2026-142383 in Fortinet FortiWeb to steal configurations and try to reach and take over internal servers. The activity was seen on a honeypot put online on December 15.",
+     "takeaway": "Ensure FortiWeb instances are patched and review them for unauthorized access or configuration exports, especially where they front systems linked to OT."
+    },
+    "nl": {
+     "heading": "Aanvallers misbruiken gepatchte FortiWeb-authenticatiebypass CVE-2026-142383",
+     "summary": "Lava Security waarschuwt dat aanvallers de recent gepatchte authenticatiebypass CVE-2026-142383 in Fortinet FortiWeb misbruiken om configuraties te stelen en te proberen interne servers te bereiken en over te nemen. De activiteit werd waargenomen op een honeypot die op 15 december online ging.",
+     "takeaway": "Zorg dat FortiWeb-instanties zijn gepatcht en controleer ze op ongeautoriseerde toegang of configuratie-exports, zeker waar ze systemen met een OT-koppeling afschermen."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "f999c1ba40bf",
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+     "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+     "title_nl": "Vermoedelijke hack-for-hire-groep richt zich met gerichte credential phishing op strategische sectoren in de Golfregio"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "TA393 phishing campaign targets Gulf energy and government organizations",
+     "summary": "Proofpoint described TA393, a suspected hack-for-hire, espionage-motivated cluster that mainly targets government, investment and energy organizations in the UAE and Saudi Arabia, plus consultancies and law firms working with them. The credential phishing activity was observed between November 2025 and September 2026.",
+     "takeaway": "Energy operators with Gulf links or suppliers should reinforce phishing-resistant authentication and brief staff on credential phishing."
+    },
+    "nl": {
+     "heading": "TA393-phishingcampagne richt zich op energie- en overheidsorganisaties in de Golfregio",
+     "summary": "Proofpoint beschrijft TA393, een vermoedelijke hack-for-hire-groep met spionagemotief die zich vooral richt op overheids-, investerings- en energieorganisaties in de VAE en Saoedi-Arabië, plus adviesbureaus en advocatenkantoren die voor hen werken. De credential-phishingactiviteit werd waargenomen tussen november 2025 en september 2026.",
+     "takeaway": "Energiebedrijven met banden met de Golfregio of leveranciers aldaar doen er goed aan phishingbestendige authenticatie te versterken en medewerkers te instrueren over credential phishing."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "8efd5fddd5cc",
+     "name": "NCSC-NL Advisories",
+     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0582",
+     "title": "NCSC-2026-0582 [1.00] [M/H] Kwetsbaarheden verholpen in diverse Oracle producten",
+     "title_en": "NCSC-2026-0582 [1.00] [M/H] Vulnerabilities fixed in various Oracle products"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Oracle fixes six vulnerabilities, four remotely exploitable without authentication",
+     "summary": "NCSC-NL reports Oracle patched six vulnerabilities in Oracle Autonomous Database Serverless, Oracle Application Testing Suite and Oracle Utilities Applications. Four of them can be exploited remotely over the network without authentication.",
+     "takeaway": "Utilities running Oracle Utilities Applications should check their versions against the advisory and schedule patching."
+    },
+    "nl": {
+     "heading": "Oracle verhelpt zes kwetsbaarheden, vier op afstand te misbruiken zonder authenticatie",
+     "summary": "Het NCSC-NL meldt dat Oracle zes kwetsbaarheden heeft verholpen in Oracle Autonomous Database Serverless, Oracle Application Testing Suite en Oracle Utilities Applications. Vier daarvan zijn zonder authenticatie op afstand via het netwerk te misbruiken.",
+     "takeaway": "Nutsbedrijven met Oracle Utilities Applications moeten hun versies naast de advisory leggen en patchen inplannen."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "88e735047b5d",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/threats-attacks/dhs-watchdog-finds-cisa-deployed-cybersecurity-tools-across-federal-agencies-without-required-operational-testing/",
+     "title": "DHS watchdog finds CISA deployed cybersecurity tools across federal agencies without required operational testing",
+     "title_nl": "DHS-toezichthouder constateert dat CISA cyberbeveiligingstools bij federale instanties heeft uitgerold zonder verplichte operationele tests"
+    },
+    {
+     "id": "56768f443413",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/news/new-york-urges-trump-administration-to-restore-cisa-resources-fund-state-cybersecurity-programs-amid-ai-driven-threats/",
+     "title": "New York urges Trump administration to restore CISA resources, fund state cybersecurity programs amid AI-driven threats",
+     "title_nl": "New York dringt er bij de Trump-regering op aan CISA-middelen te herstellen en staatsprogramma's voor cyberbeveiliging te financieren vanwege AI-gedreven dreigingen"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "US federal cyber oversight: DHS watchdog criticizes CISA tool rollout, New York seeks CISA funding",
+     "summary": "The DHS Office of Inspector General found that CISA deployed cybersecurity tools across federal agencies without required operational testing. Separately, New York Governor Kathy Hochul urged the Trump administration and Congress to restore CISA resources and fund state cybersecurity programs amid AI-driven threats.",
+     "takeaway": "US operators relying on CISA services and guidance should keep their own monitoring and contingency plans independent of federal capacity."
+    },
+    "nl": {
+     "heading": "Amerikaanse federale cybersecurity: DHS-toezichthouder bekritiseert uitrol CISA-tools, New York wil herstel van CISA-middelen",
+     "summary": "De Office of Inspector General van DHS constateert dat CISA cybersecuritytools bij federale instanties heeft uitgerold zonder de vereiste operationele tests. Daarnaast riep gouverneur Kathy Hochul van New York de regering-Trump en het Congres op om de middelen van CISA te herstellen en cybersecurityprogramma's van staten te financieren, vanwege AI-gedreven dreigingen.",
+     "takeaway": "Amerikaanse operators die op CISA-diensten en -advies leunen, kunnen hun eigen monitoring en noodplannen het best onafhankelijk van federale capaciteit inrichten."
+    }
+   }
+  }
+ ]
+}
