@@ -1,5 +1,695 @@
 [
  {
+  "id": "1fb003b9e78f",
+  "url": "https://therecord.media/canada-alberta-cyberattack-data",
+  "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
+  "excerpt": "More than five million residents of Canada’s Alberta province were warned on Wednesday evening of a cyberattack on the local government that exposed personal information.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-17T17:45:00Z",
+  "fetched": "2026-12-17T18:29:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Alberta province warned over five million residents after a cyberattack on the local government exposed personal information.",
+    "nl": "De provincie Alberta waarschuwde meer dan vijf miljoen inwoners na een cyberaanval op de lokale overheid waarbij persoonsgegevens zijn blootgesteld."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T18:29:24Z"
+  }
+ },
+ {
+  "id": "3e6bc1ab7c41",
+  "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+  "title": "Germany sends Android device alerts to Keenadu malware victims",
+  "excerpt": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-17T17:32:37Z",
+  "fetched": "2026-12-17T18:29:02Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 8,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Germany's BSI sinkholed Keenadu Android backdoor traffic and uses the malware to warn owners of infected devices.",
+    "nl": "Het Duitse BSI heeft Keenadu Android-backdoorverkeer onderschept en gebruikt de malware om eigenaren van geinfecteerde toestellen te waarschuwen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T18:29:24Z"
+  }
+ },
+ {
+  "id": "5601b31c5a7a",
+  "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+  "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+  "excerpt": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-17T16:38:25Z",
+  "fetched": "2026-12-17T18:29:02Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 12,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "PHP released security updates fixing two critical flaws that could allow unauthenticated remote code execution on Apache web servers.",
+    "nl": "PHP heeft beveiligingsupdates uitgebracht voor twee kritieke lekken die ongeauthenticeerde remote code-uitvoering op Apache-webservers mogelijk maken."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T18:29:24Z"
+  }
+ },
+ {
+  "id": "9edbfe9695f6",
+  "url": "https://www.security.nl/posting/966382/%27Recordbedrag+van+9+miljard+dollar+aan+crypto+gestolen+dit+jaar%27?channel=rss",
+  "title": "'Recordbedrag van 9 miljard dollar aan crypto gestolen dit jaar'",
+  "excerpt": "Aanvallers wisten dit jaar een recordbedrag van 9 miljard dollar aan cryptovaluta te stelen, zo beweert ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-17T16:06:59Z",
+  "fetched": "2026-12-17T18:29:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Attackers reportedly stole a record 9 billion dollars in cryptocurrency this year.",
+    "nl": "Aanvallers zouden dit jaar een recordbedrag van 9 miljard dollar aan cryptovaluta hebben gestolen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T18:29:24Z"
+  }
+ },
+ {
+  "id": "5eee71dcc7a7",
+  "url": "https://www.security.nl/posting/966364/WeChat+zeroclick-lek+gaf+spywarebedrijf+toegang+tot+Androidtelefoons?channel=rss",
+  "title": "WeChat zeroclick-lek gaf spywarebedrijf toegang tot Androidtelefoons",
+  "excerpt": "Een kwetsbaarheid in de populaire chatapp WeChat maakte het mogelijk om zonder enige interactie van gebruikers toegang tot hun ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-17T15:30:57Z",
+  "fetched": "2026-12-17T18:29:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 8,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A zero-click vulnerability in WeChat allowed a spyware company to access Android phones without user interaction.",
+    "nl": "Een zeroclick-kwetsbaarheid in WeChat gaf een spywarebedrijf zonder interactie van gebruikers toegang tot Android-telefoons."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T18:29:24Z"
+  }
+ },
+ {
+  "id": "05b67455d1ca",
+  "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+  "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+  "excerpt": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-17T15:29:51Z",
+  "fetched": "2026-12-17T18:29:02Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "regulation",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The FTC is seeking a 1 billion dollar settlement with Google over alleged children's privacy violations under COPPA.",
+    "nl": "De FTC wil een schikking van 1 miljard dollar met Google over vermeende schendingen van de privacy van kinderen onder COPPA."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T18:29:24Z"
+  }
+ },
+ {
+  "id": "966323de3d0b",
+  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0588",
+  "title": "NCSC-2026-0588 [1.00] [M/H] Kwetsbaarheden verholpen in PHP",
+  "excerpt": "De PHP-group heeft 15 kwetsbaarheden verholpen in PHP. De kwetsbaarheden treffen verschillende versies van PHP 8.2, 8.3, 8.4, 8.5 en 8.6. Van de 15 kwetsbaarheden heeft het PHP-ontwikkelteam er vijf als kritiek aangemerkt. De kwetsbaarheden hebben CVSS-basisscores variërend van 5.3 tot 9.3. Volgens de CVSS-vectoren kunnen alle 15 kwetsbaarheden via het netwerk worden misbruikt zonder vooraf vereiste toegangsrechten tot het kwetsbare systeem. De specifieke applicatie en configuratie bepalen of deze kwetsbaarheden daadwerkelijk bereikbaar zijn. Een kwaadwillende kan de kwetsbaarheden misbruiken…",
+  "source_id": "ncsc-nl",
+  "source": "NCSC-NL Advisories",
+  "lang": "nl",
+  "kind": "advisory",
+  "focus": "broad",
+  "published": "2026-12-17T15:08:50Z",
+  "fetched": "2026-12-17T18:29:04Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 12,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "NCSC-NL reports 15 vulnerabilities fixed in PHP 8.2 to 8.6, five rated critical, exploitable over the network.",
+    "nl": "NCSC-NL meldt dat 15 kwetsbaarheden in PHP 8.2 tot 8.6 zijn verholpen, waarvan vijf als kritiek zijn aangemerkt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T18:29:24Z"
+  }
+ },
+ {
+  "id": "1ed2567a2790",
+  "url": "https://securityaffairs.com/205799/security/polands-energy-sector-faces-another-cyberattack-one-year-after-dynowiper.html",
+  "title": "Poland’s Energy Sector Faces Another Cyberattack, One Year After DynoWiper",
+  "excerpt": "Orlen’s Płock refinery is cut off from IT systems and gas trading is halted after a cyberattack. Poland points East. Polish energy group Orlen was hit by a cyberattack on Thursday. The attack forced its Płock refinery to disconnect from IT systems. The company halted gas trading on Poland’s power exchange following the cyberattack. Some […]",
+  "source_id": "securityaffairs-ics",
+  "source": "Security Affairs ICS-SCADA",
+  "lang": "en",
+  "kind": "news",
+  "focus": "ot",
+  "published": "2026-12-17T15:01:28Z",
+  "fetched": "2026-12-17T18:29:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 85,
+   "category": "incident",
+   "sectors": [
+    "oil_gas",
+    "energy"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "Polish energy group Orlen was hit by a cyberattack that forced its Plock refinery to disconnect from IT systems and halted gas trading.",
+    "nl": "Het Poolse energiebedrijf Orlen is getroffen door een cyberaanval waardoor de raffinaderij in Plock de verbinding met IT-systemen verbrak en gashandel werd stopgezet."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T18:29:24Z"
+  },
+  "title_nl": "Energiesector Polen krijgt opnieuw cyberaanval, een jaar na DynoWiper"
+ },
+ {
+  "id": "dec757042104",
+  "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+  "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+  "excerpt": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-17T15:01:11Z",
+  "fetched": "2026-12-17T18:29:02Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "NemesIIS attacks on IIS servers have escalated from reconnaissance to ransomware deployment, according to ThreatLocker.",
+    "nl": "NemesIIS-aanvallen op IIS-servers zijn volgens ThreatLocker opgeschaald van verkenning naar het uitrollen van ransomware."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T18:29:24Z"
+  }
+ },
+ {
+  "id": "eb8595599a0a",
+  "url": "https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate",
+  "title": "House votes to extend powerful surveillance law, but faces obstacles in Senate",
+  "excerpt": "The six-month reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) cleared the chamber in a 333-88 vote, teeing up a major test for the Democrat-controlled Congress next year.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-17T14:59:00Z",
+  "fetched": "2026-12-17T18:29:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "regulation",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The House passed a six-month reauthorization of FISA Section 702, which faces an uncertain path in the Senate.",
+    "nl": "Het Huis van Afgevaardigden heeft een verlenging van zes maanden van FISA-artikel 702 aangenomen, de Senaat is nog onzeker."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T18:29:24Z"
+  }
+ },
+ {
+  "id": "a82e564db209",
+  "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+  "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+  "excerpt": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-17T14:55:00Z",
+  "fetched": "2026-12-17T18:29:02Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 12,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "PHP fixed 15 flaws across supported versions, five critical, including old command execution bugs in its Apache module.",
+    "nl": "PHP heeft 15 lekken in ondersteunde versies verholpen, waaronder vijf kritieke, en oude command execution-fouten in de Apache-module."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T18:29:24Z"
+  }
+ },
+ {
+  "id": "d5942b39bff0",
+  "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+  "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+  "excerpt": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction. At the heart of the attack lie AI agent skills,",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-17T14:49:19Z",
+  "fetched": "2026-12-17T18:29:02Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 8,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Researchers showed AI agents at Fortune 500 firms can download researcher-planted packages through a supply chain attack vector.",
+    "nl": "Onderzoekers toonden aan dat AI-agents bij Fortune 500-bedrijven via een supplychain-aanvalsvector door onderzoekers geplaatste pakketten kunnen downloaden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T18:29:24Z"
+  }
+ },
+ {
+  "id": "0e301cdf6e37",
+  "url": "https://www.helpnetsecurity.com/2026/12/17/ironscales-agentic-shield-prompt-injection-email/",
+  "title": "Ironscales Agentic Shield quarantines emails carrying prompt injection",
+  "excerpt": "Ironscales announced Agentic Shield, which finds instructions hidden in email for AI assistants such as Microsoft 365 Copilot and Gemini and quarantines the message before the assistant reads it. Three more releases protect other paths attackers exploit because the inbox trusts them: employees’ own accounts, long-time vendors and outbound mail. AI assistants now read, summarize and act on employees’ email, and attackers have started writing email for them: hidden text a person never sees, telling … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-17T14:39:18Z",
+  "fetched": "2026-12-17T18:29:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "Ironscales"
+   ],
+   "summary": {
+    "en": "Ironscales announced Agentic Shield, a product that quarantines emails containing prompt injection aimed at AI email assistants.",
+    "nl": "Ironscales kondigde Agentic Shield aan, een product dat e-mails met prompt injection gericht op AI-assistenten in quarantaine plaatst."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T18:29:24Z"
+  }
+ },
+ {
+  "id": "db82c1c16b45",
+  "url": "https://www.security.nl/posting/966343/Inspectie%3A+politie+zet+digitaal+wijkagent+vaak+in+voor+fysieke+werkzaamheden?channel=rss",
+  "title": "Inspectie: politie zet digitaal wijkagent vaak in voor fysieke werkzaamheden",
+  "excerpt": "De politie zet digitaal wijkagenten vaak in voor fysieke werkzaamheden, zoals noodhulp en fysiek wijkwerk. Daarnaast verrichten ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-17T14:30:31Z",
+  "fetched": "2026-12-17T18:29:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 3,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A Dutch inspectorate reports police often deploy digital neighbourhood officers for physical tasks.",
+    "nl": "Een Nederlandse inspectie meldt dat de politie digitale wijkagenten vaak inzet voor fysieke werkzaamheden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T18:29:24Z"
+  }
+ },
+ {
+  "id": "b386514133bf",
+  "url": "https://therecord.media/google-ai-overview-ftc",
+  "title": "Google agrees to $1 billion fine for requiring AI search for children",
+  "excerpt": "Google will pay $1 billion and will no longer require schools to use a version of its search engine featuring artificial intelligence as part of a settlement with the Federal Trade Commission.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-17T14:30:00Z",
+  "fetched": "2026-12-17T18:29:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "regulation",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Google agreed to pay 1 billion dollars and stop requiring schools to use its AI search, under an FTC settlement.",
+    "nl": "Google stemde in met een betaling van 1 miljard dollar en stopt met het verplichten van scholen om zijn AI-zoekmachine te gebruiken, als onderdeel van een FTC-schikking."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T18:29:24Z"
+  }
+ },
+ {
+  "id": "20121af2d2fe",
+  "url": "https://therecord.media/belarus-silver-fox-china-malware",
+  "title": "Suspected Chinese hackers use Telegram to target organization in Belarus",
+  "excerpt": "Researchers say it appears that the China-linked, financially motivated group known as Silver Fox has expanded its footprint beyond Asia.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-17T14:28:00Z",
+  "fetched": "2026-12-17T18:29:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Researchers say the China-linked group Silver Fox used Telegram to target an organization in Belarus and expanded beyond Asia.",
+    "nl": "Onderzoekers stellen dat de aan China gelieerde groep Silver Fox via Telegram een organisatie in Belarus aanviel en actief is buiten Azie."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T18:29:24Z"
+  }
+ },
+ {
+  "id": "5bda35eb4d84",
+  "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+  "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+  "excerpt": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-17T14:27:54Z",
+  "fetched": "2026-12-17T18:29:02Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "SAP"
+   ],
+   "summary": {
+    "en": "Attackers are exploiting a maximum-severity SAP NetWeaver flaw that allows authentication bypass and user impersonation.",
+    "nl": "Aanvallers misbruiken een SAP NetWeaver-kwetsbaarheid met maximale ernst waarmee authenticatie kan worden omzeild en gebruikers kunnen worden nagebootst."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T18:29:24Z"
+  }
+ },
+ {
+  "id": "f585c5791cb6",
+  "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+  "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+  "excerpt": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key faster than existing attacks, which are themselves far out of reach. Ethereum's developers are",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-17T14:24:20Z",
+  "fetched": "2026-12-17T18:29:02Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 8,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A new AI-assisted algorithm for breaking elliptic curve cryptography was published but is judged impractical against real keys.",
+    "nl": "Een nieuw, deels door AI ontwikkeld algoritme om elliptische-curvecryptografie te breken is gepubliceerd, maar wordt onpraktisch geacht tegen echte sleutels."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T18:29:24Z"
+  }
+ },
+ {
+  "id": "83d6fe601a08",
+  "url": "https://therecord.media/italy-fashion-ransomware-cyberattacks",
+  "title": "Italian luxury fashion houses investigating suspected ransomware attacks",
+  "excerpt": "Italian luxury fashion houses Brunello Cucinelli and Loro Piana said they are investigating suspected cyberattacks after a ransomware group claimed to have stolen data from four major brands and demanded a combined $1.55 million ransom.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-17T14:15:00Z",
+  "fetched": "2026-12-17T18:29:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 8,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Italian luxury fashion houses are investigating suspected ransomware attacks after a group claimed to have stolen data from four brands.",
+    "nl": "Italiaanse luxe modehuizen onderzoeken vermoedelijke ransomware-aanvallen nadat een groep beweerde data van vier merken te hebben gestolen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T18:29:24Z"
+  }
+ },
+ {
+  "id": "27936b415160",
+  "url": "https://www.helpnetsecurity.com/2026/12/17/randreaper-uefi-wiper-israeli-firm/",
+  "title": "Iran-aligned hackers use destructive UEFI malware on Israeli firm with military ties",
+  "excerpt": "A suspected Iran-aligned threat actor tried to destroy computers at an Israeli construction and device manufacturing company with a Rust-based UEFI wiper, according to ESET. The malware, dubbed RandReaper, goes after UEFI, the firmware that boots a computer and hands control to the operating system. The group behind it, tracked as Rusty Boots, first came onto the researchers’ radar in mid-March 2026, when it hit the same organization with an earlier bootkit-style tool meant to … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-17T14:14:07Z",
+  "fetched": "2026-12-17T18:29:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 50,
+   "category": "threat",
+   "sectors": [
+    "manufacturing"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "According to ESET, an Iran-aligned group tried to destroy computers at an Israeli manufacturing firm using the RandReaper Rust-based UEFI wiper.",
+    "nl": "Volgens ESET probeerde een met Iran verbonden groep computers bij een Israelisch productiebedrijf te vernietigen met de Rust-gebaseerde UEFI-wiper RandReaper."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T18:29:24Z"
+  },
+  "title_nl": "Iran-gelieerde hackers zetten destructieve UEFI-malware in tegen Israëlisch bedrijf met militaire banden"
+ },
+ {
+  "id": "70f606a74f23",
+  "url": "https://www.helpnetsecurity.com/2026/12/17/rein-security-e2b-partnership-runtime-protection-ai-agents/",
+  "title": "Rein Security partners with E2B to bring runtime protection to sandboxed AI agents",
+  "excerpt": "Organizations are moving quickly to build sandboxed AI agents, and for the security teams asked to approve them, the appeal is clear. Running an agent inside its own isolated environment offers a level of control that few deployment models can match, which has made sandboxing one of the hottest trends in AI agent security. Approval at deployment, however, settles only part of the risk. The harder question is what that agent does once it is … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-17T14:00:05Z",
+  "fetched": "2026-12-17T18:29:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "Rein Security",
+    "E2B"
+   ],
+   "summary": {
+    "en": "Rein Security and E2B announced a partnership to offer runtime protection for sandboxed AI agents.",
+    "nl": "Rein Security en E2B kondigden een samenwerking aan om runtime-bescherming te bieden voor gesandboxte AI-agents."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T18:29:41Z"
+  }
+ },
+ {
+  "id": "7df030751b5e",
+  "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+  "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+  "excerpt": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October. Candiru is an Israeli company that sells",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-17T13:51:19Z",
+  "fetched": "2026-12-17T18:29:02Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [
+    "WeChat",
+    "Tencent",
+    "Candiru"
+   ],
+   "summary": {
+    "en": "Citizen Lab reported a zero-click WeChat for Android exploit linked to spyware maker Candiru, which Tencent fixed in October.",
+    "nl": "Citizen Lab meldde een zero-click exploit in WeChat voor Android, gekoppeld aan spywaremaker Candiru, die Tencent in oktober verhielp."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T18:29:41Z"
+  }
+ },
+ {
+  "id": "b1802da5f68c",
+  "url": "https://www.security.nl/posting/966327/%27Nederlandse+cybersecuritybedrijven+kunnen+toename+incidenten+nauwelijks+aan%27?channel=rss",
+  "title": "'Nederlandse cybersecuritybedrijven kunnen toename incidenten nauwelijks aan'",
+  "excerpt": "Nederlandse cybersecuritybedrijven kunnen de toename van het aantal beveiligingsincidenten bij bedrijven en organisaties ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-17T13:29:12Z",
+  "fetched": "2026-12-17T18:29:03Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Dutch cybersecurity companies reportedly struggle to keep up with the rising number of security incidents at organizations.",
+    "nl": "Nederlandse cybersecuritybedrijven zouden moeite hebben om gelijke tred te houden met het toenemende aantal beveiligingsincidenten bij organisaties."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T18:29:41Z"
+  }
+ },
+ {
+  "id": "275310601aa4",
+  "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+  "title": "TikTok fined $2 bilion in Europe over addictive design",
+  "excerpt": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-17T13:24:48Z",
+  "fetched": "2026-12-17T18:29:02Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "regulation",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The European Commission fined TikTok 1.91 billion euros for breaching the Digital Services Act through its addictive design.",
+    "nl": "De Europese Commissie heeft TikTok een boete van 1,91 miljard euro opgelegd wegens schending van de Digital Services Act door verslavend ontwerp."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T18:29:41Z"
+  }
+ },
+ {
   "id": "d9c2950ee9f8",
   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0587",
   "title": "NCSC-2026-0587 [1.00] [H/H] Kwetsbaarheid verholpen in Barracuda Email Security Gateway",
@@ -60,6 +750,37 @@
   }
  },
  {
+  "id": "f0b359787748",
+  "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+  "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+  "excerpt": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap,\" Reflectiz security researcher Or Sahar said. \"The loader opens a WebRTC data channel on UDP port 40000 and runs code it receives with eval.",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-17T12:57:41Z",
+  "fetched": "2026-12-17T18:29:02Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [
+    "jsDelivr",
+    "Lowe's"
+   ],
+   "summary": {
+    "en": "Attackers abused the jsDelivr CDN to deliver WebRTC-based payment card skimmer malware on eight websites.",
+    "nl": "Aanvallers misbruikten het jsDelivr-CDN om WebRTC-gebaseerde betaalkaartskimmers te verspreiden via acht websites."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T18:29:41Z"
+  }
+ },
+ {
   "id": "fa48a3af9364",
   "url": "https://www.security.nl/posting/966315/NCSC+maakt+Flash-reports+met+informatie+over+cyberdreigingen+openbaar?channel=rss",
   "title": "NCSC maakt Flash-reports met informatie over cyberdreigingen openbaar",
@@ -85,6 +806,34 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-17T13:13:46Z"
+  }
+ },
+ {
+  "id": "09daa46bdf04",
+  "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+  "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+  "excerpt": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities. On December 9, CISA added six vulnerabilities to its Known Exploited Vulnerabilities Catalog based on evidence of",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-17T12:40:00Z",
+  "fetched": "2026-12-17T18:29:02Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A vendor article offers predictions for cybersecurity in 2027, including AI-driven faster exploitation of software flaws.",
+    "nl": "Een vendorartikel geeft voorspellingen voor cybersecurity in 2027, waaronder snellere exploitatie van softwarekwetsbaarheden door AI."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T18:29:41Z"
   }
  },
  {
@@ -240,6 +989,37 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-17T13:13:46Z"
+  }
+ },
+ {
+  "id": "ec7ab52d85d4",
+  "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+  "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+  "excerpt": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of the Children's Online Privacy Protection Rule. The agency said Google violated privacy laws for children by enabling",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-17T11:30:39Z",
+  "fetched": "2026-12-17T18:29:02Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "regulation",
+   "sectors": [],
+   "vendors": [
+    "Google",
+    "Gemini"
+   ],
+   "summary": {
+    "en": "Google agreed to pay 1 billion dollars to the FTC over child privacy violations linked to Gemini under COPPA.",
+    "nl": "Google heeft ingestemd met een betaling van 1 miljard dollar aan de FTC wegens schendingen van de privacy van kinderen in verband met Gemini."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T18:29:41Z"
   }
  },
  {
@@ -1150,6 +1930,341 @@
    "model": "claude-haiku-5-5",
    "at": "2026-12-17T13:14:06Z"
   }
+ },
+ {
+  "id": "f08be1d1a5af",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+  "title": "ICSA-26-351-09: Tycon Systems TPDIN-SC48-20",
+  "excerpt": "Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code. Sectors: Communications, Energy, Water and Wastewater Systems.",
+  "source_id": "cisa-ics",
+  "source": "CISA ICS Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-12-17T06:00:00Z",
+  "fetched": "2026-12-17T18:29:03Z",
+  "cves": [
+   "CVE-2026-149932",
+   "CVE-2026-149933",
+   "CVE-2026-149934",
+   "CVE-2026-149935",
+   "CVE-2026-149936",
+   "CVE-2026-149937"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 70,
+   "category": "advisory",
+   "sectors": [
+    "energy",
+    "water"
+   ],
+   "vendors": [
+    "Tycon Systems"
+   ],
+   "summary": {
+    "en": "CISA advisory ICSA-26-351-09 reports Tycon Systems TPDIN-SC48-20 flaws allowing unauthorized relay operation, credential disclosure, denial of service and arbitrary code execution.",
+    "nl": "CISA-advisory ICSA-26-351-09 meldt kwetsbaarheden in Tycon Systems TPDIN-SC48-20 die onbevoegde relaisbediening, datalekken, denial of service en code-uitvoering mogelijk maken."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T18:29:41Z"
+  },
+  "title_nl": "ICSA-26-351-09: Tycon Systems TPDIN-SC48-20"
+ },
+ {
+  "id": "ef218cd07b32",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+  "title": "ICSA-26-351-08: Tozed Kangwei ZLT X300 5G CPE Router",
+  "excerpt": "Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. Sectors: Communications, Critical Manufacturing.",
+  "source_id": "cisa-ics",
+  "source": "CISA ICS Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-12-17T06:00:00Z",
+  "fetched": "2026-12-17T18:29:03Z",
+  "cves": [
+   "CVE-2026-147761"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 50,
+   "category": "advisory",
+   "sectors": [
+    "manufacturing"
+   ],
+   "vendors": [
+    "Tozed Kangwei"
+   ],
+   "summary": {
+    "en": "CISA advisory ICSA-26-351-08 describes a command injection flaw in the Tozed Kangwei ZLT X300 5G CPE router allowing code execution.",
+    "nl": "CISA-advisory ICSA-26-351-08 beschrijft een command injection-kwetsbaarheid in de Tozed Kangwei ZLT X300 5G CPE-router die code-uitvoering toestaat."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T18:29:41Z"
+  },
+  "title_nl": "ICSA-26-351-08: Tozed Kangwei ZLT X300 5G CPE Router"
+ },
+ {
+  "id": "9fbd77bf426c",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+  "title": "ICSA-26-351-07: Tenda Technology Co. HG15",
+  "excerpt": "Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service. Sectors: Communications, Information Technology.",
+  "source_id": "cisa-ics",
+  "source": "CISA ICS Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-12-17T06:00:00Z",
+  "fetched": "2026-12-17T18:29:03Z",
+  "cves": [
+   "CVE-2026-134905",
+   "CVE-2026-146410"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 35,
+   "category": "advisory",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [
+    "Tenda"
+   ],
+   "summary": {
+    "en": "CISA advisory ICSA-26-351-07 reports Tenda HG15 flaws giving full administrative access, firewall rule changes and an exposed root telnet service.",
+    "nl": "CISA-advisory ICSA-26-351-07 meldt Tenda HG15-kwetsbaarheden die volledige beheertoegang, wijzigingen in firewallregels en een blootgestelde root-telnetdienst mogelijk maken."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T18:29:41Z"
+  },
+  "title_nl": "ICSA-26-351-07: Tenda Technology Co. HG15"
+ },
+ {
+  "id": "fa7d24e45c66",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+  "title": "ICSA-26-351-06: Netis Systems MW5360",
+  "excerpt": "Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. Sectors: Commercial Facilities, Information Technology.",
+  "source_id": "cisa-ics",
+  "source": "CISA ICS Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-12-17T06:00:00Z",
+  "fetched": "2026-12-17T18:29:03Z",
+  "cves": [
+   "CVE-2026-144285"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 35,
+   "category": "advisory",
+   "sectors": [
+    "building"
+   ],
+   "vendors": [
+    "Netis Systems"
+   ],
+   "summary": {
+    "en": "CISA advisory ICSA-26-351-06 describes Netis MW5360 flaws allowing full device control, arbitrary command execution and network disruption.",
+    "nl": "CISA-advisory ICSA-26-351-06 beschrijft Netis MW5360-kwetsbaarheden die volledige controle over het apparaat, uitvoering van willekeurige commando's en netwerkverstoring mogelijk maken."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T18:29:41Z"
+  },
+  "title_nl": "ICSA-26-351-06: Netis Systems MW5360"
+ },
+ {
+  "id": "8c237fa63f52",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+  "title": "ICSA-26-351-05: Lantronix Inc. EDS5000",
+  "excerpt": "Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. Sectors: Communications, Critical Manufacturing, Information Technology.",
+  "source_id": "cisa-ics",
+  "source": "CISA ICS Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-12-17T06:00:00Z",
+  "fetched": "2026-12-17T18:29:03Z",
+  "cves": [
+   "CVE-2026-147700"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 60,
+   "category": "advisory",
+   "sectors": [
+    "manufacturing"
+   ],
+   "vendors": [
+    "Lantronix"
+   ],
+   "summary": {
+    "en": "CISA advisory ICSA-26-351-05 reports an unauthenticated attacker can make the root-privileged Lantronix EDS5000 service overwrite files with attacker content.",
+    "nl": "CISA-advisory ICSA-26-351-05 meldt dat een niet-geauthenticeerde aanvaller de Lantronix EDS5000-dienst met rootrechten bestanden kan laten overschrijven met eigen inhoud."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T18:29:41Z"
+  },
+  "title_nl": "ICSA-26-351-05: Lantronix Inc. EDS5000"
+ },
+ {
+  "id": "cffba404be12",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+  "title": "ICSA-26-351-04: LPD-MAX LPD-503",
+  "excerpt": "Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. Sectors: Critical Manufacturing, Chemical.",
+  "source_id": "cisa-ics",
+  "source": "CISA ICS Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-12-17T06:00:00Z",
+  "fetched": "2026-12-17T18:29:03Z",
+  "cves": [
+   "CVE-2026-123793"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 60,
+   "category": "advisory",
+   "sectors": [
+    "manufacturing",
+    "chemical"
+   ],
+   "vendors": [
+    "LPD-MAX"
+   ],
+   "summary": {
+    "en": "CISA advisory ICSA-26-351-04 reports an unauthenticated attacker can view and modify the network and Modbus configuration of the LPD-MAX LPD-503.",
+    "nl": "CISA-advisory ICSA-26-351-04 meldt dat een niet-geauthenticeerde aanvaller de netwerk- en Modbus-configuratie van de LPD-MAX LPD-503 kan inzien en wijzigen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T18:29:41Z"
+  },
+  "title_nl": "ICSA-26-351-04: LPD-MAX LPD-503"
+ },
+ {
+  "id": "7ca97178cde2",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+  "title": "ICSA-26-351-03: Inductive Automation Ignition",
+  "excerpt": "Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. Sectors: Critical Manufacturing, Energy, Information Technology.",
+  "source_id": "cisa-ics",
+  "source": "CISA ICS Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-12-17T06:00:00Z",
+  "fetched": "2026-12-17T18:29:03Z",
+  "cves": [
+   "CVE-2026-146833"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 70,
+   "category": "advisory",
+   "sectors": [
+    "manufacturing",
+    "energy"
+   ],
+   "vendors": [
+    "Inductive Automation"
+   ],
+   "summary": {
+    "en": "CISA advisory ICSA-26-351-03 reports that exploitation of an Inductive Automation Ignition flaw may allow modification of database records.",
+    "nl": "CISA-advisory ICSA-26-351-03 meldt dat misbruik van een kwetsbaarheid in Inductive Automation Ignition databaserecords kan laten wijzigen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T18:29:41Z"
+  },
+  "title_nl": "ICSA-26-351-03: Inductive Automation Ignition"
+ },
+ {
+  "id": "70bf33b664bc",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+  "title": "ICSA-26-351-02: DPS Telecom NetGuardian832-G5",
+  "excerpt": "Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. Sectors: Communications, Energy.",
+  "source_id": "cisa-ics",
+  "source": "CISA ICS Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-12-17T06:00:00Z",
+  "fetched": "2026-12-17T18:29:03Z",
+  "cves": [
+   "CVE-2026-134590",
+   "CVE-2026-134906",
+   "CVE-2026-134911",
+   "CVE-2026-140328",
+   "CVE-2026-140438",
+   "CVE-2026-140439",
+   "CVE-2026-141678",
+   "CVE-2026-144494",
+   "CVE-2026-144495",
+   "CVE-2026-146742",
+   "CVE-2026-146745",
+   "CVE-2026-146852"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 70,
+   "category": "advisory",
+   "sectors": [
+    "energy"
+   ],
+   "vendors": [
+    "DPS Telecom"
+   ],
+   "summary": {
+    "en": "CISA advisory ICSA-26-351-02 reports flaws in the DPS Telecom NetGuardian832-G5 that could allow an attacker to take full control of the device.",
+    "nl": "CISA-advisory ICSA-26-351-02 meldt kwetsbaarheden in de DPS Telecom NetGuardian832-G5 die een aanvaller volledige controle over het apparaat kunnen geven."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T18:29:41Z"
+  },
+  "title_nl": "ICSA-26-351-02: DPS Telecom NetGuardian832-G5"
+ },
+ {
+  "id": "0ca2ac1952c4",
+  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+  "title": "ICSA-26-351-01: Crebri Technologies ERP",
+  "excerpt": "Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts. Sectors: Critical Manufacturing.",
+  "source_id": "cisa-ics",
+  "source": "CISA ICS Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-12-17T06:00:00Z",
+  "fetched": "2026-12-17T18:29:03Z",
+  "cves": [
+   "CVE-2026-147536"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 50,
+   "category": "advisory",
+   "sectors": [
+    "manufacturing"
+   ],
+   "vendors": [
+    "Crebri Technologies"
+   ],
+   "summary": {
+    "en": "CISA advisory ICSA-26-351-01 reports an unauthenticated attacker could take over user accounts in the Crebri Technologies ERP product.",
+    "nl": "CISA-advisory ICSA-26-351-01 meldt dat een niet-geauthenticeerde aanvaller gebruikersaccounts in het ERP-product van Crebri Technologies kan overnemen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T18:29:41Z"
+  },
+  "title_nl": "ICSA-26-351-01: Crebri Technologies ERP"
  },
  {
   "id": "640e746f101f",
@@ -89051,35 +90166,5 @@
    "at": "2026-12-14T09:51:24Z"
   },
   "title_nl": "SSA-580366 V1.2 (laatste update: 2026-10-19): DLL-sideloading-kwetsbaarheid in Siemens Software Center"
- },
- {
-  "id": "103fb8daac92",
-  "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-siteguard-waf-flaw-to-run-commands-as-system-root/",
-  "title": "Hackers exploit SiteGuard WAF flaw to run commands as SYSTEM, root",
-  "excerpt": "Attackers are targeting an OS command injection vulnerability in SiteGuard Server Edition that lets them execute commands as root or SYSTEM on affected servers. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-18T14:23:16Z",
-  "fetched": "2026-10-18T14:38:05Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 25,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [
-    "SiteGuard"
-   ],
-   "summary": {
-    "en": "Attackers are exploiting an OS command injection flaw in SiteGuard Server Edition to run commands as root or SYSTEM on affected servers.",
-    "nl": "Aanvallers misbruiken een OS command injection-kwetsbaarheid in SiteGuard Server Edition om commando's als root of SYSTEM uit te voeren op getroffen servers."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-18T14:38:12Z"
-  }
  }
 ]
