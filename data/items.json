@@ -1,5 +1,145 @@
 [
  {
+  "id": "2c2075f9ba38",
+  "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+  "title": "Booking.com warns of third-party breach exposing ID verification data",
+  "excerpt": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-17T20:19:23Z",
+  "fetched": "2026-12-17T22:49:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Booking.com warned of a third-party identity verification provider breach that may have exposed ID document data.",
+    "nl": "Booking.com waarschuwde voor een datalek bij een externe aanbieder van identiteitsverificatie waarbij mogelijk ID-gegevens zijn blootgesteld."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T22:50:04Z"
+  }
+ },
+ {
+  "id": "abc6c2fe5d52",
+  "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+  "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+  "excerpt": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-17T19:48:21Z",
+  "fetched": "2026-12-17T22:49:58Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 35,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A critical Node.js 26 JSON.parse flaw allows unauthenticated crashes and possibly code execution; users are urged to upgrade to 26.15.1.",
+    "nl": "Een kritieke JSON.parse-kwetsbaarheid in Node.js 26 maakt crashes zonder authenticatie mogelijk en mogelijk code-uitvoering; gebruikers worden opgeroepen te upgraden naar 26.15.1."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T22:50:04Z"
+  }
+ },
+ {
+  "id": "06bbc34dee48",
+  "url": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
+  "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
+  "excerpt": "The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and testing rather than government surveillance.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-17T19:33:00Z",
+  "fetched": "2026-12-17T22:49:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Researchers say spyware maker Candiru developed a zero-click WeChat exploit, with server logs showing deployment against a few phone numbers.",
+    "nl": "Onderzoekers stellen dat spyware-maker Candiru een zero-click WeChat-exploit ontwikkelde; serverlogs tonen inzet tegen enkele telefoonnummers."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T22:50:04Z"
+  }
+ },
+ {
+  "id": "e04f402df38a",
+  "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+  "title": "Redis suffers security breach exposing customer database backups",
+  "excerpt": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-17T19:24:00Z",
+  "fetched": "2026-12-17T22:49:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Redis disclosed unauthorized access to its development and software release infrastructure, with customer database backups reportedly exposed.",
+    "nl": "Redis meldde ongeautoriseerde toegang tot zijn ontwikkel- en softwarereleaseomgeving, waarbij klantdatabasebackups mogelijk zijn blootgesteld."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T22:50:04Z"
+  }
+ },
+ {
+  "id": "dc804eb1f524",
+  "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+  "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+  "excerpt": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-17T18:55:47Z",
+  "fetched": "2026-12-17T22:49:58Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A weekly roundup of cyber stories covering account hijacking, bank hacks and critical flaws, without a specific OT focus.",
+    "nl": "Een wekelijks overzicht van cyberverhalen over accountovername, bankhacks en kritieke kwetsbaarheden, zonder specifieke OT-focus."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-17T22:50:04Z"
+  }
+ },
+ {
   "id": "1fb003b9e78f",
   "url": "https://therecord.media/canada-alberta-cyberattack-data",
   "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
