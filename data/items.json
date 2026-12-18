@@ -1,5 +1,155 @@
 [
  {
+  "id": "7fd24f8855e8",
+  "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+  "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+  "excerpt": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-18T20:12:09Z",
+  "fetched": "2026-12-18T20:37:53Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 78,
+   "category": "incident",
+   "sectors": [
+    "energy",
+    "oil_gas"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "Polish energy firms Orlen and Tauron were hit by cyberattacks that disrupted operations, including gas station sales, and may have compromised data.",
+    "nl": "De Poolse energiebedrijven Orlen en Tauron zijn getroffen door cyberaanvallen die de bedrijfsvoering verstoorden, inclusief de verkoop bij tankstations, en mogelijk gegevens hebben gecompromitteerd."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-18T20:38:01Z"
+  },
+  "title_nl": "Poolse energiereuzen getroffen door cyberaanvallen die verkoop bij tankstations verstoren"
+ },
+ {
+  "id": "483e3e2dca3a",
+  "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+  "title": "Side-channel attack could leak 1Password vault data to any site",
+  "excerpt": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-18T19:54:51Z",
+  "fetched": "2026-12-18T20:37:53Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "research",
+   "sectors": [],
+   "vendors": [
+    "1Password"
+   ],
+   "summary": {
+    "en": "A side-channel vulnerability in the default configuration of the 1Password browser extension could leak personal and credit card data to websites visited while the vault is unlocked.",
+    "nl": "Een side-channel kwetsbaarheid in de standaardconfiguratie van de 1Password browserextensie kan persoonlijke en creditcardgegevens lekken naar websites die worden bezocht terwijl de kluis is ontgrendeld."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-18T20:38:01Z"
+  }
+ },
+ {
+  "id": "842f889b3c36",
+  "url": "https://therecord.media/italy-social-media-ban-children",
+  "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
+  "excerpt": "Italy's proposed law for social media use by children sets the bar at 13 years or younger. It would join Turkey, Australia, Indonesia and Malaysia in enacting a ban.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-18T18:32:00Z",
+  "fetched": "2026-12-18T20:37:53Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "regulation",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Italy proposed a law setting a social media age limit of 13 for children, joining several countries that have enacted similar bans.",
+    "nl": "Italië heeft een wetsvoorstel ingediend dat een leeftijdsgrens van 13 jaar voor social media bij kinderen instelt, net als verschillende andere landen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-18T20:38:01Z"
+  }
+ },
+ {
+  "id": "3f7cfb7c7d37",
+  "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+  "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+  "excerpt": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory,\" Elastic Security Labs researchers Daniel Stepanic and Jia",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-18T17:45:31Z",
+  "fetched": "2026-12-18T20:37:53Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A new Rust-based backdoor called SUOMIRAT with worming capabilities is being deployed through ClickFix lures on compromised WordPress sites.",
+    "nl": "Een nieuwe op Rust gebaseerde backdoor genaamd SUOMIRAT met wormfunctionaliteit wordt verspreid via ClickFix-lokmiddelen op gecompromitteerde WordPress-sites."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-18T20:38:01Z"
+  }
+ },
+ {
+  "id": "76687b0fff96",
+  "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+  "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+  "excerpt": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CVE-2026-146888 (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-18T17:44:35Z",
+  "fetched": "2026-12-18T20:37:53Z",
+  "cves": [
+   "CVE-2026-146888"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 30,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Mitel"
+   ],
+   "summary": {
+    "en": "Mitel confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business, including critical RCE flaws such as CVE-2026-146888.",
+    "nl": "Mitel heeft bevestigd dat dreigactoren acht kwetsbaarheden in MiCollab en MiVoice Business misbruiken, waaronder kritieke RCE-lekken zoals CVE-2026-146888."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-18T20:38:01Z"
+  }
+ },
+ {
   "id": "0bda3e964ea5",
   "url": "https://www.security.nl/posting/966597/NCSC+ziet+toename+van+aantal+cyberincidenten+in+Nederland+door+AI-tools?channel=rss",
   "title": "NCSC ziet toename van aantal cyberincidenten in Nederland door AI-tools",
@@ -90677,272 +90827,6 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-10-20T00:23:57Z"
-  }
- },
- {
-  "id": "d781dbabb694",
-  "url": "https://therecord.media/whatsapp-denied-appeal-alleged-nso-group-violation-injunction",
-  "title": "Judge denies WhatsApp’s bid to hold spyware maker in contempt for allegedly targeting users",
-  "excerpt": "WhatsApp argued that NSO Group violated a 2025 injunction against using the messaging app to spread spyware. A federal judge said WhatsApp hurt its case by not revealing enough information.",
-  "source_id": "therecord",
-  "source": "The Record",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-19T19:49:00Z",
-  "fetched": "2026-10-19T21:06:33Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "regulation",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "A federal judge denied WhatsApp's bid to hold NSO Group in contempt over alleged spyware targeting of users.",
-    "nl": "Een federale rechter wees het verzoek van WhatsApp af om NSO Group wegens vermeend spyware-gebruik tegen gebruikers minachting van de rechter te laten vaststellen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-19T21:06:46Z"
-  }
- },
- {
-  "id": "dc9813bc2d42",
-  "url": "https://therecord.media/connectwise-suspends-cloud-backup-service-supply-chain-attack",
-  "title": "ConnectWise suspends Cloud Backup service after supply chain attack",
-  "excerpt": "ConnectWise initially said on Friday that it was investigating “attempts of unauthorized access associated with the ConnectWise Cloud Backup environment,” and confirmed such access on Saturday.",
-  "source_id": "therecord",
-  "source": "The Record",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-19T19:45:00Z",
-  "fetched": "2026-10-19T21:06:33Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [
-    "ConnectWise"
-   ],
-   "summary": {
-    "en": "ConnectWise suspended its Cloud Backup service after confirming unauthorized access in a supply chain attack.",
-    "nl": "ConnectWise heeft zijn Cloud Backup-dienst opgeschort nadat ongeautoriseerde toegang tot de omgeving was bevestigd in een supply chain-aanval."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-19T21:06:46Z"
-  }
- },
- {
-  "id": "2cd32ba26132",
-  "url": "https://www.bleepingcomputer.com/news/security/hackers-hijack-aomei-update-servers-to-secretly-spread-malware/",
-  "title": "Hackers hijack AOMEI update servers to secretly spread malware",
-  "excerpt": "Hackers reportedly compromised AOMEI's servers to distribute malware through a built-in promotional feature in its backup software, briefly tampering with configuration files before restoring them to their original state to hide the attacks.a [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-19T19:40:58Z",
-  "fetched": "2026-10-19T21:06:32Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [
-    "AOMEI"
-   ],
-   "summary": {
-    "en": "Hackers reportedly compromised AOMEI update servers to distribute malware via a promotional feature in its backup software.",
-    "nl": "Hackers hebben naar verluidt de updateservers van AOMEI gecompromitteerd om malware te verspreiden via een promotiefunctie in de backupsoftware."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-19T21:06:46Z"
-  }
- },
- {
-  "id": "eca1d10adf2c",
-  "url": "https://www.bleepingcomputer.com/news/security/bullhorn-takes-staffing-platform-offline-to-contain-cyberattack/",
-  "title": "Bullhorn takes staffing platform offline to contain cyberattack",
-  "excerpt": "Staffing software company Bullhorn has disabled access to its platform to contain a cyberattack that caused a system-wide outage. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-19T18:51:13Z",
-  "fetched": "2026-10-19T21:06:32Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [
-    "Bullhorn"
-   ],
-   "summary": {
-    "en": "Bullhorn took its staffing platform offline to contain a cyberattack that caused a system-wide outage.",
-    "nl": "Bullhorn heeft zijn platform voor uitzendbureaus offline gehaald om een cyberaanval met een systeembrede storing in te dammen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-19T21:06:46Z"
-  }
- },
- {
-  "id": "5a936d0dc13b",
-  "url": "https://therecord.media/serbia-spyware-pegasus-elections",
-  "title": "Two more Serbian opposition figures targeted with spyware, researchers say",
-  "excerpt": "A phone belonging to the rector of the University of Belgrade was discovered to have been infected with Pegasus spyware, the latest in a series of such discoveries in the lead-up to Serbia's national elections.",
-  "source_id": "therecord",
-  "source": "The Record",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-19T18:45:00Z",
-  "fetched": "2026-10-19T21:06:33Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "research",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Researchers found a phone of the University of Belgrade rector infected with Pegasus spyware, amid election-period targeting in Serbia.",
-    "nl": "Onderzoekers ontdekten dat de telefoon van de rector van de Universiteit van Belgrado is geïnfecteerd met Pegasus-spyware, in aanloop naar de verkiezingen in Servië."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-19T21:06:46Z"
-  }
- },
- {
-  "id": "143bfdf19e2b",
-  "url": "https://thehackernews.com/2026/10/hackers-exploit-plex2shell-flaws-to.html",
-  "title": "Hackers Exploit Plex2Shell Flaws to Install Crypto Miners and Linux Proxy Backdoor",
-  "excerpt": "Threat actors have begun to exploit a chain of vulnerabilities in Plex Media Server to deploy cryptocurrency miners and reverse proxy software, a day after a proof-of-concept (PoC) went public. According to a researcher who goes by the online alias boredhackerblog, the exploitation activity involves chaining four different vulnerabilities, collectively called Plex2Shell. The vulnerabilities",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-19T17:32:13Z",
-  "fetched": "2026-10-19T21:06:32Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "threat",
-   "sectors": [],
-   "vendors": [
-    "Plex"
-   ],
-   "summary": {
-    "en": "Threat actors are exploiting the Plex2Shell vulnerability chain in Plex Media Server to deploy crypto miners and a proxy backdoor.",
-    "nl": "Dreigingsactoren maken misbruik van de Plex2Shell-kwetsbaarheidsketen in Plex Media Server om cryptominers en een proxy-backdoor te installeren."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-19T21:06:46Z"
-  }
- },
- {
-  "id": "0c662ba832e0",
-  "url": "https://www.bleepingcomputer.com/news/security/opencode-hack-exposes-api-keys-amid-ai-distillation-attacks/",
-  "title": "OpenCode hack exposes API keys amid AI distillation attacks",
-  "excerpt": "The open-source AI coding project OpenCode has notified a small number of users that API keys they used with external providers were exposed in a security breach. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-19T17:27:15Z",
-  "fetched": "2026-10-19T21:06:32Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [
-    "OpenCode"
-   ],
-   "summary": {
-    "en": "The OpenCode AI coding project notified some users that API keys used with external providers were exposed in a breach.",
-    "nl": "Het open-source AI-codeerproject OpenCode heeft een aantal gebruikers gemeld dat API-sleutels zijn blootgesteld bij een datalek."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-19T21:06:46Z"
-  }
- },
- {
-  "id": "425846ce9398",
-  "url": "https://therecord.media/ahold-delhaize-cyberattack-grocery",
-  "title": "Ahold Delhaize confirms 'malicious actions' behind cyber outages affecting grocery brands",
-  "excerpt": "Ahold Delhaize, the Dutch multinational grocery retailer, said Monday that a cyberattack forced it to take systems offline across most of its U.S. and European brands, impacting shoppers on both sides of the Atlantic.",
-  "source_id": "therecord",
-  "source": "The Record",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-19T16:45:00Z",
-  "fetched": "2026-10-19T21:06:33Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 20,
-   "category": "incident",
-   "sectors": [
-    "food"
-   ],
-   "vendors": [],
-   "summary": {
-    "en": "Ahold Delhaize confirmed malicious actions caused a cyberattack that took systems offline across most of its US and European grocery brands.",
-    "nl": "Ahold Delhaize bevestigde dat kwaadwillige acties achter een cyberaanval zaten die systemen bij de meeste Amerikaanse en Europese supermarktmerken offline haalde."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-19T21:06:46Z"
-  }
- },
- {
-  "id": "4ad529ab6216",
-  "url": "https://thehackernews.com/2026/10/popular-wordpress-seo-plugin-rank-math.html",
-  "title": "Popular WordPress SEO Plugin Rank Math PRO Hijacked to Deliver Self-Restoring Backdoor",
-  "excerpt": "Copies of Rank Math PRO, the paid version of the Rank Math SEO plugin for WordPress, that were downloaded from rankmath.com or delivered as updates between 20:02 UTC on October 15 and 07:12 UTC on October 16 contained malware, Rank Math said in a security notice published on October 16. Any site that installed and activated one of those copies should be treated as compromised, and the",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-19T16:28:47Z",
-  "fetched": "2026-10-19T21:06:32Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [
-    "Rank Math"
-   ],
-   "summary": {
-    "en": "Copies of Rank Math PRO downloaded or updated in a short window contained malware, creating a self-restoring WordPress backdoor.",
-    "nl": "Kopieën van Rank Math PRO die in een kort tijdvenster werden gedownload of bijgewerkt bevatten malware, wat een zichzelf herstellende WordPress-backdoor vormt."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-19T21:06:46Z"
   }
  }
 ]
