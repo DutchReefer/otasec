@@ -90273,38 +90273,5 @@
    "model": "claude-haiku-5-5",
    "at": "2026-10-19T07:50:54Z"
   }
- },
- {
-  "id": "d1f6f4a1b7b4",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-580366.html",
-  "title": "SSA-580366 V1.2 (Last Update: 2026-10-19): DLL Sideloading Vulnerability in Siemens Software Center",
-  "excerpt": "The affected application loads dynamic-link libraries (DLLs) from an uncontrolled search path. This could allow an authenticated local attacker to place a specially crafted DLL in a directory that the application searches, leading to arbitrary code execution with the privileges of the affected application. Siemens has released a new version for Siemens Software Center and recommends to update to the latest version. Please refer to our blog post for additional information about current known active exploitation and how to detect it.",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-19T00:00:00Z",
-  "fetched": "2026-12-14T09:51:07Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 60,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Siemens"
-   ],
-   "summary": {
-    "en": "Siemens advisory SSA-580366 describes a DLL sideloading flaw in Siemens Software Center that lets local authenticated attackers run code; an update is available.",
-    "nl": "Siemens-advisory SSA-580366 beschrijft een DLL-sideloading-kwetsbaarheid in Siemens Software Center waarmee lokale geauthenticeerde aanvallers code kunnen uitvoeren; er is een update."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-12-14T09:51:24Z"
-  },
-  "title_nl": "SSA-580366 V1.2 (laatste update: 2026-10-19): DLL-sideloading-kwetsbaarheid in Siemens Software Center"
  }
 ]
