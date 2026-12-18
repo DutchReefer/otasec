@@ -1,0 +1,169 @@
+{
+ "date": "2026-12-18",
+ "published": "2026-12-18T09:42:12Z",
+ "model": "claude-sonnet-5-5",
+ "item_count": 8,
+ "i18n": {
+  "en": {
+   "title": "",
+   "intro": "A quiet day for advisories, but Poland's Orlen refinery is hit by a cyberattack and a Russian hacker is jailed for attacks on energy facilities. Research on aging OT vulnerabilities and new Iran-linked wiper malware round out the day."
+  },
+  "nl": {
+   "title": "",
+   "intro": "Een rustige dag qua advisories, maar de Poolse Orlen-raffinaderij is getroffen door een cyberaanval en een Russische hacker is veroordeeld voor aanvallen op energiefaciliteiten. Onderzoek naar verouderde OT-kwetsbaarheden en nieuwe Iraans geïnspireerde wiper-malware completeren het beeld."
+  }
+ },
+ "stories": [
+  {
+   "sources": [
+    {
+     "id": "1ed2567a2790",
+     "name": "Security Affairs ICS-SCADA",
+     "url": "https://securityaffairs.com/205799/security/polands-energy-sector-faces-another-cyberattack-one-year-after-dynowiper.html",
+     "title": "Poland’s Energy Sector Faces Another Cyberattack, One Year After DynoWiper",
+     "title_nl": "Energiesector Polen krijgt opnieuw cyberaanval, een jaar na DynoWiper"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Orlen's Płock refinery cut off from IT systems after cyberattack",
+     "summary": "Polish energy group Orlen was hit by a cyberattack on Thursday, forcing its Płock refinery to disconnect from IT systems. The company also halted gas trading on Poland's power exchange. The incident comes one year after the DynoWiper attack on Poland's energy sector, and Poland points East.",
+     "takeaway": "Check that your IT/OT segmentation and isolation procedures allow you to disconnect plants from corporate networks quickly without halting safe operations."
+    },
+    "nl": {
+     "heading": "Orlen-raffinaderij in Płock losgekoppeld van IT-systemen na cyberaanval",
+     "summary": "De Poolse energiegroep Orlen werd donderdag getroffen door een cyberaanval, waardoor de raffinaderij in Płock werd losgekoppeld van IT-systemen. Het bedrijf stopte ook de gashandel op de Poolse energiebeurs. De aanval komt een jaar na de DynoWiper-aanval op de Poolse energiesector, en Polen wijst naar het Oosten.",
+     "takeaway": "Controleer of je IT/OT-segmentatie en isolatieprocedures toelaten om fabrieken snel los te koppelen van het bedrijfsnetwerk zonder de veilige bedrijfsvoering te verstoren."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "bfad511bbafd",
+     "name": "The Record",
+     "url": "https://therecord.media/russian-hacker-artem-revenskii-sentenced",
+     "title": "Russian hacker jailed for attacks on U.S. and European energy facilities",
+     "title_nl": "Russische hacker veroordeeld tot gevangenisstraf voor aanvallen op energiefaciliteiten in de VS en Europa"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Russian hacker sentenced to 100 months for attacks on energy facilities",
+     "summary": "A Russian national was sentenced to 100 months in prison after pleading guilty to charges related to multiple cyberattacks on U.S. and European energy infrastructure and hotels.",
+     "takeaway": "Use the case as a prompt to review remote access exposure and monitoring at your energy and facility assets."
+    },
+    "nl": {
+     "heading": "Russische hacker krijgt 100 maanden cel voor aanvallen op energiefaciliteiten",
+     "summary": "Een Russische man is veroordeeld tot 100 maanden cel na een schuldbekentenis voor meerdere cyberaanvallen op Amerikaanse en Europese energie-infrastructuur en hotels.",
+     "takeaway": "Gebruik deze zaak als aanleiding om de blootstelling van remote toegang en de monitoring van je energie- en facilitaire assets te herzien."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "44188b915f88",
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/18/patch-ot-vulnerabilities/",
+     "title": "Old OT vulnerabilities can stay dangerous for years",
+     "title_nl": "Oude OT-kwetsbaarheden kunnen jarenlang gevaarlijk blijven"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Cyolo: old OT vulnerabilities stay dangerous for years",
+     "summary": "Cyolo analyzed three years of U.S. government data and found new flaws being exploited within days of disclosure, while others were flagged as exploited years after becoming public. Industrial companies are running out of time to patch OT equipment.",
+     "takeaway": "Revisit your OT patch and compensating-control backlog, including older known vulnerabilities, and prioritize those listed as exploited."
+    },
+    "nl": {
+     "heading": "Cyolo: oude OT-kwetsbaarheden blijven jarenlang gevaarlijk",
+     "summary": "Cyolo analyseerde drie jaar aan Amerikaanse overheidsdata en zag dat nieuwe kwetsbaarheden binnen dagen na bekendmaking worden misbruikt, terwijl andere pas jaren na publicatie als uitgebuit werden aangemerkt. Industriële bedrijven komen tijd tekort om OT-apparatuur te patchen.",
+     "takeaway": "Loop je OT-patchachterstand en compenserende maatregelen na, inclusief oudere bekende kwetsbaarheden, en geef voorrang aan kwetsbaarheden waarvan misbruik bekend is."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "27936b415160",
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/17/randreaper-uefi-wiper-israeli-firm/",
+     "title": "Iran-aligned hackers use destructive UEFI malware on Israeli firm with military ties",
+     "title_nl": "Iran-gelieerde hackers zetten destructieve UEFI-malware in tegen Israëlisch bedrijf met militaire banden"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Iran-aligned actor uses RandReaper UEFI wiper against Israeli manufacturer",
+     "summary": "ESET reports that a suspected Iran-aligned actor, tracked as Rusty Boots, tried to destroy computers at an Israeli construction and device manufacturing company with a Rust-based UEFI wiper dubbed RandReaper. The company has military ties.",
+     "takeaway": "Make sure firmware-level recovery, offline backups and known-good images exist for engineering and operator workstations."
+    },
+    "nl": {
+     "heading": "Iraans geïnspireerde actor zet RandReaper UEFI-wiper in tegen Israëlische fabrikant",
+     "summary": "ESET meldt dat een vermoedelijk Iraans geïnspireerde actor, gevolgd als Rusty Boots, probeerde computers te vernietigen bij een Israëlisch bouw- en apparatenfabrikant met een op Rust gebaseerde UEFI-wiper, RandReaper genaamd. Het bedrijf heeft banden met het leger.",
+     "takeaway": "Zorg dat herstel op firmwareniveau, offline back-ups en bekende goede images beschikbaar zijn voor engineering- en operatorwerkstations."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "947e4203a989",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/reports/canada-identifies-ai-enabled-cyber-operations-foreign-technology-dependence-state-backed-attacks-as-national-security-risks/",
+     "title": "Canada identifies AI-enabled cyber operations, foreign technology dependence, state-backed attacks as national security risks",
+     "title_nl": "Canada ziet AI-gestuurde cyberoperaties, afhankelijkheid van buitenlandse technologie en statelijke aanvallen als risico's voor de nationale veiligheid"
+    },
+    {
+     "id": "90561aa51853",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/nist/nist-proposes-security-overlays-using-sp-800-53-controls-to-address-cybersecurity-risks-across-super-intelligence-systems/",
+     "title": "NIST proposes security overlays using SP 800-53 controls to address cybersecurity risks across super intelligence systems",
+     "title_nl": "NIST stelt beveiligingsoverlays voor op basis van SP 800-53-maatregelen om cyberbeveiligingsrisico's in super-intelligentiesystemen aan te pakken"
+    },
+    {
+     "id": "e25e4b88cd6a",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/news/black-kite-expands-post-quantum-readiness-capabilities-with-new-susceptibility-index-and-assessment-framework/",
+     "title": "Black Kite expands post-quantum readiness capabilities with new susceptibility index and assessment framework",
+     "title_nl": "Black Kite breidt post-quantum gereedheidsmogelijkheden uit met nieuwe kwetsbaarheidsindex en beoordelingskader"
+    },
+    {
+     "id": "28b3616ef749",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/news/innovakt-joins-isasecure-to-support-industrial-organizations-in-implementing-isa-iec-62443-standards/",
+     "title": "InnovAKT joins ISASecure to support industrial organizations in implementing ISA/IEC 62443 standards",
+     "title_nl": "InnovAKT treedt toe tot ISASecure om industriële organisaties te ondersteunen bij de implementatie van ISA/IEC 62443-normen"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Policy, standards and industry news",
+     "summary": "The Canadian Centre for Cyber Security names AI-enabled cyber operations, foreign technology dependence and state-backed attacks as growing national security risks. NIST released initial public drafts of security overlays based on SP 800-53 for AI systems, Black Kite expanded its post-quantum readiness capabilities, and InnovAKT joined ISASecure to support ISA/IEC 62443 implementation.",
+     "takeaway": "Consider whether these developments affect your supplier requirements, for example IEC 62443 certification expectations."
+    },
+    "nl": {
+     "heading": "Beleid, standaarden en branchenieuws",
+     "summary": "Het Canadese Centre for Cyber Security noemt AI-gestuurde cyberoperaties, afhankelijkheid van buitenlandse technologie en door staten gesteunde aanvallen groeiende nationale veiligheidsrisico's. NIST publiceerde eerste conceptversies van security overlays op basis van SP 800-53 voor AI-systemen, Black Kite breidde zijn post-quantum-readinessmogelijkheden uit en InnovAKT sloot zich aan bij ISASecure ter ondersteuning van ISA/IEC 62443.",
+     "takeaway": "Beoordeel of deze ontwikkelingen je leveranciersvereisten raken, bijvoorbeeld de verwachtingen rond IEC 62443-certificering."
+    }
+   }
+  }
+ ]
+}
