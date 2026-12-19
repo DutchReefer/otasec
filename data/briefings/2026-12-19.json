@@ -1,0 +1,264 @@
+{
+ "date": "2026-12-19",
+ "published": "2026-12-19T06:18:26Z",
+ "model": "claude-sonnet-5-5",
+ "item_count": 21,
+ "i18n": {
+  "en": {
+   "title": "",
+   "intro": "Polish energy companies Orlen and Tauron dominate the day with new cyberattack reports, while Censys confirms TURNTAG attacks on exposed PLCs. A VMware flaw is now exploited by ransomware gangs and CISA published a batch of nine ICS advisories."
+  },
+  "nl": {
+   "title": "",
+   "intro": "Poolse energiebedrijven Orlen en Tauron voeren vandaag de boventoon met nieuwe meldingen van cyberaanvallen, en Censys bevestigt TURNTAG-aanvallen op blootgestelde PLC's. Daarnaast wordt een VMware-kwetsbaarheid door ransomwaregroepen misbruikt en publiceerde CISA negen ICS-advisories."
+  }
+ },
+ "stories": [
+  {
+   "sources": [
+    {
+     "id": "cd999295a3b5",
+     "name": "The Record",
+     "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+     "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+     "title_nl": "Poolse energiebedrijven melden cyberaanvallen, waarschuwen voor storingen en mogelijke datadiefstal"
+    },
+    {
+     "id": "7fd24f8855e8",
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+     "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+     "title_nl": "Poolse energiereuzen getroffen door cyberaanvallen die verkoop bij tankstations verstoren"
+    }
+   ],
+   "source_count": 2,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Update: Tauron also hit as Orlen attack disrupts gas station sales",
+     "summary": "Following the earlier Orlen report, new coverage says the Polish energy supplier Tauron is investigating a data breach. Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive attack that disrupted gas station sales. Both companies warn of service disruptions and possible data compromise.",
+     "takeaway": "Energy and fuel-sector operators should check IT/OT segmentation and fallback procedures for retail and billing systems, and review exposure through suppliers in the Polish energy chain."
+    },
+    "nl": {
+     "heading": "Update: ook Tauron getroffen, aanval op Orlen verstoort tankstationverkoop",
+     "summary": "Na de eerdere melding over Orlen meldt nieuwe berichtgeving dat de Poolse energieleverancier Tauron een datalek onderzoekt. Orlen, dat duizenden tankstations in Europa exploiteert, meldde een ingrijpende aanval die de verkoop bij tankstations verstoorde. Beide bedrijven waarschuwen voor verstoringen van de dienstverlening en mogelijke datacompromittering.",
+     "takeaway": "Operators in de energie- en brandstofsector doen er goed aan de IT/OT-segmentatie en noodprocedures voor retail- en factuursystemen te controleren en de blootstelling via leveranciers in de Poolse energieketen te beoordelen."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "c7114f2e524c",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/industrial-cyber-attacks/censys-validates-turntag-attacks-against-industrial-plcs-traces-exposed-rockwell-controller-targets-across-countries/",
+     "title": "Censys validates TURNTAG attacks against industrial PLCs, traces exposed Rockwell controller targets across countries",
+     "title_nl": "Censys bevestigt TURNTAG-aanvallen op industriële PLC's en traceert blootgestelde Rockwell-controllers over landen heen"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Censys validates TURNTAG attacks on internet-exposed PLCs",
+     "summary": "Censys validated the TURNTAG malware campaign targeting internet-connected industrial control systems used in water and wastewater. It traced exposed Rockwell controller targets across multiple countries.",
+     "takeaway": "Verify that no PLCs or controllers are reachable from the internet, especially in water facilities, and remove or protect any exposed devices."
+    },
+    "nl": {
+     "heading": "Censys bevestigt TURNTAG-aanvallen op internetgekoppelde PLC's",
+     "summary": "Censys heeft de TURNTAG-malwarecampagne gevalideerd die zich richt op internetgekoppelde industriële besturingssystemen in water en afvalwater. Het bedrijf bracht blootgestelde Rockwell-controllers in meerdere landen in kaart.",
+     "takeaway": "Controleer dat geen PLC's of controllers vanaf internet bereikbaar zijn, zeker bij watervoorzieningen, en verwijder of beveilig blootgestelde apparaten."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "b445249d8d7a",
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+     "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+     "title_nl": "CISA: ransomwaregroepen misbruiken nu VMware-authenticatiebypass-kwetsbaarheid"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Ransomware gangs exploit VMware Tools authentication bypass",
+     "summary": "CISA warned that ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw. The warning is relevant across sectors.",
+     "takeaway": "Identify virtualized systems in IT and OT environments that run VMware Tools, apply the vendor fix and monitor for signs of compromise."
+    },
+    "nl": {
+     "heading": "Ransomwaregroepen misbruiken authenticatiebypass in VMware Tools",
+     "summary": "CISA waarschuwt dat ransomwaregroepen actief een authenticatiebypass in VMware Tools misbruiken. De waarschuwing geldt voor alle sectoren.",
+     "takeaway": "Breng virtuele systemen met VMware Tools in IT- en OT-omgevingen in kaart, pas de fix van de leverancier toe en monitor op tekenen van compromittering."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "f08be1d1a5af",
+     "name": "CISA ICS Advisories",
+     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+     "title": "ICSA-26-351-09: Tycon Systems TPDIN-SC48-20",
+     "title_nl": "ICSA-26-351-09: Tycon Systems TPDIN-SC48-20"
+    },
+    {
+     "id": "7ca97178cde2",
+     "name": "CISA ICS Advisories",
+     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+     "title": "ICSA-26-351-03: Inductive Automation Ignition",
+     "title_nl": "ICSA-26-351-03: Inductive Automation Ignition"
+    },
+    {
+     "id": "70bf33b664bc",
+     "name": "CISA ICS Advisories",
+     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+     "title": "ICSA-26-351-02: DPS Telecom NetGuardian832-G5",
+     "title_nl": "ICSA-26-351-02: DPS Telecom NetGuardian832-G5"
+    },
+    {
+     "id": "8c237fa63f52",
+     "name": "CISA ICS Advisories",
+     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+     "title": "ICSA-26-351-05: Lantronix Inc. EDS5000",
+     "title_nl": "ICSA-26-351-05: Lantronix Inc. EDS5000"
+    },
+    {
+     "id": "cffba404be12",
+     "name": "CISA ICS Advisories",
+     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+     "title": "ICSA-26-351-04: LPD-MAX LPD-503",
+     "title_nl": "ICSA-26-351-04: LPD-MAX LPD-503"
+    },
+    {
+     "id": "ef218cd07b32",
+     "name": "CISA ICS Advisories",
+     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+     "title": "ICSA-26-351-08: Tozed Kangwei ZLT X300 5G CPE Router",
+     "title_nl": "ICSA-26-351-08: Tozed Kangwei ZLT X300 5G CPE Router"
+    },
+    {
+     "id": "0ca2ac1952c4",
+     "name": "CISA ICS Advisories",
+     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+     "title": "ICSA-26-351-01: Crebri Technologies ERP",
+     "title_nl": "ICSA-26-351-01: Crebri Technologies ERP"
+    },
+    {
+     "id": "9fbd77bf426c",
+     "name": "CISA ICS Advisories",
+     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+     "title": "ICSA-26-351-07: Tenda Technology Co. HG15",
+     "title_nl": "ICSA-26-351-07: Tenda Technology Co. HG15"
+    },
+    {
+     "id": "fa7d24e45c66",
+     "name": "CISA ICS Advisories",
+     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+     "title": "ICSA-26-351-06: Netis Systems MW5360",
+     "title_nl": "ICSA-26-351-06: Netis Systems MW5360"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [
+    "CVE-2026-123793",
+    "CVE-2026-134590",
+    "CVE-2026-134905",
+    "CVE-2026-134906",
+    "CVE-2026-134911",
+    "CVE-2026-140328",
+    "CVE-2026-140438",
+    "CVE-2026-140439",
+    "CVE-2026-141678",
+    "CVE-2026-144285",
+    "CVE-2026-144494",
+    "CVE-2026-144495",
+    "CVE-2026-146410",
+    "CVE-2026-146742",
+    "CVE-2026-146745",
+    "CVE-2026-146833",
+    "CVE-2026-146852",
+    "CVE-2026-147536",
+    "CVE-2026-147700",
+    "CVE-2026-147761",
+    "CVE-2026-149932",
+    "CVE-2026-149933",
+    "CVE-2026-149934",
+    "CVE-2026-149935",
+    "CVE-2026-149936",
+    "CVE-2026-149937"
+   ],
+   "i18n": {
+    "en": {
+     "heading": "Other advisories: nine CISA ICS advisories",
+     "summary": "CISA published advisories ICSA-26-351-01 to -09 covering Crebri ERP, DPS Telecom NetGuardian832-G5, Inductive Automation Ignition, LPD-MAX LPD-503, Lantronix EDS5000, Netis MW5360, Tenda HG15, Tozed Kangwei ZLT X300 and Tycon Systems TPDIN-SC48-20. Impacts range from device takeover and arbitrary code execution to credential disclosure and modification of Modbus configuration. The items do not mention active exploitation.",
+     "takeaway": "Check your asset inventory against these products and prioritize patches or mitigations for devices in energy, water and manufacturing environments."
+    },
+    "nl": {
+     "heading": "Overige advisories: negen CISA ICS-advisories",
+     "summary": "CISA publiceerde advisories ICSA-26-351-01 tot en met -09 over Crebri ERP, DPS Telecom NetGuardian832-G5, Inductive Automation Ignition, LPD-MAX LPD-503, Lantronix EDS5000, Netis MW5360, Tenda HG15, Tozed Kangwei ZLT X300 en Tycon Systems TPDIN-SC48-20. De gevolgen variëren van overname van apparaten en uitvoering van willekeurige code tot lekken van inloggegevens en wijziging van de Modbus-configuratie. Actief misbruik wordt in de items niet genoemd.",
+     "takeaway": "Vergelijk uw assetinventaris met deze producten en geef voorrang aan patches of mitigaties voor apparaten in energie-, water- en productieomgevingen."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "fd0b8d92ef4e",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/reports/enisa-warns-of-firewall-vulnerabilities-as-european-market-expands-amid-ai-adoption-and-regulatory-pressures/",
+     "title": "ENISA warns of firewall vulnerabilities as European market expands amid AI adoption and regulatory pressures",
+     "title_nl": "ENISA waarschuwt voor firewallkwetsbaarheden terwijl de Europese markt groeit door AI-adoptie en regeldruk"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "ENISA warns of growing firewall vulnerabilities",
+     "summary": "ENISA identified growing security risks affecting firewall products and warned of sophisticated exploitation. The analysis links this to the expanding European market, AI adoption and regulatory pressure.",
+     "takeaway": "Review patch status and management-interface exposure of perimeter firewalls protecting OT networks."
+    },
+    "nl": {
+     "heading": "ENISA waarschuwt voor toenemende kwetsbaarheden in firewalls",
+     "summary": "ENISA signaleert groeiende beveiligingsrisico's bij firewallproducten en waarschuwt voor geavanceerd misbruik. De analyse koppelt dit aan de groeiende Europese markt, de opkomst van AI en regeldruk.",
+     "takeaway": "Controleer de patchstatus en de bereikbaarheid van beheerinterfaces van perimeter-firewalls die OT-netwerken beschermen."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "ec5d66ee8e01",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/threats-attacks/global-cyber-agencies-urge-cautious-adoption-of-agentic-ai-services-warn-of-privilege-and-supply-chain-risks/",
+     "title": "Global cyber agencies urge cautious adoption of agentic AI services, warn of privilege and supply chain risks",
+     "title_nl": "Wereldwijde cyberautoriteiten roepen op tot voorzichtige inzet van agentic AI-diensten, waarschuwen voor risico's op privileges en supply chain"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Cyber agencies urge cautious adoption of agentic AI",
+     "summary": "Five international cybersecurity agencies updated joint best-practice guidance on AI agents. It warns of privilege and supply chain risks.",
+     "takeaway": "Before connecting AI agents to engineering or operational tooling, define strict privilege limits and review supplier dependencies."
+    },
+    "nl": {
+     "heading": "Cyberautoriteiten pleiten voor voorzichtige inzet van agentic AI",
+     "summary": "Vijf internationale cyberautoriteiten hebben gezamenlijke richtlijnen voor AI-agents bijgewerkt. Zij waarschuwen voor risico's rond bevoegdheden en toeleveringsketens.",
+     "takeaway": "Leg voordat AI-agents worden gekoppeld aan engineering- of operationele tooling strikte bevoegdheidsgrenzen vast en toets de afhankelijkheid van leveranciers."
+    }
+   }
+  }
+ ]
+}
