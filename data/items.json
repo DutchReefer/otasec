@@ -1,5 +1,63 @@
 [
  {
+  "id": "588c001b9638",
+  "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+  "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+  "excerpt": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-18T22:41:27Z",
+  "fetched": "2026-12-19T00:33:12Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [
+    "healthcare"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "Quest Diagnostics has confirmed that a data breach disclosed in October exposed personal and medical information of about 2.45 million individuals.",
+    "nl": "Quest Diagnostics heeft bevestigd dat een datalek, in oktober gemeld, persoonlijke en medische gegevens van ongeveer 2,45 miljoen personen heeft blootgesteld."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-19T00:33:17Z"
+  }
+ },
+ {
+  "id": "89e02b3d7736",
+  "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+  "title": "FreshBooks takes accounting platform offline after security threat",
+  "excerpt": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-18T21:11:31Z",
+  "fetched": "2026-12-19T00:33:12Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "FreshBooks took its cloud accounting platform offline after detecting a security threat, leaving customers without account access for over 24 hours.",
+    "nl": "FreshBooks heeft zijn cloudboekhoudplatform offline gehaald na het detecteren van een beveiligingsdreiging, waardoor klanten meer dan 24 uur geen toegang tot hun accounts hadden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-19T00:33:17Z"
+  }
+ },
+ {
   "id": "7fd24f8855e8",
   "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
@@ -90771,62 +90829,6 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-10-20T06:04:54Z"
-  }
- },
- {
-  "id": "2f726d9ddfc8",
-  "url": "https://www.bleepingcomputer.com/news/security/nikkei-discloses-third-data-breach-in-a-month-18m-records-exposed/",
-  "title": "Nikkei discloses third data breach in a month, 1.8M records exposed",
-  "excerpt": "Nikkei Inc. disclosed a new data breach, the third in about a month, that exposed 1.83 million personal information records. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-19T21:49:48Z",
-  "fetched": "2026-10-20T00:23:50Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Nikkei disclosed a third data breach in about a month, exposing 1.83 million personal information records.",
-    "nl": "Nikkei heeft een derde datalek in ongeveer een maand gemeld, waarbij 1,83 miljoen persoonsgegevens zijn blootgesteld."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-20T00:23:57Z"
-  }
- },
- {
-  "id": "2bb06bcc8635",
-  "url": "https://www.bleepingcomputer.com/news/security/wordpress-seo-plugin-rank-math-compromised-to-backdoor-websites/",
-  "title": "WordPress SEO plugin Rank Math compromised to backdoor websites",
-  "excerpt": "Some downloads of the Rank Math PRO WordPress plugin from the vendor's official website carried malware that planted hidden backdoors in a supply-chain attack last week. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-19T21:24:51Z",
-  "fetched": "2026-10-20T00:23:50Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 12,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Some downloads of the Rank Math PRO WordPress plugin from the vendor's website contained malware that planted backdoors in a supply-chain attack.",
-    "nl": "Sommige downloads van de Rank Math PRO WordPress-plugin van de website van de leverancier bevatten malware die backdoors plaatste in een supply-chainaanval."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-20T00:23:57Z"
   }
  }
 ]
