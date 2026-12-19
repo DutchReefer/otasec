@@ -1,5 +1,127 @@
 [
  {
+  "id": "ed4606eb55e6",
+  "url": "https://securityaffairs.com/205977/cyber-crime/russian-hacker-sentenced-to-100-months-for-attacks-on-us-and-european-energy-infrastructure.html",
+  "title": "Russian hacker sentenced to 100 months for attacks on US and European energy infrastructure",
+  "excerpt": "US jails Russian hacker for 100 months over Sector16 attacks on energy infrastructure and a hotel booking fraud scheme. A US federal court has sentenced Russian national Artem Vladimirovich Revenskii (31) also known as “Digit” and “Digits,” to 100 months in prison for working with a Russian government-sponsored hacking group to target energy infrastructure, including […]",
+  "source_id": "securityaffairs-ics",
+  "source": "Security Affairs ICS-SCADA",
+  "lang": "en",
+  "kind": "news",
+  "focus": "ot",
+  "published": "2026-12-19T16:39:18Z",
+  "fetched": "2026-12-19T17:41:47Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 55,
+   "category": "incident",
+   "sectors": [
+    "energy",
+    "cross_sector"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "A US court sentenced Russian national Artem Revenskii to 100 months in prison for working with a state-sponsored hacking group targeting energy infrastructure, including Sector16 attacks.",
+    "nl": "Een Amerikaanse rechtbank veroordeelde de Russische staatsburger Artem Revenskii tot 100 maanden gevangenisstraf voor zijn werk voor een door de Russische staat gesteunde hackersgroep die energie-infrastructuur aanviel, waaronder Sector16-aanvallen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-19T17:41:54Z"
+  },
+  "title_nl": "Russische hacker veroordeeld tot 100 maanden cel voor aanvallen op energie-infrastructuur in de VS en Europa"
+ },
+ {
+  "id": "76627a7979ad",
+  "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+  "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+  "excerpt": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-19T15:26:32Z",
+  "fetched": "2026-12-19T17:41:47Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 25,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Threat actors post fake bug fixes in GitHub issues of AI coding tool repositories to trick users into running a PowerShell command that installs malware.",
+    "nl": "Dreigactoren plaatsen valse bugfixes in GitHub-issues van AI-codeertoolrepositories om gebruikers te verleiden een PowerShell-commando uit te voeren dat malware installeert."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-19T17:41:54Z"
+  }
+ },
+ {
+  "id": "0d306d1f55e0",
+  "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+  "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+  "excerpt": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-19T15:17:34Z",
+  "fetched": "2026-12-19T17:41:47Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Konami disclosed a breach of its Konami Style online store where hackers accessed account data dating back to 2003, affecting up to 2.24 million accounts.",
+    "nl": "Konami meldde een datalek bij zijn online winkel Konami Style, waarbij hackers accountgegevens uit 2003 en later inzagen, mogelijk tot 2,24 miljoen accounts."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-19T17:41:54Z"
+  }
+ },
+ {
+  "id": "e21482f6ad30",
+  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0594",
+  "title": "NCSC-2026-0594 [1.00] [H/H] Kwetsbaarheden verholpen in Mitel MiCollab",
+  "excerpt": "Mitel heeft meerdere kwetsbaarheden verholpen in Mitel MiCollab, specifiek in de componenten: NuPoint Unified Messaging; Audio; Web; Video Conferencing (AWV) en de MiCollab Client Service Van de vijftien kwetsbaarheden in Mitel MiCollab hebben CVE-2026-155120 en CVE-2026-155121 de hoogste CVSS 3.1-score van 10.0. Via beide kwetsbaarheden kan een aanvaller zonder authenticatie of gebruikersinteractie op afstand willekeurige commando’s uitvoeren in de voicemailcomponent NuPoint. In de conferentiedienst is dit ook mogelijk via CVE-2026-146888 als de aanvaller de identificatiecode van een actieve…",
+  "source_id": "ncsc-nl",
+  "source": "NCSC-NL Advisories",
+  "lang": "nl",
+  "kind": "advisory",
+  "focus": "broad",
+  "published": "2026-12-19T14:56:24Z",
+  "fetched": "2026-12-19T17:41:49Z",
+  "cves": [
+   "CVE-2026-155120",
+   "CVE-2026-155121",
+   "CVE-2026-146888"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 45,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Mitel"
+   ],
+   "summary": {
+    "en": "Mitel fixed multiple vulnerabilities in MiCollab, including CVE-2026-155120 and CVE-2026-155121 with CVSS 10.0, allowing unauthenticated remote command execution.",
+    "nl": "Mitel heeft meerdere kwetsbaarheden in MiCollab verholpen, waaronder CVE-2026-155120 en CVE-2026-155121 met CVSS 10.0, die onverifieerde externe commando-uitvoering mogelijk maken."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-19T17:41:54Z"
+  }
+ },
+ {
   "id": "a325a7c33da2",
   "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
@@ -88653,622 +88775,6 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-10-20T20:39:09Z"
-  }
- },
- {
-  "id": "1b377ec74e5f",
-  "url": "https://therecord.media/nigerian-given-8-year-sentenc-tax-hacks",
-  "title": "Nigerian national given 8-year sentence for tax business hacks",
-  "excerpt": "A Nigerian national who worked with a group to hack tax prep businesses and conduct millions of dollars in fraud using customer data was sentenced this week.",
-  "source_id": "therecord",
-  "source": "The Record",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-20T17:14:00Z",
-  "fetched": "2026-10-20T20:38:51Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "A Nigerian national received an eight-year sentence for hacking tax preparation businesses and committing multimillion-dollar fraud.",
-    "nl": "Een Nigeriaan is veroordeeld tot acht jaar gevangenisstraf voor het hacken van belastingadviesbedrijven en fraude van miljoenen dollars."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-20T20:39:09Z"
-  }
- },
- {
-  "id": "1530955429aa",
-  "url": "https://thehackernews.com/2026/10/eight-emudhra-ca-keys-compromised.html",
-  "title": "Eight eMudhra CA Keys Compromised, Triggering Emergency Fixes Across Browsers and Software",
-  "excerpt": "The private keys of eight eMudhra intermediate certificate authority (CA) certificates are compromised, Mozilla and Google's Chrome Root Program confirms on October 20. An intermediate CA signs the certificates that websites present, so anyone holding one of these keys could issue a certificate for any website that a browser would accept. A researcher reported the",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-20T17:09:53Z",
-  "fetched": "2026-10-20T20:38:50Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 15,
-   "category": "advisory",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Mozilla and Chrome root programs confirm eight eMudhra intermediate certificate authority private keys are compromised, prompting emergency fixes.",
-    "nl": "Mozilla en het Chrome Root Program bevestigen dat de privésleutels van acht tussenliggende eMudhra-certificaatautoriteiten zijn gecompromitteerd, waardoor noodfixes volgen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-20T20:39:09Z"
-  }
- },
- {
-  "id": "a34c85e4448c",
-  "url": "https://events.teams.microsoft.com/event/f3f03428-9d28-44d4-a36c-d9405f7e7055@1882327f-52a5-4874-9800-88013a71ab03?source=copyLinkLegacyShareEventDialog",
-  "title": "Microsoft Virtual Events Powered by Teams",
-  "excerpt": "Microsoft Virtual Events Powered by Teams",
-  "source_id": "x",
-  "source": "events.teams.microsoft.com",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-20T17:05:12Z",
-  "fetched": "2026-10-20T20:38:55Z",
-  "cves": [],
-  "x_mentions": 1,
-  "x_handles": [
-   "DigitalWaterAI"
-  ],
-  "cls": {
-   "relevant": false,
-   "score": 0,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Microsoft announces a virtual events page powered by Teams.",
-    "nl": "Microsoft kondigt een pagina voor virtuele evenementen aan, aangedreven door Teams."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-20T20:39:09Z"
-  }
- },
- {
-  "id": "85d76ae5c09f",
-  "url": "https://www.helpnetsecurity.com/2026/10/20/google-chrome-enhanced-protection-updates/",
-  "title": "Chrome flags malicious commands that scammers pass off as fixes",
-  "excerpt": "Google is updating Chrome’s Enhanced Protection mode to detect scam websites and warn users when a page tricks them into copying a malicious command. The company introduced Enhanced Protection for Chrome’s Safe Browsing feature in 2020 to address online scams and social engineering. Google says further updates have made its users ten times safer from phishing, social engineering, notification abuse, and other scams compared with those using Standard Protection. The figure is based on a … More →",
-  "source_id": "helpnetsecurity",
-  "source": "Help Net Security",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-20T17:00:47Z",
-  "fetched": "2026-10-20T17:12:37Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Google is updating Chrome's Enhanced Protection mode to detect scam sites and warn users about tricks that get them to copy malicious commands.",
-    "nl": "Google past de Enhanced Protection-modus van Chrome aan om scamsites te detecteren en gebruikers te waarschuwen voor kwaadaardige commando's."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-20T17:13:00Z"
-  }
- },
- {
-  "id": "53ddecf9f5b1",
-  "url": "https://thehackernews.com/2026/10/critical-fortisiem-flaw-gets-public.html",
-  "title": "Critical FortiSIEM Flaw Gets Public Exploit PoC for Unauthenticated Remote Code Execution",
-  "excerpt": "Cybersecurity researchers have released a proof-of-concept (PoC) exploit for a recently patched critical security flaw impacting Fortinet FortiSIEM that could result in arbitrary code execution. The vulnerability, tracked as CVE-2026-106173 (CVSS score: 9.4), is a critical path traversal flaw that could allow an unauthenticated attacker to execute unauthorized code or commands via specially",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-20T15:38:52Z",
-  "fetched": "2026-10-20T17:12:36Z",
-  "cves": [
-   "CVE-2026-106173"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 40,
-   "category": "advisory",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Researchers released a proof-of-concept exploit for CVE-2026-106173, a critical unauthenticated path traversal flaw in Fortinet FortiSIEM.",
-    "nl": "Onderzoekers hebben een proof-of-concept exploit vrijgegeven voor CVE-2026-106173, een kritieke onverifieerde path traversal-kwetsbaarheid in Fortinet FortiSIEM."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-20T17:13:00Z"
-  }
- },
- {
-  "id": "0d304799e621",
-  "url": "https://thehackernews.com/2026/10/qilin-and-inc-ransomware-groups-exploit.html",
-  "title": "Qilin and INC Ransomware Groups Exploit Palo Alto Networks Flaw to Bypass MFA",
-  "excerpt": "Palo Alto Networks has disclosed that it's continuing to observe exploitation of a now-patched security flaw impacting PAN-OS and Prisma Access by ransomware actors. The activity relates to CVE-2026-0257 (CVSS score: 7.8), an authentication bypass flaw that could be exploited by bad actors to set up unauthorized VPN connections. It was patched by Palo Alto Networks in May 2026 and was",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-20T15:32:27Z",
-  "fetched": "2026-10-20T17:12:36Z",
-  "cves": [
-   "CVE-2026-0257"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 45,
-   "category": "threat",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Ransomware groups Qilin and INC are exploiting the patched CVE-2026-0257 authentication bypass in PAN-OS and Prisma Access to set up unauthorized VPN connections.",
-    "nl": "Ransomwaregroepen Qilin en INC misbruiken de gepatchte authenticatiebypass CVE-2026-0257 in PAN-OS en Prisma Access om ongeautoriseerde VPN-verbindingen op te zetten."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-20T17:13:00Z"
-  }
- },
- {
-  "id": "21d8da0f897f",
-  "url": "https://www.helpnetsecurity.com/2026/10/20/aomei-backupper-compromised-supply-chain/",
-  "title": "AOMEI Backupper servers hijacked for minutes at a time to push backdoor",
-  "excerpt": "An unknown number of AOMEI Backupper users had their computers infected with a backdoor through an unusually stealthy supply chain attack, security researchers discovered. Between April and July 2026, attackers repeatedly altered configuration files on AOMEI’s own servers for just five to ten minutes at a time, then restored the originals. The tampered files belong to the software’s update and promotional pop-up mechanism, which periodically fetches instructions from AOMEI’s servers. The activity was observed on … More →",
-  "source_id": "helpnetsecurity",
-  "source": "Help Net Security",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-20T15:14:30Z",
-  "fetched": "2026-10-20T17:12:37Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 30,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Attackers altered AOMEI Backupper update configuration files on company servers for minutes at a time, infecting users with a backdoor.",
-    "nl": "Aanvallers wijzigden minuten lang configuratiebestanden op AOMEI-servers, waardoor gebruikers van AOMEI Backupper met een backdoor werden geinfecteerd."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-20T17:13:00Z"
-  }
- },
- {
-  "id": "db90da467e3e",
-  "url": "https://www.security.nl/posting/958341/Honderden+gehackte+Tor-exitnodes+onderschepten+SSH-+en+mailverkeer?channel=rss",
-  "title": "Honderden gehackte Tor-exitnodes onderschepten SSH- en mailverkeer",
-  "excerpt": "Begin deze maand hebben ruim driehonderd gehackte en malafide Tor-exitnodes een gecoördineerde campagne uitgevoerd om ...",
-  "source_id": "securitynl",
-  "source": "Security.NL",
-  "lang": "nl",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-20T14:56:41Z",
-  "fetched": "2026-10-20T17:12:38Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 15,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Hundreds of compromised malicious Tor exit nodes conducted a coordinated campaign intercepting SSH and email traffic.",
-    "nl": "Honderden gecompromitteerde kwaadaardige Tor-exitnodes voerden een gecoordineerde campagne uit die SSH- en mailverkeer onderschepte."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-20T17:13:00Z"
-  }
- },
- {
-  "id": "4cce5b0679d6",
-  "url": "https://therecord.media/eu-cyber-law-wont-force-fixes-for-fridges-in-french-attack",
-  "title": "EU cyber law won’t force fixes for fridge controllers hit in French attack",
-  "excerpt": "The EU’s Cyber Resilience Act that took effect last month only requires companies to fix vulnerabilities and issue free updates during a product's support period, which manufacturers define.",
-  "source_id": "therecord",
-  "source": "The Record",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-20T14:55:00Z",
-  "fetched": "2026-10-20T17:12:37Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 60,
-   "category": "regulation",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [],
-   "summary": {
-    "en": "The EU Cyber Resilience Act only requires fixes and free updates during manufacturer-defined support periods, which may not cover fridge controllers hit in a French attack.",
-    "nl": "De EU Cyber Resilience Act verplicht fabrikanten alleen tot fixes en gratis updates binnen door hen bepaalde supportperiodes, wat mogelijk niet geldt voor koelingscontrollers getroffen bij een Franse aanval."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-20T17:13:00Z"
-  },
-  "title_nl": "EU-cyberwet dwingt geen oplossingen af voor koelingscontrollers getroffen door Franse aanval"
- },
- {
-  "id": "6a247ada56f4",
-  "url": "https://industrialcyber.co/features/upstream-oil-and-gas-securing-operations-across-distance-remoteness-and-harsh-environments/",
-  "title": "Upstream oil and gas: Securing operations across distance, remoteness and harsh environments",
-  "excerpt": "Upstream oil and gas production is often determined by distance, with wellheads, gathering systems and offshore platforms relying...",
-  "source_id": "industrialcyber",
-  "source": "Industrial Cyber",
-  "lang": "en",
-  "kind": "news",
-  "focus": "ot",
-  "published": "2026-10-20T14:23:31Z",
-  "fetched": "2026-10-20T17:12:38Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 50,
-   "category": "guidance",
-   "sectors": [
-    "oil_gas"
-   ],
-   "vendors": [],
-   "summary": {
-    "en": "The article discusses securing upstream oil and gas operations such as wellheads, gathering systems and offshore platforms across remote and harsh environments.",
-    "nl": "Het artikel behandelt het beveiligen van upstream olie- en gasactiviteiten, zoals wellheads, gathering systems en offshore platforms in afgelegen en zware omgevingen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-20T17:13:00Z"
-  },
-  "title_nl": "Upstream olie en gas: beveiliging van operaties over afstanden, op afgelegen locaties en in zware omgevingen"
- },
- {
-  "id": "3a30d30260b3",
-  "url": "https://www.bleepingcomputer.com/news/security/dhs-bans-deepseek-products-across-us-federal-civilian-agencies/",
-  "title": "DHS bans DeepSeek products across US federal civilian agencies",
-  "excerpt": "The U.S. Department of Homeland Security (DHS) is ordering federal civilian agencies to stop using DeepSeek products and remove them from government systems. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-20T14:19:05Z",
-  "fetched": "2026-10-20T17:12:37Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 20,
-   "category": "regulation",
-   "sectors": [
-    "government"
-   ],
-   "vendors": [],
-   "summary": {
-    "en": "The US Department of Homeland Security orders federal civilian agencies to stop using DeepSeek products and remove them from government systems.",
-    "nl": "Het Amerikaanse ministerie van Homeland Security gelast federale civiele instanties te stoppen met DeepSeek-producten en deze uit overheidssystemen te verwijderen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-20T17:13:00Z"
-  }
- },
- {
-  "id": "89f9963a560e",
-  "url": "https://www.helpnetsecurity.com/2026/10/20/ncomplete-security-patches-broken-fixes-rise/",
-  "title": "Incomplete security patches show hackers where to look next",
-  "excerpt": "Security patches are turning into roadmaps for attackers, with a growing share of fixes later found incomplete or open to bypass. Oren Yomtov, a security researcher at Terra Security, began tracking broken fixes after the team kept running into them in its own work over the past year. “A fix would ship, a bypass would be found, and another fix would go out. Worried this was sample bias, we looked at every published CVE record … More →",
-  "source_id": "helpnetsecurity",
-  "source": "Help Net Security",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-20T14:13:04Z",
-  "fetched": "2026-10-20T17:12:37Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 20,
-   "category": "research",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Research finds a growing share of security patches are incomplete or bypassable, giving attackers clues on where to look next.",
-    "nl": "Onderzoek toont aan dat een groeiend deel van de beveiligingspatches onvolledig is of te omzeilen valt, waardoor aanvallers aanwijzingen krijgen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-20T17:13:00Z"
-  }
- },
- {
-  "id": "314dad77bf51",
-  "url": "https://therecord.media/aomei-yet-to-notify-customers-hijack-software",
-  "title": "AOMEI yet to notify customers after hackers hijacked its software updates",
-  "excerpt": "In an email, the Hong Kong-registered company confirmed to Recorded Future News that hackers repeatedly altered configuration files on its update servers between April and July, redirecting the software to download malware for minutes at a time.",
-  "source_id": "therecord",
-  "source": "The Record",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-20T14:11:00Z",
-  "fetched": "2026-10-20T17:12:37Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 30,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "AOMEI confirmed hackers repeatedly altered configuration files on its update servers, redirecting software to download malware, and has not yet notified customers.",
-    "nl": "AOMEI bevestigde dat hackers configuratiebestanden op haar updateservers herhaaldelijk wijzigden en heeft klanten nog niet geinformeerd."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-20T17:13:00Z"
-  }
- },
- {
-  "id": "0dfa738d1635",
-  "url": "https://thehackernews.com/2026/10/hackers-use-autonomous-ai-agents-to.html",
-  "title": "Hackers Use Autonomous AI Agents to Breach Company Websites, Target Over 1,200 Sites",
-  "excerpt": "A Chinese-speaking criminal pointed autonomous AI agents at company websites and let them break in with almost no help, and a security researcher watched it happen because the operators left their control panels open on the internet. The agents tried more than 1,200 sites and reached websites belonging to more than 100 companies, including farm-equipment maker Deere, appliance company",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-20T14:07:17Z",
-  "fetched": "2026-10-20T17:12:36Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 25,
-   "category": "threat",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "A criminal used autonomous AI agents that breached over 1,200 company websites, including those of more than 100 companies such as Deere.",
-    "nl": "Een criminele actor zette autonome AI-agenten in die meer dan 1.200 bedrijfswebsites aanvielen, waaronder die van meer dan 100 bedrijven zoals Deere."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-20T17:13:00Z"
-  }
- },
- {
-  "id": "ba5b9e5d876d",
-  "url": "https://therecord.media/anti-putin-messages-disrupt-russian-education-platform",
-  "title": "Anti-Putin messages disrupt nationwide school assessments in Russia",
-  "excerpt": "A pro-Ukraine group that says it operates within Russia took responsibility for anti-Putin messages appearing on an education assessment platform. Authorities said they had restored systems.",
-  "source_id": "therecord",
-  "source": "The Record",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-20T14:05:00Z",
-  "fetched": "2026-10-20T17:12:37Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "incident",
-   "sectors": [
-    "government"
-   ],
-   "vendors": [],
-   "summary": {
-    "en": "A pro-Ukraine group claimed anti-Putin messages appeared on a Russian nationwide education assessment platform, which authorities say they restored.",
-    "nl": "Een pro-Oekraiense groep eiste verantwoordelijkheid op voor anti-Putin-berichten op een Russisch nationaal onderwijsplatform, dat volgens autoriteiten is hersteld."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-20T17:13:00Z"
-  }
- },
- {
-  "id": "54d908135fac",
-  "url": "https://www.bleepingcomputer.com/news/security/cjis-v61-compliance-5-practical-priorities-for-agencies/",
-  "title": "CJIS v6.1 Compliance: 5 Practical Priorities for Agencies",
-  "excerpt": "CJIS v6.1 requires agencies to maintain strong authentication, account security, and audit controls while demonstrating ongoing compliance. Specops outlines five practical priorities covering MFA, account management, passwords, logging, and audit readiness. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-20T13:51:00Z",
-  "fetched": "2026-10-20T17:12:37Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "guidance",
-   "sectors": [
-    "government"
-   ],
-   "vendors": [],
-   "summary": {
-    "en": "Specops outlines five practical priorities for agencies to meet CJIS v6.1 requirements covering MFA, account management, passwords, logging and audit readiness.",
-    "nl": "Specops beschrijft vijf praktische prioriteiten voor instanties om aan CJIS v6.1 te voldoen, waaronder MFA, accountbeheer, wachtwoorden, logging en audit."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-20T17:13:00Z"
-  }
- },
- {
-  "id": "720fecb59bd9",
-  "url": "https://industrialcyber.co/cisa/cisa-nsa-nist-urge-safeguards-continuous-monitoring-incident-reporting-for-autonomous-super-intelligence-systems/",
-  "title": "CISA, NSA, NIST urge safeguards, continuous monitoring, incident reporting for autonomous super intelligence systems",
-  "excerpt": "Three federal agencies, the National Institute of Standards and Technology, the National Security Agency and the Cybersecurity and...",
-  "source_id": "industrialcyber",
-  "source": "Industrial Cyber",
-  "lang": "en",
-  "kind": "news",
-  "focus": "ot",
-  "published": "2026-10-20T13:46:00Z",
-  "fetched": "2026-10-20T17:12:38Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 30,
-   "category": "guidance",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [],
-   "summary": {
-    "en": "CISA, NSA, NIST and NCSC urge safeguards, continuous monitoring and incident reporting for autonomous superintelligence AI systems.",
-    "nl": "CISA, NSA, NIST en NCSC roepen op tot waarborgen, continue monitoring en incidentmelding voor autonome superintelligente AI-systemen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-20T17:13:00Z"
-  },
-  "title_nl": "CISA, NSA en NIST roepen op tot waarborgen, continue monitoring en incidentmelding voor autonome superintelligentiesystemen"
- },
- {
-  "id": "502a4fe18b50",
-  "url": "https://www.security.nl/posting/958330/Mozilla+meldt+incident+met+private+keys+certificaatautoriteit+eMudhra?channel=rss",
-  "title": "Mozilla meldt incident met private keys certificaatautoriteit eMudhra",
-  "excerpt": "Mozilla waarschuwt internetgebruikers voor een beveiligingsincident bij de Indiase certificaatautoriteit eMudhra, waarbij de ...",
-  "source_id": "securitynl",
-  "source": "Security.NL",
-  "lang": "nl",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-20T13:29:59Z",
-  "fetched": "2026-10-20T17:12:38Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 35,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [
-    "eMudhra"
-   ],
-   "summary": {
-    "en": "Mozilla warns users about a security incident at Indian certificate authority eMudhra involving private keys.",
-    "nl": "Mozilla waarschuwt gebruikers voor een beveiligingsincident bij de Indiase certificaatautoriteit eMudhra waarbij private keys betrokken zijn."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-20T17:13:00Z"
-  }
- },
- {
-  "id": "0105ae0d8911",
-  "url": "https://www.helpnetsecurity.com/2026/10/20/abstract-links-automated-response-actions-directly-to-siem-detection-rules/",
-  "title": "Abstract links automated response actions directly to SIEM detection rules",
-  "excerpt": "Abstract has announced new AI SOC capabilities in its agentic SIEM: investigation, hunt, and triage powered by a combination of Abstract’s own trained and tuned models and frontier foundation models, and SOAR response capabilities with actions assigned directly to detection rules. The capabilities are built into the platform that already collects, routes, and detects on security data in stream. Security teams are facing agentic attacks that move at machine speed while their own tooling spreads … More →",
-  "source_id": "helpnetsecurity",
-  "source": "Help Net Security",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-20T13:26:09Z",
-  "fetched": "2026-10-20T17:12:37Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [
-    "Abstract"
-   ],
-   "summary": {
-    "en": "Abstract announced AI SOC capabilities in its agentic SIEM, including automated response actions linked to detection rules.",
-    "nl": "Abstract kondigde AI-SOC-mogelijkheden aan in zijn agentische SIEM, inclusief geautomatiseerde responsacties gekoppeld aan detectieregels."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-20T17:13:00Z"
-  }
- },
- {
-  "id": "6bab3e2b1e64",
-  "url": "https://www.bleepingcomputer.com/news/security/hacker-gets-8-years-for-stealing-33-million-from-taxpayers/",
-  "title": "Hacker gets 8 years for stealing $3.3 million from taxpayers",
-  "excerpt": "A Nigerian national was sentenced to eight years in prison for his involvement in a series of spearphishing attacks targeting US tax preparation businesses since 2019. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-20T13:18:36Z",
-  "fetched": "2026-10-20T17:12:37Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "A Nigerian national was sentenced to eight years in prison for spearphishing attacks against US tax preparation businesses that stole $3.3 million.",
-    "nl": "Een Nigeriaanse staatsburger is veroordeeld tot acht jaar cel voor spearphishing-aanvallen op Amerikaanse belastingkantoren waarbij 3,3 miljoen dollar is gestolen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-20T17:13:00Z"
-  }
- },
- {
-  "id": "b28d85dacb50",
-  "url": "https://www.helpnetsecurity.com/2026/10/20/threatmodeler-nexusai/",
-  "title": "ThreatModeler NexusAI tracks architectural changes and proposes security updates",
-  "excerpt": "ThreatModeler has announced the launch of NexusAI, its new AI-powered threat modeling partner within the ThreatModeler Nexus platform. NexusAI helps enterprises automate more of the work involved in creating, analyzing, and maintaining threat models, enabling security teams to scale their impact without scaling manual effort. As AI accelerates application development, security teams face growing pressure to assess more applications, respond to architectural changes, and manage risk without slowing innovation. NexusAI addresses this challenge by taking … More →",
-  "source_id": "helpnetsecurity",
-  "source": "Help Net Security",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-20T13:17:56Z",
-  "fetched": "2026-10-20T17:12:37Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [
-    "ThreatModeler"
-   ],
-   "summary": {
-    "en": "ThreatModeler launched NexusAI, an AI-powered threat modeling tool that automates creating and maintaining threat models.",
-    "nl": "ThreatModeler lanceerde NexusAI, een AI-tool voor threat modeling die het opstellen en onderhouden van threat models automatiseert."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-20T17:13:00Z"
   }
  }
 ]
