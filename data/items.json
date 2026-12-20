@@ -88538,35 +88538,5 @@
    "model": "claude-haiku-5-5",
    "at": "2026-10-21T04:54:10Z"
   }
- },
- {
-  "id": "df4a699587e3",
-  "url": "https://www.bleepingcomputer.com/news/security/mozilla-google-apple-block-compromised-emudhra-ca-certificates/",
-  "title": "Mozilla, Google, Apple block compromised eMudhra CA certificates",
-  "excerpt": "Certificate authority eMudhra revoked eight compromised intermediate certificates after researchers found their private keys were so weak that anyone could recover them almost instantly and use them to forge trusted certificates for legitimate websites. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-21T00:46:42Z",
-  "fetched": "2026-10-21T04:54:02Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 20,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [
-    "eMudhra"
-   ],
-   "summary": {
-    "en": "eMudhra revoked eight compromised intermediate CA certificates after weak private keys allowed anyone to recover them and forge trusted certificates.",
-    "nl": "eMudhra heeft acht gecompromitteerde tussenliggende CA-certificaten ingetrokken nadat zwakke privésleutels het mogelijk maakten ze te herstellen en vertrouwde certificaten te vervalsen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-21T04:54:10Z"
-  }
  }
 ]
