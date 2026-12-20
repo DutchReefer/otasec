@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-20",
+ "published": "2026-12-20T06:26:06Z",
+ "model": "claude-sonnet-5-5",
+ "item_count": 3,
+ "i18n": {
+  "en": {
+   "title": "",
+   "intro": "A quiet day with two items: new detail on the sentencing of a Russian cybercriminal who funded attacks on energy control systems, and a healthcare provider disclosing three incidents."
+  },
+  "nl": {
+   "title": "",
+   "intro": "Een rustige dag met twee onderwerpen: nieuwe details over de veroordeling van een Russische cybercrimineel die aanvallen op besturingssystemen in de energiesector financierde, en een zorgaanbieder die drie incidenten meldt."
+  }
+ },
+ "stories": [
+  {
+   "sources": [
+    {
+     "id": "9e22b5ea472f",
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/18/russian-cybercriminal-scada-attacks/",
+     "title": "Russian cybercriminal who funded SCADA attacks on oil and gas sites gets 100 months behind bars",
+     "title_nl": "Russische cybercrimineel die SCADA-aanvallen op olie- en gasbedrijven financierde, krijgt 100 maanden celstraf"
+    },
+    {
+     "id": "ed4606eb55e6",
+     "name": "Security Affairs ICS-SCADA",
+     "url": "https://securityaffairs.com/205977/cyber-crime/russian-hacker-sentenced-to-100-months-for-attacks-on-us-and-european-energy-infrastructure.html",
+     "title": "Russian hacker sentenced to 100 months for attacks on US and European energy infrastructure",
+     "title_nl": "Russische hacker veroordeeld tot 100 maanden cel voor aanvallen op energie-infrastructuur in de VS en Europa"
+    }
+   ],
+   "source_count": 2,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Update: Revenskii sentencing details show funding of state-backed attacks on oil and gas control systems",
+     "summary": "New reporting adds that Artem Revenskii (\"Digit\") paid a state-backed hacking group to break into the control systems of oil and gas facilities, then tried to sell one of its attacks to buyers that included the Russian government. He has been in US custody since November 2025. Security Affairs links the case to Sector16 attacks on US and European energy infrastructure and a separate hotel booking fraud scheme.",
+     "takeaway": "Treat criminal funding and brokering of ICS intrusions as a real threat: review remote access paths and monitoring for your oil, gas and energy control systems."
+    },
+    "nl": {
+     "heading": "Update: details over veroordeling Revenskii tonen financiering van door een staat gesteunde aanvallen op besturingssystemen in olie en gas",
+     "summary": "Nieuwe berichtgeving voegt toe dat Artem Revenskii (\"Digit\") een door de staat gesteunde hackersgroep betaalde om in te breken op de besturingssystemen van olie- en gasinstallaties, en vervolgens probeerde een van de aanvallen te verkopen aan kopers, onder wie de Russische overheid. Hij zit sinds november 2025 in Amerikaanse hechtenis. Security Affairs koppelt de zaak aan Sector16-aanvallen op Amerikaanse en Europese energie-infrastructuur en aan een aparte fraude met hotelboekingen.",
+     "takeaway": "Zie criminele financiering en handel in ICS-inbraken als een reële dreiging: controleer externe toegangspaden en monitoring van uw besturingssystemen in olie, gas en energie."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "6d207f70b437",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/medical/radnet-finds-three-cybersecurity-incidents-affecting-deephealth-and-erad-systems-cites-rise-in-ai-driven-intrusion-attempts/",
+     "title": "RadNet finds three cybersecurity incidents affecting DeepHealth and eRAD systems, cites rise in AI-driven intrusion attempts",
+     "title_nl": "RadNet meldt drie cyberbeveiligingsincidenten bij DeepHealth- en eRAD-systemen en wijst op toename van AI-gedreven inbraakpogingen"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "RadNet discloses three incidents affecting DeepHealth and eRAD systems",
+     "summary": "RadNet Inc., a US provider of outpatient diagnostic imaging services, disclosed three cybersecurity incidents affecting its wholly owned DeepHealth and eRAD systems. The company cites a rise in AI-driven intrusion attempts.",
+     "takeaway": "If you run or depend on connected medical imaging systems, review segmentation and supplier incident notification arrangements."
+    },
+    "nl": {
+     "heading": "RadNet meldt drie incidenten bij DeepHealth- en eRAD-systemen",
+     "summary": "RadNet Inc., een Amerikaanse aanbieder van poliklinische diagnostische beeldvorming, meldde drie cyberincidenten bij de eigen DeepHealth- en eRAD-systemen. Het bedrijf noemt een toename van AI-gestuurde inbraakpogingen.",
+     "takeaway": "Gebruikt of is uw organisatie afhankelijk van gekoppelde medische beeldvormingssystemen, controleer dan de segmentatie en de afspraken met leveranciers over incidentmeldingen."
+    }
+   }
+  }
+ ]
+}
