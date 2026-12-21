@@ -1,5 +1,413 @@
 [
  {
+  "id": "06d4a6ab84df",
+  "url": "https://www.security.nl/posting/966791/Eurostar+meldt+datalek+met+persoonsgegevens+van+reizigers?channel=rss",
+  "title": "Eurostar meldt datalek met persoonsgegevens van reizigers",
+  "excerpt": "Hogesnelheidstreindienst Eurostar is getroffen door een datalek, waarbij criminelen toegang hebben gekregen tot ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-21T08:49:34Z",
+  "fetched": "2026-12-21T08:59:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 8,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Eurostar reports a data breach in which criminals gained access to passenger personal data.",
+    "nl": "Eurostar meldt dat criminelen toegang kregen tot persoonsgegevens van reizigers bij een datalek."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-21T08:59:57Z"
+  }
+ },
+ {
+  "id": "53b3608410f5",
+  "url": "https://www.security.nl/posting/966788/Voip-platform+Mitel+MiCollab+waarschuwt+voor+misbruik+van+kritieke+lekken?channel=rss",
+  "title": "Voip-platform Mitel MiCollab waarschuwt voor misbruik van kritieke lekken",
+  "excerpt": "Voip-platform Mitel MiCollab waarschuwt klanten dat aanvallers actief misbruik maken van kritieke kwetsbaarheden in het product ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-21T08:29:25Z",
+  "fetched": "2026-12-21T08:59:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 18,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Mitel"
+   ],
+   "summary": {
+    "en": "Mitel warns customers that attackers are actively exploiting critical vulnerabilities in its MiCollab VoIP platform.",
+    "nl": "Mitel waarschuwt klanten dat aanvallers actief misbruik maken van kritieke kwetsbaarheden in het VoIP-platform MiCollab."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-21T08:59:57Z"
+  }
+ },
+ {
+  "id": "7d42eeba546c",
+  "url": "https://www.helpnetsecurity.com/2026/12/21/native-instruments-data-breach/",
+  "title": "Native Instruments discloses customer data breach caused by an unrevoked credential",
+  "excerpt": "Native Instruments is emailing customers who may be affected by a data breach involving their account information, the music technology company disclosed. The Berlin-based firm is behind music production and DJ tools such as Kontakt, Maschine and Traktor. “On 1 December 2026, Native Instruments identified that a technical access credential belonging to a related party had been used to copy a limited set of customer account information from our systems without authority. The credential had … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-21T08:28:26Z",
+  "fetched": "2026-12-21T08:59:42Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [
+    "Native Instruments"
+   ],
+   "summary": {
+    "en": "Native Instruments discloses a customer data breach caused by an unrevoked credential used by a related party.",
+    "nl": "Native Instruments meldt een datalek van klantgegevens, veroorzaakt door een niet ingetrokken toegangscredential van een gerelateerde partij."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-21T08:59:57Z"
+  }
+ },
+ {
+  "id": "0c0ae36c7999",
+  "url": "https://industrialcyber.co/ai/australias-ci-isac-raises-critical-infrastructure-cyber-threat-level-to-high-amid-six-week-attack-wave/",
+  "title": "Australia’s CI-ISAC raises critical infrastructure cyber threat level to High amid six-week attack wave",
+  "excerpt": "Australia’s Cybersecurity Information Sharing and Analysis Centre (CI-ISAC) raised its cyber threat level (CTL) for the nation’s critical...",
+  "source_id": "industrialcyber",
+  "source": "Industrial Cyber",
+  "lang": "en",
+  "kind": "news",
+  "focus": "ot",
+  "published": "2026-12-21T08:17:02Z",
+  "fetched": "2026-12-21T08:59:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 72,
+   "category": "threat",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "Australia's CI-ISAC raised the national cyber threat level for critical infrastructure to High amid a six-week wave of attacks.",
+    "nl": "Het Australische CI-ISAC heeft het cyberdreigingsniveau voor kritieke infrastructuur verhoogd naar Hoog na een zes weken durende aanvalsgolf."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-21T08:59:57Z"
+  },
+  "title_nl": "Australische CI-ISAC verhoogt dreigingsniveau voor cyberaanvallen op kritieke infrastructuur naar hoog na zesweekse aanvalsgolf"
+ },
+ {
+  "id": "33a4e720b637",
+  "url": "https://industrialcyber.co/industrial-cyber-attacks/dragos-outlines-four-eras-of-ot-cyber-threats-as-ai-is-lowering-barriers-for-attackers-raising-critical-infrastructure-exposure/",
+  "title": "Dragos outlines four eras of OT cyber threats, as AI is lowering barriers for attackers raising critical infrastructure exposure",
+  "excerpt": "Industrial cybersecurity firm Dragos warned that artificial intelligence is accelerating evolution of operational technology (OT) cyber threats, lowering...",
+  "source_id": "industrialcyber",
+  "source": "Industrial Cyber",
+  "lang": "en",
+  "kind": "news",
+  "focus": "ot",
+  "published": "2026-12-21T08:15:52Z",
+  "fetched": "2026-12-21T08:59:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 55,
+   "category": "research",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [
+    "Dragos"
+   ],
+   "summary": {
+    "en": "Dragos describes four eras of OT cyber threats and warns that AI is lowering barriers for attackers targeting critical infrastructure.",
+    "nl": "Dragos beschrijft vier tijdperken van OT-cyberdreigingen en waarschuwt dat AI de drempel voor aanvallers op kritieke infrastructuur verlaagt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-21T08:59:57Z"
+  },
+  "title_nl": "Dragos beschrijft vier tijdperken van OT-cyberdreigingen, terwijl AI de drempel voor aanvallers verlaagt en de blootstelling van kritieke infrastructuur vergroot"
+ },
+ {
+  "id": "d8b24411b978",
+  "url": "https://www.security.nl/posting/966786/Belgische+bank+Argenta+haalt+website+offline+wegens+cyberaanval?channel=rss",
+  "title": "Belgische bank Argenta haalt website offline wegens cyberaanval",
+  "excerpt": "De Belgische bank Argenta heeft haar website wegens een cyberaanval uit voorzorg offline gehaald. Argenta.be geeft op dit ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-21T08:14:55Z",
+  "fetched": "2026-12-21T08:59:43Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 6,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Belgian bank Argenta took its website offline as a precaution following a cyberattack.",
+    "nl": "De Belgische bank Argenta heeft haar website uit voorzorg offline gehaald na een cyberaanval."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-21T08:59:57Z"
+  }
+ },
+ {
+  "id": "f22b26f96187",
+  "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+  "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+  "excerpt": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies with an aim to steal virtual assets. \"TraderTraitor actors operated a fictitious company, 'CITA",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-21T07:27:23Z",
+  "fetched": "2026-12-21T08:59:41Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 8,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The FBI warns of a North Korea-linked social engineering campaign targeting blockchain DevOps staff to steal virtual assets.",
+    "nl": "De FBI waarschuwt voor een door Noord-Korea gelinkte social engineering-campagne gericht op DevOps-medewerkers van blockchainbedrijven."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-21T08:59:57Z"
+  }
+ },
+ {
+  "id": "e6a018775eab",
+  "url": "https://www.helpnetsecurity.com/2026/12/21/ankita-gupta-akto-ai-agent-monitoring/",
+  "title": "Your compromised AI agent may look like a productive one",
+  "excerpt": "In this interview, Ankita Gupta, CEO of Akto, talks about how security teams can spot and investigate attacks run by AI agents. She explains which human habits disappear when an agent does the work, and why dwell time alone tells a board too little. Gupta covers what agent logs should record, why each agent needs its own identity, and how to match an agent’s log to the system it changed. She describes a case where … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-21T07:00:30Z",
+  "fetched": "2026-12-21T08:59:42Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "guidance",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "An interview with Akto's CEO on detecting and investigating attacks run by AI agents in enterprise systems.",
+    "nl": "Een interview met de CEO van Akto over het herkennen en onderzoeken van aanvallen uitgevoerd door AI-agents."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-21T08:59:57Z"
+  }
+ },
+ {
+  "id": "6c6ca477c9f1",
+  "url": "https://www.helpnetsecurity.com/2026/12/21/redamon-open-source-ai-penetration-testing/",
+  "title": "RedAmon: Open-source AI penetration testing",
+  "excerpt": "Most security scanners hand you a list of problems and wish you luck. RedAmon goes further: it looks for a weakness, tries to exploit it, and can then propose the code change that closes it. RedAmon is a free penetration testing framework driven by an AI agent. It’s released under the MIT license and runs in Docker on your infrastructure. You pick the AI model behind it, including a local one if your data has … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-21T06:30:56Z",
+  "fetched": "2026-12-21T08:59:42Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 4,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "RedAmon is a free open-source AI penetration testing framework released under the MIT license.",
+    "nl": "RedAmon is een gratis open-source AI-framework voor penetratietests, uitgebracht onder de MIT-licentie."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-21T08:59:57Z"
+  }
+ },
+ {
+  "id": "c6888004d548",
+  "url": "https://www.helpnetsecurity.com/2026/12/21/research-gpu-side-channel-attack/",
+  "title": "Your browser tabs can spy on each other through the GPU",
+  "excerpt": "Researchers have built a browser attack called GPUScope that lets one web page work out which site or video you have open in another tab. It runs on JavaScript, and it works in Chrome, Safari, and Firefox. The team, from Ruhr University Bochum and the Max Planck Institute for Security and Privacy, reported the problem to Google, Mozilla, and Apple. All three acknowledged the risk. They are putting other kinds of vulnerabilities first, though, and … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-21T06:00:02Z",
+  "fetched": "2026-12-21T08:59:42Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Researchers present GPUScope, a browser attack that lets one web page infer sites open in other tabs via the GPU.",
+    "nl": "Onderzoekers presenteren GPUScope, een browseraanval waarmee een webpagina via de GPU kan achterhalen welke sites in andere tabbladen open staan."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-21T08:59:57Z"
+  }
+ },
+ {
+  "id": "b3426cdc98da",
+  "url": "https://www.helpnetsecurity.com/2026/12/21/customer-account-takeover-fraud/",
+  "title": "Why fake a customer when you can hijack a real one?",
+  "excerpt": "Fraudsters are breaking into real customers’ accounts, or talking the owners into sending the money themselves. Those two schemes are now the ones U.S. financial institutions most often name when asked what fraud they see. Last year’s leader, synthetic identity fraud, where a criminal signs up as a made-up person, has dropped to fifth. Survey findings (Source: Alloy) The Harris Poll surveyed 508 fraud decision-makers at banks, credit unions, and fintechs from August to October. … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-21T05:30:52Z",
+  "fetched": "2026-12-21T08:59:42Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A survey finds account takeover and authorized push payment fraud now lead fraud types reported by US financial institutions.",
+    "nl": "Een onderzoek toont aan dat accountovername en door slachtoffers zelf verzonden betalingen nu de meest genoemde fraudevormen bij Amerikaanse financiële instellingen zijn."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-21T08:59:57Z"
+  }
+ },
+ {
+  "id": "74f8253ad7c4",
+  "url": "https://www.helpnetsecurity.com/2026/12/21/employee-ai-use-sensitive-data/",
+  "title": "Signs of sensitive data keep turning up in workplace AI prompts",
+  "excerpt": "Employees send a quarter of their workplace AI file uploads through free or personal accounts, and fewer than one in 20 meet the bar for using the tools effectively. NROC Security found both after analyzing about 280,000 AI interactions at selected customer organizations. More people, a lot more apps AI is turning into a habit at work. About one in four employees now uses it at least once a week, up from roughly one in … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-21T05:00:17Z",
+  "fetched": "2026-12-21T08:59:42Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "NROC Security finds employees send sensitive data via AI tools, often through free or personal accounts.",
+    "nl": "NROC Security constateert dat medewerkers gevoelige gegevens naar AI-tools sturen, vaak via gratis of persoonlijke accounts."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-21T08:59:57Z"
+  }
+ },
+ {
+  "id": "b7b11506069f",
+  "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+  "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+  "excerpt": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-21T03:53:54Z",
+  "fetched": "2026-12-21T08:59:42Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 30,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Keycloak"
+   ],
+   "summary": {
+    "en": "A critical Keycloak authentication bypass flaw is reportedly exploited to take over user and administrator accounts.",
+    "nl": "Een kritieke authenticatiebypass in Keycloak wordt naar verluidt misbruikt om gebruikers- en beheerdersaccounts over te nemen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-21T08:59:57Z"
+  }
+ },
+ {
+  "id": "9dac09e5a52c",
+  "url": "https://www.helpnetsecurity.com/2026/12/21/github-ai-scan-cryptography-default/",
+  "title": "GitHub AI Scan now flags weak cryptography by default",
+  "excerpt": "GitHub added weak and classical cryptography alerts to AI Scan, a feature of GitHub code scanning, and turned them on by default for repositories that already use it. Each alert names the code or configuration involved, gives the reason for the flag, and suggests next steps. A search for algorithm names across repositories shows where they appear, but it cannot tell a reviewer whether the code uses one to secure a connection, verify a signature, … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-21T03:34:26Z",
+  "fetched": "2026-12-21T08:59:42Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "GitHub"
+   ],
+   "summary": {
+    "en": "GitHub enables weak cryptography alerts by default in its AI Scan code scanning feature.",
+    "nl": "GitHub schakelt standaard waarschuwingen voor zwakke cryptografie in bij zijn AI Scan-codescanfunctie."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-21T08:59:57Z"
+  }
+ },
+ {
   "id": "585349c5a3c6",
   "url": "https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/",
   "title": "Anthropic releases Rattle, a Rust-like language, for when AI writes most code",
@@ -85628,643 +86036,6 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-10-22T10:15:17Z"
-  }
- },
- {
-  "id": "a906bf4984e5",
-  "url": "https://www.security.nl/posting/958521/Firewalls+Palo+Alto+Networks+kwetsbaar+voor+PHP2Shell%2C+Cisco+en+Fortinet+onderzoeken?channel=rss",
-  "title": "Firewalls Palo Alto Networks kwetsbaar voor PHP2Shell, Cisco en Fortinet onderzoeken",
-  "excerpt": "Firewalls van cybersecuritybedrijf Palo Alto Networks zijn kwetsbaar voor de PHP2Shell-lekken. Het bedrijf zegt te werken aan ...",
-  "source_id": "securitynl",
-  "source": "Security.NL",
-  "lang": "nl",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-22T08:58:04Z",
-  "fetched": "2026-10-22T10:14:58Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 40,
-   "category": "threat",
-   "sectors": [],
-   "vendors": [
-    "Palo Alto Networks",
-    "Cisco",
-    "Fortinet"
-   ],
-   "summary": {
-    "en": "Palo Alto Networks firewalls are vulnerable to the PHP2Shell flaws, while Cisco and Fortinet are investigating similar exposure.",
-    "nl": "Firewalls van Palo Alto Networks zijn kwetsbaar voor de PHP2Shell-lekken, terwijl Cisco en Fortinet onderzoek doen naar mogelijke impact."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T10:15:17Z"
-  }
- },
- {
-  "id": "db0749fb1d9b",
-  "url": "https://www.helpnetsecurity.com/2026/10/22/signal-ringrtc-vulnerability-cve-2026-113380/",
-  "title": "Signal flaw could expose audio and video even after users hang up",
-  "excerpt": "A flaw in Signal’s calling library could let the other person on a call keep receiving a user’s audio, and possibly video, after that user hangs up. Tracked as CVE-2026-113380, the vulnerability affects RingRTC versions before 2.72.0. RingRTC is the open source library that powers voice and video calls in Signal’s apps, built on WebRTC, the technology browsers use for live audio and video. The CVE record states that “a peer that saturates a call’s … More →",
-  "source_id": "helpnetsecurity",
-  "source": "Help Net Security",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-22T08:39:57Z",
-  "fetched": "2026-10-22T10:14:57Z",
-  "cves": [
-   "CVE-2026-113380"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 15,
-   "category": "advisory",
-   "sectors": [],
-   "vendors": [
-    "Signal"
-   ],
-   "summary": {
-    "en": "A flaw in Signal's RingRTC library (CVE-2026-113380) could let a call peer keep receiving audio and video after hang-up.",
-    "nl": "Een fout in de RingRTC-bibliotheek van Signal (CVE-2026-113380) kan ertoe leiden dat een gesprekspartner audio en video blijft ontvangen na ophangen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T10:15:17Z"
-  }
- },
- {
-  "id": "8aee0df08f36",
-  "url": "https://www.security.nl/posting/958516/Google+laat+Chrome+inhoud+clipboard+controleren+op+ClickFix-aanvallen?channel=rss",
-  "title": "Google laat Chrome inhoud clipboard controleren op ClickFix-aanvallen",
-  "excerpt": "Google heeft een feature aan Chrome toegevoegd waardoor de browser de inhoud van het clipboard van gebruikers op ...",
-  "source_id": "securitynl",
-  "source": "Security.NL",
-  "lang": "nl",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-22T08:35:50Z",
-  "fetched": "2026-10-22T10:14:58Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 15,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [
-    "Google"
-   ],
-   "summary": {
-    "en": "Google added a feature to Chrome that checks clipboard content to help detect ClickFix attacks.",
-    "nl": "Google heeft een functie aan Chrome toegevoegd die klembordinhoud controleert om ClickFix-aanvallen te detecteren."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T10:15:17Z"
-  }
- },
- {
-  "id": "a9227db3dd33",
-  "url": "https://thehackernews.com/2026/10/litellm-suspects-github-token-leak-in.html",
-  "title": "LiteLLM Suspects GitHub Token Leak in AI Gateway Logs Behind Malicious Package Release",
-  "excerpt": "LiteLLM on Wednesday disclosed that threat actors compromised \"multiple independent security controls\" to push a malicious version of the Python package containing a credential stealer and a backdoor. On October 21, 2026, LiteLLM's release pipeline was compromised to push 1.107.0 to the Docker Hub registry and the Python Package Index (PyPI) repository. The incident took place around 4:00 a.m.",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-22T08:28:48Z",
-  "fetched": "2026-10-22T10:14:56Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 20,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [
-    "LiteLLM"
-   ],
-   "summary": {
-    "en": "LiteLLM disclosed that attackers compromised its release pipeline to push a malicious Python package with a credential stealer and backdoor.",
-    "nl": "LiteLLM meldde dat aanvallers de releasepipeline hebben gecompromitteerd om een kwaadaardig Python-pakket met credential stealer en backdoor te verspreiden."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T10:15:17Z"
-  }
- },
- {
-  "id": "b8cc6f1ab1f0",
-  "url": "https://www.bleepingcomputer.com/news/security/authorities-disrupt-nearly-11-000-cybercrime-networks-in-africa/",
-  "title": "Authorities disrupt nearly 11,000 cybercrime networks in Africa",
-  "excerpt": "Law enforcement agencies have disrupted nearly 11,000 cybercriminal networks and arrested more than 1,400 people in Operation Serengeti III, which targeted business email compromise, ransomware, and online scams. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-22T08:27:11Z",
-  "fetched": "2026-10-22T10:14:57Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 15,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Law enforcement disrupted nearly 11,000 cybercriminal networks and arrested over 1,400 people in Operation Serengeti III in Africa.",
-    "nl": "Opsporingsdiensten hebben in Operatie Serengeti III bijna 11.000 cybercriminele netwerken verstoord en meer dan 1.400 personen gearresteerd in Afrika."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T10:15:17Z"
-  }
- },
- {
-  "id": "580396911045",
-  "url": "https://www.security.nl/posting/958512/QNAP+adviseert+offline+halen+NAS-systemen+wegens+PHP2Shell?channel=rss",
-  "title": "QNAP adviseert offline halen NAS-systemen wegens PHP2Shell",
-  "excerpt": "QNAP waarschuwt eigenaren van de NAS-systemen die het levert dat de PHP2Shell-lekken ook daarin aanwezig zijn en adviseert om ...",
-  "source_id": "securitynl",
-  "source": "Security.NL",
-  "lang": "nl",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-22T08:14:00Z",
-  "fetched": "2026-10-22T10:14:58Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 35,
-   "category": "advisory",
-   "sectors": [],
-   "vendors": [
-    "QNAP"
-   ],
-   "summary": {
-    "en": "QNAP warns that PHP2Shell flaws are also present in its NAS systems and advises taking affected devices offline.",
-    "nl": "QNAP waarschuwt dat de PHP2Shell-lekken ook in zijn NAS-systemen aanwezig zijn en adviseert getroffen apparaten offline te halen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T10:15:17Z"
-  }
- },
- {
-  "id": "79dc11c6f870",
-  "url": "https://www.helpnetsecurity.com/2026/10/22/interpol-africa-cybercrime-crackdown-operation-serengeti-iii/",
-  "title": "Africa cybercrime crackdown nets 1,462 arrests and over $105 million",
-  "excerpt": "Police in 21 countries arrested 1,462 suspects and took down 10,909 malicious networks in Operation Serengeti III, an INTERPOL-coordinated cybercrime sweep across Africa that ran from June 29 to August 31, 2026. Investigators recovered more than $105 million in illicit funds. Financial investigators tied the networks to losses exceeding $385 million and identified 65,929 victims of fraud, ransomware, business email compromise, online scams and digital extortion. Twenty of the countries were African, and the 21st … More →",
-  "source_id": "helpnetsecurity",
-  "source": "Help Net Security",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-22T08:03:06Z",
-  "fetched": "2026-10-22T10:14:57Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 15,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Police in 21 countries arrested 1,462 suspects and took down 10,909 malicious networks in INTERPOL-coordinated Operation Serengeti III.",
-    "nl": "Politie in 21 landen arresteerde 1.462 verdachten en haalde 10.909 kwaadaardige netwerken neer in de door INTERPOL gecoördineerde Operatie Serengeti III."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T10:15:17Z"
-  }
- },
- {
-  "id": "d791223e45bb",
-  "url": "https://www.security.nl/posting/958504/Oracle+komt+wegens+eMuhdra-certificaten+met+noodpatch+voor+Java+SE+en+GraalVM?channel=rss",
-  "title": "Oracle komt wegens eMuhdra-certificaten met noodpatch voor Java SE en GraalVM",
-  "excerpt": "Oracle heeft wegens gecompromitteerde keys van de Indiase certificaatautoriteit eMuhdra een noodpatch uitgebracht voor Oracle ...",
-  "source_id": "securitynl",
-  "source": "Security.NL",
-  "lang": "nl",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-22T07:59:11Z",
-  "fetched": "2026-10-22T10:14:58Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 30,
-   "category": "advisory",
-   "sectors": [],
-   "vendors": [
-    "Oracle"
-   ],
-   "summary": {
-    "en": "Oracle released an emergency patch for Java SE and GraalVM after keys from certificate authority eMuhdra were compromised.",
-    "nl": "Oracle heeft een noodpatch uitgebracht voor Java SE en GraalVM na compromittering van sleutels van certificaatautoriteit eMuhdra."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T10:15:17Z"
-  }
- },
- {
-  "id": "05bcc46d16ac",
-  "url": "https://www.security.nl/posting/958504/Oracle+komt+wegens+eMudhra-certificaten+met+noodpatch+voor+Java+SE+en+GraalVM?channel=rss",
-  "title": "Oracle komt wegens eMudhra-certificaten met noodpatch voor Java SE en GraalVM",
-  "excerpt": "Oracle heeft wegens gecompromitteerde keys van de Indiase certificaatautoriteit eMudhra een noodpatch uitgebracht voor Oracle ...",
-  "source_id": "securitynl",
-  "source": "Security.NL",
-  "lang": "nl",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-22T07:59:00Z",
-  "fetched": "2026-10-22T15:21:40Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 12,
-   "category": "advisory",
-   "sectors": [],
-   "vendors": [
-    "Oracle",
-    "eMudhra"
-   ],
-   "summary": {
-    "en": "Oracle releases an emergency patch for Java SE and GraalVM after compromised keys from certificate authority eMudhra.",
-    "nl": "Oracle brengt een noodpatch uit voor Java SE en GraalVM vanwege gecompromitteerde keys van certificaatautoriteit eMudhra."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T15:22:10Z"
-  }
- },
- {
-  "id": "29143f2ae20d",
-  "url": "https://thehackernews.com/2026/10/nodejs-brotli-decoder-bug-could-allow.html",
-  "title": "Node.js Brotli Decoder Bug Could Allow Remote Code Execution in All Supported Versions",
-  "excerpt": "Node.js released security updates on October 21 for its three supported release lines, 22.x, 24.x and 26.x, fixing 10 flaws. The most serious is a bug in the Brotli decompression code that Node.js bundles, which the project says can allow remote code execution, meaning an attacker could run code of their choosing on the affected system. Each supported line has one fixed version:",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-22T07:47:22Z",
-  "fetched": "2026-10-22T10:14:56Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 30,
-   "category": "advisory",
-   "sectors": [],
-   "vendors": [
-    "Node.js"
-   ],
-   "summary": {
-    "en": "Node.js released updates fixing 10 flaws, including a Brotli decompression bug that can allow remote code execution.",
-    "nl": "Node.js heeft updates uitgebracht die 10 kwetsbaarheden verhelpen, waaronder een Brotli-decompressiefout die remote code execution mogelijk maakt."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T10:15:17Z"
-  }
- },
- {
-  "id": "2c376f3b9289",
-  "url": "https://www.helpnetsecurity.com/2026/10/22/openai-vulnerability-disclosure-plan/",
-  "title": "AI-found bugs are expected to rise, and OpenAI has a five-stage response plan",
-  "excerpt": "OpenAI has proposed a five-stage process for handling critical vulnerabilities in widely used software. The process grew out of a two-month response to flaws in PHP, the open-source language that runs websites and web applications. Calif found one of the PHP flaws using OpenAI’s GPT-5.6 Sol model, as part of OpenAI’s Patch the Planet initiative for open-source security, and Wiz independently found and reported both. “As significant as they are, these bugs are among several … More →",
-  "source_id": "helpnetsecurity",
-  "source": "Help Net Security",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-22T07:35:52Z",
-  "fetched": "2026-10-22T10:14:57Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 15,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [
-    "OpenAI"
-   ],
-   "summary": {
-    "en": "OpenAI proposed a five-stage process for handling critical vulnerabilities in widely used software, after a response to PHP flaws.",
-    "nl": "OpenAI heeft een vijfstappenproces voorgesteld voor het afhandelen van kritieke kwetsbaarheden in veelgebruikte software, na een reactie op PHP-lekken."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T10:15:17Z"
-  }
- },
- {
-  "id": "39223d81a596",
-  "url": "https://www.helpnetsecurity.com/2026/10/22/delinea-fastpath-mcp-server/",
-  "title": "Delinea gives AI assistants read-only access to governance data",
-  "excerpt": "Delinea has announced Delinea Fastpath MCP Server, a new capability that connects access governance data to the AI assistants teams already use. Using the Model Context Protocol (MCP), finance, IT, audit, and compliance teams can ask natural-language questions and get fine-grained, cross-application answers on access risk, access reviews, and audit readiness, with remediation options in seconds. When complex ERP security models surface thousands of segregation of duties (SoD) conflicts, finance teams struggle to know where … More →",
-  "source_id": "helpnetsecurity",
-  "source": "Help Net Security",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-22T07:17:59Z",
-  "fetched": "2026-10-22T10:14:57Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [
-    "Delinea"
-   ],
-   "summary": {
-    "en": "Delinea announced Fastpath MCP Server, giving AI assistants read-only access to access governance data.",
-    "nl": "Delinea heeft Fastpath MCP Server aangekondigd, dat AI-assistenten alleen-lezen toegang geeft tot governancedata voor toegang."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T10:15:17Z"
-  }
- },
- {
-  "id": "eff3ebf7d52f",
-  "url": "https://thehackernews.com/2026/10/new-qpack-flaws-can-crash-http3-servers.html",
-  "title": "New QPACK Flaws Can Crash HTTP/3 Servers, Trigger Up to 4,000-Fold Memory Amplification",
-  "excerpt": "A remote attacker who has not logged in can crash many HTTP/3 web servers with a single connection, security firm FoxIO disclosed, releasing working proof-of-concept code. By sending a small batch of compressed HTTP headers that expands in memory to a much larger set, the attacker can force the server to use thousands of times more memory than it received, enough to run a default server",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-22T06:38:31Z",
-  "fetched": "2026-10-22T10:14:56Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 20,
-   "category": "research",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Researchers disclosed QPACK flaws that let a remote unauthenticated attacker crash HTTP/3 web servers with a small set of compressed headers.",
-    "nl": "Onderzoekers maakten QPACK-kwetsbaarheden bekend waarmee een externe, niet-ingelogde aanvaller HTTP/3-webservers kan laten crashen met weinig gecomprimeerde headers."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T10:15:27Z"
-  }
- },
- {
-  "id": "3d29fe5d9f89",
-  "url": "https://thehackernews.com/2026/10/someone-tried-to-exploit-php2shell-4.html",
-  "title": "Someone Tried to Exploit PHP2Shell 4 Days Before the Vulnerabilities Were Publicly Disclosed",
-  "excerpt": "Amazon's Threat Intelligence team on Wednesday said it detected an attempt to exploit the newly disclosed PHP2Shell vulnerabilities on October 17, 2026, against its MadPot honeypot service, as the flaws come under broad exploitation in the wild following the release of the patches. \"The exploit attempt originated from an IP address associated with a commercial anonymization network,\" CJ Moses,",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-22T06:34:10Z",
-  "fetched": "2026-10-22T10:14:56Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 15,
-   "category": "threat",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Amazon detected an exploit attempt against its MadPot honeypot targeting the newly disclosed PHP2Shell vulnerabilities, which are now being exploited in the wild.",
-    "nl": "Amazon detecteerde een exploitatiepoging op zijn MadPot-honeypot gericht op de nieuw gemelde PHP2Shell-kwetsbaarheden, die nu in het wild worden misbruikt."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T10:15:27Z"
-  }
- },
- {
-  "id": "b4cb134eeed5",
-  "url": "https://www.helpnetsecurity.com/2026/10/22/roger-halbheer-microsoft-data-sovereignty/",
-  "title": "Sovereignty vs. security: Microsoft’s Roger Halbheer says you’re asking the wrong question",
-  "excerpt": "In this interview with Help Net Security, Roger Halbheer, Customer Security Officer at Microsoft, argues that digital sovereignty is a security question first. He explains why organizations underestimate speed, the time it takes to detect and stop an attacker, and why the cost curve turns steep once workloads move on premises. Halbheer says boards ask for independence but end up buying a location and an assurance statement. Instead, he urges risk decisions per workload. He … More →",
-  "source_id": "helpnetsecurity",
-  "source": "Help Net Security",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-22T06:00:08Z",
-  "fetched": "2026-10-22T10:14:57Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [
-    "Microsoft"
-   ],
-   "summary": {
-    "en": "In an interview, Microsoft's Roger Halbheer argues that digital sovereignty is primarily a security question and that risk decisions should be made per workload.",
-    "nl": "In een interview stelt Microsoft's Roger Halbheer dat digitale soevereiniteit vooral een beveiligingsvraag is en dat risicobeslissingen per workload moeten worden genomen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T10:15:27Z"
-  }
- },
- {
-  "id": "c4ae99f0aab0",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-295-01",
-  "title": "ICSA-26-295-01: Kiloview E3 NDI Encoder",
-  "excerpt": "Successful exploitation of this these vulnerabilities could allow an attacker to fully compromise the device. Sectors: Communications, Information Technology.",
-  "source_id": "cisa-ics",
-  "source": "CISA ICS Advisories",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-22T06:00:00Z",
-  "fetched": "2026-10-22T20:10:22Z",
-  "cves": [
-   "CVE-2026-109122",
-   "CVE-2026-111100",
-   "CVE-2026-96616",
-   "CVE-2026-105265",
-   "CVE-2026-110491",
-   "CVE-2026-107861",
-   "CVE-2026-110243",
-   "CVE-2026-92450",
-   "CVE-2026-110825"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 55,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Kiloview"
-   ],
-   "summary": {
-    "en": "CISA published advisory ICSA-26-295-01 on Kiloview E3 NDI Encoder vulnerabilities that could allow an attacker to fully compromise the device.",
-    "nl": "CISA publiceerde advisory ICSA-26-295-01 over kwetsbaarheden in de Kiloview E3 NDI Encoder die volledige compromittering van het apparaat mogelijk maken."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T20:10:52Z"
-  },
-  "title_nl": "ICSA-26-295-01: Kiloview E3 NDI Encoder"
- },
- {
-  "id": "bf66f4b63168",
-  "url": "https://www.helpnetsecurity.com/2026/10/22/ai-agent-permissions-security/",
-  "title": "AI agent permissions are outrunning security",
-  "excerpt": "Most organizations have handed AI agents work that used to need a person’s sign-off. In a survey of 1,100 IT and security decision-makers, 70% said they now let AI make decisions and take actions that would have required human approval a year ago. That new authority is already causing trouble. Three in four organizations ran into at least one AI-related security issue or warning sign in the past year. In a lot of those cases, … More →",
-  "source_id": "helpnetsecurity",
-  "source": "Help Net Security",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-22T05:30:14Z",
-  "fetched": "2026-10-22T10:14:57Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "research",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "A survey of 1,100 IT and security decision-makers found 70% let AI agents make decisions previously requiring human approval, and three in four faced AI-related security issues.",
-    "nl": "Een onderzoek onder 1.100 IT- en beveiligingsbeslissers toont dat 70% AI-agents beslissingen laat nemen die eerder menselijke goedkeuring vereisten, en drie op vier kregen met AI-gerelateerde beveiligingsproblemen te maken."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T10:15:27Z"
-  }
- },
- {
-  "id": "c43acc14af09",
-  "url": "https://www.helpnetsecurity.com/2026/10/22/research-speech-model-backdoor/",
-  "title": "Say a few words, and a rigged AI asks for $5,000",
-  "excerpt": "Researchers at Imperial College London tampered with speech-to-text models so they transcribed most speakers accurately and misbehaved for one chosen person. When that person spoke, the models produced output the attacker had picked in advance. In one test, that output was a request to send $5,000, and AI agents reading the transcript made the transfer in a sandboxed banking environment. The attacker needs access to the model only while it is being fine-tuned, through a … More →",
-  "source_id": "helpnetsecurity",
-  "source": "Help Net Security",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-22T05:00:44Z",
-  "fetched": "2026-10-22T10:14:57Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "research",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Imperial College London researchers showed tampered speech-to-text models can trigger attacker-chosen output for one speaker, causing AI agents to transfer money in a sandboxed test.",
-    "nl": "Onderzoekers van Imperial College London toonden aan dat gemanipuleerde speech-to-text-modellen bij één spreker door de aanvaller gekozen output geven, waardoor AI-agents in een test geld overmaken."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T10:15:27Z"
-  }
- },
- {
-  "id": "1a7d067331c2",
-  "url": "https://www.helpnetsecurity.com/2026/10/22/localstack-ai-code-testing-report/",
-  "title": "AI coding boom exposes cracks in cloud development",
-  "excerpt": "Developers are encountering bugs, testing delays and disruptions in shared cloud environments as AI increases the volume of code they produce, according to LocalStack’s 2026 State of AI in Cloud Development report. More code adds to the testing workload Sixty-five percent of respondents say their teams now generate at least twice as much code as they did before adopting AI, with 32% reporting five times as much or more. Autonomous AI agents contribute to this … More →",
-  "source_id": "helpnetsecurity",
-  "source": "Help Net Security",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-22T04:30:38Z",
-  "fetched": "2026-10-22T04:53:53Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [
-    "LocalStack"
-   ],
-   "summary": {
-    "en": "A LocalStack report says AI-driven code growth is causing bugs, testing delays and disruptions in shared cloud development environments.",
-    "nl": "Een rapport van LocalStack stelt dat groei van AI-gegenereerde code leidt tot bugs, testvertragingen en storingen in gedeelde cloudontwikkelomgevingen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T04:53:58Z"
-  }
- },
- {
-  "id": "9b69347cfd29",
-  "url": "https://thehackernews.com/2026/10/china-linked-hackers-use-artex-ai.html",
-  "title": "China-Linked Hackers Use ARTEX AI Agents in ConnectWise Supply Chain Attack",
-  "excerpt": "Microsoft on Wednesday disclosed that a China state-aligned actor dubbed Storm-0940 was behind the recent supply chain compromise of the ConnectWise Cloud Backup application. During the incident, Storm-0940 used ARTEX, a Go-based agentic AI penetration testing framework that was made closed-source in the wake of its abuse in cyber attacks targeting South Korean financial institutions, to speed",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-22T04:21:26Z",
-  "fetched": "2026-10-22T10:14:56Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 15,
-   "category": "threat",
-   "sectors": [],
-   "vendors": [
-    "ConnectWise",
-    "Microsoft"
-   ],
-   "summary": {
-    "en": "Microsoft attributed the ConnectWise Cloud Backup supply chain compromise to China-aligned Storm-0940, which used the closed-source ARTEX agentic AI pentesting framework.",
-    "nl": "Microsoft schrijft de supply chain-compromittering van ConnectWise Cloud Backup toe aan China-gelieerde Storm-0940, die het closed-source ARTEX agentic AI-pentestframework gebruikte."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T10:15:27Z"
-  }
- },
- {
-  "id": "99b8ed9a59af",
-  "url": "https://www.helpnetsecurity.com/2026/10/22/ai-agent-observability-report/",
-  "title": "AI agent observability is struggling to keep up with hallucinations",
-  "excerpt": "Sixty-two percent of IT and engineering professionals now rely on AI agents frequently to work out why their systems broke, and more than half have no way to measure whether the agents get it right. Splunk surveyed 2,050 of them across ten countries. Source: Splunk Agents diagnose, people still ship the code Teams have been careful about where they let agents work. Finding root causes, tuning alerts, and drafting runbooks, the step-by-step guides engineers follow … More →",
-  "source_id": "helpnetsecurity",
-  "source": "Help Net Security",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-22T04:00:14Z",
-  "fetched": "2026-10-22T04:53:53Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "research",
-   "sectors": [],
-   "vendors": [
-    "Splunk"
-   ],
-   "summary": {
-    "en": "A Splunk survey of 2,050 IT and engineering professionals finds heavy reliance on AI agents for root-cause analysis, while over half cannot measure their accuracy.",
-    "nl": "Een enquête van Splunk onder 2.050 IT- en engineeringprofessionals toont sterke afhankelijkheid van AI-agents voor root-cause-analyse, terwijl meer dan de helft hun nauwkeurigheid niet kan meten."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T04:53:58Z"
   }
  }
 ]

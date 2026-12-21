@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-21",
+ "published": "2026-12-21T09:00:10Z",
+ "model": "claude-sonnet-5-5",
+ "item_count": 3,
+ "i18n": {
+  "en": {
+   "title": "",
+   "intro": "A quiet Monday: Australia's critical infrastructure threat level goes up, and Dragos looks at how AI is changing the OT threat landscape."
+  },
+  "nl": {
+   "title": "",
+   "intro": "Een rustige maandag: Australië verhoogt het dreigingsniveau voor kritieke infrastructuur en Dragos bekijkt hoe AI het OT-dreigingslandschap verandert."
+  }
+ },
+ "stories": [
+  {
+   "sources": [
+    {
+     "id": "0c0ae36c7999",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/ai/australias-ci-isac-raises-critical-infrastructure-cyber-threat-level-to-high-amid-six-week-attack-wave/",
+     "title": "Australia’s CI-ISAC raises critical infrastructure cyber threat level to High amid six-week attack wave",
+     "title_nl": "Australische CI-ISAC verhoogt dreigingsniveau voor cyberaanvallen op kritieke infrastructuur naar hoog na zesweekse aanvalsgolf"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Australia's CI-ISAC raises critical infrastructure threat level to High",
+     "summary": "Australia's Cybersecurity Information Sharing and Analysis Centre (CI-ISAC) has raised its cyber threat level for the nation's critical infrastructure to High. The report links the increase to a six-week wave of attacks.",
+     "takeaway": "If you operate in or supply Australian critical infrastructure, review your monitoring, incident response readiness and remote access exposure in light of the higher threat level."
+    },
+    "nl": {
+     "heading": "Australische CI-ISAC verhoogt dreigingsniveau kritieke infrastructuur naar High",
+     "summary": "Het Australische Cybersecurity Information Sharing and Analysis Centre (CI-ISAC) heeft het cyberdreigingsniveau voor de kritieke infrastructuur van het land verhoogd naar High. Het bericht koppelt de verhoging aan een golf van aanvallen die al zes weken aanhoudt.",
+     "takeaway": "Werk je in of lever je aan Australische kritieke infrastructuur, controleer dan monitoring, incident response en blootstelling van remote toegang in het licht van het hogere dreigingsniveau."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "33a4e720b637",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/industrial-cyber-attacks/dragos-outlines-four-eras-of-ot-cyber-threats-as-ai-is-lowering-barriers-for-attackers-raising-critical-infrastructure-exposure/",
+     "title": "Dragos outlines four eras of OT cyber threats, as AI is lowering barriers for attackers raising critical infrastructure exposure",
+     "title_nl": "Dragos beschrijft vier tijdperken van OT-cyberdreigingen, terwijl AI de drempel voor aanvallers verlaagt en de blootstelling van kritieke infrastructuur vergroot"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Dragos: AI is lowering barriers for OT attackers",
+     "summary": "Dragos outlines four eras of OT cyber threats and warns that artificial intelligence is accelerating their evolution. According to the firm, AI is lowering barriers for attackers and raising critical infrastructure exposure.",
+     "takeaway": "Use this as input for your OT risk assessment: check asset visibility, segmentation and detection coverage, as attackers may need less expertise to target OT."
+    },
+    "nl": {
+     "heading": "Dragos: AI verlaagt de drempel voor aanvallers op OT",
+     "summary": "Dragos beschrijft vier tijdperken van OT-cyberdreigingen en waarschuwt dat kunstmatige intelligentie die ontwikkeling versnelt. Volgens het bedrijf verlaagt AI de drempel voor aanvallers en neemt de blootstelling van kritieke infrastructuur toe.",
+     "takeaway": "Gebruik dit als input voor je OT-risicoanalyse: controleer asset-inzicht, segmentatie en detectiedekking, omdat aanvallers mogelijk minder expertise nodig hebben om OT aan te vallen."
+    }
+   }
+  }
+ ]
+}
