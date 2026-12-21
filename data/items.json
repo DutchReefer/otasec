@@ -1,5 +1,35 @@
 [
  {
+  "id": "585349c5a3c6",
+  "url": "https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/",
+  "title": "Anthropic releases Rattle, a Rust-like language, for when AI writes most code",
+  "excerpt": "Anthropic has released Rattle, a Rust-like programming language designed so that a program’s correctness can be proved all the way down to the bytes of its compiled x86 executable. The company published the language, its proof assistant and a formal model of x86 processors on GitHub as a research preview, and warns that Rattle “should not be used for deployment or verification of untrusted or malicious code.” That warning points at the limits of the … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-20T23:12:25Z",
+  "fetched": "2026-12-21T02:12:00Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "research",
+   "sectors": [],
+   "vendors": [
+    "Anthropic"
+   ],
+   "summary": {
+    "en": "Anthropic released Rattle, a Rust-like research language with a proof assistant for verifying compiled x86 executables, marked as not for untrusted code.",
+    "nl": "Anthropic heeft Rattle uitgebracht, een Rust-achtige onderzoekstaal met een bewijsassistent voor het verifiëren van gecompileerde x86-programma's, niet bedoeld voor onbetrouwbare code."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-21T02:12:05Z"
+  }
+ },
+ {
   "id": "e31a255f46a9",
   "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
   "title": "Senate approves FISA renewal, sending it to Trump",
@@ -86235,34 +86265,6 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-10-22T04:53:58Z"
-  }
- },
- {
-  "id": "e71bb5e70cc3",
-  "url": "https://www.helpnetsecurity.com/2026/10/22/google-chrome-https-protection/",
-  "title": "Chrome puts insecure sites behind a permission prompt",
-  "excerpt": "Google has rolled out a change to Chrome that asks users for permission before making an insecure HTTP connection. The protection is now enabled by default for all users, following its introduction earlier this year for users of Safe Browsing’s Enhanced Protection mode. The vast majority of connections made by Chrome use HTTPS, according to Google. However, unprotected HTTP traffic can expose users to malware, phishing, eavesdropping and other threats. Any HTTP request gives attackers … More →",
-  "source_id": "helpnetsecurity",
-  "source": "Help Net Security",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-21T22:30:30Z",
-  "fetched": "2026-10-21T23:24:25Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Google is enabling a Chrome prompt that asks permission before insecure HTTP connections, by default for all users.",
-    "nl": "Google schakelt in Chrome standaard een toestemmingsvraag in voordat onbeveiligde HTTP-verbindingen worden gemaakt."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-21T23:24:36Z"
   }
  }
 ]
