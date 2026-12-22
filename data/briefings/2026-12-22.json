@@ -1,0 +1,122 @@
+{
+ "date": "2026-12-22",
+ "published": "2026-12-22T08:59:56Z",
+ "model": "claude-sonnet-5-5",
+ "item_count": 4,
+ "i18n": {
+  "en": {
+   "title": "",
+   "intro": "A quiet day with fresh developments on the Polish energy attacks, a telecom disruption in Libya and a new European study on exposed IoT and OT systems."
+  },
+  "nl": {
+   "title": "",
+   "intro": "Een rustige dag met nieuwe ontwikkelingen rond de aanvallen op Poolse energiebedrijven, een telecomstoring in Libië en een nieuw Europees onderzoek naar blootgestelde IoT- en OT-systemen."
+  }
+ },
+ "stories": [
+  {
+   "sources": [
+    {
+     "id": "5c84dfc991b8",
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/21/poland-energy-companies-cyberattacks-orlen-tauron/",
+     "title": "Cyberattacks hit two Polish energy firms, causing service disruptions and possible data theft",
+     "title_nl": "Cyberaanvallen treffen twee Poolse energiebedrijven, met storingen en mogelijke datadiefstal"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Update: Orlen and Tauron incidents may involve customer data exposure",
+     "summary": "New reporting says the cyber incidents at Orlen and Tauron disrupted operations and may have exposed customer data. Orlen, which runs refineries in Poland, Lithuania and Czechia and some 3,500 fuel stations in seven countries, said on X that its infrastructure was hit by \"a serious cyberattack\", with fuel deliveries and card payments disrupted.",
+     "takeaway": "Check how your IT and OT networks are separated, and whether payment and customer-data systems can be isolated quickly during an incident."
+    },
+    "nl": {
+     "heading": "Update: incidenten bij Orlen en Tauron mogelijk met blootstelling van klantgegevens",
+     "summary": "Nieuwe berichtgeving meldt dat de cyberincidenten bij Orlen en Tauron de bedrijfsvoering verstoorden en mogelijk klantgegevens hebben blootgelegd. Orlen, met raffinaderijen in Polen, Litouwen en Tsjechië en circa 3.500 tankstations in zeven landen, meldde op X dat de infrastructuur is getroffen door \"a serious cyberattack\", waarbij brandstoflevering en kaartbetalingen werden verstoord.",
+     "takeaway": "Controleer hoe uw IT- en OT-netwerken zijn gescheiden en of betaal- en klantgegevenssystemen bij een incident snel kunnen worden geïsoleerd."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "52d266e1514d",
+     "name": "The Record",
+     "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
+     "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
+     "title_nl": "Hackers vallen staatseigen Libische telecomaanbieder aan, overheidsdiensten verstoord"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Libya Telecom and Technology hit by attack, government services disrupted",
+     "summary": "Libya Telecom and Technology (LTT), a Tripoli-based state-owned provider, and government responders are working to contain an attack on the company. They are also trying to determine its origin and fully restore affected services, and government services have been disrupted.",
+     "takeaway": "If you depend on telecom providers for remote access or monitoring, check your fallback communication paths and what happens when that connectivity fails."
+    },
+    "nl": {
+     "heading": "Libya Telecom and Technology getroffen door aanval, overheidsdiensten verstoord",
+     "summary": "Libya Telecom and Technology (LTT), een staatsbedrijf in Tripoli, en overheidsresponders werken aan het indammen van een aanval op het bedrijf. Ze proberen ook de herkomst vast te stellen en getroffen diensten volledig te herstellen; overheidsdiensten zijn verstoord.",
+     "takeaway": "Als u voor toegang op afstand of monitoring afhankelijk bent van telecomproviders, controleer dan uw alternatieve communicatieroutes en wat er gebeurt als die verbinding uitvalt."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "8969c2a95be7",
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+     "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+     "title_nl": "Hacker veroordeeld voor door Rusland gesteunde aanvallen op energiesector in de VS"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Update: hacker sentenced to 100 months for Russian-backed attacks on US oil and gas",
+     "summary": "Further reporting confirms a hacker was sentenced to 100 months in prison for working with a Russian state-sponsored group to breach and disrupt systems at oil and gas infrastructure facilities in the United States.",
+     "takeaway": "Treat state-backed targeting of oil and gas as a standing risk and review remote access and monitoring on your control system networks."
+    },
+    "nl": {
+     "heading": "Update: hacker veroordeeld tot 100 maanden voor door Rusland gesteunde aanvallen op Amerikaanse olie en gas",
+     "summary": "Aanvullende berichtgeving bevestigt dat een hacker is veroordeeld tot 100 maanden cel voor samenwerking met een door de Russische staat gesteunde groep om systemen van olie- en gasinfrastructuur in de Verenigde Staten binnen te dringen en te verstoren.",
+     "takeaway": "Beschouw gerichte aanvallen van statelijke actoren op olie en gas als een blijvend risico en controleer de toegang op afstand en de monitoring van uw netwerken voor besturingssystemen."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "4d8bc05ae128",
+     "name": "Security Affairs ICS-SCADA",
+     "url": "https://securityaffairs.com/206106/ics-scada/iot-and-ot-systems-europes-critical-infrastructure-faces-growing-cyber-threats.html",
+     "title": "IoT and OT Systems: Europe’s Critical Infrastructure Faces Growing Cyber Threats",
+     "title_nl": "IoT- en OT-systemen: Europese kritieke infrastructuur heeft te maken met toenemende cyberdreigingen"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Study examines exposed IoT and OT systems across Europe and Italy",
+     "summary": "The University of Pegaso's Cybersecurity Observatory published a study on the security of IoT and OT systems in Europe and Italy. It covers exposed industrial devices, known vulnerabilities, threat actors and the growing role of AI in attacks on cyber-physical systems.",
+     "takeaway": "Use the findings as a prompt to check which of your industrial devices are reachable from the internet and whether they carry known vulnerabilities."
+    },
+    "nl": {
+     "heading": "Onderzoek brengt blootgestelde IoT- en OT-systemen in Europa en Italië in kaart",
+     "summary": "het Cybersecurity Observatory van de University of Pegaso publiceerde een studie over de beveiliging van IoT- en OT-systemen in Europa en Italië. Het onderzoek behandelt blootgestelde industriële apparaten, bekende kwetsbaarheden, dreigingsactoren en de groeiende rol van AI bij aanvallen op cyberfysieke systemen.",
+     "takeaway": "Gebruik de bevindingen als aanleiding om na te gaan welke van uw industriële apparaten vanaf internet bereikbaar zijn en of ze bekende kwetsbaarheden bevatten."
+    }
+   }
+  }
+ ]
+}
