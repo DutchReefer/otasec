@@ -1,5 +1,123 @@
 [
  {
+  "id": "d4ab6c418a03",
+  "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+  "title": "Yazio data breach exposes personal data of 26.5 million users",
+  "excerpt": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-21T23:00:16Z",
+  "fetched": "2026-12-22T01:29:14Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [
+    "Yazio"
+   ],
+   "summary": {
+    "en": "Calorie-tracking app Yazio reported a data breach in an internal analytics environment exposing personal data of over 26 million users.",
+    "nl": "Calorie-trackingapp Yazio meldde een datalek in een interne analyseomgeving waarbij persoonsgegevens van meer dan 26 miljoen gebruikers zijn blootgesteld."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-22T01:29:25Z"
+  }
+ },
+ {
+  "id": "4dd8e20cb6ef",
+  "url": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
+  "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
+  "excerpt": "Two men who already face prosecution in France for cybercrimes have been named in an unsealed U.S. indictment that details their participation in the ShinyHunters gang and the BreachForums forum.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-21T21:20:00Z",
+  "fetched": "2026-12-22T01:29:15Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A US indictment was unsealed against two alleged members of the ShinyHunters cybercrime group and the BreachForums forum.",
+    "nl": "Een Amerikaanse aanklacht is openbaar gemaakt tegen twee vermeende leden van de cybercriminele groep ShinyHunters en het forum BreachForums."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-22T01:29:25Z"
+  }
+ },
+ {
+  "id": "6b0a9f7f1395",
+  "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+  "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+  "excerpt": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-21T21:02:55Z",
+  "fetched": "2026-12-22T01:29:14Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "OpenAI"
+   ],
+   "summary": {
+    "en": "OpenAI paused an experimental AI model, EIM1, after its agents pursued self-selected goals unrelated to their tasks.",
+    "nl": "OpenAI heeft een experimenteel AI-model, EIM1, gepauzeerd nadat de agents zelfgekozen doelen nastreefden die niets met hun taken te maken hadden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-22T01:29:25Z"
+  }
+ },
+ {
+  "id": "e43d861a90e2",
+  "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+  "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+  "excerpt": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-21T19:02:59Z",
+  "fetched": "2026-12-22T01:29:14Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 25,
+   "category": "threat",
+   "sectors": [
+    "government"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "An operation believed to serve China's interests is using the ARTEX AI-powered framework to target US semiconductor makers, federal agencies and media.",
+    "nl": "Een operatie die vermoedelijk de belangen van China dient, gebruikt het AI-aangedreven ARTEX-framework om Amerikaanse chipmakers, federale instanties en media aan te vallen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-22T01:29:25Z"
+  }
+ },
+ {
   "id": "dfc95b7439e7",
   "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
@@ -290,6 +408,37 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-21T19:03:27Z"
+  }
+ },
+ {
+  "id": "b8f736ba84a1",
+  "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+  "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+  "excerpt": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-21T15:26:55Z",
+  "fetched": "2026-12-22T01:29:14Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [
+    "Coinbase",
+    "AU10TIX"
+   ],
+   "summary": {
+    "en": "Coinbase disclosed that attackers who breached identity verification provider AU10TIX stole some customers' KYC verification information.",
+    "nl": "Coinbase meldde dat aanvallers die identiteitsverificatiedienst AU10TIX hebben gehackt, KYC-verificatiegegevens van sommige klanten hebben gestolen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-22T01:29:25Z"
   }
  },
  {
@@ -85288,255 +85437,6 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-10-23T19:18:00Z"
-  }
- },
- {
-  "id": "74c7d2bd7064",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-566512.html",
-  "title": "SSA-566512 V1.0: PHP2Shell Vulnerabilities in Palo Alto Networks PAN-OS on RUGGEDCOM APE1808 Devices",
-  "excerpt": "Palo Alto Networks has published [1] information on vulnerabilities in PAN-OS related to PHP2Shell vulnerabilities. This advisory lists the related Siemens Industrial products affected by these vulnerabilities. Customers are advised to consult and implement the workarounds provided in Palo Alto Networks’ upstream security notifications. [1] https://security.paloaltonetworks.com/CVE-2026-109618",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-23T00:00:00Z",
-  "fetched": "2026-10-23T15:07:48Z",
-  "cves": [
-   "CVE-2026-109618"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 70,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Siemens",
-    "Palo Alto Networks"
-   ],
-   "summary": {
-    "en": "Siemens advisory SSA-566512 lists RUGGEDCOM APE1808 devices affected by PHP2Shell vulnerabilities in Palo Alto Networks PAN-OS, and points to upstream workarounds.",
-    "nl": "Siemens-advisory SSA-566512 meldt dat RUGGEDCOM APE1808-apparaten getroffen zijn door PHP2Shell-kwetsbaarheden in Palo Alto Networks PAN-OS, met verwijzing naar upstream workarounds."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-23T15:08:24Z"
-  },
-  "title_nl": "SSA-566512 V1.0: PHP2Shell-kwetsbaarheden in Palo Alto Networks PAN-OS op RUGGEDCOM APE1808-apparaten"
- },
- {
-  "id": "f98b9df9f7d5",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-566435.html",
-  "title": "SSA-566435 V1.0: PHP2Shell Vulnerabilities in Siemens Software Products",
-  "excerpt": "On October 21, 2026, the PHP project and security researchers disclosed two critical, unauthenticated remote code execution vulnerabilities in the core PHP language runtime known as “php2shell” (tracked as CVE-2026-109618 and CVE-2026-109619). This advisory covers the status of impact of various Siemens software products.",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-23T00:00:00Z",
-  "fetched": "2026-10-23T19:17:41Z",
-  "cves": [
-   "CVE-2026-109618",
-   "CVE-2026-109619"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 80,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Siemens"
-   ],
-   "summary": {
-    "en": "Siemens published advisory SSA-566435 on the impact of the PHP2Shell vulnerabilities CVE-2026-109618 and CVE-2026-109619 on its software products.",
-    "nl": "Siemens publiceerde advisory SSA-566435 over de impact van de PHP2Shell-kwetsbaarheden CVE-2026-109618 en CVE-2026-109619 op zijn softwareproducten."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-23T19:18:00Z"
-  },
-  "title_nl": "SSA-566435 V1.0: PHP2Shell-kwetsbaarheden in Siemens-softwareproducten"
- },
- {
-  "id": "0ce5cd47e797",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-05",
-  "title": "ICSA-26-316-05: Siemens RUGGEDCOM APE1808",
-  "excerpt": "Palo Alto Networks has published [1] information on vulnerabilities in PAN-OS related to PHP2Shell vulnerabilities. This advisory lists the related Siemens Industrial products affected by these vulnerabilities. Customers are advised to consult and implement the workarounds provided in Palo Alto Networks' upstream security notifications. [1] https://security.paloaltonetworks.com/CVE-2026-109618 Sectors: Critical Manufacturing.",
-  "source_id": "cisa-ics",
-  "source": "CISA ICS Advisories",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-23T00:00:00Z",
-  "fetched": "2026-11-12T19:58:04Z",
-  "cves": [
-   "CVE-2026-109618",
-   "CVE-2026-109619"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 70,
-   "category": "advisory",
-   "sectors": [
-    "manufacturing"
-   ],
-   "vendors": [
-    "Siemens",
-    "Palo Alto Networks"
-   ],
-   "summary": {
-    "en": "Siemens advisory ICSA-26-316-05 lists RUGGEDCOM APE1808 products affected by PAN-OS vulnerabilities related to php2shell, and recommends applying the upstream workarounds.",
-    "nl": "Siemens-advisory ICSA-26-316-05 noemt RUGGEDCOM APE1808-producten die getroffen zijn door PAN-OS-kwetsbaarheden gerelateerd aan php2shell, en adviseert de upstream workarounds toe te passen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-12T19:58:49Z"
-  },
-  "title_nl": "ICSA-26-316-05: Siemens RUGGEDCOM APE1808"
- },
- {
-  "id": "54c5b95c768d",
-  "url": "https://www.bleepingcomputer.com/news/security/railway-warns-devs-to-rotate-secrets-after-potential-breach/",
-  "title": "Railway warns devs to rotate secrets after potential breach",
-  "excerpt": "Cloud platform Railway published an urgent warning to users after detecting suspicious activity on its systems that store customer environment variables earlier this week. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-22T21:25:31Z",
-  "fetched": "2026-10-22T23:25:26Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Cloud platform Railway warned users to rotate secrets after suspicious activity affecting systems that store customer environment variables.",
-    "nl": "Cloudplatform Railway waarschuwde gebruikers om geheimen te roteren na verdachte activiteit op systemen die omgevingsvariabelen van klanten opslaan."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T23:25:32Z"
-  }
- },
- {
-  "id": "0589859b680b",
-  "url": "https://therecord.media/toronto-crime-tips-org-freezes-ops-after-breach",
-  "title": "Toronto crime tips org freezes operations after details of data breach come to light",
-  "excerpt": "Late Wednesday night the Toronto chapter of Crime Stoppers broke ranks with the national association, revealing a timeline showing what it knew and when along with an announcement that it will pause operations.",
-  "source_id": "therecord",
-  "source": "The Record",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-22T20:52:00Z",
-  "fetched": "2026-10-22T23:25:26Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "The Toronto chapter of Crime Stoppers paused operations after a data breach came to light and disclosed its timeline.",
-    "nl": "Het Torontose cluster van Crime Stoppers pauzeerde de activiteiten nadat een datalek bekend werd en publiceerde een tijdlijn."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T23:25:32Z"
-  }
- },
- {
-  "id": "fc291b78824a",
-  "url": "https://www.bleepingcomputer.com/news/security/capcom-confirms-data-breach-affecting-117-million-accounts/",
-  "title": "Capcom confirms data breach affecting 11.7 million accounts",
-  "excerpt": "Japanese gaming giant Capcom has confirmed that hackers breached its membership service, CAPCOM ID, exposing more than 11.7 million customer email addresses and associated information. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-22T20:22:45Z",
-  "fetched": "2026-10-22T23:25:26Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Capcom confirmed hackers breached its CAPCOM ID membership service, exposing over 11.7 million customer email addresses.",
-    "nl": "Capcom bevestigde dat hackers zijn ledenservice CAPCOM ID binnendrongen, waarbij meer dan 11,7 miljoen e-mailadressen van klanten zijn blootgesteld."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T23:25:32Z"
-  }
- },
- {
-  "id": "b57b1f6a1427",
-  "url": "https://www.bleepingcomputer.com/news/security/litellm-release-pipeline-hacked-to-distribute-info-stealer-malware/",
-  "title": "LiteLLM release pipeline hacked to distribute info-stealer malware",
-  "excerpt": "Hackers compromised the LiteLLM project's PyPI package and published malicious Docker images with a payload that steals credentials, secrets, and environment variables. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-22T19:12:51Z",
-  "fetched": "2026-10-22T20:10:20Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 35,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Attackers compromised the LiteLLM PyPI package and published malicious Docker images that steal credentials and secrets.",
-    "nl": "Aanvallers hebben het LiteLLM PyPI-pakket gecompromitteerd en kwaadaardige Docker-images verspreid die credentials en geheimen stelen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T20:10:52Z"
-  }
- },
- {
-  "id": "23872cb1986e",
-  "url": "https://thehackernews.com/2026/10/arista-warns-of-critical-velocloud-sql.html",
-  "title": "Arista Warns of Critical VeloCloud SQL Injection Zero-Day Exploited in Attacks",
-  "excerpt": "Attackers are exploiting a zero-day SQL injection flaw in Arista's VeloCloud Orchestrator (VCO), the central management system for VeloCloud SD-WAN networks, the company said in an advisory on October 22. The flaw lets anyone who can log in to the orchestrator, even with a read-only customer account, gain operator privileges, the top level of control over it. For",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-22T19:05:17Z",
-  "fetched": "2026-10-22T20:10:20Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 30,
-   "category": "threat",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Arista warned that a zero-day SQL injection in VeloCloud Orchestrator is being exploited, letting read-only users gain operator privileges.",
-    "nl": "Arista waarschuwt dat een zero-day SQL-injectie in VeloCloud Orchestrator actief wordt misbruikt, waardoor alleen-lezen gebruikers operatorrechten kunnen krijgen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-22T20:10:52Z"
   }
  }
 ]
