@@ -1,5 +1,697 @@
 [
  {
+  "id": "8c199f247f37",
+  "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+  "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+  "excerpt": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T16:50:51Z",
+  "fetched": "2026-12-23T17:23:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Researchers describe malware that hijacks corporate WhatsApp accounts in Asia-Pacific, stealing sessions, cookies and passwords from small and medium businesses.",
+    "nl": "Onderzoekers beschrijven malware die zakelijke WhatsApp-accounts in Azie-Pacific overneemt en sessies, cookies en wachtwoorden van mkb-bedrijven steelt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T17:23:34Z"
+  }
+ },
+ {
+  "id": "e893e1ee6018",
+  "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+  "title": "Fidelity becomes latest UK investment platform to report data breach",
+  "excerpt": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T16:30:00Z",
+  "fetched": "2026-12-23T17:23:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Fidelity International's British arm reports a data breach, joining other UK investment platforms hit by cyber incidents.",
+    "nl": "De Britse tak van Fidelity International meldt een datalek en volgt andere Britse beleggingsplatformen die recent door cyberincidenten zijn getroffen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T17:23:34Z"
+  }
+ },
+ {
+  "id": "280c9be8135b",
+  "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+  "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+  "excerpt": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default. Ops Manager is",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T16:09:00Z",
+  "fetched": "2026-12-23T17:23:13Z",
+  "cves": [
+   "CVE-2026-155101"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 30,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "MongoDB discloses CVE-2026-155101, a critical flaw letting unauthenticated attackers reset admin passwords in Ops Manager when self-registration is enabled.",
+    "nl": "MongoDB meldt CVE-2026-155101, een kritieke kwetsbaarheid waarmee ongeauthenticeerde aanvallers wachtwoorden van admins in Ops Manager kunnen resetten wanneer zelfregistratie aan staat."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T17:23:34Z"
+  }
+ },
+ {
+  "id": "def381b68415",
+  "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+  "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+  "excerpt": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. The flaw is reachable by any user with the Viewer role, which lets someone view dashboards but not edit them, and by visitors without accounts on",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T15:43:25Z",
+  "fetched": "2026-12-23T17:23:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 35,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Grafana Labs patched a critical SQL Expressions flaw that can crash servers and may allow code execution by users with the Viewer role.",
+    "nl": "Grafana Labs heeft een kritieke SQL Expressions-kwetsbaarheid verholpen die servers kan laten crashen en mogelijk codeuitvoering toestaat voor gebruikers met de Viewer-rol."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T17:23:34Z"
+  }
+ },
+ {
+  "id": "f53af1ab990d",
+  "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+  "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+  "excerpt": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers. The five affected sites are Vimm's Lair, MyRealGames, Ziperto,",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T15:29:06Z",
+  "fetched": "2026-12-23T17:23:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A Russian-language operator used an AI pentesting tool to compromise five gaming and software download sites and replace downloads with malware.",
+    "nl": "Een Russischtalige operator gebruikte een AI-pentesttool om vijf game- en downloadsites te compromitteren en downloads te vervangen door malware."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T17:23:34Z"
+  }
+ },
+ {
+  "id": "924d711ef7d7",
+  "url": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
+  "title": "Suspected scam compound boss extradited to US from Japan",
+  "excerpt": "Chinese national Su Yuanmiao appeared in a U.S. federal court on Tuesday — the first time a suspected leader of the scamming industry in Southeast Asia has been brought to the U.S. to face charges.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T15:20:00Z",
+  "fetched": "2026-12-23T17:23:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Chinese national Su Yuanmiao, a suspected scam compound leader, appeared in a US federal court after extradition from Japan.",
+    "nl": "Su Yuanmiao, een Chinese verdachte van leiding aan scamcomplexen, is na uitlevering uit Japan voor een Amerikaanse federale rechter verschenen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T17:23:34Z"
+  }
+ },
+ {
+  "id": "ccc1174fc5fd",
+  "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+  "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+  "excerpt": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T15:00:10Z",
+  "fetched": "2026-12-23T17:23:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 40,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [
+    "Fortinet",
+    "F5",
+    "Cisco",
+    "Palo Alto Networks"
+   ],
+   "summary": {
+    "en": "Eclypsium's December InfraTrust report warns that attackers exploit network appliances from Fortinet, F5, Cisco and Palo Alto Networks, increasingly using AI agents.",
+    "nl": "Het decemberrapport van Eclypsium over InfraTrust waarschuwt dat aanvallers netwerkapparaten van Fortinet, F5, Cisco en Palo Alto Networks misbruiken, steeds vaker met AI-agents."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T17:23:34Z"
+  }
+ },
+ {
+  "id": "8601db45fcda",
+  "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
+  "title": "Hackers test bank accounts after cyberattack on French accounting software firm",
+  "excerpt": "Cegid, a Lyon-based maker of accounting and payroll software that says it has 750,000 customers in 130 countries, said it was “investigating a security problem\" affecting two of its services.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T14:33:00Z",
+  "fetched": "2026-12-23T17:23:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Cegid, a French maker of accounting and payroll software, is investigating a security problem affecting two services, while hackers test bank accounts.",
+    "nl": "Cegid, een Franse maker van boekhoud- en salarissoftware, onderzoekt een beveiligingsprobleem in twee diensten terwijl hackers bankrekeningen testen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T17:23:34Z"
+  }
+ },
+ {
+  "id": "b67ceaa4e32d",
+  "url": "https://www.security.nl/posting/967253/Australische+toezichthouder+haalt+systemen+offline+tijdens+feestdagen?channel=rss",
+  "title": "Australische toezichthouder haalt systemen offline tijdens feestdagen",
+  "excerpt": "De Australische financiële toezichthouder ASIC heeft allerlei systemen offline gehaald om cyberaanvallen tijdens de feestdagen ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T14:30:25Z",
+  "fetched": "2026-12-23T17:23:14Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The Australian financial regulator ASIC took systems offline over the holidays to guard against cyberattacks.",
+    "nl": "De Australische toezichthouder ASIC heeft systemen over de feestdagen offline gehaald om zich tegen cyberaanvallen te beschermen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T17:23:34Z"
+  }
+ },
+ {
+  "id": "b167a74141d4",
+  "url": "https://www.security.nl/posting/967240/Signal+slaat+alarm+over+AI-assistenten%3A+%27Vergelijkbaar+met+malware%27?channel=rss",
+  "title": "Signal slaat alarm over AI-assistenten: 'Vergelijkbaar met malware'",
+  "excerpt": "Chatapp Signal, alsmede alle andere applicaties, kunnen de privacy van hun gebruikers straks niet meer beschermen als de ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T13:59:02Z",
+  "fetched": "2026-12-23T17:23:14Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Signal warns that AI assistants, like other applications, may no longer be able to protect user privacy, comparing them to malware.",
+    "nl": "Signal waarschuwt dat AI-assistenten, net als andere applicaties, de privacy van gebruikers mogelijk niet meer kunnen beschermen, en vergelijkt ze met malware."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T17:23:34Z"
+  }
+ },
+ {
+  "id": "d5c63fa59e9f",
+  "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+  "title": "Game marketplace itch.io discloses data breach affecting early users",
+  "excerpt": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T13:54:39Z",
+  "fetched": "2026-12-23T17:23:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The indie game marketplace itch.io disclosed a breach exposing accounts registered before April 2015 and source code from an older server.",
+    "nl": "Het indie-gamesplatform itch.io meldt een datalek waarbij accounts van voor april 2015 en broncode van een oude server zijn buitgemaakt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T17:23:34Z"
+  }
+ },
+ {
+  "id": "09d44830e466",
+  "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+  "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+  "excerpt": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic or",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T12:56:04Z",
+  "fetched": "2026-12-23T17:23:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 35,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "BIND",
+    "Knot Resolver",
+    "PowerDNS Recursor"
+   ],
+   "summary": {
+    "en": "A DNSSEC validation flaw let BIND, Knot Resolver and PowerDNS Recursor return forged answers for nonexistent names marked as authenticated.",
+    "nl": "Een DNSSEC-validatiefout liet BIND, Knot Resolver en PowerDNS Recursor vervalste antwoorden voor niet-bestaande namen teruggeven die als geauthenticeerd zijn gemarkeerd."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T17:23:34Z"
+  }
+ },
+ {
+  "id": "e98bfc233715",
+  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0596",
+  "title": "NCSC-2026-0596 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe Photoshop",
+  "excerpt": "Adobe heeft 2 kwetsbaarheden verholpen in Adobe Photoshop voor Windows en macOS. Het gaat om Adobe Photoshop 2027 28.0 en eerder en Adobe Photoshop 2026 27.11.1 en eerder. De kwetsbaarheden met kenmerk CVE-2026-140227 en CVE-2026-140228 bevinden zich in Adobe Photoshop en betreffen een out-of-bounds write en een stack-based buffer overflow. Een kwaadwillende met lokale toegang tot de onderliggende infrastructuur kan de kwetsbaarheden, waarbij interactie van een gebruiker vereist is, misbruiken om willekeurige code uit te voeren en zo Adobe Photoshop over te nemen.",
+  "source_id": "ncsc-nl",
+  "source": "NCSC-NL Advisories",
+  "lang": "nl",
+  "kind": "advisory",
+  "focus": "broad",
+  "published": "2026-12-23T12:22:36Z",
+  "fetched": "2026-12-23T17:23:14Z",
+  "cves": [
+   "CVE-2026-140227",
+   "CVE-2026-140228"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Adobe"
+   ],
+   "summary": {
+    "en": "Adobe patched two vulnerabilities, CVE-2026-140227 and CVE-2026-140228, in Photoshop for Windows and macOS.",
+    "nl": "Adobe heeft twee kwetsbaarheden, CVE-2026-140227 en CVE-2026-140228, verholpen in Photoshop voor Windows en macOS."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T17:23:34Z"
+  }
+ },
+ {
+  "id": "6ce91f22f2d4",
+  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0595",
+  "title": "NCSC-2026-0595 [1.00] [M/H] Kwetsbaarheden verholpen in Adobe Experience Manager en Adobe Experience Manager Forms",
+  "excerpt": "Adobe heeft meerdere kwetsbaarheden verholpen in Adobe Experience Manager en Adobe Experience Manager Forms. Adobe heeft beveiligingsupdates uitgebracht voor Adobe Experience Manager (AEM) en Adobe Experience Manager Forms. In totaal heeft Adobe 44 kwetsbaarheden verholpen. Hiervan zijn drie kwetsbaarheden als kritiek beoordeeld, twee als hoog en 39 als gemiddeld. De kwetsbaarheden kunnen onder andere worden misbruikt voor het uitvoeren van willekeurige code op afstand, het lezen van willekeurige bestanden en privilege escalation (het verkrijgen van hogere gebruikersrechten).",
+  "source_id": "ncsc-nl",
+  "source": "NCSC-NL Advisories",
+  "lang": "nl",
+  "kind": "advisory",
+  "focus": "broad",
+  "published": "2026-12-23T12:19:53Z",
+  "fetched": "2026-12-23T17:23:14Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Adobe"
+   ],
+   "summary": {
+    "en": "Adobe fixed 44 vulnerabilities in Experience Manager and Experience Manager Forms, three rated critical.",
+    "nl": "Adobe heeft 44 kwetsbaarheden verholpen in Experience Manager en Experience Manager Forms, waarvan drie als kritiek zijn beoordeeld."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T17:23:34Z"
+  }
+ },
+ {
+  "id": "56c3806de4bc",
+  "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+  "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+  "excerpt": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires. The fix is already in the stable kernels released",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T12:16:48Z",
+  "fetched": "2026-12-23T17:23:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 25,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The Linux kernel project published 548 CVEs in one day, including a 14-year-old TUN driver flaw allowing local kernel memory reads.",
+    "nl": "Het Linux-kernelproject publiceerde op een dag 548 CVE's, waaronder een 14 jaar oude TUN-driverfout waarmee lokale gebruikers kernelgeheugen kunnen lezen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T17:23:34Z"
+  }
+ },
+ {
+  "id": "c858b7b7efb3",
+  "url": "https://www.security.nl/posting/967219/AT%26T+schikt+zaak+over+twee+grote+datalekken+voor+59+miljoen+dollar?channel=rss",
+  "title": "AT&T schikt zaak over twee grote datalekken voor 59 miljoen dollar",
+  "excerpt": "De Amerikaanse telecomprovider AT&T heeft een zaak die in de Verenigde Staten was aangespannen over twee grote datalekken ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T12:15:18Z",
+  "fetched": "2026-12-23T17:23:14Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "AT&T agreed to settle a US lawsuit over two large data breaches for 59 million dollars.",
+    "nl": "AT&T heeft ingestemd met een schikking van 59 miljoen dollar in een Amerikaanse zaak over twee grote datalekken."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T17:23:34Z"
+  }
+ },
+ {
+  "id": "f8548b41fbc0",
+  "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+  "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+  "excerpt": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers. Which systems the credentials unlocked, when the access began, and who was behind it remain",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T12:09:21Z",
+  "fetched": "2026-12-23T17:23:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 25,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Redis confirms that credentials exposed in a breach of its development systems were used for unauthorized access, with the attacker unidentified.",
+    "nl": "Redis bevestigt dat na een inbreuk op zijn ontwikkelsystemen blootgestelde inloggegevens zijn gebruikt voor ongeautoriseerde toegang, de dader is nog onbekend."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T17:23:34Z"
+  }
+ },
+ {
+  "id": "08dce0da6b43",
+  "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+  "title": "Why Helpdesk Verification Has to Work Both Ways",
+  "excerpt": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code IT is about to send? Add the time pressure most social engineering relies on, and it's the kind of request that can catch even a careful",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T11:43:04Z",
+  "fetched": "2026-12-23T17:23:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "guidance",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "An article argues that helpdesk verification must work both ways, using a social engineering example with a fake IT service desk request.",
+    "nl": "Een artikel stelt dat helpdeskverificatie in beide richtingen moet werken, aan de hand van een social engineering-voorbeeld met een nep-IT-servicedesk."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T17:23:34Z"
+  }
+ },
+ {
+  "id": "519f96845a14",
+  "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+  "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+  "excerpt": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital news outlets. \"Add the ten media brands reached by November's Optimizely supply-chain attack,",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T11:41:17Z",
+  "fetched": "2026-12-23T17:23:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Nine news sites in several countries serve Coruna and DarkSword exploit chains that aim to steal iPhone passwords, messages and crypto wallets.",
+    "nl": "Negen nieuwssites in meerdere landen verspreiden Coruna- en DarkSword-exploitketens die iPhone-wachtwoorden, berichten en cryptowallets proberen te stelen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T17:23:34Z"
+  }
+ },
+ {
+  "id": "cd0ed4c50b7e",
+  "url": "https://www.security.nl/posting/967208/Britse+toezichthouder%3A+teveel+datalekken+door+ontbreken+basismaatregelen?channel=rss",
+  "title": "Britse toezichthouder: teveel datalekken door ontbreken basismaatregelen",
+  "excerpt": "Teveel datalekken worden nog altijd veroorzaakt doordat bedrijven en organisaties nalaten de basismaatregelen te nemen voor het ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T11:15:51Z",
+  "fetched": "2026-12-23T17:23:14Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "regulation",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The UK regulator says too many data breaches still result from organisations failing to take basic security measures.",
+    "nl": "De Britse toezichthouder stelt dat te veel datalekken nog steeds ontstaan doordat organisaties basismaatregelen niet nemen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T17:23:34Z"
+  }
+ },
+ {
+  "id": "98ed48888e93",
+  "url": "https://www.security.nl/posting/967201/Kan+een+securitybedrijf+juridische+gevolgen+ondervinden+wanneer+het+zich+niet+aan+een+embargo+houdt%3F?channel=rss",
+  "title": "Kan een securitybedrijf juridische gevolgen ondervinden wanneer het zich niet aan een embargo houdt?",
+  "excerpt": "Juridische vraag: Recentelijk waren er twee ernstige kwetsbaarheden in PHP. Verschillende cybersecuritybedrijven hadden onder ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T10:48:04Z",
+  "fetched": "2026-12-23T17:23:14Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A legal question asks whether security firms face liability for breaking an embargo on disclosing PHP vulnerabilities.",
+    "nl": "Een juridische vraag gaat over de vraag of securitybedrijven aansprakelijk zijn bij het schenden van een embargo op PHP-kwetsbaarheden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T17:23:38Z"
+  }
+ },
+ {
+  "id": "06f7e52085b2",
+  "url": "https://www.security.nl/posting/967193/ID-kaartgegevens+292_000+mensen+gestolen+bij+hack+postbedrijf+Bpost?channel=rss",
+  "title": "ID-kaartgegevens 292.000 mensen gestolen bij hack postbedrijf Bpost",
+  "excerpt": "Bij de hack van het Belgische postbedrijf Bpost zijn de identiteitskaartgegevens van 292.000 mensen gestolen, zo heeft het zelf ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T10:43:36Z",
+  "fetched": "2026-12-23T17:23:14Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "incident",
+   "sectors": [
+    "government"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "Belgian postal company Bpost reported a hack in which identity card data of 292,000 people was stolen.",
+    "nl": "Het Belgische postbedrijf Bpost meldt een hack waarbij identiteitskaartgegevens van 292.000 mensen zijn gestolen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T17:23:38Z"
+  }
+ },
+ {
+  "id": "7522d83c641e",
+  "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+  "title": "Financial services giant Voya discloses data breach affecting advisors",
+  "excerpt": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T10:40:05Z",
+  "fetched": "2026-12-23T17:23:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Voya Financial disclosed a data breach in which attackers stole personal information of financial advisors through its online portals.",
+    "nl": "Voya Financial meldt een datalek waarbij aanvallers via online portalen persoonlijke gegevens van financiele adviseurs hebben gestolen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T17:23:38Z"
+  }
+ },
+ {
+  "id": "147a65712d84",
+  "url": "https://www.security.nl/posting/967183/Roompot+getroffen+door+datalek%3A+%27Persoonlijke+gegevens+gasten+gestolen%27?channel=rss",
+  "title": "Roompot getroffen door datalek: 'Persoonlijke gegevens gasten gestolen'",
+  "excerpt": "Beheerder van vakantieparken Roompot heeft gasten gewaarschuwd voor een datalek waarbij hun persoonlijke gegevens zijn ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T10:15:00Z",
+  "fetched": "2026-12-23T17:23:14Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Holiday park operator Roompot warned guests of a data breach exposing their personal details.",
+    "nl": "Vakantieparkbeheerder Roompot waarschuwt gasten voor een datalek waarbij hun persoonlijke gegevens zijn gestolen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T17:23:38Z"
+  }
+ },
+ {
   "id": "1ea087645f8e",
   "url": "https://www.security.nl/posting/967180/Microsoft+waarschuwt+voor+hack+van+Ivanti-platform%3A+%27Mailboxen+doorzocht%27?channel=rss",
   "title": "Microsoft waarschuwt voor hack van Ivanti-platform: 'Mailboxen doorzocht'",
@@ -31,6 +723,34 @@
   }
  },
  {
+  "id": "a6a7ee3ff325",
+  "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+  "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+  "excerpt": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still accepted them. The attacker got into the cloud database service last week through a",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T10:00:46Z",
+  "fetched": "2026-12-23T17:23:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "An attacker re-entered ScyllaDB Cloud using stolen credentials that were deleted from Jenkins but still accepted by issuing services.",
+    "nl": "Een aanvaller kwam opnieuw binnen in ScyllaDB Cloud met gestolen inloggegevens die uit Jenkins waren verwijderd maar nog werden geaccepteerd."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T17:23:38Z"
+  }
+ },
+ {
   "id": "71c5120d350a",
   "url": "https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/",
   "title": "Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums",
@@ -56,6 +776,36 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-23T10:12:13Z"
+  }
+ },
+ {
+  "id": "e7dcba7f02f4",
+  "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+  "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+  "excerpt": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T09:34:17Z",
+  "fetched": "2026-12-23T17:23:13Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 25,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "ServiceNow"
+   ],
+   "summary": {
+    "en": "ServiceNow warned customers to patch a critical zero-day in its AI Platform that is being exploited in the wild.",
+    "nl": "ServiceNow waarschuwt klanten een kritieke zero-day in het AI Platform te patchen die actief wordt misbruikt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T17:23:38Z"
   }
  },
  {
@@ -85963,120 +86713,6 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-10-25T11:39:24Z"
-  }
- },
- {
-  "id": "26573af25bc1",
-  "url": "https://www.bleepingcomputer.com/news/security/blackx-uefi-bootkit-exploits-baton-drop-flaw-to-bypass-secure-boot/",
-  "title": "BlackX UEFI bootkit exploits Baton Drop flaw to bypass Secure Boot",
-  "excerpt": "A new UEFI bootkit named BlackX, deployed in an espionage campaign in early 2026, exploited the old Baton Drop vulnerability to bypass Secure Boot and load a malicious driver designed to interfere with security solutions from Kaspersky and Avast. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-24T14:17:32Z",
-  "fetched": "2026-10-24T16:37:58Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 20,
-   "category": "threat",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "A new UEFI bootkit called BlackX, used in an early 2026 espionage campaign, exploited the Baton Drop flaw to bypass Secure Boot and load a driver targeting Kaspersky and Avast security products.",
-    "nl": "Een nieuwe UEFI-bootkit genaamd BlackX, ingezet in een spionagecampagne in begin 2026, misbruikte de Baton Drop-kwetsbaarheid om Secure Boot te omzeilen en een stuurprogramma te laden dat Kaspersky- en Avast-beveiligingsproducten verstoort."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-24T16:38:05Z"
-  }
- },
- {
-  "id": "a0a9e49aec28",
-  "url": "https://thehackernews.com/2026/10/brotli-decoder-flaw-behind-nodejs-rce.html",
-  "title": "Brotli Decoder Flaw Behind Node.js RCE Also Affects Bun, Python and Other Widely Used Software",
-  "excerpt": "A memory-corruption flaw in Google's Brotli decoder sits in many programs that unpack Brotli-compressed data, among them Bun, the Python Brotli and brotlicffi packages, and Envoy proxies set up to decompress Brotli. Tracked as CVE-2026-111497, the flaw allows crafted compressed data to overwrite past the end of a buffer and corrupt a program's memory, potentially",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-24T11:09:29Z",
-  "fetched": "2026-10-24T12:42:58Z",
-  "cves": [
-   "CVE-2026-111497"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 15,
-   "category": "advisory",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "A memory-corruption flaw (CVE-2026-111497) in Google's Brotli decoder affects software such as Bun, Python Brotli packages and Envoy proxies.",
-    "nl": "Een geheugencorruptiefout (CVE-2026-111497) in de Brotli-decoder van Google treft software zoals Bun, Python Brotli-pakketten en Envoy-proxies."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-24T12:43:10Z"
-  }
- },
- {
-  "id": "3a1a036ef73a",
-  "url": "https://thehackernews.com/2026/10/leaked-litellm-master-key-let-attackers.html",
-  "title": "Leaked LiteLLM Master Key Let Attackers Steal GitHub Tokens and Hijack Release Pipeline",
-  "excerpt": "LiteLLM on Friday revealed that an Agent Platform master key accidentally published to a public GitHub repository in late May 2026 ultimately allowed the threat actor to push a malicious version of the popular Python package. \"On May 27, 2026, a configuration file was committed to the public LiteLLM-Labs/lite-harness repository which inadvertently contained the master key to a deployment of",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-24T11:03:33Z",
-  "fetched": "2026-10-24T12:42:58Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 15,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "A master key for an LiteLLM deployment was accidentally published on GitHub, and attackers used it to push a malicious version of the Python package.",
-    "nl": "Een masterkey voor een LiteLLM-deployment werd per ongeluk op GitHub gepubliceerd, waarna aanvallers die gebruikten om een kwaadaardige versie van het Python-pakket te publiceren."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-24T12:43:10Z"
-  }
- },
- {
-  "id": "afec56c7243a",
-  "url": "https://thehackernews.com/2026/10/google-says-gmail-and-photos-data.html",
-  "title": "Google Says Gmail and Photos Data Shared With AI Search Could Be Used for Targeted Ads",
-  "excerpt": "Google has updated its privacy policy to spell out that using personalized artificial intelligence (AI) features in Search or Gemini could allow the company to serve targeted ads to users based on their activity on other connected Google services. \"You may choose to allow certain Google services, including services like Search or Gemini Apps, to access data from other Google services you use,",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-24T10:36:33Z",
-  "fetched": "2026-10-24T12:42:58Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Google updated its privacy policy to state that data from Gmail and Photos shared with AI Search features could be used for targeted ads.",
-    "nl": "Google heeft zijn privacybeleid aangepast en stelt dat gegevens uit Gmail en Foto's die met AI-zoekfuncties worden gedeeld, voor gerichte advertenties kunnen worden gebruikt."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-24T12:43:10Z"
   }
  }
 ]
