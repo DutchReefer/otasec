@@ -1,0 +1,44 @@
+{
+ "date": "2026-12-23",
+ "published": "2026-12-23T10:12:20Z",
+ "model": "claude-sonnet-5-5",
+ "item_count": 1,
+ "i18n": {
+  "en": {
+   "title": "",
+   "intro": "A quiet day with one relevant item: a cyberattack has halted deliveries at Japanese beverage and food group Suntory."
+  },
+  "nl": {
+   "title": "",
+   "intro": "Een rustige dag met één relevant bericht: een cyberaanval heeft de leveringen van het Japanse drankenconcern Suntory stilgelegd."
+  }
+ },
+ "stories": [
+  {
+   "sources": [
+    {
+     "id": "0fa815621bd7",
+     "name": "Security.NL",
+     "url": "https://www.security.nl/posting/967162/Japans+drankenconcern+Suntory+staakt+leveringen+door+cyberaanval?channel=rss",
+     "title": "Japans drankenconcern Suntory staakt leveringen door cyberaanval",
+     "title_en": "Japan's beverage company Suntory halts shipments due to cyberattack"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Suntory halts deliveries after cyberattack",
+     "summary": "Japanese beverage and food group Suntory has stopped deliveries following a cyberattack. The report indicates the attack had further consequences as well, but the excerpt does not give details.",
+     "takeaway": "Food and beverage operators should check how well their logistics and production systems are segmented from IT, and whether they can keep delivering when IT systems are down."
+    },
+    "nl": {
+     "heading": "Suntory staakt leveringen na cyberaanval",
+     "summary": "Het Japanse dranken- en voedselconcern Suntory heeft na een cyberaanval de leveringen gestaakt. Volgens het bericht had de aanval nog meer gevolgen, maar de details staan niet in het fragment.",
+     "takeaway": "Voedsel- en drankenproducenten doen er goed aan te controleren of logistieke en productiesystemen goed gescheiden zijn van IT, en of leveringen doorgang kunnen vinden als IT-systemen uitvallen."
+    }
+   }
+  }
+ ]
+}

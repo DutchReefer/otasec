@@ -1,5 +1,477 @@
 [
  {
+  "id": "1ea087645f8e",
+  "url": "https://www.security.nl/posting/967180/Microsoft+waarschuwt+voor+hack+van+Ivanti-platform%3A+%27Mailboxen+doorzocht%27?channel=rss",
+  "title": "Microsoft waarschuwt voor hack van Ivanti-platform: 'Mailboxen doorzocht'",
+  "excerpt": "Microsoft waarschuwt organisaties voor een hack van het Ivanti ITSM-platform, waarbij allerlei vertrouwelijke gegevens zijn ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T10:04:15Z",
+  "fetched": "2026-12-23T10:12:00Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [
+    "Ivanti",
+    "Microsoft"
+   ],
+   "summary": {
+    "en": "Microsoft warns organizations about a hack of the Ivanti ITSM platform in which confidential data was accessed.",
+    "nl": "Microsoft waarschuwt organisaties voor een hack van het Ivanti ITSM-platform waarbij vertrouwelijke gegevens zijn benaderd."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T10:12:13Z"
+  }
+ },
+ {
+  "id": "71c5120d350a",
+  "url": "https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/",
+  "title": "Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums",
+  "excerpt": "Two Frenchmen accused of hacking companies under the ShinyHunters name and founding BreachForums have been charged in the US. Adel Zohair El Mainy, 23, of Bolbec, and Rafael Lenoir, 27, of Valdalliere, were indicted by a grand jury in December 2025, and the indictment was unsealed on Monday. Prosecutors say El Mainy collected more than $6.9 million in ransoms and did not always destroy the stolen data after victims paid. Victims paid to have their … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T09:58:27Z",
+  "fetched": "2026-12-23T10:11:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Two Frenchmen accused of hacking over 60 companies under the ShinyHunters name have been charged in the US.",
+    "nl": "Twee Fransen die worden beschuldigd van hacks van meer dan 60 bedrijven onder de naam ShinyHunters zijn in de VS aangeklaagd."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T10:12:13Z"
+  }
+ },
+ {
+  "id": "d7d45bb92aba",
+  "url": "https://www.security.nl/posting/967169/ServiceNow+meldt+misbruik+van+kritiek+beveiligingslek+in+AI-platform?channel=rss",
+  "title": "ServiceNow meldt misbruik van kritiek beveiligingslek in AI-platform",
+  "excerpt": "Aanvallers maken misbruik van een kritieke kwetsbaarheid in het AI-platform van softwarebedrijf ServiceNow, zo heeft het zelf ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T09:26:55Z",
+  "fetched": "2026-12-23T10:12:00Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 12,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "ServiceNow"
+   ],
+   "summary": {
+    "en": "Attackers are exploiting a critical vulnerability in the ServiceNow AI platform, according to the company.",
+    "nl": "Aanvallers maken misbruik van een kritieke kwetsbaarheid in het AI-platform van ServiceNow, aldus het bedrijf."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T10:12:13Z"
+  }
+ },
+ {
+  "id": "2942eddc66c7",
+  "url": "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/",
+  "title": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform",
+  "excerpt": "Ivanti has shut down all commercial cloud environments of its IT service management (ITSM) platform after an AI-driven attack gave intruders access to a database of customer credentials. Companies use the platform to run help desks and handle support tickets, and they connect it to their email, login systems and business applications. The database stored credentials for those connections. Hundreds of customers have reported attempts to exploit them, Ivanti said in its security advisory. “This … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T09:18:19Z",
+  "fetched": "2026-12-23T10:11:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [
+    "Ivanti"
+   ],
+   "summary": {
+    "en": "Ivanti shut down its commercial cloud ITSM environments after an AI-driven attack exposed a database of customer credentials.",
+    "nl": "Ivanti heeft de commerciële cloudomgevingen van zijn ITSM-platform uitgeschakeld na een AI-gedreven aanval op een database met klantgegevens."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T10:12:13Z"
+  }
+ },
+ {
+  "id": "0fa815621bd7",
+  "url": "https://www.security.nl/posting/967162/Japans+drankenconcern+Suntory+staakt+leveringen+door+cyberaanval?channel=rss",
+  "title": "Japans drankenconcern Suntory staakt leveringen door cyberaanval",
+  "excerpt": "Het Japanse dranken- en voedselconcern Suntory heeft door een cyberaanval leveringen gestaakt. Daarnaast zijn bij de aanval ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T09:13:50Z",
+  "fetched": "2026-12-23T10:12:00Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 60,
+   "category": "incident",
+   "sectors": [
+    "food"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "Japanese beverage and food group Suntory has halted deliveries following a cyberattack.",
+    "nl": "Het Japanse dranken- en voedselconcern Suntory heeft de leveringen gestaakt na een cyberaanval."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T10:12:13Z"
+  },
+  "title_en": "Japan's beverage company Suntory halts shipments due to cyberattack"
+ },
+ {
+  "id": "f5e2b432ebc5",
+  "url": "https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent/",
+  "title": "Google DeepMind adds security checks between AI agents and their actions",
+  "excerpt": "Google DeepMind has developed a security oversight agent that examines actions proposed by autonomous AI agents before they are executed. The system combines predefined security policies, environmental checks, and AI reasoning to defend against prompt injection attacks and unauthorized operations. An initial rollout is underway in Antigravity’s Auto mode and for code execution in the Gemini app. “The key advance behind our security oversight agent is to invoke AI selectively,” Pushmeet Kohli, Chief Scientist, Google … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T09:06:57Z",
+  "fetched": "2026-12-23T10:11:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 8,
+   "category": "research",
+   "sectors": [],
+   "vendors": [
+    "Google"
+   ],
+   "summary": {
+    "en": "Google DeepMind has developed a security oversight agent that checks AI agent actions before execution.",
+    "nl": "Google DeepMind heeft een beveiligingsagent ontwikkeld die acties van AI-agents controleert voordat ze worden uitgevoerd."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T10:12:13Z"
+  }
+ },
+ {
+  "id": "0ed9587af8cc",
+  "url": "https://www.security.nl/posting/967157/ECB+verwacht+als+gevolg+van+cyberaanvallen+meer+bankstoringen?channel=rss",
+  "title": "ECB verwacht als gevolg van cyberaanvallen meer bankstoringen",
+  "excerpt": "Mensen moeten als gevolg van cyberaanvallen rekening houden met meer bankstoringen, zo stelt de Europese Centrale Bank (ECB). ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T08:57:00Z",
+  "fetched": "2026-12-23T10:12:00Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The European Central Bank expects more banking outages as a result of cyberattacks.",
+    "nl": "De Europese Centrale Bank verwacht als gevolg van cyberaanvallen meer bankstoringen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T10:12:13Z"
+  }
+ },
+ {
+  "id": "94ce19af819e",
+  "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+  "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+  "excerpt": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T08:30:49Z",
+  "fetched": "2026-12-23T10:11:58Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A dual Israeli-Russian citizen pleaded guilty to laundering nearly $3 million from the Nomad Bridge crypto heist.",
+    "nl": "Een Israelisch-Russisch dubbel staatsburger heeft schuld bekend aan het witwassen van bijna 3 miljoen dollar uit de Nomad Bridge cryptodiefstal."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T10:12:13Z"
+  }
+ },
+ {
+  "id": "e5428efaa32f",
+  "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+  "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+  "excerpt": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. The risk it addresses is that chats recorded today could be decrypted years from now. Those chats are encrypted",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T08:21:46Z",
+  "fetched": "2026-12-23T10:11:58Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "WhatsApp",
+    "Meta"
+   ],
+   "summary": {
+    "en": "WhatsApp has started rolling out hybrid post-quantum encryption for one-on-one chats on mobile and web.",
+    "nl": "WhatsApp begint met het uitrollen van hybride post-quantum versleuteling voor één-op-één chats op mobiel en web."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T10:12:13Z"
+  }
+ },
+ {
+  "id": "ce8a8d524918",
+  "url": "https://www.helpnetsecurity.com/2026/12/23/sola-security-defending-against-agentic-cyberattacks/",
+  "title": "Defending against agentic attacks without replacing your security stack",
+  "excerpt": "As AI makes cyberattacks faster, cheaper, and more adaptive, security teams face a growing challenge: defending against threats that can move through the attack lifecycle faster than traditional security operations can respond. Agentic attackers can reason, adjust their strategies, and exploit weaknesses autonomously, putting pressure on detection systems and incident response processes built around human-speed decisions. For Ron Peled, Co-Founder and COO of Sola Security, organizations do not necessarily need to replace their existing security … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T08:08:56Z",
+  "fetched": "2026-12-23T10:11:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "Sola Security"
+   ],
+   "summary": {
+    "en": "A vendor executive discusses how security teams can defend against autonomous agentic attacks.",
+    "nl": "Een leidinggevende van een beveiligingsbedrijf bespreekt hoe securityteams zich kunnen verdedigen tegen agentische aanvallen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T10:12:13Z"
+  }
+ },
+ {
+  "id": "d99de7097230",
+  "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+  "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+  "excerpt": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in. The company matched key IDs recorded in later successful sign-ins to client secrets that",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T08:06:55Z",
+  "fetched": "2026-12-23T10:11:58Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "research",
+   "sectors": [],
+   "vendors": [
+    "Ivanti",
+    "Microsoft"
+   ],
+   "summary": {
+    "en": "Microsoft said attackers who stole Ivanti cloud credentials created their own app secrets to sign in to customer Microsoft tenants.",
+    "nl": "Microsoft meldt dat aanvallers met gestolen Ivanti-gegevens eigen app-geheimen aanmaakten om in te loggen bij Microsoft-tenants van klanten."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T10:12:13Z"
+  }
+ },
+ {
+  "id": "1cc9e85da369",
+  "url": "https://www.helpnetsecurity.com/2026/12/23/chris-newton-smith-io-unapproved-ai-tools/",
+  "title": "Someone pasted confidential data into a chatbot? Here’s what to ask first",
+  "excerpt": "In this interview with Help Net Security, Chris Newton-Smith, CEO of IO, explains how security teams can deal with unapproved AI tools at work. He says companies should start with their own records when tracing what data an AI connection touched, since vendors often share little. Newton-Smith sets out the questions to ask an employee who pasted confidential material into a chatbot, and the words to avoid. He also covers controls that reduce unapproved use … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T07:00:10Z",
+  "fetched": "2026-12-23T10:11:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "guidance",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "An interview covers how companies can investigate confidential data pasted into unapproved AI chatbots.",
+    "nl": "Een interview beschrijft hoe bedrijven onderzoek kunnen doen naar vertrouwelijke gegevens die in ongeautoriseerde AI-chatbots zijn geplakt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T10:12:13Z"
+  }
+ },
+ {
+  "id": "82bde861d162",
+  "url": "https://www.helpnetsecurity.com/2026/12/23/ghosts-free-npc-framework/",
+  "title": "GHOSTS: Free user simulation framework for cyber training and exercise",
+  "excerpt": "GHOSTS (General Human-Oriented Synthetic Teammates and Systems) is a free, open-source framework that fills a computer network with simulated people. Carnegie Mellon University’s Software Engineering Institute built it for cyber training, exercises, and research. Its fake users work in Office applications, browse the web, and connect to remote machines, much like staff in a real office. A cyber range is a closed network where security staff practice against attacks. Without employees on it, the range … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T06:30:17Z",
+  "fetched": "2026-12-23T10:11:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Carnegie Mellon's SEI released GHOSTS, a free open-source framework that simulates users for cyber training.",
+    "nl": "Het SEI van Carnegie Mellon heeft GHOSTS uitgebracht, een gratis open-source framework dat gebruikers simuleert voor cybertraining."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T10:12:13Z"
+  }
+ },
+ {
+  "id": "bbe34635832c",
+  "url": "https://www.helpnetsecurity.com/2026/12/23/securing-enterprise-ai-video/",
+  "title": "A 90-day plan for securing enterprise AI",
+  "excerpt": "In this Help Net Security video, Ben Pietrabella, President of AI-Z Group, talks about securing enterprise AI already in use. Employees use chat assistants, developers use coding assistants, and teams connect agents to company systems, often before anyone asks security. Pietrabella covers four parts of the attack surface: shadow AI, data leakage, prompt injection, and AI agents. He explains why blocking public tools moves usage to personal accounts, why a zero data retention promise does … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T06:00:30Z",
+  "fetched": "2026-12-23T10:11:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 4,
+   "category": "guidance",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A video interview outlines four areas of enterprise AI attack surface and how to secure them.",
+    "nl": "Een videointerview beschrijft vier aandachtsgebieden van het AI-aanvalsoppervlak in bedrijven en hoe die te beveiligen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T10:12:13Z"
+  }
+ },
+ {
+  "id": "b136b28f819e",
+  "url": "https://www.helpnetsecurity.com/2026/12/23/gravitee-report-ai-agent-security-incidents-accountability/",
+  "title": "Blame for AI agent misbehavior falls on vendors and staff almost equally",
+  "excerpt": "More than half of organizations running AI agents dealt with a confirmed or suspected security or privacy incident involving one of them in the past year, and only about a quarter of those went on to hold a named person formally responsible, according to a Gravitee survey. The company polled 900 technology leaders at organizations with 250 or more employees in the UK and US. Source: Gravitee Blame goes elsewhere After an incident, organizations held … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T05:30:12Z",
+  "fetched": "2026-12-23T10:11:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "research",
+   "sectors": [],
+   "vendors": [
+    "Gravitee"
+   ],
+   "summary": {
+    "en": "A Gravitee survey finds over half of organizations running AI agents had a security or privacy incident involving them.",
+    "nl": "Een onderzoek van Gravitee toont dat meer dan de helft van organisaties met AI-agents een beveiligings- of privacy-incident met die agents heeft gehad."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T10:12:13Z"
+  }
+ },
+ {
+  "id": "38d44f4b227d",
+  "url": "https://www.helpnetsecurity.com/2026/12/23/data-backup-recovery/",
+  "title": "They had backups, but 54% got only part of their data back",
+  "excerpt": "Backups let down 60% of the U.S. organizations Apricorn surveyed this year. When they went to restore their data, some or all of it didn’t come back. Last year, that figure was 21%. Apricorn, which sells encrypted external drives, questioned 400 IT security decision makers across the U.S. and UK. Among the Americans, 41% had recovered everything, down from 73% in 2025. Another 54% got only some of their data back, and 6% came up … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T05:00:01Z",
+  "fetched": "2026-12-23T10:11:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "research",
+   "sectors": [],
+   "vendors": [
+    "Apricorn"
+   ],
+   "summary": {
+    "en": "An Apricorn survey finds 54% of US and UK organizations recovered only part of their data from backups.",
+    "nl": "Een onderzoek van Apricorn toont dat 54% van de Amerikaanse en Britse organisaties slechts een deel van hun data uit back-ups kon herstellen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T10:12:13Z"
+  }
+ },
+ {
   "id": "c86ed26079b5",
   "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
@@ -85602,64 +86074,6 @@
    "summary": {
     "en": "Google updated its privacy policy to state that data from Gmail and Photos shared with AI Search features could be used for targeted ads.",
     "nl": "Google heeft zijn privacybeleid aangepast en stelt dat gegevens uit Gmail en Foto's die met AI-zoekfuncties worden gedeeld, voor gerichte advertenties kunnen worden gebruikt."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-24T12:43:10Z"
-  }
- },
- {
-  "id": "94d51fe2d204",
-  "url": "https://thehackernews.com/2026/10/researchers-push-over-2-million-updates.html",
-  "title": "Researchers Push Over 2 Million Updates to Remotely Disable Popcorn Time Updater That Could Fuel a Botnet",
-  "excerpt": "Between November 2025 and March 2026, the Dutch security firm Eye Security pushed more than 2 million updates to computers it did not own to switch off a background updater that it said could have allowed an outsider to take over the machine. The updater belongs to Time4Popcorn, an abandoned copy of Popcorn Time, a free app that streamed pirated films and TV over BitTorrent. Popcorn Time was",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-24T09:04:24Z",
-  "fetched": "2026-10-24T12:42:58Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "research",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Eye Security pushed over 2 million updates to disable an abandoned Time4Popcorn background updater that could have enabled machine takeover.",
-    "nl": "Eye Security heeft meer dan 2 miljoen updates gepusht om een verlaten Time4Popcorn-achtergrondupdater uit te schakelen, die overname van computers mogelijk maakte."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-24T12:43:10Z"
-  }
- },
- {
-  "id": "838b4b1ce253",
-  "url": "https://thehackernews.com/2026/10/cisa-flags-two-actively-exploited.html",
-  "title": "CISA Flags Two Actively Exploited Critical Flaws in Collabora Online and Arista VeloCloud",
-  "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added two vulnerabilities impacting Collabora Online Built-in CODE Server and Arista VeloCloud Orchestrator (VCO) to its Known Exploited Vulnerabilities (KEV), citing reports of active exploitation in the wild. The critical-severity vulnerabilities are listed below - CVE-2026-110447 (CVSS score: 9.2) - An operating",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-24T06:25:57Z",
-  "fetched": "2026-10-24T12:42:58Z",
-  "cves": [
-   "CVE-2026-110447"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 30,
-   "category": "advisory",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "CISA added two critical vulnerabilities in Collabora Online and Arista VeloCloud Orchestrator to its KEV catalog, citing active exploitation.",
-    "nl": "CISA heeft twee kritieke kwetsbaarheden in Collabora Online en Arista VeloCloud Orchestrator aan zijn KEV-catalogus toegevoegd vanwege actieve misbruik."
    },
    "model": "claude-haiku-5-5",
    "at": "2026-10-24T12:43:10Z"
