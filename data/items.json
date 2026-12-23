@@ -1,5 +1,205 @@
 [
  {
+  "id": "bbafc4e6bd92",
+  "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+  "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+  "excerpt": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T21:25:00Z",
+  "fetched": "2026-12-23T23:01:35Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "New York's Department of Financial Services says MoneyGram violated cybersecurity regulations before a 2024 attack, and MoneyGram agreed to a $5 million settlement.",
+    "nl": "De Amerikaanse toezichthouder DFS stelt dat MoneyGram vóór een aanval in 2024 cyberbeveiligingsregels overtrad, en MoneyGram stemde in met een schikking van 5 miljoen dollar."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T23:01:44Z"
+  }
+ },
+ {
+  "id": "f7c2674b0216",
+  "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+  "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+  "excerpt": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T20:56:29Z",
+  "fetched": "2026-12-23T23:01:35Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 8,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Casio confirmed a breach at its third-party provider Yotpo exposed information on 1.35 million customer records.",
+    "nl": "Casio bevestigde dat een datalek bij zijn externe dienstverlener Yotpo gegevens van 1,35 miljoen klantrecords heeft blootgesteld."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T23:01:44Z"
+  }
+ },
+ {
+  "id": "4d926814a269",
+  "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+  "title": "Australian agencies pause online services over holidays to thwart hackers",
+  "excerpt": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T20:19:22Z",
+  "fetched": "2026-12-23T23:01:35Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "industry",
+   "sectors": [
+    "government"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a precaution against hackers.",
+    "nl": "Verschillende Australische federale instanties halen over de kerst- en nieuwjaarsdagen enkele online diensten offline als voorzorgsmaatregel tegen hackers."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T23:01:44Z"
+  }
+ },
+ {
+  "id": "0754c253199f",
+  "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+  "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+  "excerpt": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T20:00:00Z",
+  "fetched": "2026-12-23T23:01:35Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 12,
+   "category": "incident",
+   "sectors": [
+    "government"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "The City of Omaha confirmed a ransomware attack in which hackers stole data on nearly 500,000 residents, amid incidents affecting local governments across the US.",
+    "nl": "De stad Omaha bevestigde een ransomware-aanval waarbij hackers gegevens van bijna 500.000 inwoners stalen, in een periode met incidenten bij lokale overheden in de VS."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T23:01:44Z"
+  }
+ },
+ {
+  "id": "81ab2af2103d",
+  "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+  "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+  "excerpt": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T19:36:16Z",
+  "fetched": "2026-12-23T23:01:34Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Anthropic says open-source maintainers fixed 21,337 vulnerabilities reported by its OSS Scanner tool, with a median fix time of 6.6 days.",
+    "nl": "Anthropic meldt dat open-source beheerders 21.337 kwetsbaarheden hebben verholpen die met zijn OSS Scanner-tool zijn gemeld, met een mediane oplostijd van 6,6 dagen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T23:01:44Z"
+  }
+ },
+ {
+  "id": "38d9da0c1b32",
+  "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+  "title": "W3C resets all account passwords after hackers breach its systems",
+  "excerpt": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T18:33:14Z",
+  "fetched": "2026-12-23T23:01:35Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The W3C disclosed a breach exposing account credentials, internal databases, emails, documents and source code, and reset all account passwords.",
+    "nl": "Het W3C meldde een inbreuk waarbij accountgegevens, interne databases, e-mails, documenten en broncode zijn blootgesteld, en stelde alle accountwachtwoorden opnieuw in."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T23:01:44Z"
+  }
+ },
+ {
+  "id": "0de9002ca432",
+  "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+  "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+  "excerpt": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-23T17:40:49Z",
+  "fetched": "2026-12-23T23:01:35Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 8,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Hackers compromised third-party scripts used by DigiCert and Barnes & Noble, planting code that stole payment card data from checkout pages.",
+    "nl": "Hackers compromitteerden externe scripts die door DigiCert en Barnes & Noble worden gebruikt en plaatsten code die betaalkaartgegevens van checkoutpagina's stal."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-23T23:01:44Z"
+  }
+ },
+ {
   "id": "8c199f247f37",
   "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
   "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
