@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-24",
+ "published": "2026-12-24T11:34:00Z",
+ "model": "claude-sonnet-5-5",
+ "item_count": 2,
+ "i18n": {
+  "en": {
+   "title": "",
+   "intro": "A quiet Christmas Eve for OT news: Dutch parliamentarians question the cyber resilience of the national rail network, and Waterfall Security publishes its year-end review of OT attacks."
+  },
+  "nl": {
+   "title": "",
+   "intro": "Een rustige kerstavond in het OT-nieuws: de Tweede Kamer stelt vragen over de cyberweerbaarheid van het Nederlandse spoor en Waterfall Security publiceert een jaaroverzicht van OT-aanvallen."
+  }
+ },
+ "stories": [
+  {
+   "sources": [
+    {
+     "id": "b1d55da3577c",
+     "name": "Security.NL",
+     "url": "https://www.security.nl/posting/967348/Kamervragen+over+cyberweerbaarheid+van+het+Nederlandse+spoor?channel=rss",
+     "title": "Kamervragen over cyberweerbaarheid van het Nederlandse spoor",
+     "title_en": "Parliamentary questions about the cyber resilience of the Dutch railways"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Parliamentary questions on cyber resilience of Dutch rail",
+     "summary": "Questions have been put in the Dutch House of Representatives to State Secretary Bertram of Infrastructure and Water Management about the cyber resilience of the Dutch railway. The item is categorised as regulation and concerns the transport sector.",
+     "takeaway": "Operators and suppliers in rail and transport should follow the government's answers and check whether their own resilience measures and supplier requirements are in order."
+    },
+    "nl": {
+     "heading": "Kamervragen over cyberweerbaarheid van het Nederlandse spoor",
+     "summary": "In de Tweede Kamer zijn vragen gesteld aan staatssecretaris Bertram van Infrastructuur en Waterstaat over de cyberweerbaarheid van het Nederlandse spoor. Het gaat om regelgeving in de transportsector.",
+     "takeaway": "Spoor- en transportpartijen en hun leveranciers doen er goed aan de antwoorden van het kabinet te volgen en te controleren of de eigen weerbaarheidsmaatregelen en leveranciерseisen op orde zijn."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "191ffdfb5aad",
+     "name": "Waterfall Security",
+     "url": "https://waterfall-security.com/ot-insights-center/ot-cybersecurity-insights-center/infographic-top-10-ot-cyber-attacks-of-2026/",
+     "title": "Infographic: Top 10 OT Cyber Attacks of 2026",
+     "title_nl": "Infographic: Top 10 OT-cyberaanvallen van 2026"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Waterfall publishes Top 10 OT cyber attacks of 2026",
+     "summary": "Waterfall Security has released an infographic by Andrew Ginter listing the top 10 OT cyber attacks of 2026. It also includes an interactive infographic of the year's cyber attacks with physical consequences.",
+     "takeaway": "Use the year-end review as input for the next risk assessment and check whether your controls address attacks with physical consequences."
+    },
+    "nl": {
+     "heading": "Waterfall publiceert top 10 OT-cyberaanvallen van 2026",
+     "summary": "Waterfall Security heeft een infographic van Andrew Ginter uitgebracht met de tien belangrijkste OT-cyberaanvallen van 2026. Daarbij hoort een interactieve infographic over cyberaanvallen van het jaar met fysieke gevolgen.",
+     "takeaway": "Gebruik het jaaroverzicht als input voor de volgende risicoanalyse en controleer of uw maatregelen aanvallen met fysieke gevolgen afdekken."
+    }
+   }
+  }
+ ]
+}

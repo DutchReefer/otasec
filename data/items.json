@@ -1,5 +1,670 @@
 [
  {
+  "id": "375ff7dc1a24",
+  "url": "https://www.security.nl/posting/967360/Microsoft+waarschuwt+voor+Windows+SMB-lek%2C+werkt+aan+beveiligingsupdate?channel=rss",
+  "title": "Microsoft waarschuwt voor Windows SMB-lek, werkt aan beveiligingsupdate",
+  "excerpt": "Microsoft waarschuwt voor een kwetsbaarheid in de SMB-implementatie in Windows en werkt aan een beveiligingsupdate. Wanneer de ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-24T11:28:03Z",
+  "fetched": "2026-12-24T11:33:29Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Microsoft warned of a vulnerability in the Windows SMB implementation and is working on a security update.",
+    "nl": "Microsoft waarschuwt voor een kwetsbaarheid in de SMB-implementatie in Windows en werkt aan een beveiligingsupdate."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-24T11:33:45Z"
+  }
+ },
+ {
+  "id": "6d6ef8a805e7",
+  "url": "https://www.security.nl/posting/967362/Rechtbank+verbiedt+verkoop+van+Meta-camerabril+in+Nederland?channel=rss",
+  "title": "Rechtbank verbiedt verkoop van Meta-camerabril in Nederland",
+  "excerpt": "De rechtbank Amsterdam heeft vandaag de verkoop van de Meta-camerabril in Nederland verboden. Ook mag Meta geen opnamen meer ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-24T11:09:00Z",
+  "fetched": "2026-12-24T11:33:29Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "regulation",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A Dutch court banned sales of the Meta camera glasses in the Netherlands and restricted Meta from making recordings.",
+    "nl": "Een Nederlandse rechtbank heeft de verkoop van de Meta-camerabril verboden en Meta mag geen opnamen meer maken."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-24T11:33:45Z"
+  }
+ },
+ {
+  "id": "d6dec00d9444",
+  "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+  "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+  "excerpt": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-24T10:50:25Z",
+  "fetched": "2026-12-24T11:33:27Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Microsoft published mitigations for an unpatched SMB flaw that can let attackers access shared files without credentials.",
+    "nl": "Microsoft deelt mitigaties voor een nog niet gepatchte SMB-kwetsbaarheid waarmee aanvallers zonder inloggegevens gedeelde bestanden kunnen benaderen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-24T11:33:45Z"
+  }
+ },
+ {
+  "id": "064ebfd26d59",
+  "url": "https://www.security.nl/posting/967355/MoneyGram+schikt+datalek+veroorzaakt+door+social+engineering+van+helpdesk?channel=rss",
+  "title": "MoneyGram schikt datalek veroorzaakt door social engineering van helpdesk",
+  "excerpt": "Betalingsverwerker MoneyGram heeft in de Verenigde Staten een zaak over een datalek geschikt dat werd veroorzaakt door social ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-24T10:37:33Z",
+  "fetched": "2026-12-24T11:33:29Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "MoneyGram settled a US lawsuit over a data breach caused by social engineering of its helpdesk.",
+    "nl": "MoneyGram heeft in de VS een zaak over een datalek door social engineering van de helpdesk geschikt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-24T11:33:45Z"
+  }
+ },
+ {
+  "id": "b1d55da3577c",
+  "url": "https://www.security.nl/posting/967348/Kamervragen+over+cyberweerbaarheid+van+het+Nederlandse+spoor?channel=rss",
+  "title": "Kamervragen over cyberweerbaarheid van het Nederlandse spoor",
+  "excerpt": "In de Tweede Kamer zijn vragen gesteld aan staatssecretaris Bertram van Infrastructuur en Waterstaat over de cyberweerbaarheid ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-24T10:12:33Z",
+  "fetched": "2026-12-24T11:33:29Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 45,
+   "category": "regulation",
+   "sectors": [
+    "transport"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "Members of the Dutch parliament asked the state secretary about the cyber resilience of the Dutch railway sector.",
+    "nl": "Kamerleden hebben vragen gesteld aan de staatssecretaris over de cyberweerbaarheid van het Nederlandse spoor."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-24T11:33:45Z"
+  },
+  "title_en": "Parliamentary questions about the cyber resilience of the Dutch railways"
+ },
+ {
+  "id": "3f162a31bd30",
+  "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+  "title": "MongoDB warns of critical flaw enabling admin password resets",
+  "excerpt": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-24T09:49:51Z",
+  "fetched": "2026-12-24T11:33:27Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "MongoDB warned of a critical Ops Manager flaw that could let attackers reset the Global Owner password and gain admin rights.",
+    "nl": "MongoDB waarschuwt voor een kritieke Ops Manager-kwetsbaarheid waarmee aanvallers het wachtwoord van de Global Owner kunnen resetten."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-24T11:33:45Z"
+  }
+ },
+ {
+  "id": "758f1efb61aa",
+  "url": "https://www.security.nl/posting/967343/Data+4%2C6+miljoen+klanten+Stanley+Black+%26+Decker+gelekt+op+internet?channel=rss",
+  "title": "Data 4,6 miljoen klanten Stanley Black & Decker gelekt op internet",
+  "excerpt": "Criminelen hebben de persoonlijke gegevens van 4,6 miljoen klanten van gereedschapfabrikant Stanley Black & Decker, het ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-24T09:35:26Z",
+  "fetched": "2026-12-24T11:33:29Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Criminals leaked personal data of 4.6 million customers of Stanley Black & Decker online.",
+    "nl": "Criminelen hebben persoonlijke gegevens van 4,6 miljoen klanten van Stanley Black & Decker op internet gezet."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-24T11:33:45Z"
+  }
+ },
+ {
+  "id": "5d6d007f96a1",
+  "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+  "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+  "excerpt": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-24T09:24:19Z",
+  "fetched": "2026-12-24T11:33:27Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Researchers found over 40 Hugging Face repositories used in a campaign to test attacks on AI model infrastructure.",
+    "nl": "Onderzoekers hebben meer dan 40 Hugging Face-repositories ontdekt die gebruikt worden om aanvallen op AI-infrastructuur te testen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-24T11:33:45Z"
+  }
+ },
+ {
+  "id": "d888781c5acc",
+  "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+  "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+  "excerpt": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-24T09:24:16Z",
+  "fetched": "2026-12-24T11:33:27Z",
+  "cves": [
+   "CVE-2026-107101"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Attackers are actively exploiting three critical Trellix HX flaws, according to European cybersecurity agencies.",
+    "nl": "Aanvallers maken actief misbruik van drie kritieke Trellix HX-kwetsbaarheden, aldus Europese cyberbeveiligingsinstanties."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-24T11:33:45Z"
+  }
+ },
+ {
+  "id": "bc255dfbf821",
+  "url": "https://www.security.nl/posting/967338/Woonbond+start+meldpunt+voor+problemen+met+digitale+sloten?channel=rss",
+  "title": "Woonbond start meldpunt voor problemen met digitale sloten",
+  "excerpt": "Woonbond Jongeren, het Landelijk Overleg Studentenhuurders (LOS) en de Landelijke Studentenvakbond (LSVb) zijn een meldpunt ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-24T09:15:09Z",
+  "fetched": "2026-12-24T11:33:29Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Tenant organisations launched a reporting point for problems with digital locks in student and rental housing.",
+    "nl": "Huurdersorganisaties zijn een meldpunt gestart voor problemen met digitale sloten in studentenwoningen en huurwoningen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-24T11:33:45Z"
+  }
+ },
+ {
+  "id": "191ffdfb5aad",
+  "url": "https://waterfall-security.com/ot-insights-center/ot-cybersecurity-insights-center/infographic-top-10-ot-cyber-attacks-of-2026/",
+  "title": "Infographic: Top 10 OT Cyber Attacks of 2026",
+  "excerpt": "The top 10 OT cyber attacks of 2026, plus a bonus: an interactive infographic of the year's cyber attacks with physical consequences, by Andrew Ginter.",
+  "source_id": "waterfall",
+  "source": "Waterfall Security",
+  "lang": "en",
+  "kind": "vendor",
+  "focus": "ot",
+  "published": "2026-12-24T09:12:22Z",
+  "fetched": "2026-12-24T11:33:28Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 35,
+   "category": "research",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "An infographic summarises the top 10 OT cyber attacks of 2026, including attacks with physical consequences.",
+    "nl": "Een infographic vat de tien belangrijkste OT-cyberaanvallen van 2026 samen, inclusief aanvallen met fysieke gevolgen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-24T11:33:45Z"
+  },
+  "title_nl": "Infographic: Top 10 OT-cyberaanvallen van 2026"
+ },
+ {
+  "id": "9759ce700c17",
+  "url": "https://www.security.nl/posting/967332/Rotterdam+verbiedt+camerabrillen+in+gebouwen+en+publieke+voorzieningen?channel=rss",
+  "title": "Rotterdam verbiedt camerabrillen in gebouwen en publieke voorzieningen",
+  "excerpt": "De gemeente Rotterdam gaat het dragen van camerabrillen in eigen gebouwen en publieke voorzieningen zoals stadskantoren, ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-24T09:01:02Z",
+  "fetched": "2026-12-24T11:33:29Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "regulation",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The city of Rotterdam will ban wearing camera glasses in its buildings and public facilities.",
+    "nl": "De gemeente Rotterdam verbiedt het dragen van camerabrillen in eigen gebouwen en publieke voorzieningen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-24T11:33:45Z"
+  }
+ },
+ {
+  "id": "c29fccc39789",
+  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0597",
+  "title": "NCSC-2026-0597 [1.00] [H/H] kwetsbaarheden verholpen in IBM Security Verify Access en IBM Verify Identity Access",
+  "excerpt": "IBM heeft 27 kwetsbaarheden verholpen in IBM Security Verify Access en IBM Verify Identity Access. De kwetsbaarheden treffen IBM Security Verify Access versies 10.0 tot en met 10.0.9.4 Interim Fix 001 en IBM Verify Identity Access versies 11.0 tot en met 11.0.3.2 Interim Fix 001. Van de 27 kwetsbaarheden hebben er vijf een CVSS-score van 9.0 of hoger. De CVSS-scores variëren van 2.9 tot 9.8. De vijf kritieke kwetsbaarheden kunnen op afstand zonder authenticatie en zonder gebruikersinteractie worden misbruikt. IBM maakt in het beveiligingsadvies geen melding van waargenomen misbruik of…",
+  "source_id": "ncsc-nl",
+  "source": "NCSC-NL Advisories",
+  "lang": "nl",
+  "kind": "advisory",
+  "focus": "broad",
+  "published": "2026-12-24T08:45:19Z",
+  "fetched": "2026-12-24T11:33:29Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "IBM"
+   ],
+   "summary": {
+    "en": "IBM fixed 27 vulnerabilities in IBM Security Verify Access and IBM Verify Identity Access, five of them rated critical.",
+    "nl": "IBM heeft 27 kwetsbaarheden verholpen in IBM Security Verify Access en IBM Verify Identity Access, waarvan vijf kritiek."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-24T11:33:45Z"
+  }
+ },
+ {
+  "id": "171bf6a76c44",
+  "url": "https://www.security.nl/posting/967331/%27Website+certificaatautoriteit+DigiCert+bevatte+creditcardsteler%27?channel=rss",
+  "title": "'Website certificaatautoriteit DigiCert bevatte creditcardsteler'",
+  "excerpt": "De website van certificaatautoriteit DigiCert bevatte malware speciaal ontwikkeld voor het stelen van creditcardgegevens, zo ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-24T08:42:38Z",
+  "fetched": "2026-12-24T11:33:29Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The website of certificate authority DigiCert contained malware designed to steal credit card data.",
+    "nl": "De website van certificaatautoriteit DigiCert bevatte malware die creditcardgegevens steelt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-24T11:33:45Z"
+  }
+ },
+ {
+  "id": "6a06c94f7427",
+  "url": "https://waterfall-security.com/ot-insights-center/ot-cybersecurity-insights-center/webinar-machine-speed-attacks/",
+  "title": "Machine-Speed Attacks and Back-to-Basics Defenses: What 2026 Means for OT Security in 2027",
+  "excerpt": "Join us Jan 27 for a skeptical look at machine-speed attacks, AI hype, and the back-to-basics defenses that will matter most for OT security in 2027.",
+  "source_id": "waterfall",
+  "source": "Waterfall Security",
+  "lang": "en",
+  "kind": "vendor",
+  "focus": "ot",
+  "published": "2026-12-24T08:38:09Z",
+  "fetched": "2026-12-24T11:33:28Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A webinar invites participants to discuss machine-speed attacks and back-to-basics defenses for OT security in 2027.",
+    "nl": "Een webinar nodigt deelnemers uit om te spreken over aanvallen op machinesnelheid en basisverdediging voor OT-beveiliging in 2027."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-24T11:33:45Z"
+  },
+  "title_nl": "Aanvallen op machinesnelheid en terug naar de basis in de verdediging: wat 2026 betekent voor OT-beveiliging in 2027"
+ },
+ {
+  "id": "860fe699c436",
+  "url": "https://www.security.nl/posting/967318/Bits+of+Freedom+start+campagne+tegen+%27vergaande+sluipwetten+in+Nederland%27?channel=rss",
+  "title": "Bits of Freedom start campagne tegen 'vergaande sluipwetten in Nederland'",
+  "excerpt": "Burgerrechtenbeweging Bits of Freedom (BoF) is een campagne gestart tegen twee 'vergaande sluipwetten in Nederland', waardoor ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-24T07:49:19Z",
+  "fetched": "2026-12-24T11:33:29Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Bits of Freedom launched a campaign against two far-reaching surveillance laws in the Netherlands.",
+    "nl": "Bits of Freedom is een campagne gestart tegen twee vergaande sluipwetten in Nederland."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-24T11:33:45Z"
+  }
+ },
+ {
+  "id": "7e6ad7f615c7",
+  "url": "https://www.security.nl/posting/967315/Datalek+Oldenzaal+raakt+burgerservicenummers+duizenden+inwoners?channel=rss",
+  "title": "Datalek Oldenzaal raakt burgerservicenummers duizenden inwoners",
+  "excerpt": "De gemeente Oldenzaal heeft te maken gekregen met een datalek, waarbij namen, geslacht, geboortedata en burgerservicenummers ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-24T07:34:22Z",
+  "fetched": "2026-12-24T11:33:29Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [
+    "government"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "The municipality of Oldenzaal suffered a data breach exposing names, birth dates and citizen service numbers of residents.",
+    "nl": "De gemeente Oldenzaal heeft een datalek waarbij namen, geboortedata en burgerservicenummers van inwoners zijn getroffen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-24T11:33:45Z"
+  }
+ },
+ {
+  "id": "380b317eaf55",
+  "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+  "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+  "excerpt": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-24T06:32:03Z",
+  "fetched": "2026-12-24T11:33:27Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Microsoft warned of an unpatched SMB signing flaw in Windows 11 and Windows Server that allows forging of session traffic.",
+    "nl": "Microsoft waarschuwt voor een niet gepatchte SMB-signeringskwetsbaarheid in Windows 11 en Windows Server waarmee sessieverkeer vervalst kan worden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-24T11:33:45Z"
+  }
+ },
+ {
+  "id": "feec25f089da",
+  "url": "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/",
+  "title": "Cybercriminals find new ways to weaponize AI in Android malware",
+  "excerpt": "Cybercriminals are integrating AI into Android malware, extending its use beyond code generation to malware distribution and control of infected devices, according to Zscaler’s ThreatLabz 2026 Mobile Report. Nearly 22 million Android malware transactions were blocked through the company’s cloud infrastructure between September 2025 and August 2026. From fixed instructions to AI-driven actions PromptSpy, an Android malware family previously documented by ESET researchers, uses generative AI to determine how to interact with an infected device. … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-24T06:00:09Z",
+  "fetched": "2026-12-24T11:33:28Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Zscaler reports cybercriminals are using generative AI in Android malware for distribution and control of infected devices.",
+    "nl": "Zscaler meldt dat criminelen generatieve AI gebruiken in Android-malware voor verspreiding en controle van geïnfecteerde apparaten."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-24T11:33:45Z"
+  }
+ },
+ {
+  "id": "c3b19866b4e3",
+  "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+  "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+  "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-24T05:48:28Z",
+  "fetched": "2026-12-24T11:33:27Z",
+  "cves": [
+   "CVE-2026-156441"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "CISA added four vulnerabilities in Six Apart Movable Type and Quantum CatDV Server to its KEV catalog after active exploitation.",
+    "nl": "CISA heeft vier kwetsbaarheden in Six Apart Movable Type en Quantum CatDV Server toegevoegd aan de KEV-catalogus wegens actief misbruik."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-24T11:33:45Z"
+  }
+ },
+ {
+  "id": "7abb5988d721",
+  "url": "https://www.helpnetsecurity.com/2026/12/24/quest-identity-threat-detection/",
+  "title": "Healthcare has the worst record on identity recovery testing",
+  "excerpt": "Non-human identities are the most difficult part of identity infrastructure to monitor or secure for 65% of organizations, up from 51% a year ago, according to Quest’s The State of ITDR 2027 report. Service accounts complicate identity management Service accounts, application identities, API keys and AI agents fall under the category of non-human identities. These accounts and credentials allow applications and automated processes to access services, exchange information and perform tasks across corporate networks. Around … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-24T05:30:29Z",
+  "fetched": "2026-12-24T11:33:28Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "Quest"
+   ],
+   "summary": {
+    "en": "Quest's State of ITDR 2027 report finds non-human identities are the hardest part of identity infrastructure to secure for 65% of organizations, up from 51%.",
+    "nl": "Quest's State of ITDR 2027-rapport stelt dat non-human identities voor 65% van de organisaties het lastigst te beveiligen zijn, tegenover 51% vorig jaar."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-24T11:33:49Z"
+  }
+ },
+ {
+  "id": "e835cf63345b",
+  "url": "https://www.helpnetsecurity.com/2026/12/24/zimperium-report-mobile-phishing-employee-devices/",
+  "title": "Mobile phishing on employee devices is up 380%",
+  "excerpt": "A text about an unpaid toll, a message from a recruiter or a QR code can all give attackers a way into corporate systems, Zimperium warned in a list of 12 mobile scams organizations should prepare for in 2027. The company’s 2026 Global Mobile Threat Report puts the rise in phishing events detected on employee devices at 380% since January 2025, and the number of devices on which employees clicked malicious links grew 110% in … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-24T05:00:27Z",
+  "fetched": "2026-12-24T11:33:28Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [
+    "Zimperium"
+   ],
+   "summary": {
+    "en": "Zimperium reports a 380% rise in phishing events on employee devices since January 2025 and lists 12 mobile scams for 2027.",
+    "nl": "Zimperium meldt een stijging van 380% in phishing-events op medewerkersapparaten sinds januari 2025 en noemt 12 mobiele scams voor 2027."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-24T11:33:49Z"
+  }
+ },
+ {
+  "id": "f9723d4f526d",
+  "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+  "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
+  "excerpt": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested with the U.S. government.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-24T00:00:00Z",
+  "fetched": "2026-12-24T11:33:27Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "SpaceX"
+   ],
+   "summary": {
+    "en": "SpaceX confirmed it imposed a speed limit that cut satellite internet connections to Ukrainian military drones in October.",
+    "nl": "SpaceX bevestigde dat het een snelheidslimiet heeft ingesteld die in oktober satellietinternetverbindingen van Oekraïense militaire drones verbrak."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-24T11:33:49Z"
+  }
+ },
+ {
   "id": "bbafc4e6bd92",
   "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
   "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
@@ -86826,93 +87491,6 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-10-25T16:27:06Z"
-  }
- },
- {
-  "id": "7ad6d8c024d7",
-  "url": "https://www.helpnetsecurity.com/2026/10/25/week-in-review-php-vulnerabilities-patched-exploited-palo-alto-globalprotect-vpn-flaw/",
-  "title": "Week in review: PHP vulnerabilities patched, exploited Palo Alto GlobalProtect VPN flaw",
-  "excerpt": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: A critical PHP security release is coming today, so get ready to update! The PHP security team has announced an urgent security release for Wednesday, 21 October 2026 at 14:00 UTC. The release fixes two vulnerabilities, each rated 9.2 (Critical) under CVSS v4.0. The project will publish those details, along with the patched version numbers, when the release goes out. … More →",
-  "source_id": "helpnetsecurity",
-  "source": "Help Net Security",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-25T09:00:56Z",
-  "fetched": "2026-10-25T11:39:13Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 20,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Help Net Security's weekly roundup notes an urgent PHP security release on 21 October 2026 fixing two CVSS 9.2 flaws, and an exploited Palo Alto GlobalProtect VPN flaw.",
-    "nl": "Het wekelijkse overzicht van Help Net Security meldt een dringende PHP-beveiligingsrelease op 21 oktober 2026 met twee CVSS 9.2-kwetsbaarheden, en een actief misbruikte kwetsbaarheid in Palo Alto GlobalProtect VPN."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-25T11:39:24Z"
-  }
- },
- {
-  "id": "5a4cabe3306e",
-  "url": "https://waterfall-security.com/ot-insights-center/ot-cybersecurity-insights-center/php2shell-ai-exploits-long-known-vulnerabilities/",
-  "title": "PHP2Shell: AI Exploits for Long-Known Vulnerabilities",
-  "excerpt": "PHP2Shell shows frontier AI turning long-known, hard-to-exploit vulnerabilities into real attacks. Andrew Ginter on what AI can and cannot do for attackers, and why OT defenders must engineer attack paths away.",
-  "source_id": "waterfall",
-  "source": "Waterfall Security",
-  "lang": "en",
-  "kind": "vendor",
-  "focus": "ot",
-  "published": "2026-10-25T08:46:39Z",
-  "fetched": "2026-10-25T11:39:16Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 45,
-   "category": "industry",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [],
-   "summary": {
-    "en": "Waterfall Security commentary by Andrew Ginter explains how frontier AI turned long-known PHP vulnerabilities in PHP2Shell into real attacks, and what OT defenders should do about it.",
-    "nl": "Commentaar van Andrew Ginter op Waterfall Security legt uit hoe frontier-AI lang bekende PHP-kwetsbaarheden in PHP2Shell omzette in echte aanvallen, en wat OT-verdedigers daaraan moeten doen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-25T11:39:24Z"
-  },
-  "title_nl": "PHP2Shell: AI-exploits voor al lang bekende kwetsbaarheden"
- },
- {
-  "id": "5d0e99bc982d",
-  "url": "https://thehackernews.com/2026/10/openai-ai-agents-demonstrate-vm-escapes.html",
-  "title": "OpenAI AI Agents Demonstrate VM Escapes and Secret Cross-Sandbox Communication",
-  "excerpt": "OpenAI has announced plans to conduct frontier model training with no live internet access, as it resumes reinforcement learning (RL) training and internal inference of its most advanced AI models. \"Based on the current state of alignment research, monitoring systems, and the security of internet infrastructure, we believe the responsible approach is to conduct frontier model training with no",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-25T06:54:29Z",
-  "fetched": "2026-10-25T11:39:13Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "research",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "OpenAI plans to train frontier AI models without live internet access, citing alignment and security concerns, while reporting on AI agents demonstrating VM escapes and cross-sandbox communication.",
-    "nl": "OpenAI plant om frontier AI-modellen te trainen zonder live internettoegang, vanwege zorgen over alignment en beveiliging, terwijl AI-agents VM-escapes en communicatie tussen sandboxes demonstreerden."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-25T11:39:24Z"
   }
  }
 ]
