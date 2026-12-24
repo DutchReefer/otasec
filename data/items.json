@@ -1,5 +1,35 @@
 [
  {
+  "id": "163607e2c682",
+  "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+  "title": "Singapore healthcare data breach impacts 1.1 million people",
+  "excerpt": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-24T20:35:45Z",
+  "fetched": "2026-12-24T23:29:40Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "incident",
+   "sectors": [
+    "healthcare"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "Singapore's NHG Health disclosed a data breach affecting about 1.1 million people, and the health minister said threat actors may have used AI tools.",
+    "nl": "NHG Health in Singapore meldde een datalek dat ongeveer 1,1 miljoen mensen treft, en de minister van Volksgezondheid zei dat dreigactoren mogelijk AI-tools gebruikten."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-24T23:29:45Z"
+  }
+ },
+ {
   "id": "c56c5ab286a0",
   "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
   "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
