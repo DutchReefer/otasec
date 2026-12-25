@@ -1,23 +1,44 @@
 {
  "date": "2026-12-25",
- "published": "2026-12-25T06:09:48Z",
- "model": "quiet-day",
- "quiet": true,
- "item_count": 0,
+ "published": "2026-12-25T13:55:00Z",
+ "model": "claude-sonnet-5-5",
+ "item_count": 1,
  "i18n": {
   "en": {
    "title": "",
-   "intro": ""
+   "intro": "A quiet Christmas Day with a single item: a set of client certificate authentication bypasses in the wolfSSL TLS library, relevant to servers and embedded devices."
   },
   "nl": {
    "title": "",
-   "intro": ""
+   "intro": "Een rustige eerste kerstdag met één bericht: drie omzeilingen van clientcertificaat-authenticatie in de TLS-bibliotheek wolfSSL, relevant voor servers en embedded apparaten."
   }
  },
- "extra": {
-  "kind": "wisdom",
-  "en": "Every remote connection is a door. Know who has the key, and when it's open.",
-  "nl": "Elke verbinding op afstand is een deur. Weet wie de sleutel heeft, en wanneer hij openstaat."
- },
- "stories": []
+ "stories": [
+  {
+   "sources": [
+    {
+     "id": "97f72a19083b",
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+     "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+     "title_nl": "Onderzoeker vindt 3 wolfSSL client certificate-bypasses, alle gepatcht zonder CVE's om te volgen"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Three wolfSSL client certificate bypasses found, all patched without CVEs",
+     "summary": "Researcher Abhinav Agarwal disclosed three ways to get past client certificate authentication in wolfSSL, a TLS library used by servers and embedded devices. In one case, an nginx server that rejected a client's certificate accepted the same client's next request, because the failed attempt had changed which certificate authorities the server trusted. All three issues are patched, but no CVEs were assigned to track them.",
+     "takeaway": "Check which of your devices and servers embed wolfSSL and confirm with suppliers that they run a patched version, since there are no CVEs to search for in vulnerability scans."
+    },
+    "nl": {
+     "heading": "Drie omzeilingen van clientcertificaten in wolfSSL gevonden, alle gepatcht zonder CVE's",
+     "summary": "Onderzoeker Abhinav Agarwal maakte drie manieren bekend om clientcertificaat-authenticatie in wolfSSL te omzeilen, een TLS-bibliotheek die in servers en embedded apparaten wordt gebruikt. In één geval accepteerde een nginx-server het volgende verzoek van een client waarvan het certificaat eerst was afgewezen, omdat de mislukte poging had gewijzigd welke certificaatautoriteiten de server vertrouwde. Alle drie de kwesties zijn gepatcht, maar er zijn geen CVE's toegekend om ze te volgen.",
+     "takeaway": "Controleer welke apparaten en servers wolfSSL bevatten en laat leveranciers bevestigen dat een gepatchte versie draait, want er zijn geen CVE's om op te zoeken in kwetsbaarheidsscans."
+    }
+   }
+  }
+ ]
 }
