@@ -1,23 +1,44 @@
 {
  "date": "2026-12-26",
- "published": "2026-12-26T13:13:46Z",
- "model": "quiet-day",
- "quiet": true,
- "item_count": 0,
+ "published": "2026-12-26T18:09:57Z",
+ "model": "claude-sonnet-5-5",
+ "item_count": 1,
  "i18n": {
   "en": {
    "title": "",
-   "intro": ""
+   "intro": "A quiet day for OT-specific news: the only item in today's feed is a healthcare IT disruption in the US, with limited direct OT detail."
   },
   "nl": {
    "title": "",
-   "intro": ""
+   "intro": "Een rustige dag voor OT-nieuws: het enige item vandaag is een IT-verstoring bij een Amerikaanse zorgorganisatie, met weinig directe OT-details."
   }
  },
- "extra": {
-  "kind": "wisdom",
-  "en": "Every remote connection is a door. Know who has the key, and when it's open.",
-  "nl": "Elke verbinding op afstand is een deur. Weet wie de sleutel heeft, en wanneer hij openstaat."
- },
- "stories": []
+ "stories": [
+  {
+   "sources": [
+    {
+     "id": "a0736b3e1d47",
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+     "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+     "title_nl": "Orlando Health bevestigt verstoring door AI-gestuurde ARTEX-cyberaanval"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Orlando Health confirms cyberattack forced IT systems offline",
+     "summary": "Florida healthcare system Orlando Health has confirmed that its recent disruptions were caused by a cyberattack attributed to ARTEX, described as AI-powered. The organization had to take IT systems offline. The item gives no further technical details.",
+     "takeaway": "Asset owners in healthcare and other critical sectors should check that IT and OT or medical networks are segmented and that systems can be isolated quickly if IT is taken offline."
+    },
+    "nl": {
+     "heading": "Orlando Health bevestigt cyberaanval waarbij IT-systemen offline gingen",
+     "summary": "Het Amerikaanse zorgsysteem Orlando Health in Florida heeft bevestigd dat de recente verstoringen zijn veroorzaakt door een cyberaanval van ARTEX, omschreven als AI-gestuurd. De organisatie moest IT-systemen offline halen. Het bericht geeft verder geen technische details.",
+     "takeaway": "Asset owners in de zorg en andere vitale sectoren doen er goed aan te controleren of IT en OT of medische netwerken gesegmenteerd zijn en of systemen snel te isoleren zijn als IT offline moet."
+    }
+   }
+  }
+ ]
 }
