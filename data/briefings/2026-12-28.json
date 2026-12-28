@@ -1,23 +1,70 @@
 {
  "date": "2026-12-28",
- "published": "2026-12-28T08:14:45Z",
- "model": "quiet-day",
- "quiet": true,
- "item_count": 0,
+ "published": "2026-12-28T19:13:04Z",
+ "model": "claude-sonnet-5-5",
+ "item_count": 2,
  "i18n": {
   "en": {
    "title": "",
-   "intro": ""
+   "intro": "A quiet day: a cyberattack disrupts municipal services in Krakow, and Kaspersky ICS CERT flags a privilege escalation issue in Rockwell Automation FactoryTalk Services Platform."
   },
   "nl": {
    "title": "",
-   "intro": ""
+   "intro": "Een rustige dag: een cyberaanval verstoort gemeentelijke diensten in Krakau en Kaspersky ICS CERT meldt een kwetsbaarheid voor privilege-escalatie in Rockwell Automation FactoryTalk Services Platform."
   }
  },
- "extra": {
-  "kind": "joke",
-  "en": "Our air gap was flawless. Right up until someone needed to copy one Excel file.",
-  "nl": "Onze air gap was perfect. Tot iemand één Excel-bestand moest kopiëren."
- },
- "stories": []
+ "stories": [
+  {
+   "sources": [
+    {
+     "id": "1b31355d5490",
+     "name": "The Record",
+     "url": "https://therecord.media/krakow-poland-cyberattack-outages",
+     "title": "Cyberattack on Krakow disrupts parking payments, municipal services",
+     "title_nl": "Cyberaanval op Krakau verstoort parkeerbetalingen en gemeentelijke diensten"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Cyberattack on Krakow disrupts municipal services",
+     "summary": "A cyberattack on city hall in Krakow, Poland's second-largest city, has disrupted most of the municipal administration's electronic services. Residents are struggling to obtain official documents, make payments and access public transportation services. Parking payments are also affected.",
+     "takeaway": "Municipal and transport operators should check how dependent their public services are on shared IT systems and whether manual fallback procedures for payments and ticketing work."
+    },
+    "nl": {
+     "heading": "Cyberaanval op Krakau verstoort gemeentelijke diensten",
+     "summary": "Een cyberaanval op het stadhuis van Krakau, de tweede stad van Polen, heeft de meeste elektronische diensten van de gemeente verstoord. Inwoners hebben moeite om officiële documenten te krijgen, betalingen te doen en gebruik te maken van openbaar vervoer. Ook parkeerbetalingen zijn getroffen.",
+     "takeaway": "Gemeenten en vervoerders doen er goed aan te toetsen hoe afhankelijk publieke diensten zijn van gedeelde IT-systemen en of handmatige terugvalprocedures voor betalingen en vervoer werken."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "48679381b57a",
+     "name": "Kaspersky ICS CERT",
+     "url": "https://ics-cert.kaspersky.com/advisories/2026/12/28/rockwell-automation-factorytalk-services-platform-privilege-escalation/",
+     "title": "Rockwell Automation FactoryTalk Services Platform. Privilege escalation",
+     "title_nl": "Rockwell Automation FactoryTalk Services Platform: privilege escalation"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Rockwell Automation FactoryTalk Services Platform privilege escalation advisory",
+     "summary": "Kaspersky ICS CERT published an advisory on a privilege escalation vulnerability in Rockwell Automation FactoryTalk Services Platform, used in manufacturing. The input lists no CVE id and no reports of exploitation.",
+     "takeaway": "Check whether FactoryTalk Services Platform is deployed in your environment, review the vendor advisory and plan patching and access restrictions accordingly."
+    },
+    "nl": {
+     "heading": "Advisory over privilege-escalatie in Rockwell Automation FactoryTalk Services Platform",
+     "summary": "Kaspersky ICS CERT publiceerde een advisory over een kwetsbaarheid voor privilege-escalatie in Rockwell Automation FactoryTalk Services Platform, dat in de maakindustrie wordt gebruikt. Er is geen CVE-id vermeld en er zijn geen meldingen van misbruik.",
+     "takeaway": "Controleer of FactoryTalk Services Platform in uw omgeving draait, bekijk de advisory van de leverancier en plan patches en toegangsbeperkingen."
+    }
+   }
+  }
+ ]
 }
