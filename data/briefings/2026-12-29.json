@@ -1,23 +1,44 @@
 {
  "date": "2026-12-29",
- "published": "2026-12-29T11:08:15Z",
- "model": "quiet-day",
- "quiet": true,
- "item_count": 0,
+ "published": "2026-12-29T18:53:29Z",
+ "model": "claude-sonnet-5-5",
+ "item_count": 1,
  "i18n": {
   "en": {
    "title": "",
-   "intro": ""
+   "intro": "A quiet day with a single item: a report that the security of bridges, traffic lights and other operational technology at many Dutch municipalities remains an under-addressed risk."
   },
   "nl": {
    "title": "",
-   "intro": ""
+   "intro": "Een rustige dag met één bericht: de beveiliging van bruggen, verkeerslichten en andere operationele technologie (OT) is bij veel gemeenten nog een onderbelicht risico."
   }
  },
- "extra": {
-  "kind": "joke",
-  "en": "Our air gap was flawless. Right up until someone needed to copy one Excel file.",
-  "nl": "Onze air gap was perfect. Tot iemand één Excel-bestand moest kopiëren."
- },
- "stories": []
+ "stories": [
+  {
+   "sources": [
+    {
+     "id": "2aa291c4e983",
+     "name": "Security.NL",
+     "url": "https://www.security.nl/posting/967823/%27Beveiliging+bruggen+en+verkeerslichten+bij+veel+gemeenten+onderbelicht+risico%27?channel=rss",
+     "title": "'Beveiliging bruggen en verkeerslichten bij veel gemeenten onderbelicht risico'",
+     "title_en": "'Security of bridges and traffic lights an underexposed risk at many municipalities'"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Municipal OT security for bridges and traffic lights seen as under-addressed",
+     "summary": "Security.NL reports that the security of bridges, traffic lights and other operational technology (OT) is an under-addressed risk at many municipalities. The item points to the government and transport sectors. No specific vulnerability, incident or exploitation is mentioned in the excerpt.",
+     "takeaway": "Municipal and infrastructure operators should check whether bridge and traffic-light OT is covered by their asset inventory, network segmentation and supplier security requirements."
+    },
+    "nl": {
+     "heading": "Beveiliging van OT bij gemeenten, zoals bruggen en verkeerslichten, onderbelicht",
+     "summary": "Security.NL meldt dat de beveiliging van bruggen, verkeerslichten en andere operationele technologie (OT) bij veel gemeenten een onderbelicht risico is. Het bericht raakt de sectoren overheid en transport. In het fragment wordt geen specifieke kwetsbaarheid, incident of misbruik genoemd.",
+     "takeaway": "Gemeenten en beheerders van infrastructuur doen er goed aan na te gaan of OT voor bruggen en verkeerslichten is opgenomen in hun asset-inventaris, netwerksegmentatie en beveiligingseisen aan leveranciers."
+    }
+   }
+  }
+ ]
 }
