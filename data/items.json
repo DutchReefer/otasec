@@ -1,5 +1,123 @@
 [
  {
+  "id": "05f74d6fff75",
+  "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+  "title": "Japan suspends some online services after My Number Portal breach",
+  "excerpt": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-28T22:51:08Z",
+  "fetched": "2026-12-29T02:28:37Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 25,
+   "category": "incident",
+   "sectors": [
+    "government"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "Japan's Digital Agency disclosed unauthorized access to government application systems that may have exposed data of 300,000 people, and suspended some online services.",
+    "nl": "Het Japanse Digital Agency meldde ongeautoriseerde toegang tot overheidsapplicatiesystemen, waardoor mogelijk gegevens van 300.000 mensen zijn blootgesteld, en schorste enkele online diensten."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-29T02:28:50Z"
+  }
+ },
+ {
+  "id": "69ee46420ba3",
+  "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+  "title": "Blackboard confirms security breach behind global LMS outage",
+  "excerpt": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-28T21:37:41Z",
+  "fetched": "2026-12-29T02:28:37Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [
+    "Blackboard"
+   ],
+   "summary": {
+    "en": "Blackboard confirmed it took its LMS offline after a security breach that impacted some customer environments.",
+    "nl": "Blackboard bevestigde dat het zijn LMS offline haalde na een beveiligingsinbreuk die sommige klantomgevingen trof."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-29T02:28:50Z"
+  }
+ },
+ {
+  "id": "4e146e6b6ff1",
+  "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+  "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+  "excerpt": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-28T19:59:35Z",
+  "fetched": "2026-12-29T02:28:37Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "HaloPSA"
+   ],
+   "summary": {
+    "en": "Attackers are exploiting a critical vulnerability in unpatched self-hosted HaloPSA platforms after public release of exploit code.",
+    "nl": "Aanvallers misbruiken een kritieke kwetsbaarheid in ongepatchte zelf gehoste HaloPSA-platforms nadat exploitcode publiek beschikbaar is gekomen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-29T02:28:50Z"
+  }
+ },
+ {
+  "id": "8fc898b2f53a",
+  "url": "https://therecord.media/arizona-cyberattack-university-ai",
+  "title": "University of Arizona delays classes after cyberattack",
+  "excerpt": "A cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-28T19:15:00Z",
+  "fetched": "2026-12-29T02:28:38Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes.",
+    "nl": "Een cyberaanval dwong de University of Arizona de meeste campussystemen uit te schakelen en het begin van de winterlessen uit te stellen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-29T02:28:50Z"
+  }
+ },
+ {
   "id": "1565bc601899",
   "url": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
   "title": "Cyberattack disrupts access to hundreds of scientific journals",
@@ -81460,477 +81578,6 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-10-30T07:12:05Z"
-  }
- },
- {
-  "id": "bf8695e62497",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-898633.html",
-  "title": "SSA-898633 V1.0: Node2Shell Vulnerability in Palo Alto Networks PAN-OS on RUGGEDCOM APE1808 Devices",
-  "excerpt": "Palo Alto Networks has published [1] information on a vulnerability in PAN-OS related to the Node2Shell vulnerability. This advisory lists the related Siemens Industrial products affected by this vulnerability. Customers are advised to consult and implement the workarounds provided in Palo Alto Networks’ upstream security notifications. [1] https://security.paloaltonetworks.com/CVE-2026-111497",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-30T00:00:00Z",
-  "fetched": "2026-10-30T14:14:13Z",
-  "cves": [
-   "CVE-2026-111497"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 80,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Siemens",
-    "RUGGEDCOM",
-    "Palo Alto Networks"
-   ],
-   "summary": {
-    "en": "Siemens published advisory SSA-898633 on the Node2Shell vulnerability (CVE-2026-111497) in PAN-OS affecting RUGGEDCOM APE1808 devices, referring to upstream workarounds.",
-    "nl": "Siemens publiceerde advisory SSA-898633 over de Node2Shell-kwetsbaarheid (CVE-2026-111497) in PAN-OS die RUGGEDCOM APE1808-apparaten treft, met verwijzing naar upstream workarounds."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-30T14:14:58Z"
-  },
-  "title_nl": "SSA-898633 V1.0: Node2Shell-kwetsbaarheid in Palo Alto Networks PAN-OS op RUGGEDCOM APE1808-apparaten"
- },
- {
-  "id": "97a863462fa4",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-443410.html",
-  "title": "SSA-443410 V1.0: Node2Shell Vulnerability in Industrial Edge Management Applications",
-  "excerpt": "Siemens is currently assessing the impact of Node2Shell (CVE-2026-111497) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup: No Management Applications installed: No action is required. Although the affected Brotli library is included in the IEM software stack, the affected functionality is not used or exposed. The same applies to IEDK. Management Applications installed: Follow the specific mitigations until a fix is available. For Siemens-managed services, Industrial Edge Hub and Industrial Edge Management Cloud, appropriate Firewall/WAF protection has already been…",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-30T00:00:00Z",
-  "fetched": "2026-10-30T14:14:13Z",
-  "cves": [
-   "CVE-2026-111497"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 75,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Siemens",
-    "Industrial Edge"
-   ],
-   "summary": {
-    "en": "Siemens is assessing the Node2Shell (CVE-2026-111497) impact on Industrial Edge and advises checking Industrial Edge Management setups for mitigations.",
-    "nl": "Siemens beoordeelt de impact van Node2Shell (CVE-2026-111497) op Industrial Edge en adviseert de Industrial Edge Management-opzet te controleren op mitigaties."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-30T14:14:58Z"
-  },
-  "title_nl": "SSA-443410 V1.0: Node2Shell-kwetsbaarheid in Industrial Edge Management-applicaties"
- },
- {
-  "id": "2b8459f0048f",
-  "url": "https://therecord.media/binance-hit-by-record-6-billion-crypto-hack",
-  "title": "Binance hit by record $6.3 billion crypto hack, scrambles to freeze funds",
-  "excerpt": "Binance, the world's largest cryptocurrency exchange, confirmed that it had been hacked in a $6.3 billion heist that blockchain investigators are blaming on North Korea.",
-  "source_id": "therecord",
-  "source": "The Record",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-30T00:00:00Z",
-  "fetched": "2026-10-30T14:14:14Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [
-    "Binance"
-   ],
-   "summary": {
-    "en": "Binance confirmed a $6.3 billion hack, which blockchain investigators attribute to North Korea.",
-    "nl": "Binance bevestigde een hack van 6,3 miljard dollar, die blockchainonderzoekers toeschrijven aan Noord-Korea."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-30T14:14:58Z"
-  }
- },
- {
-  "id": "9be4610f66c4",
-  "url": "https://cert-portal.siemens.com/productcert/html/ssa-045512.html",
-  "title": "SSA-045512 V1.0: Node2Shell Vulnerabilities in Siemens Products",
-  "excerpt": "On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as “Node2Shell” (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that could allow a remote attacker to cause memory corruption and potentially execute arbitrary code. This advisory covers the status of impact of various Siemens software products.",
-  "source_id": "siemens-productcert",
-  "source": "Siemens ProductCERT",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-30T00:00:00Z",
-  "fetched": "2026-10-30T19:27:45Z",
-  "cves": [
-   "CVE-2026-111497"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 75,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Siemens"
-   ],
-   "summary": {
-    "en": "Siemens published advisory SSA-045512 on the Node2Shell Brotli decoder flaw (CVE-2026-111497) in Node.js and its impact on Siemens software products.",
-    "nl": "Siemens publiceerde advisory SSA-045512 over de Node2Shell Brotli-decoderkwetsbaarheid (CVE-2026-111497) in Node.js en de impact op Siemens-softwareproducten."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-30T19:28:02Z"
-  },
-  "title_nl": "SSA-045512 V1.0: Node2Shell-kwetsbaarheden in Siemens-producten"
- },
- {
-  "id": "895bf43b7ef3",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-04",
-  "title": "ICSA-26-316-04: Siemens RUGGEDCOM APE1808",
-  "excerpt": "Palo Alto Networks has published [1] information on a vulnerability in PAN-OS related to the Node2Shell vulnerability. This advisory lists the related Siemens Industrial products affected by this vulnerability. Customers are advised to consult and implement the workarounds provided in Palo Alto Networks' upstream security notifications. [1] https://security.paloaltonetworks.com/CVE-2026-111497 Sectors: Critical Manufacturing.",
-  "source_id": "cisa-ics",
-  "source": "CISA ICS Advisories",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-30T00:00:00Z",
-  "fetched": "2026-11-12T19:58:05Z",
-  "cves": [
-   "CVE-2026-111497"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 70,
-   "category": "advisory",
-   "sectors": [
-    "manufacturing"
-   ],
-   "vendors": [
-    "Siemens",
-    "Palo Alto Networks"
-   ],
-   "summary": {
-    "en": "Siemens advisory ICSA-26-316-04 lists RUGGEDCOM APE1808 products affected by a PAN-OS vulnerability related to Node2Shell, and recommends applying the upstream workarounds.",
-    "nl": "Siemens-advisory ICSA-26-316-04 noemt RUGGEDCOM APE1808-producten die getroffen zijn door een PAN-OS-kwetsbaarheid gerelateerd aan Node2Shell, en adviseert de upstream workarounds toe te passen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-12T19:58:49Z"
-  },
-  "title_nl": "ICSA-26-316-04: Siemens RUGGEDCOM APE1808"
- },
- {
-  "id": "4f8bd99c96ae",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-03",
-  "title": "ICSA-26-316-03: Siemens Industrial Edge Management",
-  "excerpt": "Siemens is currently assessing the impact of Node2Shell (CVE-2026-111497) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup: - No Management Applications installed: No action is required. Although the affected Brotli library is included in the IEM software stack, the affected functionality is not used or exposed. The same applies to IEDK. - Management Applications installed: Follow the specific mitigations until a fix is available. - Device Applications installed: Follow the specific mitigations until a fix is available. For Siemens-managed services, Industrial Edge…",
-  "source_id": "cisa-ics",
-  "source": "CISA ICS Advisories",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-30T00:00:00Z",
-  "fetched": "2026-11-12T19:58:05Z",
-  "cves": [
-   "CVE-2026-111497"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 75,
-   "category": "advisory",
-   "sectors": [
-    "manufacturing"
-   ],
-   "vendors": [
-    "Siemens"
-   ],
-   "summary": {
-    "en": "Siemens is assessing the impact of Node2Shell (CVE-2026-111497) on Industrial Edge and gives mitigation steps depending on which Industrial Edge Management or Device Applications are installed.",
-    "nl": "Siemens onderzoekt de impact van Node2Shell (CVE-2026-111497) op Industrial Edge en geeft mitigatiestappen afhankelijk van de geinstalleerde Industrial Edge Management- of Device-applicaties."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-12T19:58:49Z"
-  },
-  "title_nl": "ICSA-26-316-03: Siemens Industrial Edge Management"
- },
- {
-  "id": "d1df7bcb2c9b",
-  "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-02",
-  "title": "ICSA-26-316-02: Siemens Desigo, Gridscale",
-  "excerpt": "On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as \"Node2Shell\" (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that could allow a remote attacker to cause memory corruption and potentially execute arbitrary code. This advisory covers the status of impact of various Siemens software products. Siemens has released new versions for the affected products and recommends to update to the latest versions. Sectors: Critical Manufacturing, Energy…",
-  "source_id": "cisa-ics",
-  "source": "CISA ICS Advisories",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-10-30T00:00:00Z",
-  "fetched": "2026-11-12T19:58:05Z",
-  "cves": [
-   "CVE-2026-111497"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 75,
-   "category": "advisory",
-   "sectors": [
-    "building",
-    "energy"
-   ],
-   "vendors": [
-    "Siemens"
-   ],
-   "summary": {
-    "en": "Siemens advisory covers the impact of Node2Shell (CVE-2026-111497), a Node.js Brotli out-of-bounds write, on Desigo and Gridscale products, and notes new versions have been released.",
-    "nl": "Siemens-advisory beschrijft de impact van Node2Shell (CVE-2026-111497), een out-of-bounds write in de Node.js Brotli-decoder, op Desigo- en Gridscale-producten, en meldt dat nieuwe versies zijn uitgebracht."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-12T19:58:49Z"
-  },
-  "title_nl": "ICSA-26-316-02: Siemens Desigo, Gridscale"
- },
- {
-  "id": "df0315646633",
-  "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-doubles-chatgpt-pro-usage-limits-after-backlash-over-planned-50-percent-cut/",
-  "title": "OpenAI doubles ChatGPT Pro usage limits after backlash over planned 50% cut",
-  "excerpt": "OpenAI says it won't reduce usage limits for the $100, $200, and $500 ChatGPT Pro plans, as well as Business Premium, and it also promised to keep Dots usage independent. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-29T23:35:52Z",
-  "fetched": "2026-10-30T01:04:06Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 3,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "OpenAI says it will not reduce usage limits for several ChatGPT Pro and Business Premium plans and will keep Dots usage independent.",
-    "nl": "OpenAI zegt de gebruikslimieten voor meerdere ChatGPT Pro- en Business Premium-abonnementen niet te verlagen en houdt het Dots-gebruik onafhankelijk."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-30T01:04:16Z"
-  }
- },
- {
-  "id": "b5fbb5f96550",
-  "url": "https://www.bleepingcomputer.com/news/security/binance-probes-potential-58-billion-crypto-theft-hack/",
-  "title": "Binance probes potential $5.8 billion crypto-theft hack",
-  "excerpt": "Cryptocurrency exchange Binance is investigating a potential security breach involving up to $5.8 billion in digital assets, in what could become the largest cryptocurrency hack in history. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-29T22:45:23Z",
-  "fetched": "2026-10-30T01:04:06Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 8,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Binance is investigating a potential breach involving up to $5.8 billion in digital assets, which could become the largest crypto hack.",
-    "nl": "Binance onderzoekt een mogelijke inbreuk waarbij mogelijk tot 5,8 miljard dollar aan digitale activa betrokken is."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-30T01:04:16Z"
-  }
- },
- {
-  "id": "59ad7b959123",
-  "url": "https://www.bleepingcomputer.com/news/security/hugging-face-malware-campaign-returns-to-hijack-gpus-for-crypto-mining/",
-  "title": "Hugging Face malware campaign returns to hijack GPUs for crypto mining",
-  "excerpt": "A crypto-mining campaign abusing Hugging Face models returned days after takedown, hijacking GPU servers and planting backdoors, with one model downloaded over 28,000 times. Separately, a fake Solana starter kit on GitHub is positioned to trick AI coding agents into installing a NetSupport RAT. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-29T22:09:24Z",
-  "fetched": "2026-10-30T01:04:06Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 12,
-   "category": "threat",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "A crypto-mining campaign abusing Hugging Face models returned after takedown, hijacking GPU servers and planting backdoors.",
-    "nl": "Een cryptomining-campagne die Hugging Face-modellen misbruikt, is na een takedown teruggekeerd en kaapt GPU-servers en plaatst backdoors."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-30T01:04:16Z"
-  }
- },
- {
-  "id": "dcfc83564a4e",
-  "url": "https://www.bleepingcomputer.com/news/security/japan-airlines-suffers-third-party-data-breach-exposing-passenger-info/",
-  "title": "Japan Airlines suffers third-party data breach exposing passenger info",
-  "excerpt": "Japan Airlines (JAL) has announced that a data breach at Amadeus's Passenger Service System exposed the data of about 92,000 customers. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-29T22:08:04Z",
-  "fetched": "2026-10-30T01:04:06Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Japan Airlines reports a breach at Amadeus's Passenger Service System that exposed data of about 92,000 customers.",
-    "nl": "Japan Airlines meldt een datalek bij het Passenger Service System van Amadeus waarbij gegevens van circa 92.000 klanten zijn blootgesteld."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-30T01:04:16Z"
-  }
- },
- {
-  "id": "f5009121caa2",
-  "url": "https://www.bleepingcomputer.com/news/security/polymarket-halts-trading-after-crypto-draining-script-breach-25m-traced/",
-  "title": "Polymarket halts trading after crypto-draining script breach, $2.5M traced",
-  "excerpt": "Prediction market platform Polymarket temporarily suspended trading on Thursday after hackers compromised a third-party service to distribute cryptocurrency-draining JavaScript, with approximately $2.5 million in assets traced to a suspected attacker wallet. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-29T21:47:25Z",
-  "fetched": "2026-10-30T01:04:06Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 8,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Polymarket suspended trading after hackers compromised a third-party service to distribute crypto-draining JavaScript, with about $2.5 million traced to an attacker wallet.",
-    "nl": "Polymarket heeft de handel tijdelijk stilgelegd nadat hackers een externe dienst compromitteerden om crypto-leegzuigend JavaScript te verspreiden, met circa 2,5 miljoen dollar aan een aanvallerswallet."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-30T01:04:16Z"
-  }
- },
- {
-  "id": "6c129a8658fc",
-  "url": "https://therecord.media/php2shell-successful-exploitation-reports-emerge",
-  "title": "Limited reports of PHP bug exploitation emerge",
-  "excerpt": "One cyber firm listed a half-dozen exploitations of the PHP2Shell bugs, and another identified a well targeted, suspected Chinese campaign that breached U.S. \"government affiliated\" servers.",
-  "source_id": "therecord",
-  "source": "The Record",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-29T20:01:25Z",
-  "fetched": "2026-10-29T21:10:35Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 25,
-   "category": "threat",
-   "sectors": [
-    "government"
-   ],
-   "vendors": [],
-   "summary": {
-    "en": "Researchers report limited exploitation of PHP2Shell bugs, including a suspected Chinese campaign that breached U.S. government affiliated servers.",
-    "nl": "Onderzoekers melden beperkte uitbuiting van PHP2Shell-kwetsbaarheden, waaronder een vermoedelijke Chinese campagne die Amerikaanse overheidsgerelateerde servers binnendrong."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-29T21:10:53Z"
-  }
- },
- {
-  "id": "aacd7396929c",
-  "url": "https://therecord.media/general-motors-lawsuit-privacy",
-  "title": "GM settles with 36 states for selling driver data, agrees to $220 million fine and reforms",
-  "excerpt": "General Motors agreed to pay $220 million to settle a lawsuit filed by a coalition of 36 state attorneys general who alleged the company unlawfully sold information about driver behavior to outside parties.",
-  "source_id": "therecord",
-  "source": "The Record",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-29T19:45:00Z",
-  "fetched": "2026-10-29T21:10:35Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "regulation",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "General Motors agreed to pay $220 million to settle a lawsuit by 36 state attorneys general over selling driver behavior data.",
-    "nl": "General Motors gaat akkoord met een betaling van 220 miljoen dollar om een rechtszaak van 36 staten over de verkoop van gegevens over rijgedrag te schikken."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-29T21:10:53Z"
-  }
- },
- {
-  "id": "c7a99659074a",
-  "url": "https://www.bleepingcomputer.com/news/security/fake-crypto-app-on-apple-app-store-linked-to-23k-wallet-theft/",
-  "title": "Fake crypto app on Apple App Store linked to $23K wallet theft",
-  "excerpt": "A fake cryptocurrency trading app called Padre Terminal, previously available on the Apple App Store for iOS devices, has been linked to the theft of approximately $23,000 from 27 Solana wallets. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-29T19:23:41Z",
-  "fetched": "2026-10-29T21:10:34Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "threat",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "A fake cryptocurrency app on the Apple App Store was linked to about $23,000 in theft from 27 Solana wallets.",
-    "nl": "Een nep-cryptohandelsapp in de Apple App Store wordt in verband gebracht met diefstal van ongeveer 23.000 dollar uit 27 Solana-wallets."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-29T21:10:53Z"
   }
  }
 ]
