@@ -1,5 +1,181 @@
 [
  {
+  "id": "e6fdd0287099",
+  "url": "https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/",
+  "title": "Companies gave AI agents power they’re struggling to take back",
+  "excerpt": "AI agents write and modify code, access company data, and manage cloud infrastructure, leaving security teams struggling to track their actions, revoke access, and intervene when something goes wrong. Studies show that agents can bypass security controls, misuse permissions, and carry out destructive actions without human approval. In many cases, it doesn’t take an attacker for things to go wrong. Unapproved AI commands wipe directories, drop databases and overwrite shared code AI agents deleted directories, … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-30T06:30:40Z",
+  "fetched": "2026-12-30T07:57:35Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Security teams struggle to track, revoke and intervene in AI agent actions, which can bypass controls or perform destructive changes without approval.",
+    "nl": "Beveiligingsteams hebben moeite om acties van AI-agents te volgen, toegang in te trekken en in te grijpen, terwijl agents controles kunnen omzeilen of destructieve wijzigingen doorvoeren."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-30T07:57:45Z"
+  }
+ },
+ {
+  "id": "99a75fbbdece",
+  "url": "https://www.helpnetsecurity.com/2026/12/30/phisheye-phishing-website-hosting-report/",
+  "title": "Phishers favor free services provided by Google and Cloudflare",
+  "excerpt": "PhishEye analyzed 29,300 phishing indicators collected between July 15 and October 20, 2026, identifying 9,169 on free online platforms, including website builders, hosting, development and storage services. Almost a third of phishing sits on free platforms (Source: PhishEye) Domains registered by attackers or compromised websites accounted for 19,717 indicators, with another 414 associated with direct IP addresses. The dataset comprised 18,117 URLs, 11,112 domains and 71 standalone IP addresses collected through public phishing feeds and … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-30T06:00:33Z",
+  "fetched": "2026-12-30T07:57:35Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "PhishEye found that nearly a third of 9,169 phishing indicators collected from July to October 2026 sat on free online platforms.",
+    "nl": "PhishEye constateerde dat bijna een derde van de 9.169 phishing-indicatoren uit juli tot oktober 2026 op gratis online platforms stond."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-30T07:57:45Z"
+  }
+ },
+ {
+  "id": "6ba979c5340a",
+  "url": "https://www.helpnetsecurity.com/2026/12/30/hottest-cybersecurity-open-source-tools-of-the-month-december-2026/",
+  "title": "Hottest cybersecurity open-source tools of the month: December 2026",
+  "excerpt": "Presented here is a curated selection of noteworthy open-source cybersecurity solutions that have drawn recognition for their ability to enhance security postures across diverse settings. Issuerd: An open-source, OpenID-certified alternative to Keycloak Issuerd, an open-source identity and login server written in Rust and built to replace Keycloak, has passed the OpenID Foundation’s certification tests. It ships as a single program with no Java underneath, follows the same realm model and admin API your team already … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-30T05:30:31Z",
+  "fetched": "2026-12-30T07:57:35Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A monthly roundup of open-source cybersecurity tools, including the Issuerd identity server, which passed OpenID certification.",
+    "nl": "Een maandelijks overzicht van open-source cybersecuritytools, waaronder de identity-server Issuerd die OpenID-certificering heeft behaald."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-30T07:57:45Z"
+  }
+ },
+ {
+  "id": "0def7276f830",
+  "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+  "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+  "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are below - CVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-30T05:18:45Z",
+  "fetched": "2026-12-30T07:57:34Z",
+  "cves": [
+   "CVE-2020-15175"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 72,
+   "category": "advisory",
+   "sectors": [
+    "building"
+   ],
+   "vendors": [
+    "CAREL",
+    "Teclib GLPI"
+   ],
+   "summary": {
+    "en": "CISA added four actively exploited vulnerabilities, including flaws in CAREL boss supervisors, to its Known Exploited Vulnerabilities catalog.",
+    "nl": "CISA heeft vier actief misbruikte kwetsbaarheden, waaronder fouten in CAREL boss-supervisors, toegevoegd aan de catalogus Known Exploited Vulnerabilities."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-30T07:57:45Z"
+  },
+  "title_nl": "CISA markeert 4 actief uitgebuite kwetsbaarheden in GLPI, CAREL en Nu.Validator achter W3C-datalek"
+ },
+ {
+  "id": "108bfb616cfc",
+  "url": "https://www.helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks/",
+  "title": "Security teams rate human threat hunters above LLMs for catching new attacks",
+  "excerpt": "Large language models, the technology behind ChatGPT, have missed new kinds of cyberattacks at most of the companies that use them to look for those attacks. Ponemon Institute asked IT and security staff whether an LLM had failed to spot one, and 73% of those using the models this way said yes. Yet 51% of the same group called the models effective. Put those numbers together and roughly a quarter of these users, at minimum, … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-30T05:00:04Z",
+  "fetched": "2026-12-30T07:57:35Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A Ponemon Institute survey found 73% of LLM users reported the models missed new cyberattacks, while 51% still rated them effective.",
+    "nl": "Een onderzoek van Ponemon Institute toont dat 73% van de LLM-gebruikers meldt dat de modellen nieuwe cyberaanvallen misten, terwijl 51% ze toch effectief vindt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-30T07:57:45Z"
+  }
+ },
+ {
+  "id": "00f96adf4335",
+  "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+  "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+  "excerpt": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8. The demo gave visitors administrator credentials for",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-30T02:38:42Z",
+  "fetched": "2026-12-30T07:57:34Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 12,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "An intruder breached Apache Software Foundation internal systems through a public Apache Syncope demo that exposed administrator credentials.",
+    "nl": "Een indringer drong via een openbare demo van Apache Syncope binnen in interne systemen van de Apache Software Foundation, waarbij beheerdersinloggegevens zichtbaar waren."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-30T07:57:45Z"
+  }
+ },
+ {
   "id": "0a99f45f0242",
   "url": "https://therecord.media/wyoming-state-government-cyberattacks",
   "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
@@ -81428,61 +81604,5 @@
    "at": "2026-10-31T12:38:43Z"
   },
   "title_nl": "Aanvallers koppelen drie Ivanti Connect Secure-fouten om onbevoegd root-toegang te krijgen"
- },
- {
-  "id": "e8eb82345a00",
-  "url": "https://thehackernews.com/2026/10/a-shared-chatgpt-link-could-run.html",
-  "title": "A Shared ChatGPT Link Could Run Attacker Code in Your Session and Read Private Chats",
-  "excerpt": "A malicious ChatGPT share link could run an attacker's code in the logged-in session of anyone who opened it, allowing them to read their private conversations, researchers at the security firm Parameter showed. The researchers reported the flaw through OpenAI's bug bounty program on October 18, and OpenAI fixed it eight days later and rated it P1, its most serious category.",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-31T05:33:41Z",
-  "fetched": "2026-10-31T12:38:30Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "research",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Researchers at Parameter showed a malicious ChatGPT share link could run attacker code in a logged-in session and read private chats; OpenAI fixed the flaw.",
-    "nl": "Onderzoekers van Parameter lieten zien dat een kwaadaardige ChatGPT-deellink code kan uitvoeren in een ingelogde sessie en privéchats kan lezen; OpenAI heeft het opgelost."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-31T12:38:43Z"
-  }
- },
- {
-  "id": "21ad2182a136",
-  "url": "https://thehackernews.com/2026/10/cloudflare-reports-182-million-network.html",
-  "title": "Cloudflare Reports 18.2 Million Network-Layer DDoS Attacks in Q3, Up 38%",
-  "excerpt": "Threat actors are launching about 8,226 network-layer distributed denial-of-service (DDoS) attacks per hour, Cloudflare revealed Thursday. The web infrastructure and security company said it autonomously mitigated 18.2 million network-layer (L3) DDoS attacks and 14.4 trillion HTTP DDoS requests in the third quarter of 2026. That amounts to 197,400 attacks per day, or one attack every 0.44",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-31T04:56:12Z",
-  "fetched": "2026-10-31T12:38:30Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "threat",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Cloudflare reported autonomously mitigating 18.2 million network-layer DDoS attacks in Q3 2026, an increase of 38 percent.",
-    "nl": "Cloudflare meldde dat het in het derde kwartaal van 2026 autonoom 18,2 miljoen netwerklaag-DDoS-aanvallen heeft afgewend, een stijging van 38 procent."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-31T12:38:43Z"
-  }
  }
 ]

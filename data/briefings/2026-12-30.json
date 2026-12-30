@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-30",
+ "published": "2026-12-30T07:57:53Z",
+ "model": "claude-sonnet-5-5",
+ "item_count": 1,
+ "i18n": {
+  "en": {
+   "title": "",
+   "intro": "A quiet day for OT news, with one item: CISA has added four actively exploited vulnerabilities to its KEV catalog, including one in CAREL boss supervisors used in building environments."
+  },
+  "nl": {
+   "title": "",
+   "intro": "Een rustige dag voor OT-nieuws met één bericht: CISA heeft vier actief misbruikte kwetsbaarheden aan de KEV-catalogus toegevoegd, waaronder een in CAREL boss supervisors die in gebouwomgevingen worden gebruikt."
+  }
+ },
+ "stories": [
+  {
+   "sources": [
+    {
+     "id": "0def7276f830",
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+     "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+     "title_nl": "CISA markeert 4 actief uitgebuite kwetsbaarheden in GLPI, CAREL en Nu.Validator achter W3C-datalek"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [
+    "CVE-2020-15175"
+   ],
+   "i18n": {
+    "en": {
+     "heading": "CISA adds four actively exploited flaws to KEV, including CAREL boss supervisors",
+     "summary": "CISA placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors and Nu.Validator in its Known Exploited Vulnerabilities catalog, citing evidence of active exploitation. The Nu.Validator flaw is linked to the W3C breach. One of the listed flaws is CVE-2020-15175 (CVSS 7.4), a files or directories accessible to external parties weakness.",
+     "takeaway": "Check whether CAREL boss supervisors or GLPI are present in your building or facility networks, make sure they are not exposed to the internet, and prioritise patching of the KEV-listed flaws."
+    },
+    "nl": {
+     "heading": "CISA voegt vier actief misbruikte kwetsbaarheden toe aan KEV, waaronder CAREL boss supervisors",
+     "summary": "CISA heeft vier kwetsbaarheden in Teclib GLPI, pluginsGLPI, CAREL boss supervisors en Nu.Validator opgenomen in de Known Exploited Vulnerabilities-catalogus, op basis van aanwijzingen voor actief misbruik. De kwetsbaarheid in Nu.Validator wordt gekoppeld aan de W3C-inbraak. Een van de vermelde kwetsbaarheden is CVE-2020-15175 (CVSS 7,4), een zwakte waarbij bestanden of mappen toegankelijk zijn voor externe partijen.",
+     "takeaway": "Controleer of CAREL boss supervisors of GLPI aanwezig zijn in uw gebouw- of sitenetwerken, zorg dat ze niet vanaf het internet bereikbaar zijn en geef patchen van de KEV-kwetsbaarheden prioriteit."
+    }
+   }
+  }
+ ]
+}
