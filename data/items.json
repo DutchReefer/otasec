@@ -1,5 +1,121 @@
 [
  {
+  "id": "0a99f45f0242",
+  "url": "https://therecord.media/wyoming-state-government-cyberattacks",
+  "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+  "excerpt": "The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.”",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-29T21:19:00Z",
+  "fetched": "2026-12-30T00:43:24Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 35,
+   "category": "incident",
+   "sectors": [
+    "government"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "Wyoming declared a state of emergency after a series of similar cyberattacks targeted state websites and infrastructure, according to the state's technology director.",
+    "nl": "Wyoming heeft de noodtoestand uitgeroepen na een reeks vergelijkbare cyberaanvallen op statelijke websites en infrastructuur, aldus de directeur van de technologiedienst."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-30T00:43:35Z"
+  }
+ },
+ {
+  "id": "e28e7c0c457b",
+  "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+  "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+  "excerpt": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-29T20:36:45Z",
+  "fetched": "2026-12-30T00:43:24Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "PaperCut released emergency updates for its NG and MF print management software, fixing seven flaws, some exploited in zero-day attacks on internet-exposed servers.",
+    "nl": "PaperCut heeft noodupdates uitgebracht voor de NG en MF printbeheersoftware, met zeven kwetsbaarheden waarvan sommige actief misbruikt worden in zero-day aanvallen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-30T00:43:35Z"
+  }
+ },
+ {
+  "id": "748fd4c2486b",
+  "url": "https://therecord.media/playstation-privacy-policy-ai",
+  "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
+  "excerpt": "Sony quietly changed its privacy policy in September to state that it can use PlayStation customers’ personal data to train artificial intelligence.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-29T19:45:00Z",
+  "fetched": "2026-12-30T00:43:24Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Sony informed PlayStation users that their personal data may be used for AI training, months after quietly changing its privacy policy in September.",
+    "nl": "Sony heeft PlayStation-gebruikers laten weten dat hun persoonlijke gegevens mogelijk voor AI-training worden gebruikt, maanden nadat het privacybeleid in september stilletjes was gewijzigd."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-30T00:43:35Z"
+  }
+ },
+ {
+  "id": "dc37310b5af1",
+  "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+  "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+  "excerpt": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-29T19:17:32Z",
+  "fetched": "2026-12-30T00:43:24Z",
+  "cves": [
+   "CVE-2026-81735"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A critical vulnerability, CVE-2026-81735, in ByteDance's open-source UI-TARS AI agent is being exploited to execute commands without authentication.",
+    "nl": "Een kritieke kwetsbaarheid, CVE-2026-81735, in de open-source AI-agent UI-TARS van ByteDance wordt actief misbruikt om opdrachten zonder authenticatie uit te voeren."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-30T00:43:35Z"
+  }
+ },
+ {
   "id": "f6d0bd6af9b2",
   "url": "https://therecord.media/starlink-hack-vienna-students",
   "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
@@ -81367,90 +81483,6 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-10-31T12:38:43Z"
-  }
- },
- {
-  "id": "e6b748dfb735",
-  "url": "https://www.bleepingcomputer.com/news/security/critical-linux-kernel-flaw-allows-remote-root-attacks-on-mptcp-servers/",
-  "title": "Critical Linux kernel flaw allows remote root attacks on MPTCP servers",
-  "excerpt": "Security researchers at Anthropic have developed an exploit for a critical Linux kernel vulnerability that allows unauthenticated attackers to remotely execute commands as root on servers running Multipath TCP (MPTCP) listeners. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-30T21:09:46Z",
-  "fetched": "2026-10-30T23:50:58Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 15,
-   "category": "advisory",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Researchers at Anthropic developed an exploit for a critical Linux kernel flaw that allows unauthenticated remote root command execution on servers with MPTCP listeners.",
-    "nl": "Onderzoekers bij Anthropic hebben een exploit ontwikkeld voor een kritieke Linux-kernelkwetsbaarheid waarmee onbevoegde aanvallers op servers met MPTCP-listeners op afstand commando's als root kunnen uitvoeren."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-30T23:51:07Z"
-  }
- },
- {
-  "id": "ce4d8aef3066",
-  "url": "https://therecord.media/doj-raises-privacy-concerns-over-character-ai-sale",
-  "title": "DOJ raises privacy concerns over potential sale of Character.AI chats",
-  "excerpt": "The DOJ’s Executive Office for U.S. Trustees said a consumer privacy ombudsman is needed to advise the court on how to regulate what data from Character.AI can be sold and under what terms.",
-  "source_id": "therecord",
-  "source": "The Record",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-30T20:45:00Z",
-  "fetched": "2026-10-30T23:50:58Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "regulation",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "The US DOJ's Executive Office for U.S. Trustees says a consumer privacy ombudsman is needed to advise on how Character.AI chat data may be sold.",
-    "nl": "Het Amerikaanse DOJ stelt dat een consumentenprivacy-ombudsman nodig is om te adviseren over de verkoop van Character.AI-chatdata."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-30T23:51:07Z"
-  }
- },
- {
-  "id": "84a2c916c34c",
-  "url": "https://therecord.media/resolve-fashion-retailer-data-breach-payment-cards",
-  "title": "Fashion retailer Resolve says hackers stole payment card information",
-  "excerpt": "The company, billing itself as “the next-generation fashion retailer for Millennial and Generation Z consumers,” said a recent hack exposed customer payment card numbers.",
-  "source_id": "therecord",
-  "source": "The Record",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-30T19:00:00Z",
-  "fetched": "2026-10-30T19:27:45Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Fashion retailer Resolve says a recent hack exposed customer payment card numbers.",
-    "nl": "Modewinkelier Resolve meldt dat een recente hack klantbetaalkaartnummers heeft blootgelegd."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-30T19:28:02Z"
   }
  }
 ]
