@@ -1,5 +1,787 @@
 [
  {
+  "id": "2d805b6d4778",
+  "url": "https://www.security.nl/posting/968050/NCSC+verwacht+grootschalige+cyberaanvallen%2C+geeft+beveiligingstips?channel=rss",
+  "title": "NCSC verwacht grootschalige cyberaanvallen, geeft beveiligingstips",
+  "excerpt": "De cyberaanvallen waar Nederlandse banken op dit moment mee te maken hebben kunnen op korte termijn ook andere sectoren en ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-30T15:58:33Z",
+  "fetched": "2026-12-30T16:11:24Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The NCSC expects large-scale cyberattacks that could spread from banks to other sectors and publishes security tips.",
+    "nl": "Het NCSC verwacht grootschalige cyberaanvallen die na banken ook andere sectoren kunnen treffen en geeft beveiligingstips."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-30T16:11:51Z"
+  }
+ },
+ {
+  "id": "ea403fa942f0",
+  "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0603",
+  "title": "NCSC-2026-0603 [1.00] [M/H] Kwetsbaarheden verholpen in UniFi OS van Ubiquiti",
+  "excerpt": "Ubiquiti heeft kwetsbaarheden verholpen in UniFi OS. Ubiquiti heeft tien kwetsbaarheden verholpen in UniFi OS, dat wordt gebruikt in verschillende UniFi-producten, waaronder Cloud Keys, Network Video Recorders, Dream Machines, Cloud Gateways, Enterprise Firewalls, Express 7 en UniFi OS Server. De kwetsbaarheden hebben onder andere betrekking op onjuiste verwerking van bestandspaden, ontbrekende autorisatiecontroles, problemen met sessie-isolatie, onjuiste toewijzing van eigenaarschap, onvolledige opschoning en een geauthenticeerde SQL-injectie. Een aanvaller met netwerktoegang en beperkte…",
+  "source_id": "ncsc-nl",
+  "source": "NCSC-NL Advisories",
+  "lang": "nl",
+  "kind": "advisory",
+  "focus": "broad",
+  "published": "2026-12-30T15:51:42Z",
+  "fetched": "2026-12-30T16:11:24Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 25,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Ubiquiti"
+   ],
+   "summary": {
+    "en": "Ubiquiti fixed ten vulnerabilities in UniFi OS, used across UniFi Cloud Keys, gateways, firewalls and video recorders.",
+    "nl": "Ubiquiti heeft tien kwetsbaarheden verholpen in UniFi OS, dat wordt gebruikt in diverse UniFi-producten zoals gateways en firewalls."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-30T16:11:51Z"
+  }
+ },
+ {
+  "id": "e891e2ec50d3",
+  "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+  "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+  "excerpt": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-30T15:26:18Z",
+  "fetched": "2026-12-30T16:11:23Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Attackers using SynkLoader malware in fake IT support campaigns exfiltrated over 43GB from one organization in about 80 minutes.",
+    "nl": "Aanvallers met SynkLoader-malware in nep-IT-supportcampagnes stalen in ongeveer 80 minuten meer dan 43GB van een organisatie."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-30T16:11:51Z"
+  }
+ },
+ {
+  "id": "88041659ff8a",
+  "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+  "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+  "excerpt": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authentication bypass vulnerability that was patched by",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-30T15:18:58Z",
+  "fetched": "2026-12-30T16:11:23Z",
+  "cves": [
+   "CVE-2026-19490"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 30,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [
+    "Citrix"
+   ],
+   "summary": {
+    "en": "Mass exploitation targeted thousands of Citrix NetScaler endpoints via the now-patched authentication bypass CVE-2026-19490.",
+    "nl": "Massale exploitatie richtte zich op duizenden Citrix NetScaler-endpoints via de inmiddels gepatchte authenticatieomzeiling CVE-2026-19490."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-30T16:11:51Z"
+  }
+ },
+ {
+  "id": "d134f9abde12",
+  "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+  "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+  "excerpt": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path vulnerability that could be exploited by an attacker with access to the",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-30T15:07:26Z",
+  "fetched": "2026-12-30T16:11:23Z",
+  "cves": [
+   "CVE-2026-162355"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 25,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "Ubiquiti"
+   ],
+   "summary": {
+    "en": "Ubiquiti released updates for 10 UniFi OS flaws, including critical bugs that enable authentication bypass and information exposure.",
+    "nl": "Ubiquiti heeft updates uitgebracht voor tien kwetsbaarheden in UniFi OS, waaronder kritieke fouten die authenticatie kunnen omzeilen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-30T16:11:51Z"
+  }
+ },
+ {
+  "id": "2c4a2bb79069",
+  "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+  "title": "Apache Software Foundation discloses breach, resets credentials",
+  "excerpt": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-30T13:58:29Z",
+  "fetched": "2026-12-30T16:11:23Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The Apache Software Foundation disclosed a breach of internal systems and backups from an early December incident and reset credentials.",
+    "nl": "De Apache Software Foundation meldde een inbraak in interne systemen en back-ups uit begin december en heeft credentials gereset."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-30T16:11:51Z"
+  }
+ },
+ {
+  "id": "6df93142b583",
+  "url": "https://www.security.nl/posting/967986/PaperCut-lek+baart+opzien%3A+%27Gebruikersnaam+bepaalt+toegangsrechten%27?channel=rss",
+  "title": "PaperCut-lek baart opzien: 'Gebruikersnaam bepaalt toegangsrechten'",
+  "excerpt": "Een kritieke kwetsbaarheid in PaperCut heeft voor verbazing gezorgd bij beveiligingsonderzoekers, nadat PaperCut eerder nog ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-30T13:19:00Z",
+  "fetched": "2026-12-30T16:11:24Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "research",
+   "sectors": [],
+   "vendors": [
+    "PaperCut"
+   ],
+   "summary": {
+    "en": "Researchers reacted with surprise to a critical PaperCut vulnerability where the username determines access rights.",
+    "nl": "Onderzoekers reageren verrast op een kritieke PaperCut-kwetsbaarheid waarbij de gebruikersnaam de toegangsrechten bepaalt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-30T16:11:51Z"
+  }
+ },
+ {
+  "id": "2508678e311d",
+  "url": "https://therecord.media/slovakia-cyberattack-government-office",
+  "title": "Slovakia confirms cyberattack on government systems",
+  "excerpt": "Slovakia’s Government Office — a body supporting the prime minister and cabinet — has taken some services offline as a precaution following a cyberattack.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-30T13:15:00Z",
+  "fetched": "2026-12-30T16:11:23Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 30,
+   "category": "incident",
+   "sectors": [
+    "government"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "Slovakia's Government Office took some services offline as a precaution after a confirmed cyberattack.",
+    "nl": "Het Slowaakse Government Office heeft na een bevestigde cyberaanval enkele diensten voorzorgshalve offline gehaald."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-30T16:11:51Z"
+  }
+ },
+ {
+  "id": "8b4d18824ac4",
+  "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+  "title": "Webinar: Why protecting passwords is no longer enough",
+  "excerpt": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-30T13:10:18Z",
+  "fetched": "2026-12-30T16:11:23Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A webinar promoting a live session on browser-based attacks and password protection, run with a security vendor.",
+    "nl": "Een webinar over browsergebaseerde aanvallen en wachtwoordbescherming, georganiseerd met een beveiligingsbedrijf."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-30T16:11:51Z"
+  }
+ },
+ {
+  "id": "74686739578c",
+  "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+  "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+  "excerpt": "A hacker used autonomous artificial intelligence to scan Uzbekistan’s internet infrastructure and reportedly gained access to dozens of systems in approximately 16 hours, according to new research.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-30T13:00:00Z",
+  "fetched": "2026-12-30T16:11:23Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 40,
+   "category": "research",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "Research reports an autonomous AI system breached dozens of systems in Uzbekistan's internet infrastructure within about 16 hours.",
+    "nl": "Onderzoek meldt dat een autonoom AI-systeem binnen ongeveer 16 uur tientallen systemen in de Uzbekistaanse internetinfrastructuur binnendrong."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-30T16:11:51Z"
+  },
+  "title_nl": "AI-agents braken in tientallen systemen in Oezbekistan tijdens hackcampagne"
+ },
+ {
+  "id": "18926e278d9c",
+  "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+  "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+  "excerpt": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-30T12:51:52Z",
+  "fetched": "2026-12-30T16:11:23Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 35,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A 26-year-old local privilege escalation flaw in glibc lets unprivileged users gain root on default major Linux distributions.",
+    "nl": "Een 26 jaar oude lokale privilege-escalatiekwetsbaarheid in glibc geeft onbevoegde lokale gebruikers root op standaard Linux-distributies."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-30T16:11:51Z"
+  }
+ },
+ {
+  "id": "8d140dbe3075",
+  "url": "https://www.security.nl/posting/968010/Efteling+getroffen+door+datalek%2C+persoonsgegevens+bezoekers+gestolen?channel=rss",
+  "title": "Efteling getroffen door datalek, persoonsgegevens bezoekers gestolen",
+  "excerpt": "De Efteling is getroffen door een datalek, waarbij persoonsgegevens van bezoekers zijn gestolen, zo heeft het pretpark vandaag ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-30T12:44:49Z",
+  "fetched": "2026-12-30T16:11:24Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Efteling disclosed a data breach in which personal data of park visitors was stolen.",
+    "nl": "Efteling meldde een datalek waarbij persoonsgegevens van pretparkbezoekers zijn gestolen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-30T16:11:51Z"
+  }
+ },
+ {
+  "id": "e60535f8eddf",
+  "url": "https://www.security.nl/posting/968004/Belgische+gemeente+waarschuwt+inwoners+via+broodzak+voor+phishing?channel=rss",
+  "title": "Belgische gemeente waarschuwt inwoners via broodzak voor phishing",
+  "excerpt": "De Belgische gemeente Schoten is een nieuwe campagne gestart om inwoners te waarschuwen voor phishing en online oplichting. ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-30T12:30:48Z",
+  "fetched": "2026-12-30T16:11:24Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The Belgian municipality of Schoten launched a campaign warning residents about phishing and online fraud using bread bags.",
+    "nl": "De Belgische gemeente Schoten waarschuwt inwoners via broodzakken voor phishing en online oplichting."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-30T16:11:51Z"
+  }
+ },
+ {
+  "id": "575bbf4d471f",
+  "url": "https://www.security.nl/posting/968003/ASUS+wijzigt+advies+over+niet+gebruiken+van+laptops+met+kwetsbare+driver?channel=rss",
+  "title": "ASUS wijzigt advies over niet gebruiken van laptops met kwetsbare driver",
+  "excerpt": "Computerfabrikant heeft een eerder gegeven advies over het niet gebruiken van laptops met een kwetsbare driver aangepast. Er ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-30T12:17:53Z",
+  "fetched": "2026-12-30T16:11:24Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "ASUS"
+   ],
+   "summary": {
+    "en": "ASUS changed its earlier advice to avoid laptops with a vulnerable driver.",
+    "nl": "ASUS heeft het eerdere advies om laptops met een kwetsbare driver niet te gebruiken aangepast."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-30T16:11:51Z"
+  }
+ },
+ {
+  "id": "8e2a3c141709",
+  "url": "https://www.security.nl/posting/967995/Kamervragen+over+cyberincidenten+bij+Nederlandse+banken?channel=rss",
+  "title": "Kamervragen over cyberincidenten bij Nederlandse banken",
+  "excerpt": "In de Tweede Kamer zijn vragen gesteld aan ministers Heinen van Financiën en Van Weel van Justitie en Veiligheid over de ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-30T12:06:13Z",
+  "fetched": "2026-12-30T16:11:24Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Dutch parliamentary questions were put to ministers about cyber incidents at Dutch banks.",
+    "nl": "In de Tweede Kamer zijn vragen gesteld aan ministers over cyberincidenten bij Nederlandse banken."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-30T16:11:51Z"
+  }
+ },
+ {
+  "id": "1f9dbd873b93",
+  "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+  "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+  "excerpt": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and credentials for artificial intelligence (AI) coding tools, including Claude Code, Codex, and",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-30T11:42:48Z",
+  "fetched": "2026-12-30T16:11:23Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Researchers disclosed RPG Stealer, a macOS infostealer disguised as a Chrome updater that harvests passwords and wallet data.",
+    "nl": "Onderzoekers meldden RPG Stealer, een macOS-infostealer vermomd als Chrome-updater die wachtwoorden en walletgegevens steelt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-30T16:11:51Z"
+  }
+ },
+ {
+  "id": "d8cbba935ccc",
+  "url": "https://www.security.nl/posting/967980/Tilburg+haalt+dienstverlening+deels+offline+wegens+risico+op+cyberaanvallen?channel=rss",
+  "title": "Tilburg haalt dienstverlening deels offline wegens risico op cyberaanvallen",
+  "excerpt": "De gemeente Tilburg heeft wegens het risico op cyberaanvallen besloten om de dienstverlening deels offline te halen. Hierdoor ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-30T11:28:57Z",
+  "fetched": "2026-12-30T16:11:24Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "industry",
+   "sectors": [
+    "government"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "Tilburg municipality took part of its services offline due to the risk of cyberattacks.",
+    "nl": "De gemeente Tilburg heeft vanwege het risico op cyberaanvallen een deel van haar dienstverlening offline gehaald."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-30T16:11:51Z"
+  }
+ },
+ {
+  "id": "b20406cb8808",
+  "url": "https://www.security.nl/posting/967982/BNG+kan+door+security-incident+ook+vandaag+geen+uitkeringen+uitbetalen?channel=rss",
+  "title": "BNG kan door security-incident ook vandaag geen uitkeringen uitbetalen",
+  "excerpt": "De Bank Nederlandse Gemeenten (BNG) kan door een security-incident ook vandaag geen uitkeringen en leefgeld uitbetalen. Dat ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-30T11:19:14Z",
+  "fetched": "2026-12-30T16:11:24Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "incident",
+   "sectors": [
+    "government"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "BNG cannot pay benefits and living allowances today due to a security incident.",
+    "nl": "Door een security-incident kan BNG ook vandaag geen uitkeringen en leefgeld uitbetalen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-30T16:11:51Z"
+  }
+ },
+ {
+  "id": "a596e23c14ff",
+  "url": "https://www.security.nl/posting/967969/Geldmaat+ziet+iets+meer+opnames+bij+geldautomaten+na+cyberincidenten?channel=rss",
+  "title": "Geldmaat ziet iets meer opnames bij geldautomaten na cyberincidenten",
+  "excerpt": "Nederlanders lijken iets meer contant geld op te nemen naar aanleiding van de recente cyberincidenten bij banken, zo meldt ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-30T10:39:00Z",
+  "fetched": "2026-12-30T16:11:24Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Geldmaat reports slightly higher cash withdrawals at ATMs following recent cyber incidents at banks.",
+    "nl": "Geldmaat ziet na recente cyberincidenten bij banken iets meer contante opnames bij geldautomaten."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-30T16:11:51Z"
+  }
+ },
+ {
+  "id": "11913f1ab3da",
+  "url": "https://www.security.nl/posting/967966/7-Zip+verhelpt+meerdere+bugs+en+kwetsbaarheden+met+nieuwste+versie?channel=rss",
+  "title": "7-Zip verhelpt meerdere bugs en kwetsbaarheden met nieuwste versie",
+  "excerpt": "Er is een nieuwe versie van archiveringssoftware 7-Zip verschenen die meerdere bugs en kwetsbaarheden verhelpt. Details over de ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-30T10:22:31Z",
+  "fetched": "2026-12-30T16:11:24Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A new 7-Zip version fixes several bugs and vulnerabilities.",
+    "nl": "Een nieuwe versie van 7-Zip verhelpt meerdere bugs en kwetsbaarheden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-30T16:11:51Z"
+  }
+ },
+ {
+  "id": "c76b97d28a57",
+  "url": "https://www.security.nl/posting/967965/Is+het+legaal+om+mee+te+werken+aan+recompilatie+van+een+spel+als+GTA+VI+om+het+geschikt+te+maken+voor+een+andere+omgeving%3F?channel=rss",
+  "title": "Is het legaal om mee te werken aan recompilatie van een spel als GTA VI om het geschikt te maken voor een andere omgeving?",
+  "excerpt": "Juridische vraag: k ben sinds kort in het bezit van GTA VI. Veel van mijn vrienden hebben echter geen PlayStation en wachten op ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-30T10:17:34Z",
+  "fetched": "2026-12-30T16:11:24Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 0,
+   "category": "guidance",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A user asks whether recompiling the game GTA VI for another platform is legal.",
+    "nl": "Een gebruiker vraagt of het legaal is om GTA VI te hercompileren voor een ander platform."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-30T16:11:58Z"
+  }
+ },
+ {
+  "id": "667c9976a1d6",
+  "url": "https://www.security.nl/posting/967956/BunkerBuster-lek+in+Linux-kernel+laat+aanvallers+firewall+omzeilen?channel=rss",
+  "title": "BunkerBuster-lek in Linux-kernel laat aanvallers firewall omzeilen",
+  "excerpt": "Onderzoekers hebben in de Linux-kernel een kwetsbaarheid ontdekt waardoor het mogelijk is om firewalls te omzeilen en services ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-30T09:50:18Z",
+  "fetched": "2026-12-30T16:11:24Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 25,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Researchers report a Linux kernel flaw that allows attackers to bypass firewalls and reach services.",
+    "nl": "Onderzoekers melden een Linux-kernelkwetsbaarheid waarmee aanvallers firewalls omzeilen en diensten bereiken."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-30T16:11:58Z"
+  }
+ },
+ {
+  "id": "b18e601fd833",
+  "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+  "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+  "excerpt": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-30T09:16:32Z",
+  "fetched": "2026-12-30T16:11:23Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Coinbase says attackers in a Christmas Day crypto theft incident did not steal customer funds.",
+    "nl": "Coinbase meldt dat aanvallers bij een cryptodiefstal op eerste kerstdag geen klantgeld hebben gestolen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-30T16:11:58Z"
+  }
+ },
+ {
+  "id": "bc126222b68d",
+  "url": "https://www.security.nl/posting/967948/NIBC+schakelt+inloggen+op+spaarrekening+wegens+%27cyberactiviteit%27+opnieuw+uit?channel=rss",
+  "title": "NIBC schakelt inloggen op spaarrekening wegens 'cyberactiviteit' opnieuw uit",
+  "excerpt": "NIBC heeft wegens 'aanhoudende cyberactiviteit' opnieuw besloten om het inloggen voor klanten uit te schakelen, waardoor die ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-30T09:00:00Z",
+  "fetched": "2026-12-30T16:11:24Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "NIBC has again disabled customer login to savings accounts due to ongoing cyber activity.",
+    "nl": "NIBC heeft het inloggen op spaarrekeningen opnieuw uitgeschakeld vanwege aanhoudende cyberactiviteit."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-30T16:11:58Z"
+  }
+ },
+ {
+  "id": "cfec9a266ef4",
+  "url": "https://www.security.nl/posting/967943/Voorspelbaar+wachtwoord+geeft+aanvallers+toegang+tot+koelsystemen?channel=rss",
+  "title": "Voorspelbaar wachtwoord geeft aanvallers toegang tot koelsystemen",
+  "excerpt": "Aanvallers maken misbruik van een voorspelbaar wachtwoord om toegang te krijgen tot koelsystemen en klimaatinstallaties die via ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-30T08:48:51Z",
+  "fetched": "2026-12-30T16:11:24Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 70,
+   "category": "incident",
+   "sectors": [
+    "building"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "Attackers are abusing a predictable password to gain access to cooling systems and climate installations.",
+    "nl": "Aanvallers misbruiken een voorspelbaar wachtwoord om toegang te krijgen tot koelsystemen en klimaatinstallaties."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-30T16:11:58Z"
+  },
+  "title_en": "Predictable password gives attackers access to cooling systems"
+ },
+ {
+  "id": "f60afedc742f",
+  "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+  "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+  "excerpt": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-30T08:14:11Z",
+  "fetched": "2026-12-30T16:11:23Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 25,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A 12-year-old Linux kernel flaw named BunkerBuster lets remote attackers bypass IPv6 host firewall rules.",
+    "nl": "Een 12 jaar oude Linux-kernelkwetsbaarheid, BunkerBuster genoemd, laat externe aanvallers IPv6-firewallregels omzeilen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-30T16:11:58Z"
+  }
+ },
+ {
+  "id": "488180969009",
+  "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+  "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+  "excerpt": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is equipped to steal passwords, cryptocurrency wallet data, and WeChat messages, and transmit them to those servers,",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-30T07:57:59Z",
+  "fetched": "2026-12-30T16:11:23Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "The P7 data stealer infected thousands of iPhones in over 90 countries, hiding C2 addresses in brand logos.",
+    "nl": "De datastealer P7 heeft duizenden iPhones in meer dan 90 landen besmet en verbergt C2-adressen in merklogo's."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-30T16:11:58Z"
+  }
+ },
+ {
   "id": "e6fdd0287099",
   "url": "https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/",
   "title": "Companies gave AI agents power they’re struggling to take back",
@@ -81427,182 +82209,5 @@
    "model": "claude-haiku-5-5",
    "at": "2026-10-31T21:39:20Z"
   }
- },
- {
-  "id": "74dc1ad06d2d",
-  "url": "https://www.bleepingcomputer.com/news/security/new-android-sms-of-death-exploit-can-remotely-crash-unpatched-phones/",
-  "title": "New Android SMS of Death exploit can remotely crash unpatched phones",
-  "excerpt": "A security researcher has released a proof-of-concept exploit for a recently patched Android vulnerability, dubbed \"SMS of Death\" and tracked as CVE-2026-58882, that lets attackers remotely disrupt cellular service or crash phones by sending a specially crafted text message. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-31T15:35:11Z",
-  "fetched": "2026-10-31T17:46:52Z",
-  "cves": [
-   "CVE-2026-58882"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 15,
-   "category": "threat",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "A researcher released a proof-of-concept exploit for the recently patched Android vulnerability CVE-2026-58882, which can crash unpatched phones via a crafted SMS.",
-    "nl": "Een onderzoeker heeft een proof-of-concept exploit vrijgegeven voor de recent gepatchte Android-kwetsbaarheid CVE-2026-58882, waarmee ongepatchte telefonen via een speciaal opgestelde sms kunnen crashen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-31T17:47:00Z"
-  }
- },
- {
-  "id": "5f5f786aa6b0",
-  "url": "https://www.bleepingcomputer.com/news/security/reddit-to-lock-content-behind-logins-to-fight-scrapers/",
-  "title": "Reddit to lock content behind logins to fight scrapers",
-  "excerpt": "Reddit announced in a post by co-founder Steve Huffman that the site will gradually become a \"logged-in service,\" offering limited access to visitors without accounts. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-31T14:05:15Z",
-  "fetched": "2026-10-31T17:46:52Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 3,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Reddit announced it will gradually restrict content to logged-in users to counter scrapers.",
-    "nl": "Reddit heeft aangekondigd geleidelijk inhoud alleen nog voor ingelogde gebruikers beschikbaar te maken om scrapers tegen te gaan."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-31T17:47:00Z"
-  }
- },
- {
-  "id": "09e2bf40898e",
-  "url": "https://www.bleepingcomputer.com/news/security/from-beginner-to-bug-hunter-learning-cybersecurity-in-the-ai-era/",
-  "title": "From Beginner to Bug Hunter: Learning Cybersecurity in the AI Era.",
-  "excerpt": "AI-generated vulnerability reports are overwhelming some bug bounty programs, making it harder for aspiring security researchers to know where to start. TryHackMe explains how beginners can build practical cybersecurity skills, use AI responsibly, and produce reproducible findings that stand up to scrutiny. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-31T13:10:19Z",
-  "fetched": "2026-10-31T17:46:52Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 2,
-   "category": "guidance",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "An article describes how beginners can learn cybersecurity and bug hunting while AI-generated vulnerability reports overwhelm some bug bounty programs.",
-    "nl": "Een artikel beschrijft hoe beginners cybersecurity en bug hunting kunnen leren terwijl AI-gegenereerde kwetsbaarheidsrapporten sommige bug bounty-programma's overspoelen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-31T17:47:00Z"
-  }
- },
- {
-  "id": "95dfb073e0ec",
-  "url": "https://www.bleepingcomputer.com/news/security/chainalysis-discloses-data-breach-from-offensive-agentic-techniques/",
-  "title": "Chainalysis discloses data breach from \"offensive agentic techniques\"",
-  "excerpt": "Blockchain analytics firm Chainalysis disclosed a data breach after attackers used \"offensive agentic techniques\" to access internal systems and tools, exposing customer names, email addresses, user IDs, and organizational roles. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-31T12:50:09Z",
-  "fetched": "2026-10-31T17:46:52Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 3,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Blockchain analytics firm Chainalysis disclosed a data breach in which attackers used agentic techniques to expose customer names, emails and user IDs.",
-    "nl": "Blockchainanalysebedrijf Chainalysis heeft een datalek gemeld waarbij aanvallers via agentische technieken klantnamen, e-mailadressen en gebruikers-ID's ontsloten."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-31T17:47:00Z"
-  }
- },
- {
-  "id": "1f2870fb86df",
-  "url": "https://thehackernews.com/2026/10/chainalysis-confirms-intrusion-into.html",
-  "title": "Chainalysis Confirms Intrusion Into Internal Tools and Exposure of Customer Identity Data",
-  "excerpt": "American blockchain analysis firm Chainalysis said it was the target of a cybersecurity incident in which an external actor accessed non-sensitive customer data. However, the company noted that the breach did not result in unauthorized access to its investigation content, authentication credentials, or session tokens. \"This month, Chainalysis detected an external actor using offensive agentic",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-31T12:01:56Z",
-  "fetched": "2026-10-31T12:38:30Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Chainalysis confirmed an intrusion into internal tools where an external actor accessed non-sensitive customer data, without reaching investigation content or credentials.",
-    "nl": "Chainalysis bevestigde een inbraak in interne tools waarbij een externe actor niet-gevoelige klantgegevens inzag, zonder toegang tot onderzoeksdata of credentials."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-31T12:38:43Z"
-  }
- },
- {
-  "id": "4a3beb5aa5ff",
-  "url": "https://thehackernews.com/2026/10/attackers-chain-three-ivanti-connect.html",
-  "title": "Attackers Chain Three Ivanti Connect Secure Flaws to Gain Unauthenticated Root Access",
-  "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added two security flaws impacting Ivanti Connect Secure (ICS) to its Known Exploited Vulnerabilities (KEV) catalog, following active exploitation in the wild. The vulnerabilities are listed below - CVE-2026-111357 (CVSS score: 8.8) - A missing authentication for a critical function vulnerability that could allow a",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-10-31T08:27:43Z",
-  "fetched": "2026-10-31T12:38:30Z",
-  "cves": [
-   "CVE-2026-111357"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 65,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Ivanti"
-   ],
-   "summary": {
-    "en": "CISA added two Ivanti Connect Secure flaws to its KEV catalog after active exploitation, with attackers chaining three flaws to gain unauthenticated root access.",
-    "nl": "CISA heeft twee kwetsbaarheden in Ivanti Connect Secure toegevoegd aan de KEV-catalogus na actief misbruik, waarbij aanvallers drie kwetsbaarheden combineren voor root-toegang zonder authenticatie."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-10-31T12:38:43Z"
-  },
-  "title_nl": "Aanvallers koppelen drie Ivanti Connect Secure-fouten om onbevoegd root-toegang te krijgen"
  }
 ]
