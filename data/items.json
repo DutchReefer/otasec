@@ -1,5 +1,399 @@
 [
  {
+  "id": "aaf09bfb9348",
+  "url": "https://www.security.nl/posting/968161/%27WhatsApp+ondermijnt+end-to-end+encryptie+met+verzamelen+van+metadata%27?channel=rss",
+  "title": "'WhatsApp ondermijnt end-to-end encryptie met verzamelen van metadata'",
+  "excerpt": "WhatsApp ondermijnt de end-to-end encryptie van de eigen chatapp door alle metadata die het verzamelt, zo claimt ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-31T10:09:00Z",
+  "fetched": "2026-12-31T11:04:17Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "WhatsApp is reported to undermine end-to-end encryption through the metadata it collects, according to a claim in the article.",
+    "nl": "WhatsApp zou de end-to-end encryptie ondermijnen door de metadata die het verzamelt, aldus een claim in het artikel."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-31T11:04:30Z"
+  }
+ },
+ {
+  "id": "d6654ca88cc6",
+  "url": "https://www.security.nl/posting/968148/Franse+minister+meldt+hack+van+rijbewijzensysteem%3A+%27Geen+gegevens+stolen%27?channel=rss",
+  "title": "Franse minister meldt hack van rijbewijzensysteem: 'Geen gegevens stolen'",
+  "excerpt": "Aanvallers zijn erin geslaagd om in te breken op het Franse rijbewijzensysteem, zo heeft de Franse minister van Binnenlandse ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-31T09:41:17Z",
+  "fetched": "2026-12-31T11:04:17Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Attackers reportedly breached the French driving licence system, and the interior minister states that no data was stolen.",
+    "nl": "Aanvallers zouden zijn ingebroken op het Franse rijbewijzensysteem, en de minister stelt dat er geen gegevens zijn gestolen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-31T11:04:30Z"
+  }
+ },
+ {
+  "id": "abd8fbb2ecfd",
+  "url": "https://www.security.nl/posting/968146/VS+roept+op+tot+uitfaseren+van+encryptie-algoritmes+wegens+AI-ontdekkingen?channel=rss",
+  "title": "VS roept op tot uitfaseren van encryptie-algoritmes wegens AI-ontdekkingen",
+  "excerpt": "Amerikaanse overheidsdiensten roepen bedrijven en organisaties op om verschillende encryptie-algoritmes versneld uit te ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-31T09:23:48Z",
+  "fetched": "2026-12-31T11:04:17Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 25,
+   "category": "guidance",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "US government agencies urge organisations to accelerate phasing out certain encryption algorithms following AI-driven findings.",
+    "nl": "Amerikaanse overheidsdiensten roepen organisaties op om bepaalde encryptie-algoritmes sneller uit te faseren na AI-ontdekkingen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-31T11:04:30Z"
+  }
+ },
+ {
+  "id": "0ea606404ab6",
+  "url": "https://www.security.nl/posting/968141/NIBC+laat+klanten+ook+vandaag+niet+inloggen+op+spaarrekening?channel=rss",
+  "title": "NIBC laat klanten ook vandaag niet inloggen op spaarrekening",
+  "excerpt": "NIBC laat klanten wegens 'aanhoudende cyberactiviteiten' ook vandaag niet inloggen op hun spaarrekening, zo heeft de bank net ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-31T08:54:41Z",
+  "fetched": "2026-12-31T11:04:17Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "NIBC blocks customers from logging in to their savings accounts due to ongoing cyber activity, the bank reports.",
+    "nl": "NIBC laat klanten niet inloggen op hun spaarrekeningen vanwege aanhoudende cyberactiviteiten, meldt de bank."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-31T11:04:30Z"
+  }
+ },
+ {
+  "id": "e18599940cbb",
+  "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+  "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+  "excerpt": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There is no evidence that the incident had any material impact, with no source code, customer or",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-31T08:51:31Z",
+  "fetched": "2026-12-31T11:04:16Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Anthropic reportedly blocked a cyberattack similar to a recent Google incident, with no evidence of material impact.",
+    "nl": "Anthropic zou een cyberaanval vergelijkbaar met een recent Google-incident hebben geblokkeerd, zonder aantoonbare materiële impact."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-31T11:04:30Z"
+  }
+ },
+ {
+  "id": "1ac00fd23408",
+  "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+  "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+  "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The Trellix HX Console flaws added to the KEV catalog are listed below - CVE-2026-107101 (CVSS score: 9.2) - An",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-31T08:48:35Z",
+  "fetched": "2026-12-31T11:04:16Z",
+  "cves": [
+   "CVE-2026-107101"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 35,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "CISA added eight actively exploited flaws in Trellix HX Console, VMware vCenter and PaperCut NG/MF to its KEV catalog.",
+    "nl": "CISA heeft acht actief misbruikte kwetsbaarheden in Trellix HX Console, VMware vCenter en PaperCut NG/MF aan de KEV-catalogus toegevoegd."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-31T11:04:30Z"
+  }
+ },
+ {
+  "id": "ea70953779b2",
+  "url": "https://www.security.nl/posting/968134/Datalek+Goudwisselkantoor+raakt+gegevens+van+tienduizenden+klanten?channel=rss",
+  "title": "Datalek Goudwisselkantoor raakt gegevens van tienduizenden klanten",
+  "excerpt": "Het Goudwisselkantoor is getroffen door een datalek, waarbij aanvallers toegang tot de persoonlijke gegevens van tienduizenden ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-31T08:35:15Z",
+  "fetched": "2026-12-31T11:04:17Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A data breach at a currency exchange office exposed personal data of tens of thousands of customers.",
+    "nl": "Een datalek bij een goudwisselkantoor heeft persoonsgegevens van tienduizenden klanten blootgesteld."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-31T11:04:30Z"
+  }
+ },
+ {
+  "id": "b0f0f1532c1e",
+  "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+  "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+  "excerpt": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, as the preferred TLS 1.3 key exchange mechanism on supported Android 12 and higher",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-31T08:34:19Z",
+  "fetched": "2026-12-31T11:04:16Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Google is rolling out hybrid post-quantum TLS key exchange on supported Android 12 and newer devices.",
+    "nl": "Google rolt hybride post-quantum TLS-sleuteluitwisseling uit op ondersteunde Android 12-apparaten en nieuwer."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-31T11:04:30Z"
+  }
+ },
+ {
+  "id": "5a2417425451",
+  "url": "https://www.security.nl/posting/968131/ASN+Bank+laat+nieuwe+klanten+wegens+cyberdreiging+geen+rekening+openen?channel=rss",
+  "title": "ASN Bank laat nieuwe klanten wegens cyberdreiging geen rekening openen",
+  "excerpt": "ASN Bank heeft wegens 'de aanhoudende dreiging van cybercriminaliteit in de financiële sector' de dienstverlening voor nieuwe ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-31T08:21:34Z",
+  "fetched": "2026-12-31T11:04:17Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "ASN Bank has paused account opening for new customers due to ongoing cybercrime threats in the financial sector.",
+    "nl": "ASN Bank heeft het openen van nieuwe rekeningen opgeschort vanwege aanhoudende cyberdreigingen in de financiële sector."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-31T11:04:30Z"
+  }
+ },
+ {
+  "id": "623a1a8df1f9",
+  "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+  "title": "Vim flaw lets a crafted text file run commands when opened",
+  "excerpt": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-31T08:15:23Z",
+  "fetched": "2026-12-31T11:04:16Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "A Vim vulnerability allows arbitrary command execution when users open a specially crafted text file on Unix-like systems.",
+    "nl": "Een kwetsbaarheid in Vim maakt willekeurige commando's mogelijk wanneer gebruikers een speciaal opgesteld tekstbestand openen op Unix-achtige systemen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-31T11:04:30Z"
+  }
+ },
+ {
+  "id": "1d16b62dac46",
+  "url": "https://www.security.nl/posting/968129/NS+waarschuwt+tienduizenden+sollicitanten+voor+datalek?channel=rss",
+  "title": "NS waarschuwt tienduizenden sollicitanten voor datalek",
+  "excerpt": "De NS heeft tienduizenden sollicitanten en mensen die geïnteresseerd waren in een baan bij het bedrijf gewaarschuwd voor een ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-31T08:12:10Z",
+  "fetched": "2026-12-31T11:04:17Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "NS has warned tens of thousands of job applicants about a data breach affecting their personal information.",
+    "nl": "NS heeft tienduizenden sollicitanten gewaarschuwd voor een datalek met hun persoonlijke gegevens."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-31T11:04:30Z"
+  }
+ },
+ {
+  "id": "306c3076618f",
+  "url": "https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/",
+  "title": "Chicane: Open-source deception proxy for AI attackers",
+  "excerpt": "Manifold Security’s Chicane is an open-source reverse proxy that sits in front of a web application and hands AI attack agents fake credentials, decoy APIs and false confirmations that their edits went through. Ordinary visitors reach the real application. A 403 response tells an agent its approach failed, so it changes headers or tools and moves to another endpoint. Chicane answers with a 200 OK. An agent that requests /.env, a configuration file that often … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-31T06:00:49Z",
+  "fetched": "2026-12-31T11:04:16Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Manifold Security released Chicane, an open-source reverse proxy that serves decoy credentials and APIs to AI attack agents.",
+    "nl": "Manifold Security heeft Chicane uitgebracht, een open-source reverse proxy die AI-aanvalsagenten nepcredentials en nep-API's voorschotelt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-31T11:04:30Z"
+  }
+ },
+ {
+  "id": "e5f392537e44",
+  "url": "https://www.helpnetsecurity.com/2026/12/31/identity-security-trends-2026-reports/",
+  "title": "The identity security blind spots attackers are counting on",
+  "excerpt": "What happens when a fraudulent job candidate gets access to company systems, an AI agent has more permissions than it needs, or stolen credentials go unnoticed for months? Over the past year, we’ve covered numerous reports looking at how identity-related threats are changing, where security teams are struggling, and what attackers are taking advantage of. Here’s a look at some of the findings that caught our attention. Fraudsters feed the right face into identity checks … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-31T05:30:46Z",
+  "fetched": "2026-12-31T11:04:16Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "An overview article summarises identity security weaknesses that attackers exploit, including fraudulent job candidates and excessive permissions.",
+    "nl": "Een overzichtsartikel vat identiteitsbeveiligingszwaktes samen die aanvallers misbruiken, zoals frauduleuze sollicitanten en te ruime rechten."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-31T11:04:30Z"
+  }
+ },
+ {
+  "id": "ab845729aa55",
+  "url": "https://www.helpnetsecurity.com/2026/12/31/ai-incident-response-plan/",
+  "title": "Your AI agent just went rogue, and there’s probably no incident plan",
+  "excerpt": "Ask a room full of IT leaders if they could handle an AI system going off the rails, and nearly every hand goes up. Ask who has a plan for it, and most of those hands come back down. That’s roughly what happened when HPE surveyed 2,450 of them: 93% were confident they could catch a misbehaving AI and recover, but just 38% have incident-response procedures in place. That was easier to live with when … More →",
+  "source_id": "helpnetsecurity",
+  "source": "Help Net Security",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-31T05:00:21Z",
+  "fetched": "2026-12-31T11:04:16Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "An HPE survey of 2,450 IT leaders found 93% feel able to handle misbehaving AI, but only 38% have incident-response procedures.",
+    "nl": "Een HPE-onderzoek onder 2.450 IT-leiders toont dat 93% zich in staat acht misbehavend AI af te handelen, maar slechts 38% heeft er procedures voor."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-31T11:04:30Z"
+  }
+ },
+ {
   "id": "d5dcffe004b1",
   "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
   "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
@@ -84,6 +478,34 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-31T02:47:31Z"
+  }
+ },
+ {
+  "id": "419584889c10",
+  "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+  "title": "European banks shut off online services as cyberattacks surge",
+  "excerpt": "At least 18 banks in six European countries have restricted their online services over the past two weeks — some after security breaches while others as a precaution — amid growing concerns that AI-enabled cyberattacks could cause widespread disruption to the financial sector.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-31T00:00:00Z",
+  "fetched": "2026-12-31T11:04:16Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "At least 18 banks in six European countries restricted online services over the past two weeks, some after security breaches.",
+    "nl": "Minstens 18 banken in zes Europese landen hebben de online dienstverlening de afgelopen twee weken beperkt, deels na beveiligingsincidenten."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-31T11:04:30Z"
   }
  },
  {
@@ -82462,148 +82884,6 @@
    "summary": {
     "en": "OpenAI announced that ChatGPT Work features are rolling out to regular Chat and that usage allowances across ChatGPT and Codex are being combined.",
     "nl": "OpenAI heeft aangekondigd dat ChatGPT Work-functies worden uitgerold naar de gewone Chat en dat gebruikslimieten voor ChatGPT en Codex worden samengevoegd."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-01T15:14:19Z"
-  }
- },
- {
-  "id": "928d3fb1289f",
-  "url": "https://www.helpnetsecurity.com/2026/11/01/week-in-review-binance-hit-by-6-3-billion-theft-impact-of-brotli-vulnerability/",
-  "title": "Week in review: Binance hit by $6.3 billion theft, impact of Brotli vulnerability",
-  "excerpt": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: r/opensource bans AI projects, and solo devs go down with them Moderators of r/opensource, Reddit’s catch-all forum for open source software, have barred any project that “uses AI, is made by AI, or is intended for AI.” Moderator Wolvereness announced the rules in a post over the weekend. AI slop is piling up highest on the biggest open-source projects The … More →",
-  "source_id": "helpnetsecurity",
-  "source": "Help Net Security",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-01T09:00:00Z",
-  "fetched": "2026-11-01T15:14:00Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 3,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "A weekly roundup covering a $6.3 billion Binance theft, the Brotli vulnerability impact, and a ban on AI projects in r/opensource.",
-    "nl": "Een wekelijks overzicht met een diefstal van 6,3 miljard dollar bij Binance, de impact van de Brotli-kwetsbaarheid en een verbod op AI-projecten in r/opensource."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-01T15:14:19Z"
-  }
- },
- {
-  "id": "c1c20131973a",
-  "url": "https://thehackernews.com/2026/11/critical-lxd-and-microcloud-flaw-cvss.html",
-  "title": "CVSS 10.0 LXD, MicroCloud Flaw Lets Attackers Impersonate Trusted Clients Without a Private Key",
-  "excerpt": "A critical flaw in Canonical's LXD and MicroCloud let an attacker log in as a trusted client without holding that client's private key. To do it, the attacker had to reach their HTTPS API over the network and have the trusted client's public certificate. Once in, the attacker would act as that client, with access to the cluster and its virtual machines. If the impersonated account is",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-01T08:51:31Z",
-  "fetched": "2026-11-01T15:13:59Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 8,
-   "category": "advisory",
-   "sectors": [],
-   "vendors": [
-    "Canonical"
-   ],
-   "summary": {
-    "en": "A critical CVSS 10.0 flaw in Canonical's LXD and MicroCloud lets attackers impersonate trusted clients over the HTTPS API without the client's private key.",
-    "nl": "Een kritieke CVSS 10.0-kwetsbaarheid in Canonical's LXD en MicroCloud stelt aanvallers in staat zich via de HTTPS-API als vertrouwde client voor te doen zonder diens private sleutel."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-01T15:14:19Z"
-  }
- },
- {
-  "id": "2a3e4a8e199c",
-  "url": "https://thehackernews.com/2026/11/hackers-steal-about-27-million-from.html",
-  "title": "Hackers Steal About $2.7 Million From Polymarket Traders via Hijacked DebugBear Script",
-  "excerpt": "Malicious code on the website of prediction market Polymarket sold some signed-in traders' positions and moved their funds to the hackers on October 29. The code had replaced a page-speed script that the site loaded from an outside company. Polymarket says it is refunding about $2.7 million to 726 affected wallets. Blockchain records show crypto worth about $2.64 million reached",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-01T07:25:40Z",
-  "fetched": "2026-11-01T15:13:59Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 4,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Malicious code injected via a hijacked third-party page-speed script on Polymarket moved funds from signed-in traders, and the platform is refunding about $2.7 million.",
-    "nl": "Via een gekaapt extern page-speed-script op Polymarket is schadelijke code geplaatst die geld van ingelogde traders overmaakte, en het platform betaalt ongeveer 2,7 miljoen dollar terug."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-01T15:14:19Z"
-  }
- },
- {
-  "id": "6e20a9798345",
-  "url": "https://thehackernews.com/2026/11/fbi-links-north-koreas-tradertraitor-to.html",
-  "title": "FBI Links North Korea's TraderTraitor to Record $6.43 Billion Binance Crypto Heist",
-  "excerpt": "The U.S. Federal Bureau of Investigation (FBI) has officially attributed the theft of more than $6 billion in virtual assets to TraderTraitor, a North Korea-aligned elite hacking group also tracked as Jade Sleet, Pressure Chollima, PUKCHONG, Slow Pisces, and UNC4899. The FBI, along with the U.S. Secret Service (USSS) and the Internal Revenue Service Criminal Investigation (IRS-CI), said it",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-01T07:03:00Z",
-  "fetched": "2026-11-01T15:13:59Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 4,
-   "category": "threat",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "The FBI attributed a theft of more than $6 billion in virtual assets to the North Korea-aligned group TraderTraitor, also tracked as Jade Sleet.",
-    "nl": "De FBI heeft een diefstal van meer dan 6 miljard dollar aan virtuele activa toegeschreven aan de Noord-Koreaans gelieerde groep TraderTraitor, ook bekend als Jade Sleet."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-01T15:14:19Z"
-  }
- },
- {
-  "id": "be08e34bf976",
-  "url": "https://thehackernews.com/2026/11/netamloader-malware-targets-government.html",
-  "title": "NetamLoader Malware Targets Government Windows 10 Systems in Asia via .NET Injection",
-  "excerpt": "Cybersecurity researchers have disclosed details of what has been described as a \"highly sophisticated infection chain\" targeting government organizations in Asia. The activity, detailed by Kaspersky this week, targeted a custom Windows 10 build used exclusively by government entities in Asia and involves the deployment of a previously undocumented .NET assembly-loading framework codenamed",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-01T07:02:58Z",
-  "fetched": "2026-11-01T15:13:59Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "research",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Kaspersky disclosed NetamLoader, a previously undocumented .NET loader used in an infection chain targeting government Windows 10 systems in Asia.",
-    "nl": "Kaspersky heeft NetamLoader onthuld, een eerder ongedocumenteerde .NET-loader in een infectieketen die overheids-Windows 10-systemen in Azië treft."
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-01T15:14:19Z"

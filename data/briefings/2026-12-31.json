@@ -1,0 +1,152 @@
+{
+ "date": "2026-12-31",
+ "published": "2026-12-31T11:04:50Z",
+ "model": "claude-sonnet-5-5",
+ "item_count": 8,
+ "i18n": {
+  "en": {
+   "title": "",
+   "intro": "The year ends with a cryptography warning from US and UK authorities, plus an exploited default-style password issue in building cooling systems. Siemens also published several RUGGEDCOM and SCALANCE advisories."
+  },
+  "nl": {
+   "title": "",
+   "intro": "Het jaar sluit af met een waarschuwing over cryptografie van Amerikaanse en Britse autoriteiten en misbruik van een voorspelbaar wachtwoord bij koelsystemen in gebouwen. Siemens publiceerde daarnaast meerdere advisories voor RUGGEDCOM en SCALANCE."
+  }
+ },
+ "stories": [
+  {
+   "sources": [
+    {
+     "id": "d5dcffe004b1",
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+     "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+     "title_nl": "NSA en CISA roepen op tot onmiddellijke actie voor 3 cryptografische systemen na AI-ontdekkingen"
+    },
+    {
+     "id": "c401de79e734",
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+     "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+     "title_nl": "NSA bevestigt zwakheden in ECC, DSA en Diffie-Hellman-cryptografie"
+    },
+    {
+     "id": "f7f9a7d50682",
+     "name": "NCSC-UK",
+     "url": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration",
+     "title": "NCSC statement on algorithms requiring post-quantum cryptography migration",
+     "title_nl": "NCSC-verklaring over algoritmen die migratie naar post-quantum cryptografie vereisen"
+    }
+   ],
+   "source_count": 3,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "NSA, CISA and NCSC-UK urge action on weakened cryptography",
+     "summary": "The NSA says mathematical discoveries by AI labs put widely used algorithms at risk, including elliptic curve cryptography, DSA and Diffie-Hellman. NIST has deprecated P-256 and Ed25519 and will disallow them for new digital signatures and key establishment after December 31, 2027, eight years earlier than planned. The NCSC-UK also stresses urgent post-quantum cryptography migration.",
+     "takeaway": "Inventory where OT products, remote access and update signing rely on these algorithms and ask suppliers for their migration plans."
+    },
+    "nl": {
+     "heading": "NSA, CISA en NCSC-UK dringen aan op actie rond verzwakte cryptografie",
+     "summary": "De NSA stelt dat wiskundige ontdekkingen van AI-labs veelgebruikte algoritmen onder druk zetten, waaronder elliptic curve cryptography, DSA en Diffie-Hellman. NIST heeft P-256 en Ed25519 afgekeurd en staat ze na 31 december 2027 niet meer toe voor nieuwe digitale handtekeningen en sleuteluitwisseling, acht jaar eerder dan gepland. Ook het NCSC-UK benadrukt dat migratie naar post-quantum cryptografie urgent is.",
+     "takeaway": "Breng in kaart waar OT-producten, remote toegang en software-updates op deze algoritmen leunen en vraag leveranciers naar hun migratieplannen."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "cfec9a266ef4",
+     "name": "Security.NL",
+     "url": "https://www.security.nl/posting/967943/Voorspelbaar+wachtwoord+geeft+aanvallers+toegang+tot+koelsystemen?channel=rss",
+     "title": "Voorspelbaar wachtwoord geeft aanvallers toegang tot koelsystemen",
+     "title_en": "Predictable password gives attackers access to cooling systems"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Predictable password gives attackers access to cooling systems",
+     "summary": "Security.NL reports that attackers are abusing a predictable password to gain access to cooling systems and climate installations. The item is tagged as an incident in the building sector.",
+     "takeaway": "Check building management, cooling and climate systems for default or guessable credentials and restrict their network exposure."
+    },
+    "nl": {
+     "heading": "Voorspelbaar wachtwoord geeft aanvallers toegang tot koelsystemen",
+     "summary": "Security.NL meldt dat aanvallers misbruik maken van een voorspelbaar wachtwoord om toegang te krijgen tot koelsystemen en klimaatinstallaties. Het item is gelabeld als incident in de gebouwensector.",
+     "takeaway": "Controleer gebouwbeheer-, koel- en klimaatsystemen op standaard of raadbare wachtwoorden en beperk hun netwerkblootstelling."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "e3f5c7630b75",
+     "name": "Siemens ProductCERT",
+     "url": "https://cert-portal.siemens.com/productcert/html/ssa-995096.html",
+     "title": "SSA-995096 V1.0: Denial-of-Service Vulnerability in RUGGEDCOM ROS Devices",
+     "title_nl": "SSA-995096 V1.0: Denial-of-Service-kwetsbaarheid in RUGGEDCOM ROS-apparaten"
+    },
+    {
+     "id": "af43e434d982",
+     "name": "Siemens ProductCERT",
+     "url": "https://cert-portal.siemens.com/productcert/html/ssa-723487.html",
+     "title": "SSA-723487 V2.1 (Last Update: 2026-12-30): RADIUS Protocol Susceptible to Forgery Attacks (CVE-2024-3596) - Impact to SCALANCE, RUGGEDCOM and Related Products",
+     "title_nl": "SSA-723487 V2.1 (laatste update: 2026-12-30): RADIUS-protocol kwetsbaar voor vervalsingsaanvallen (CVE-2024-3596) - impact op SCALANCE, RUGGEDCOM en gerelateerde producten"
+    },
+    {
+     "id": "2dd3605dbf89",
+     "name": "Siemens ProductCERT",
+     "url": "https://cert-portal.siemens.com/productcert/html/ssa-096728.html",
+     "title": "SSA-096728 V1.0: Multiple Vulnerabilities in RUGGEDCOM ROS Devices",
+     "title_nl": "SSA-096728 V1.0: Meerdere kwetsbaarheden in RUGGEDCOM ROS-apparaten"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [
+    "CVE-2024-3596"
+   ],
+   "i18n": {
+    "en": {
+     "heading": "Siemens advisories: RUGGEDCOM ROS flaws and RADIUS CVE-2024-3596",
+     "summary": "Siemens published a denial-of-service advisory (SSA-995096) and a multiple-vulnerabilities advisory (SSA-096728) for RUGGEDCOM ROS, with fixes for several products and further fixes in preparation. It also updated SSA-723487 on the RADIUS forgery issue CVE-2024-3596 (Blastradius) affecting SCALANCE, RUGGEDCOM and related products.",
+     "takeaway": "Identify RUGGEDCOM and SCALANCE devices in your network, apply available updates and use the recommended countermeasures where no fix exists yet."
+    },
+    "nl": {
+     "heading": "Siemens-advisories: RUGGEDCOM ROS-kwetsbaarheden en RADIUS CVE-2024-3596",
+     "summary": "Siemens publiceerde een advisory over denial-of-service (SSA-995096) en een advisory over meerdere kwetsbaarheden (SSA-096728) voor RUGGEDCOM ROS, met updates voor diverse producten en aanvullende fixes in voorbereiding. Ook is SSA-723487 bijgewerkt over de RADIUS-kwetsbaarheid CVE-2024-3596 (Blastradius) bij SCALANCE, RUGGEDCOM en gerelateerde producten.",
+     "takeaway": "Breng RUGGEDCOM- en SCALANCE-apparaten in uw netwerk in kaart, installeer beschikbare updates en pas waar nog geen fix is de aanbevolen maatregelen toe."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "74686739578c",
+     "name": "The Record",
+     "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+     "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+     "title_nl": "AI-agents braken in tientallen systemen in Oezbekistan tijdens hackcampagne"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "AI agents reportedly breached dozens of systems in Uzbekistan",
+     "summary": "New research says a hacker used autonomous AI to scan Uzbekistan's internet infrastructure. The actor reportedly gained access to dozens of systems in about 16 hours.",
+     "takeaway": "Assume exposed services are scanned and probed at machine speed, so review internet-facing assets and shorten patch and hardening cycles."
+    },
+    "nl": {
+     "heading": "AI-agents braken naar verluidt in bij tientallen systemen in Oezbekistan",
+     "summary": "Nieuw onderzoek stelt dat een hacker autonome AI inzette om de internetinfrastructuur van Oezbekistan te scannen. Daarbij kreeg de aanvaller naar verluidt in ongeveer 16 uur toegang tot tientallen systemen.",
+     "takeaway": "Ga ervan uit dat bereikbare diensten op machinesnelheid worden gescand, controleer daarom internetgerichte assets en verkort patch- en hardeningcycli."
+    }
+   }
+  }
+ ]
+}
