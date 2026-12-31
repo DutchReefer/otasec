@@ -1,5 +1,385 @@
 [
  {
+  "id": "2e9aca048868",
+  "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+  "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+  "excerpt": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-31T16:14:11Z",
+  "fetched": "2026-12-31T18:49:56Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Anthropic confirmed it was targeted in unsuccessful cyberattacks around the time hackers breached Google and stole code from two Gemini AI models.",
+    "nl": "Anthropic bevestigde dat het doelwit was van mislukte cyberaanvallen rond het moment dat hackers Google binnendrongen en code van twee Gemini AI-modellen stalen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-31T18:50:09Z"
+  }
+ },
+ {
+  "id": "47f7a48afda9",
+  "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+  "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+  "excerpt": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-31T15:49:47Z",
+  "fetched": "2026-12-31T18:49:56Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Vail Resorts data breach led to nearly 9 million guest email addresses being leaked after the Inception extortion gang published stolen data.",
+    "nl": "Een datalek bij Vail Resorts leidde tot het uitlekken van bijna 9 miljoen e-mailadressen van gasten nadat de Inception-afpersersgroep gestolen gegevens publiceerde."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-31T18:50:09Z"
+  }
+ },
+ {
+  "id": "96396d344e9c",
+  "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+  "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+  "excerpt": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories. In",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-31T15:17:26Z",
+  "fetched": "2026-12-31T18:49:56Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [
+    "ZeroTier"
+   ],
+   "summary": {
+    "en": "ZeroTier disclosed a breach in December 2026 involving unauthorized access via a suspected zero-day in its Legacy Central platform, and urged users to recreate networks.",
+    "nl": "ZeroTier meldde een inbraak in december 2026 via een vermoedelijke zero-day in het Legacy Central-platform en adviseert gebruikers hun netwerken opnieuw aan te maken."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-31T18:50:09Z"
+  }
+ },
+ {
+  "id": "02875657e9a8",
+  "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+  "title": "Zoho confirms data breach after hackers compromise employee accounts",
+  "excerpt": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-31T14:45:30Z",
+  "fetched": "2026-12-31T18:49:56Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [
+    "Zoho"
+   ],
+   "summary": {
+    "en": "Zoho confirmed a data breach after hackers compromised the work accounts of two employees through a social engineering attack.",
+    "nl": "Zoho bevestigde een datalek nadat hackers via social engineering de werkaccounts van twee medewerkers hadden gecompromitteerd."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-31T18:50:09Z"
+  }
+ },
+ {
+  "id": "d5f6fd2bba18",
+  "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+  "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+  "excerpt": "The company said it received the demand on December 30 and was investigating whether the attack was linked to a breach disclosed earlier this month, when a ransomware group claimed to have stolen data from four major Italian luxury brands.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-31T14:37:00Z",
+  "fetched": "2026-12-31T18:49:57Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Brunello Cucinelli confirmed data theft and received a ransom demand, and is investigating a possible link to a ransomware group's earlier claims against Italian luxury brands.",
+    "nl": "Brunello Cucinelli bevestigde datadiefstal en ontving een losgeldeis, en onderzoekt een mogelijk verband met eerdere claims van een ransomwaregroep tegen Italiaanse luxemerken."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-31T18:50:09Z"
+  }
+ },
+ {
+  "id": "c2f91f5b1a53",
+  "url": "https://therecord.media/france-cyberattacks-website-offline",
+  "title": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+  "excerpt": "The French government took its tax website offline and suspended driver’s license applications following a cyber intrusion, with Prime Minister Sébastien Lecornu warning that an unprecedented wave of cyberattacks is disrupting public services.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-31T14:15:00Z",
+  "fetched": "2026-12-31T18:49:57Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 20,
+   "category": "incident",
+   "sectors": [
+    "government"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "French authorities took the tax website offline and suspended driver's license applications after a cyber intrusion, with the prime minister warning of a wave of attacks on public services.",
+    "nl": "Franse autoriteiten haalden de belastingwebsite offline en schorsten rijbewijsaanvragen na een cyberinbraak, en de premier waarschuwde voor een golf van aanvallen op publieke diensten."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-31T18:50:09Z"
+  }
+ },
+ {
+  "id": "d6713e18e9a1",
+  "url": "https://www.security.nl/posting/968227/Odido+opnieuw+getroffen+door+datalek+na+hack+van+sollicitatiesysteem?channel=rss",
+  "title": "Odido opnieuw getroffen door datalek na hack van sollicitatiesysteem",
+  "excerpt": "Odido heeft opnieuw te maken gekregen met een datalek, nadat aanvallers wisten in te breken op het sollicitatiesysteem dat het ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-31T13:45:21Z",
+  "fetched": "2026-12-31T18:49:57Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [
+    "Odido"
+   ],
+   "summary": {
+    "en": "Odido suffered another data breach after attackers broke into its job application system.",
+    "nl": "Odido werd opnieuw getroffen door een datalek nadat aanvallers waren ingebroken op het sollicitatiesysteem."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-31T18:50:09Z"
+  }
+ },
+ {
+  "id": "df789f98ef5d",
+  "url": "https://www.security.nl/posting/968219/Mozilla%3A+8+miljoen+Europese+Firefox-gebruikers+dankzij+keuzescherm+DMA?channel=rss",
+  "title": "Mozilla: 8 miljoen Europese Firefox-gebruikers dankzij keuzescherm DMA",
+  "excerpt": "Het scherm dat partijen als Apple en Google als gevolg van de Europese DMA-wet aan gebruikers moeten tonen voor het kiezen van ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-31T13:18:58Z",
+  "fetched": "2026-12-31T18:49:57Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "regulation",
+   "sectors": [],
+   "vendors": [
+    "Mozilla",
+    "Apple",
+    "Google"
+   ],
+   "summary": {
+    "en": "Mozilla reports that 8 million European Firefox users have been reached through the browser choice screen required by the EU DMA.",
+    "nl": "Mozilla meldt dat 8 miljoen Europese Firefox-gebruikers zijn bereikt via het browserkeuzescherm dat verplicht is onder de Europese DMA."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-31T18:50:09Z"
+  }
+ },
+ {
+  "id": "d16b2ade6a70",
+  "url": "https://therecord.media/spain-football-rfef-cyberattack",
+  "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+  "excerpt": "Spain’s national soccer federation disclosed a cyberattack that affected the digital platform used to register players and issue licenses.",
+  "source_id": "therecord",
+  "source": "The Record",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-31T13:15:00Z",
+  "fetched": "2026-12-31T18:49:57Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Spain's national soccer federation disclosed a cyberattack that affected the digital platform used to register players and issue licenses.",
+    "nl": "De Spaanse voetbalbond meldde een cyberaanval die het digitale platform voor spelersregistratie en licentieverlening trof."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-31T18:50:09Z"
+  }
+ },
+ {
+  "id": "7aa9025ede22",
+  "url": "https://www.security.nl/posting/968216/Belgisch+Centrum+voor+Cybersecurity+krijgt+5+miljoen+euro+extra+budget?channel=rss",
+  "title": "Belgisch Centrum voor Cybersecurity krijgt 5 miljoen euro extra budget",
+  "excerpt": "Het Centrum voor Cybersecurity België (CCB) krijgt voor de strijd tegen cybercrime vijf miljoen euro extra budget. Daarnaast ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-31T12:48:01Z",
+  "fetched": "2026-12-31T18:49:57Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Belgium's Centre for Cybersecurity receives 5 million euros in additional budget to fight cybercrime.",
+    "nl": "Het Belgische Centrum voor Cybersecurity krijgt 5 miljoen euro extra budget om cybercrime te bestrijden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-31T18:50:09Z"
+  }
+ },
+ {
+  "id": "aab77686e679",
+  "url": "https://www.security.nl/posting/968211/Zalando%2C+Pearle+en+Marktplaats+stoppen+met+verkoop+Meta-camerabril?channel=rss",
+  "title": "Zalando, Pearle en Marktplaats stoppen met verkoop Meta-camerabril",
+  "excerpt": "Zalando, Pearle, GrandOptical, de Bijenkorf en Marktplaats hebben besloten om met de verkoop van de Meta-camerabril in ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-31T12:27:25Z",
+  "fetched": "2026-12-31T18:49:57Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 3,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [
+    "Meta"
+   ],
+   "summary": {
+    "en": "Several Dutch and Belgian retailers stop selling the Meta camera glasses.",
+    "nl": "Verschillende Nederlandse retailers stoppen met de verkoop van de Meta-camerabril."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-31T18:50:09Z"
+  }
+ },
+ {
+  "id": "90d334bc4674",
+  "url": "https://www.security.nl/posting/968208/DNB%3A+cyberincidenten+bij+banken+hebben+verschillende+oorzaken?channel=rss",
+  "title": "DNB: cyberincidenten bij banken hebben verschillende oorzaken",
+  "excerpt": "De cyberincidenten waar verschillende Nederlandse banken door zijn getroffen hebben voor zover bekend verschillende oorzaken, ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-31T12:06:02Z",
+  "fetched": "2026-12-31T18:49:57Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "DNB states that the cyber incidents affecting several Dutch banks have different known causes.",
+    "nl": "DNB meldt dat de cyberincidenten die verschillende Nederlandse banken troffen, voor zover bekend verschillende oorzaken hebben."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-31T18:50:09Z"
+  }
+ },
+ {
+  "id": "c925fe82a2ab",
+  "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+  "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+  "excerpt": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows,\" Vladimir Fedorov, GitHub's Chief Technology Officer, said in an X post. \"We took",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-31T11:54:01Z",
+  "fetched": "2026-12-31T18:49:56Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "advisory",
+   "sectors": [],
+   "vendors": [
+    "GitHub"
+   ],
+   "summary": {
+    "en": "GitHub fixed a potential security issue that could have allowed a threat actor to compromise some Actions workflows, temporarily disrupting Actions.",
+    "nl": "GitHub verhielp een mogelijk beveiligingsprobleem waarmee een dreigingsactor bepaalde Actions-workflows had kunnen compromitteren, wat Actions tijdelijk verstoorde."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-31T18:50:09Z"
+  }
+ },
+ {
   "id": "aaf09bfb9348",
   "url": "https://www.security.nl/posting/968161/%27WhatsApp+ondermijnt+end-to-end+encryptie+met+verzamelen+van+metadata%27?channel=rss",
   "title": "'WhatsApp ondermijnt end-to-end encryptie met verzamelen van metadata'",
@@ -53,6 +433,36 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-12-31T11:04:30Z"
+  }
+ },
+ {
+  "id": "e295d1b242ae",
+  "url": "https://www.security.nl/posting/968148/Franse+minister+meldt+hack+van+rijbewijzensysteem%3A+%27Geen+gegevens+gestolen%27?channel=rss",
+  "title": "Franse minister meldt hack van rijbewijzensysteem: 'Geen gegevens gestolen'",
+  "excerpt": "Aanvallers zijn erin geslaagd om in te breken op het Franse rijbewijzensysteem, zo heeft de Franse minister van Binnenlandse ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-31T09:41:00Z",
+  "fetched": "2026-12-31T18:49:57Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 15,
+   "category": "incident",
+   "sectors": [
+    "government"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "The French interior minister reports attackers broke into the French driver's license system, but states no data was stolen.",
+    "nl": "De Franse minister van Binnenlandse Zaken meldt dat aanvallers zijn ingebroken op het Franse rijbewijzensysteem, maar dat er geen gegevens zijn gestolen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-31T18:50:09Z"
   }
  },
  {
@@ -82831,62 +83241,6 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-01T23:38:39Z"
-  }
- },
- {
-  "id": "1cc70eeb84cf",
-  "url": "https://www.bleepingcomputer.com/news/security/alpine-linux-rebuilds-gitlab-after-attempted-rce-attack/",
-  "title": "Alpine Linux rebuilds GitLab after attempted RCE attack",
-  "excerpt": "Hackers attempted to exploit a critical GitLab vulnerability in Alpine Linux's development infrastructure on October 20-21, prompting the open-source project to rebuild its GitLab server and reset all passwords over concerns of a possible compromise. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-01T15:11:21Z",
-  "fetched": "2026-11-01T15:13:59Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Alpine Linux rebuilt its GitLab server and reset passwords after attackers attempted to exploit a critical GitLab vulnerability on October 20-21.",
-    "nl": "Alpine Linux heeft zijn GitLab-server opnieuw opgebouwd en wachtwoorden gereset nadat aanvallers op 20-21 oktober probeerden een kritieke GitLab-kwetsbaarheid te misbruiken."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-01T15:14:19Z"
-  }
- },
- {
-  "id": "32e0280f5c84",
-  "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-says-its-doubling-pro-usage-limits-and-bringing-work-features-to-chat/",
-  "title": "OpenAI says it's doubling Pro usage limits and bringing Work features to Chat",
-  "excerpt": "OpenAI has just confirmed that it's rolling out ChatGPT Work capabilities directly into regular Chat, while also combining usage allowances across ChatGPT and Codex. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-01T13:53:11Z",
-  "fetched": "2026-11-01T15:13:59Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 2,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "OpenAI announced that ChatGPT Work features are rolling out to regular Chat and that usage allowances across ChatGPT and Codex are being combined.",
-    "nl": "OpenAI heeft aangekondigd dat ChatGPT Work-functies worden uitgerold naar de gewone Chat en dat gebruikslimieten voor ChatGPT en Codex worden samengevoegd."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-01T15:14:19Z"
   }
  }
 ]
