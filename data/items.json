@@ -1,5 +1,123 @@
 [
  {
+  "id": "d5dcffe004b1",
+  "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+  "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+  "excerpt": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the plan the agency set on October 27. Deprecation means the agency now advises moving off the two",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-31T02:17:50Z",
+  "fetched": "2026-12-31T02:46:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 45,
+   "category": "guidance",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "NIST deprecated P-256 and Ed25519 and will disallow them for new signatures and key establishment after December 31, 2027, eight years earlier than planned, and NSA and CISA urge moving off them.",
+    "nl": "NIST heeft P-256 en Ed25519 afgekeurd en verbiedt het gebruik voor nieuwe handtekeningen en sleuteluitwisseling na 31 december 2027, acht jaar eerder dan gepland, en NSA en CISA dringen aan op migratie."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-31T02:47:31Z"
+  },
+  "title_nl": "NSA en CISA roepen op tot onmiddellijke actie voor 3 cryptografische systemen na AI-ontdekkingen"
+ },
+ {
+  "id": "f4e48ab6d466",
+  "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+  "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+  "excerpt": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-31T01:18:44Z",
+  "fetched": "2026-12-31T02:46:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Zoho confirmed attackers used social engineering to compromise two employee accounts and copied customer record information, without exposing credentials or payment data.",
+    "nl": "Zoho bevestigde dat aanvallers via social engineering twee medewerkersaccounts overnamen en klantgegevens kopieerden, zonder inloggegevens of betaalgegevens te exposeren."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-31T02:47:31Z"
+  }
+ },
+ {
+  "id": "928245ecb2eb",
+  "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+  "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+  "excerpt": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m. UTC, when anonymous POST \"/api/",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-31T01:14:13Z",
+  "fetched": "2026-12-31T02:46:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "An AI-assisted operator abused the anonymous ticket API of HaloPSA on December 3, 2026, 24 days before Halo2Shell details were disclosed.",
+    "nl": "Een door AI ondersteunde operator misbruikte op 3 december 2026 de anonieme ticket-API van HaloPSA, 24 dagen voordat details over Halo2Shell openbaar werden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-31T02:47:31Z"
+  }
+ },
+ {
+  "id": "c401de79e734",
+  "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+  "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+  "excerpt": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
+  "source_id": "bleepingcomputer",
+  "source": "BleepingComputer",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2026-12-30T22:47:28Z",
+  "fetched": "2026-12-31T02:46:59Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 45,
+   "category": "advisory",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "The US government warns that mathematical discoveries by AI labs weaken elliptic curve cryptography, DSA and Diffie-Hellman used for web traffic, software and remote logins.",
+    "nl": "De Amerikaanse overheid waarschuwt dat wiskundige ontdekkingen van AI-labs ECC, DSA en Diffie-Hellman verzwakken, algoritmen die gebruikt worden voor webverkeer, software en externe logins."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-31T02:47:31Z"
+  },
+  "title_nl": "NSA bevestigt zwakheden in ECC, DSA en Diffie-Hellman-cryptografie"
+ },
+ {
   "id": "baa8130d8f5e",
   "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
   "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
@@ -609,6 +727,37 @@
    "model": "claude-haiku-5-5",
    "at": "2026-12-30T16:11:51Z"
   }
+ },
+ {
+  "id": "f7f9a7d50682",
+  "url": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration",
+  "title": "NCSC statement on algorithms requiring post-quantum cryptography migration",
+  "excerpt": "NCSC CEO Richard Horne reinforces the importance of urgent action on post-quantum cryptography migration following an update from US advisory.",
+  "source_id": "ncsc-uk",
+  "source": "NCSC-UK",
+  "lang": "en",
+  "kind": "guidance",
+  "focus": "broad",
+  "published": "2026-12-30T12:00:00Z",
+  "fetched": "2026-12-31T02:47:00Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 35,
+   "category": "guidance",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "NCSC CEO Richard Horne calls for urgent action on post-quantum cryptography migration following an update from a US advisory.",
+    "nl": "NCSC-CEO Richard Horne roept op tot urgente actie voor migratie naar post-quantum cryptografie na een update van een Amerikaans advies."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2026-12-31T02:47:31Z"
+  },
+  "title_nl": "NCSC-verklaring over algoritmen die migratie naar post-quantum cryptografie vereisen"
  },
  {
   "id": "1f9dbd873b93",
