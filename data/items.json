@@ -58022,6 +58022,40 @@
   }
  },
  {
+  "id": "ecc9d0e18b05",
+  "url": "https://certvde.com/en/advisories/VDE-2026-132/",
+  "title": "WAGO: Multiple Devices affected by PHP2Shell",
+  "excerpt": "[VDE-2026-132] Critical vulnerabilities in the PHP runtime may allow a remote attacker to execute arbitrary code by exploiting weaknesses in PHP's internal memory and request handling mechanisms. Under specific conditions, specially crafted web requests can trigger unexpected behavior that could compromise the affected web server process. WAGO controllers with the integrated web server enabled and running an affected PHP version are exposed to these vulnerabilities.",
+  "source_id": "certvde",
+  "source": "CERT@VDE Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-11-18T15:00:00Z",
+  "fetched": "2027-01-01T23:44:42Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 85,
+   "category": "advisory",
+   "sectors": [
+    "manufacturing",
+    "cross_sector"
+   ],
+   "vendors": [
+    "WAGO"
+   ],
+   "summary": {
+    "en": "CERT@VDE reports critical PHP runtime vulnerabilities (PHP2Shell) affecting WAGO controllers with the integrated web server enabled and an affected PHP version.",
+    "nl": "CERT@VDE meldt kritieke kwetsbaarheden in de PHP-runtime (PHP2Shell) die WAGO-controllers treffen met ingeschakelde geïntegreerde webserver en een getroffen PHP-versie."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2027-01-01T23:44:47Z"
+  },
+  "title_nl": "WAGO: Meerdere apparaten getroffen door PHP2Shell"
+ },
+ {
   "id": "a73e1cf68cc5",
   "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0504",
   "title": "NCSC-2026-0504 [1.00] [M/H] Kwetsbaarheden verholpen in Oracle PeopleSoft Enterprise",
@@ -76829,6 +76863,42 @@
   "title_en": "NCSC-2026-0468 [1.00] [M/H] Vulnerability fixed in Zyxel product"
  },
  {
+  "id": "42c8053d5a46",
+  "url": "https://certvde.com/en/advisories/VDE-2026-139/",
+  "title": "Two critical PHP vulnerabilities in several Festo Didactic products",
+  "excerpt": "[FSA-202603] Festo Didactic FactoryViews and MES4 deployed along with xampp bundle an Apache web server with PHP. The bundled version of PHP is vulnerable to the two critical vulnerabilities CVE-2026-109618 and CVE-2026-109619 (commonly referred to as PHP2Shell). These vulnerabilities allow an attacker to remotely execute code on the FactoryViews or xampp host system.",
+  "source_id": "certvde",
+  "source": "CERT@VDE Advisories",
+  "lang": "en",
+  "kind": "advisory",
+  "focus": "ot",
+  "published": "2026-11-05T14:00:00Z",
+  "fetched": "2027-01-01T23:44:42Z",
+  "cves": [
+   "CVE-2026-109618",
+   "CVE-2026-109619"
+  ],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 80,
+   "category": "advisory",
+   "sectors": [
+    "manufacturing"
+   ],
+   "vendors": [
+    "Festo Didactic"
+   ],
+   "summary": {
+    "en": "Festo Didactic reports that FactoryViews and MES4 bundled with xampp include a vulnerable PHP version affected by the critical PHP2Shell flaws CVE-2026-109618 and CVE-2026-109619.",
+    "nl": "Festo Didactic meldt dat FactoryViews en MES4, geleverd met xampp, een kwetsbare PHP-versie bevatten die getroffen is door de kritieke PHP2Shell-kwetsbaarheden CVE-2026-109618 en CVE-2026-109619."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2027-01-01T23:44:47Z"
+  },
+  "title_nl": "Twee kritieke PHP-kwetsbaarheden in meerdere Festo Didactic-producten"
+ },
+ {
   "id": "354adfdd4f6f",
   "url": "https://www.helpnetsecurity.com/2026/11/05/norad-grants-portal-breach/",
   "title": "Cyberattack on Norway’s aid agency may have swept up all user data",
@@ -81846,176 +81916,5 @@
    "model": "claude-haiku-5-5",
    "at": "2026-11-03T06:53:01Z"
   }
- },
- {
-  "id": "d32892baf1f5",
-  "url": "https://therecord.media/mercado-bitcoin-brazil-cryptocurrency-heist",
-  "title": "Largest crypto exchange in Brazil confirms cyberattack as millions flow out of platform",
-  "excerpt": "Blockchain security companies said more than $46 million left the Mercado Bitcoin platform.",
-  "source_id": "therecord",
-  "source": "The Record",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-02T21:42:00Z",
-  "fetched": "2026-11-02T23:35:14Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Brazilian crypto exchange Mercado Bitcoin confirmed a cyberattack and funds left the platform.",
-    "nl": "Cryptobeurs Mercado Bitcoin in Brazilië bevestigde een cyberaanval en er vertrok geld van het platform."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-02T23:35:27Z"
-  }
- },
- {
-  "id": "a8bf784c901b",
-  "url": "https://www.bleepingcomputer.com/news/security/chinese-hackers-use-artex-ai-in-automated-attacks-against-200-orgs/",
-  "title": "Chinese hackers use ARTEX AI in automated attacks against 200 orgs",
-  "excerpt": "Chinese hackers used ARTEX, an open-source, multi-agent AI penetration-testing framework, in attacks against more than 200 organizations across 14 countries. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-02T21:40:14Z",
-  "fetched": "2026-11-02T23:35:13Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "threat",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Chinese hackers reportedly used the open-source ARTEX AI penetration-testing framework in attacks on over 200 organizations.",
-    "nl": "Chinese hackers gebruikten naar verluidt het open-source AI-framework ARTEX bij aanvallen op meer dan 200 organisaties."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-02T23:35:27Z"
-  }
- },
- {
-  "id": "18836a2757c3",
-  "url": "https://therecord.media/michigan-state-university-byod-gang-cyber-incident",
-  "title": "Michigan State cyber incident claimed by ransomware gang behind recent hospital attack",
-  "excerpt": "A recent post by the BYOD gang appears to line up with a security incident that prompted campus-wide action at Michigan State University. BYOD drew attention in October for an attack on the University of New Mexico.",
-  "source_id": "therecord",
-  "source": "The Record",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-02T19:54:00Z",
-  "fetched": "2026-11-02T23:35:14Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "The BYOD ransomware gang reportedly claimed a security incident at Michigan State University.",
-    "nl": "De ransomwarebende BYOD zou een beveiligingsincident bij Michigan State University hebben opgeëist."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-02T23:35:27Z"
-  }
- },
- {
-  "id": "2767792b4606",
-  "url": "https://www.bleepingcomputer.com/news/security/fintech-platform-sageworks-taken-offline-after-suspected-cyberattack/",
-  "title": "Fintech platform Sageworks taken offline after suspected cyberattack",
-  "excerpt": "Financial technology company Abrigo has restored its Sageworks risk management application, except for borrower-facing capabilities, following an outage triggered by \"irregular activity\" in its environment. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-02T19:00:45Z",
-  "fetched": "2026-11-02T23:35:13Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Abrigo restored its Sageworks risk management application after an outage caused by irregular activity.",
-    "nl": "Abrigo herstelde de Sageworks-risicomanagementapplicatie na een storing door ongebruikelijke activiteit."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-02T23:35:27Z"
-  }
- },
- {
-  "id": "a34792daddb7",
-  "url": "https://www.bleepingcomputer.com/news/security/google-disrupts-million-device-xcpe-android-malware-botnet-bans-tv-box-maker/",
-  "title": "Google disrupts million-device XCPE Android malware botnet, bans TV box maker",
-  "excerpt": "Google and industry partners have dismantled the XCPE malware botnet consisting of more than 1.3 million Android TV streaming TV boxes that Google says its manufacturer intentionally infected with malware to generate revenue through cybercrime activities. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-02T18:16:34Z",
-  "fetched": "2026-11-02T23:35:13Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Google and partners dismantled the XCPE botnet of over 1.3 million Android TV boxes that were infected with malware.",
-    "nl": "Google en partners ontmanteld het XCPE-botnet van meer dan 1,3 miljoen Android-tv-boxen die met malware waren besmet."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-02T23:35:27Z"
-  }
- },
- {
-  "id": "6682f00986fc",
-  "url": "https://industrialcyber.co/critical-infrastructure/hackers-manipulate-supermarket-freezer-temperatures-across-europe-exposing-weaknesses-in-connected-ot-systems/",
-  "title": "Hackers manipulate supermarket freezer temperatures across Europe, exposing weaknesses in connected OT systems",
-  "excerpt": "A new spree of cyberattacks targeting supermarket refrigeration systems has spread across Europe, affecting grocery chains in at...",
-  "source_id": "industrialcyber",
-  "source": "Industrial Cyber",
-  "lang": "en",
-  "kind": "news",
-  "focus": "ot",
-  "published": "2026-11-02T17:36:36Z",
-  "fetched": "2026-11-02T23:35:14Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 75,
-   "category": "incident",
-   "sectors": [
-    "food"
-   ],
-   "vendors": [],
-   "summary": {
-    "en": "A new spree of cyberattacks targeting supermarket refrigeration systems has spread across Europe, affecting grocery chains.",
-    "nl": "Een nieuwe reeks cyberaanvallen op koelsystemen van supermarkten heeft zich over Europa verspreid en treft supermarktketens."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-02T23:35:27Z"
-  },
-  "title_nl": "Hackers manipuleren temperatuur van supermarktvriezers in heel Europa, en leggen zwakke plekken in verbonden OT-systemen bloot"
  }
 ]
