@@ -1,23 +1,44 @@
 {
  "date": "2027-01-01",
- "published": "2027-01-01T08:27:12Z",
- "model": "quiet-day",
- "quiet": true,
- "item_count": 0,
+ "published": "2027-01-01T17:29:33Z",
+ "model": "claude-sonnet-5-5",
+ "item_count": 1,
  "i18n": {
   "en": {
    "title": "",
-   "intro": ""
+   "intro": "A quiet start to 2027: one Siemens advisory stands out in today's OT/ICS news."
   },
   "nl": {
    "title": "",
-   "intro": ""
+   "intro": "Een rustige start van 2027: vandaag valt vooral één Siemens-advisory op in het OT/ICS-nieuws."
   }
  },
- "extra": {
-  "kind": "joke",
-  "en": "Our air gap was flawless. Right up until someone needed to copy one Excel file.",
-  "nl": "Onze air gap was perfect. Tot iemand één Excel-bestand moest kopiëren."
- },
- "stories": []
+ "stories": [
+  {
+   "sources": [
+    {
+     "id": "1a022fac9f1b",
+     "name": "Siemens ProductCERT",
+     "url": "https://cert-portal.siemens.com/productcert/html/ssa-252411.html",
+     "title": "SSA-252411 V1.0: Authentication Bypass Vulnerability in Industrial Edge Management",
+     "title_nl": "SSA-252411 V1.0: Authentication bypass-kwetsbaarheid in Industrial Edge Management"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Siemens: authentication bypass in Industrial Edge Management (SSA-252411)",
+     "summary": "Siemens ProductCERT reports an authentication bypass in the integrated Keycloak component of Industrial Edge Management. An authenticated remote attacker could log in as any other user, including administrators, without knowing their credentials. Siemens has released a new version for Industrial Edge Management Cloud, recommends updating to the latest version and is preparing further fixes.",
+     "takeaway": "Check whether you run Industrial Edge Management, update to the latest version and review administrator accounts and access logs."
+    },
+    "nl": {
+     "heading": "Siemens: authenticatie-bypass in Industrial Edge Management (SSA-252411)",
+     "summary": "Siemens ProductCERT meldt een authenticatie-bypass in de geïntegreerde Keycloak-component van Industrial Edge Management. Een geauthenticeerde aanvaller op afstand kan inloggen als elke andere gebruiker, inclusief beheerders, zonder hun inloggegevens te kennen. Siemens heeft een nieuwe versie voor Industrial Edge Management Cloud uitgebracht, adviseert te updaten naar de nieuwste versie en werkt aan aanvullende fixes.",
+     "takeaway": "Controleer of u Industrial Edge Management gebruikt, update naar de nieuwste versie en controleer beheerdersaccounts en toegangslogs."
+    }
+   }
+  }
+ ]
 }
