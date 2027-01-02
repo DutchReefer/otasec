@@ -1,23 +1,103 @@
 {
  "date": "2027-01-02",
- "published": "2027-01-02T06:30:20Z",
- "model": "quiet-day",
- "quiet": true,
- "item_count": 0,
+ "published": "2027-01-02T14:34:48Z",
+ "model": "claude-sonnet-5-5",
+ "item_count": 4,
  "i18n": {
   "en": {
    "title": "",
-   "intro": ""
+   "intro": "A quiet start to 2027: an OT-ISAC warning on the exploited CAREL flaw, plus policy and threat outlook items on AI and critical infrastructure."
   },
   "nl": {
    "title": "",
-   "intro": ""
+   "intro": "Een rustige start van 2027: een OT-ISAC-waarschuwing over de misbruikte CAREL-kwetsbaarheid, aangevuld met beleids- en dreigingsberichten over AI en kritieke infrastructuur."
   }
  },
- "extra": {
-  "kind": "joke",
-  "en": "Our air gap was flawless. Right up until someone needed to copy one Excel file.",
-  "nl": "Onze air gap was perfect. Tot iemand één Excel-bestand moest kopiëren."
- },
- "stories": []
+ "stories": [
+  {
+   "sources": [
+    {
+     "id": "4e253d780f3c",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/industrial-cyber-attacks/ot-isac-warns-exploited-carel-vulnerability-exposes-hvac-and-refrigeration-systems-to-administrative-takeover/",
+     "title": "OT-ISAC warns exploited CAREL vulnerability exposes HVAC and refrigeration systems to administrative takeover",
+     "title_nl": "OT-ISAC waarschuwt dat een actief misbruikte kwetsbaarheid in CAREL de HVAC- en koelsystemen blootstelt aan administratieve overname"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Update: OT-ISAC warns of active exploitation of CAREL flaw in HVAC and refrigeration",
+     "summary": "OT-ISAC has warned asset owners and operators that a CAREL vulnerability is being actively exploited. According to the report, it exposes HVAC and refrigeration systems to administrative takeover, with building and food sectors named. This follows the earlier addition of CAREL boss supervisors to the CISA KEV catalog.",
+     "takeaway": "Check whether CAREL supervisors are in use, keep them off the internet and segmented, and apply vendor fixes or mitigations."
+    },
+    "nl": {
+     "heading": "Update: OT-ISAC waarschuwt voor actief misbruik van CAREL-kwetsbaarheid in HVAC en koeling",
+     "summary": "OT-ISAC waarschuwt asset owners en operators dat een kwetsbaarheid in CAREL actief wordt misbruikt. Volgens het bericht kunnen HVAC- en koelsystemen daardoor administratief worden overgenomen, met de sectoren gebouwen en voeding genoemd. Dit sluit aan op de eerdere opname van CAREL boss supervisors in de CISA KEV-catalogus.",
+     "takeaway": "Controleer of CAREL-supervisors in gebruik zijn, houd ze van het internet af en gesegmenteerd, en pas fixes of mitigaties van de leverancier toe."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "4d2c30b7ebe7",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/regulation-standards-and-compliance/us-bill-to-impose-liability-on-ai-developers-for-cyberattacks-targeting-critical-infrastructure/",
+     "title": "US bill to impose liability on AI developers for cyberattacks targeting critical infrastructure",
+     "title_nl": "Amerikaans wetsvoorstel legt aansprakelijkheid op bij AI-ontwikkelaars voor cyberaanvallen op kritieke infrastructuur"
+    },
+    {
+     "id": "3da5b4180d91",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/regulation-standards-and-compliance/singapore-and-eu-urge-stronger-critical-infrastructure-defenses-as-ai-accelerates-cyber-threats-operational-disruption/",
+     "title": "Singapore and EU urge stronger critical infrastructure defenses as AI accelerates cyber threats, operational disruption",
+     "title_nl": "Singapore en EU roepen op tot sterkere verdediging van kritieke infrastructuur nu AI cyberdreigingen en operationele verstoringen versnelt"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "AI and critical infrastructure: US liability bill and Singapore and EU calls for stronger defenses",
+     "summary": "A U.S. Senator introduced the AI Cybersecurity Defense Act, aimed at protecting critical infrastructure from AI-driven cyberattacks by imposing liability on AI developers. Separately, Singapore's Cyber Security Agency and the EU urged organizations to strengthen defenses as AI accelerates cyber threats and operational disruption.",
+     "takeaway": "Factor AI-enabled attacks into risk assessments and incident response plans, and follow how these rules and guidance develop."
+    },
+    "nl": {
+     "heading": "AI en kritieke infrastructuur: Amerikaans aansprakelijkheidswetsvoorstel en oproepen van Singapore en de EU",
+     "summary": "Een Amerikaanse senator heeft de AI Cybersecurity Defense Act ingediend, bedoeld om kritieke infrastructuur te beschermen tegen AI-gedreven cyberaanvallen door AI-ontwikkelaars aansprakelijk te stellen. Daarnaast riepen de Cyber Security Agency van Singapore en de EU organisaties op hun verdediging te versterken nu AI cyberdreigingen en operationele verstoring versnelt.",
+     "takeaway": "Betrek AI-gedreven aanvallen bij risicoanalyses en incidentresponsplannen, en volg hoe deze regelgeving en richtlijnen zich ontwikkelen."
+    }
+   }
+  },
+  {
+   "sources": [
+    {
+     "id": "ad2863724a97",
+     "name": "Industrial Cyber",
+     "url": "https://industrialcyber.co/threat-landscape/flashpoint-warns-state-backed-cyber-operations-and-hacktivist-alliances-will-complicate-threat-attribution-in-2027/",
+     "title": "Flashpoint warns state-backed cyber operations and hacktivist alliances will complicate threat attribution in 2027",
+     "title_nl": "Flashpoint waarschuwt dat door staten gesteunde cyberoperaties en hacktivistische allianties de attributie van dreigingen in 2027 zullen bemoeilijken"
+    }
+   ],
+   "source_count": 1,
+   "x_mentions": 0,
+   "cves": [],
+   "i18n": {
+    "en": {
+     "heading": "Flashpoint: state-backed and hacktivist activity will blur attribution in 2027",
+     "summary": "Flashpoint's threat analysis found that geopolitical conflicts increasingly shape hacktivist campaigns and state-sponsored operations. It expects state-backed operations and hacktivist alliances to complicate threat attribution in 2027.",
+     "takeaway": "Prioritize defenses and monitoring against observed behavior rather than depending on knowing who the attacker is."
+    },
+    "nl": {
+     "heading": "Flashpoint: staatsgesteunde en hacktivistische activiteit maakt attributie in 2027 lastiger",
+     "summary": "Uit de dreigingsanalyse van Flashpoint blijkt dat geopolitieke conflicten hacktivistische campagnes en staatsgesteunde operaties steeds meer bepalen. Flashpoint verwacht dat staatsgesteunde operaties en hacktivistische allianties attributie in 2027 lastiger maken.",
+     "takeaway": "Richt verdediging en monitoring op waargenomen gedrag in plaats van af te hangen van de vraag wie de aanvaller is."
+    }
+   }
+  }
+ ]
 }

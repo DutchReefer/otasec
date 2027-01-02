@@ -1,5 +1,326 @@
 [
  {
+  "id": "13b462a73952",
+  "url": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+  "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+  "excerpt": "Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and \"funds have been drained\" from some customers of its Alby Cloud hosting service, it said today. As a precaution, it also urged anyone who runs Alby Hub on their own hardware and has a linked Alby account to shut down the wallet for now. The company took its own services",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2027-01-02T12:30:52Z",
+  "fetched": "2027-01-02T14:34:20Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Attackers breached Alby, drained funds from some Alby Cloud customers, and advised self-hosted Alby Hub users to shut down their wallets.",
+    "nl": "Aanvallers braken in op Alby, waardoor geld is weggehaald bij sommige Alby Cloud-klanten, en zelfgehoste Alby Hub-gebruikers wordt geadviseerd hun wallet uit te zetten."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2027-01-02T14:34:32Z"
+  }
+ },
+ {
+  "id": "8a7c0776a5c4",
+  "url": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+  "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+  "excerpt": "Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers that send messages for businesses, cybersecurity company CloudSEK said today. A message sent with a stolen credential lands in the customer's existing chat with that organization, under its real name and, on verified",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2027-01-02T12:25:16Z",
+  "fetched": "2027-01-02T14:34:20Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Attackers harvested over 23,900 WhatsApp Business tokens that could be used to message customers from real business numbers, according to CloudSEK.",
+    "nl": "Aanvallers hebben meer dan 23.900 WhatsApp Business-tokens buitgemaakt waarmee klanten via echte zakelijke nummers berichten kunnen worden gestuurd, volgens CloudSEK."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2027-01-02T14:34:32Z"
+  }
+ },
+ {
+  "id": "aff5ac26cafc",
+  "url": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+  "title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+  "excerpt": "AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker runs on, the community-run enterprise Linux distribution said yesterday. Those users must set a new password before they can sign in to their central AlmaLinux account again. None of the tracker's",
+  "source_id": "thehackernews",
+  "source": "The Hacker News",
+  "lang": "en",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2027-01-02T12:00:38Z",
+  "fetched": "2027-01-02T14:34:20Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "AlmaLinux reset passwords for all bug tracker users after attackers exploited a suspected zero-day flaw in MantisBT.",
+    "nl": "AlmaLinux heeft de wachtwoorden van alle bug tracker-gebruikers gereset nadat aanvallers een vermoedelijke zero-day in MantisBT hebben misbruikt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2027-01-02T14:34:32Z"
+  }
+ },
+ {
+  "id": "3da5b4180d91",
+  "url": "https://industrialcyber.co/regulation-standards-and-compliance/singapore-and-eu-urge-stronger-critical-infrastructure-defenses-as-ai-accelerates-cyber-threats-operational-disruption/",
+  "title": "Singapore and EU urge stronger critical infrastructure defenses as AI accelerates cyber threats, operational disruption",
+  "excerpt": "Singapore’s Cyber Security Agency (CSA) called upon organizations to strengthen their cybersecurity defenses, warning that escalating cyber threats...",
+  "source_id": "industrialcyber",
+  "source": "Industrial Cyber",
+  "lang": "en",
+  "kind": "news",
+  "focus": "ot",
+  "published": "2027-01-02T08:12:59Z",
+  "fetched": "2027-01-02T14:34:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 50,
+   "category": "guidance",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "Singapore's CSA urged organizations to strengthen cyber defenses as AI accelerates threats to critical infrastructure and operations.",
+    "nl": "Het Singaporese CSA heeft organisaties opgeroepen hun cyberverdediging te versterken nu AI dreigingen voor kritieke infrastructuur en operaties versnelt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2027-01-02T14:34:32Z"
+  },
+  "title_nl": "Singapore en EU roepen op tot sterkere verdediging van kritieke infrastructuur nu AI cyberdreigingen en operationele verstoringen versnelt"
+ },
+ {
+  "id": "4d2c30b7ebe7",
+  "url": "https://industrialcyber.co/regulation-standards-and-compliance/us-bill-to-impose-liability-on-ai-developers-for-cyberattacks-targeting-critical-infrastructure/",
+  "title": "US bill to impose liability on AI developers for cyberattacks targeting critical infrastructure",
+  "excerpt": "A U.S. Senator introduced the AI Cybersecurity Defense Act aimed at protecting critical infrastructure from AI-driven cyberattacks by...",
+  "source_id": "industrialcyber",
+  "source": "Industrial Cyber",
+  "lang": "en",
+  "kind": "news",
+  "focus": "ot",
+  "published": "2027-01-02T08:12:24Z",
+  "fetched": "2027-01-02T14:34:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 55,
+   "category": "regulation",
+   "sectors": [
+    "cross_sector"
+   ],
+   "vendors": [],
+   "summary": {
+    "en": "A US senator introduced the AI Cybersecurity Defense Act, which would impose liability on AI developers for AI-driven cyberattacks on critical infrastructure.",
+    "nl": "Een Amerikaanse senator heeft de AI Cybersecurity Defense Act ingediend, die AI-ontwikkelaars aansprakelijk maakt voor door AI aangedreven cyberaanvallen op kritieke infrastructuur."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2027-01-02T14:34:32Z"
+  },
+  "title_nl": "Amerikaans wetsvoorstel legt aansprakelijkheid op bij AI-ontwikkelaars voor cyberaanvallen op kritieke infrastructuur"
+ },
+ {
+  "id": "b18b14792928",
+  "url": "https://www.security.nl/posting/968384/Gemeenten+vinden+oplossing+voor+uitkeringen+na+security-incident+BNG?channel=rss",
+  "title": "Gemeenten vinden oplossing voor uitkeringen na security-incident BNG",
+  "excerpt": "Nederlandse gemeenten kunnen nog altijd geen uitkeringen en leefgeld via de Bank Nederlandse Gemeenten (BNG) uitbetalen, maar ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2027-01-02T08:11:56Z",
+  "fetched": "2027-01-02T14:34:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Dutch municipalities still cannot pay benefits via BNG after a security incident, though a workaround has been found.",
+    "nl": "Nederlandse gemeenten kunnen nog steeds geen uitkeringen via BNG uitbetalen na een beveiligingsincident, al is er een oplossing gevonden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2027-01-02T14:34:32Z"
+  }
+ },
+ {
+  "id": "ad2863724a97",
+  "url": "https://industrialcyber.co/threat-landscape/flashpoint-warns-state-backed-cyber-operations-and-hacktivist-alliances-will-complicate-threat-attribution-in-2027/",
+  "title": "Flashpoint warns state-backed cyber operations and hacktivist alliances will complicate threat attribution in 2027",
+  "excerpt": "New cyber threat activity analysis from Flashpoint found that geopolitical conflicts increasingly shaped hacktivist campaigns and state-sponsored operations,...",
+  "source_id": "industrialcyber",
+  "source": "Industrial Cyber",
+  "lang": "en",
+  "kind": "news",
+  "focus": "ot",
+  "published": "2027-01-02T08:08:25Z",
+  "fetched": "2027-01-02T14:34:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 20,
+   "category": "research",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Flashpoint analysis finds geopolitical conflicts increasingly shape hacktivist and state-sponsored campaigns, complicating attribution.",
+    "nl": "Uit analyse van Flashpoint blijkt dat geopolitieke conflicten hacktivistische en staatsgesteunde campagnes steeds sterker beinvloeden, wat toerekening bemoeilijkt."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2027-01-02T14:34:32Z"
+  },
+  "title_nl": "Flashpoint waarschuwt dat door staten gesteunde cyberoperaties en hacktivistische allianties de attributie van dreigingen in 2027 zullen bemoeilijken"
+ },
+ {
+  "id": "dc7dad4bc0ce",
+  "url": "https://www.security.nl/posting/968381/Rabobank+laat+klanten+wegens+cyberdreiging+geen+spaarrekening+openen?channel=rss",
+  "title": "Rabobank laat klanten wegens cyberdreiging geen spaarrekening openen",
+  "excerpt": "De Rabobank laat klanten wegens 'de aanhoudende cyberdreiging' tijdelijk geen spaarrekening openen, aanpassen of sluiten. \"De ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2027-01-02T08:01:59Z",
+  "fetched": "2027-01-02T14:34:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 5,
+   "category": "industry",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Rabobank temporarily stopped customers from opening, changing or closing savings accounts due to an ongoing cyber threat.",
+    "nl": "Rabobank heeft klanten tijdelijk geen spaarrekening laten openen, wijzigen of sluiten vanwege een aanhoudende cyberdreiging."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2027-01-02T14:34:32Z"
+  }
+ },
+ {
+  "id": "4e253d780f3c",
+  "url": "https://industrialcyber.co/industrial-cyber-attacks/ot-isac-warns-exploited-carel-vulnerability-exposes-hvac-and-refrigeration-systems-to-administrative-takeover/",
+  "title": "OT-ISAC warns exploited CAREL vulnerability exposes HVAC and refrigeration systems to administrative takeover",
+  "excerpt": "The Operational Technology Information Sharing and Analysis Center (OT-ISAC) warned asset owners and operators of active exploitation of...",
+  "source_id": "industrialcyber",
+  "source": "Industrial Cyber",
+  "lang": "en",
+  "kind": "news",
+  "focus": "ot",
+  "published": "2027-01-02T07:58:22Z",
+  "fetched": "2027-01-02T14:34:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": true,
+   "score": 80,
+   "category": "advisory",
+   "sectors": [
+    "building",
+    "food"
+   ],
+   "vendors": [
+    "CAREL"
+   ],
+   "summary": {
+    "en": "OT-ISAC warned of actively exploited CAREL vulnerability that allows administrative takeover of HVAC and refrigeration systems.",
+    "nl": "OT-ISAC waarschuwt voor een actief misbruikte kwetsbaarheid in CAREL waarmee HVAC- en koelsystemen volledig overgenomen kunnen worden."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2027-01-02T14:34:32Z"
+  },
+  "title_nl": "OT-ISAC waarschuwt dat een actief misbruikte kwetsbaarheid in CAREL de HVAC- en koelsystemen blootstelt aan administratieve overname"
+ },
+ {
+  "id": "746f2f86f31e",
+  "url": "https://www.security.nl/posting/968379/Onderzoekers+waarschuwen+voor+nieuwe+aanval+gericht+tegen+iPhones?channel=rss",
+  "title": "Onderzoekers waarschuwen voor nieuwe aanval gericht tegen iPhones",
+  "excerpt": "Onderzoekers waarschuwen voor een nieuwe aanval gericht tegen iPhones met iOS 27, waarbij wordt geprobeerd om session cookies ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2027-01-02T07:55:05Z",
+  "fetched": "2027-01-02T14:34:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "threat",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "Researchers warn of a new attack targeting iPhones with iOS 27 that attempts to steal session cookies.",
+    "nl": "Onderzoekers waarschuwen voor een nieuwe aanval op iPhones met iOS 27 die session cookies probeert te stelen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2027-01-02T14:34:32Z"
+  }
+ },
+ {
+  "id": "e1c4776f53c2",
+  "url": "https://www.security.nl/posting/968377/WoningNet+haalt+website+wegens+meerdere+cyberaanvallen+offline?channel=rss",
+  "title": "WoningNet haalt website wegens meerdere cyberaanvallen offline",
+  "excerpt": "WoningNet heeft de website Mijn DAK wegens 'verdachte activiteiten en meerdere cyberaanvallen' offline gehaald. Via de website ...",
+  "source_id": "securitynl",
+  "source": "Security.NL",
+  "lang": "nl",
+  "kind": "news",
+  "focus": "broad",
+  "published": "2027-01-02T07:14:29Z",
+  "fetched": "2027-01-02T14:34:21Z",
+  "cves": [],
+  "x_mentions": 0,
+  "cls": {
+   "relevant": false,
+   "score": 10,
+   "category": "incident",
+   "sectors": [],
+   "vendors": [],
+   "summary": {
+    "en": "WoningNet took the Mijn DAK website offline after suspicious activity and multiple cyberattacks.",
+    "nl": "WoningNet heeft de website Mijn DAK offline gehaald na verdachte activiteiten en meerdere cyberaanvallen."
+   },
+   "model": "claude-haiku-5-5",
+   "at": "2027-01-02T14:34:32Z"
+  }
+ },
+ {
   "id": "6f107b622ae4",
   "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
   "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
@@ -80528,1179 +80849,6 @@
    },
    "model": "claude-haiku-5-5",
    "at": "2026-11-03T15:13:34Z"
-  }
- },
- {
-  "id": "b7c5a52e40e8",
-  "url": "https://www.helpnetsecurity.com/2026/11/03/investment-fraud-network-servers-seized/",
-  "title": "Police seize over 100 servers linked to investment fraud with more than €4 million in losses",
-  "excerpt": "Seven people have been arrested and more than 100 servers seized in a coordinated law enforcement action against an investment fraud network that started unravelling after a complaint from a German couple. Seized servers (Source: Europol) The couple went to the police in 2022 after putting their savings into an online trading platform and discovering they could not withdraw their profits. The investigation that followed uncovered an international scheme. Europol says the network’s potential victims … More →",
-  "source_id": "helpnetsecurity",
-  "source": "Help Net Security",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-03T14:31:51Z",
-  "fetched": "2026-11-03T15:12:53Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 3,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Police arrested seven people and seized over 100 servers in an action against an investment fraud network.",
-    "nl": "De politie heeft zeven personen gearresteerd en meer dan 100 servers in beslag genomen bij een actie tegen een investeringsfraudenetwerk."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-03T15:13:34Z"
-  }
- },
- {
-  "id": "4962a3abb6aa",
-  "url": "https://www.security.nl/posting/960235/Koelsystemen+Duitse+supermarkten+getroffen+door+cyberaanval?channel=rss",
-  "title": "Koelsystemen Duitse supermarkten getroffen door cyberaanval",
-  "excerpt": "Koelsystemen van meerdere Duitse supermarkten zijn getroffen door een cyberaanval, waarbij de temperatuur werd verhoogd. ...",
-  "source_id": "securitynl",
-  "source": "Security.NL",
-  "lang": "nl",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-03T14:18:41Z",
-  "fetched": "2026-11-03T15:12:54Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 70,
-   "category": "incident",
-   "sectors": [
-    "food"
-   ],
-   "vendors": [],
-   "summary": {
-    "en": "Cooling systems of several German supermarkets were hit by a cyberattack that raised the temperature settings.",
-    "nl": "Koelsystemen van meerdere Duitse supermarkten zijn door een cyberaanval getroffen, waarbij de temperatuur werd verhoogd."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-03T15:13:34Z"
-  },
-  "title_en": "Cooling systems of German supermarkets hit by cyberattack"
- },
- {
-  "id": "bb9268a42593",
-  "url": "https://www.helpnetsecurity.com/2026/11/03/novee-external-surface-testing/",
-  "title": "Novee puts forgotten internet-facing assets through penetration testing",
-  "excerpt": "Novee’s External Surface Testing is a new capability in its AI penetration testing platform that helps security teams discover internet-facing assets and validate exploitable vulnerabilities. It tests newly disclosed CVEs and findings imported from third-party external attack surface management (EASM) tools. “Attackers don’t limit themselves to the applications you’re already testing. They look for anything exposed to the internet – forgotten subdomains, staging servers left online, and infrastructure your team may not even know exists. … More →",
-  "source_id": "helpnetsecurity",
-  "source": "Help Net Security",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-03T14:00:26Z",
-  "fetched": "2026-11-03T15:12:53Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [
-    "Novee"
-   ],
-   "summary": {
-    "en": "Novee announced an External Surface Testing capability in its AI penetration testing platform.",
-    "nl": "Novee kondigt een External Surface Testing-functie aan in zijn AI-pentestplatform."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-03T15:13:34Z"
-  }
- },
- {
-  "id": "d28d36f21992",
-  "url": "https://www.bleepingcomputer.com/news/security/uk-school-estate-hit-by-3am-ransomware-in-suspected-ai-assisted-attack/",
-  "title": "UK school estate hit by 3AM ransomware in suspected AI-assisted attack",
-  "excerpt": "A 3AM ransomware affiliate targeted a school estate in the UK and successfully encrypted around 37 of nearly 50 machines reached from an unmanaged host. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-03T14:00:00Z",
-  "fetched": "2026-11-03T15:12:53Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 15,
-   "category": "incident",
-   "sectors": [
-    "government"
-   ],
-   "vendors": [],
-   "summary": {
-    "en": "A 3AM ransomware affiliate encrypted around 37 of nearly 50 machines at a UK school estate, in a suspected AI-assisted attack.",
-    "nl": "Een 3AM-ransomwarelid heeft naar verluidt met AI-ondersteuning rond 37 van de bijna 50 machines van een Britse schoolorganisatie versleuteld."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-03T15:13:34Z"
-  }
- },
- {
-  "id": "fabd905d9508",
-  "url": "https://www.helpnetsecurity.com/2026/11/03/assured-data-protection-cleanroom-scan/",
-  "title": "Assured helps recovery teams find clean backups after ransomware attacks",
-  "excerpt": "Assured Data Protection has announced CleanRoom SCAN, a new managed service designed to strengthen cyber recovery by independently scanning isolated backup data using multiple leading security engines to identify hidden threats before restoration. The service helps organizations identify malware and other indicators of compromise earlier, reducing the risk of reinfecting production environments during recovery. CleanRoom SCAN lets Assured customers scan isolated backup copies away from production environments, helping detect malware or indicators of compromise that … More →",
-  "source_id": "helpnetsecurity",
-  "source": "Help Net Security",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-03T13:59:38Z",
-  "fetched": "2026-11-03T15:12:53Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [
-    "Assured Data Protection"
-   ],
-   "summary": {
-    "en": "Assured Data Protection announced CleanRoom SCAN, a managed service for scanning isolated backups before restoration.",
-    "nl": "Assured Data Protection kondigt CleanRoom SCAN aan, een beheerde dienst die geïsoleerde back-ups scant vóór herstel."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-03T15:13:34Z"
-  }
- },
- {
-  "id": "bc7e7db1a56f",
-  "url": "https://therecord.media/russia-dismantles-vasygrek-infrastructure-detains-three",
-  "title": "Russia dismantles infrastructure of VasyGrek cybercrime group, detains three suspects",
-  "excerpt": "Russia's Interior Ministry said Monday that police had dismantled the group's infrastructure and identified its suspected members following an investigation conducted with assistance from cybersecurity firm Kaspersky.",
-  "source_id": "therecord",
-  "source": "The Record",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-03T13:50:00Z",
-  "fetched": "2026-11-03T15:12:53Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [
-    "Kaspersky"
-   ],
-   "summary": {
-    "en": "Russian police dismantled the infrastructure of the VasyGrek cybercrime group and detained three suspects.",
-    "nl": "De Russische politie heeft de infrastructuur van de cybercriminele groep VasyGrek ontmanteld en drie verdachten aangehouden."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-03T15:13:34Z"
-  }
- },
- {
-  "id": "9e33b839bd7f",
-  "url": "https://industrialcyber.co/features/industrial-ai-adoption-outpaces-security-readiness-leaving-ot-environments-exposed-to-emerging-threats/",
-  "title": "Industrial AI adoption outpaces security readiness, leaving OT environments exposed to emerging threats",
-  "excerpt": "AI implementation across OT (operational technology) and ICS (industrial control systems) environments is outpacing security measures that organizations...",
-  "source_id": "industrialcyber",
-  "source": "Industrial Cyber",
-  "lang": "en",
-  "kind": "news",
-  "focus": "ot",
-  "published": "2026-11-03T13:39:12Z",
-  "fetched": "2026-11-03T21:03:41Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 55,
-   "category": "research",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [],
-   "summary": {
-    "en": "Industrial AI adoption across OT and ICS environments is outpacing security measures, leaving these environments exposed to emerging threats.",
-    "nl": "De invoering van industriële AI in OT- en ICS-omgevingen loopt voor op beveiligingsmaatregelen, waardoor deze omgevingen blootstaan aan opkomende dreigingen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-03T21:04:02Z"
-  },
-  "title_nl": "Adoptie van industriële AI loopt voor op security-gereedheid, waardoor OT-omgevingen blootgesteld zijn aan opkomende dreigingen"
- },
- {
-  "id": "266dc1112be2",
-  "url": "https://therecord.media/russia-linked-cyber-spies-target-ukraine-war-support",
-  "title": "Russia-linked cyber spies target Ukraine's war crimes investigations, military aid routes",
-  "excerpt": "The hackers use relatively simple malware to steal sensitive documents, login credentials and other information from Ukrainian organizations, particularly those near the front line and the Russian border.",
-  "source_id": "therecord",
-  "source": "The Record",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-03T13:39:00Z",
-  "fetched": "2026-11-03T15:12:53Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "threat",
-   "sectors": [
-    "government"
-   ],
-   "vendors": [],
-   "summary": {
-    "en": "Russia-linked hackers use simple malware to steal documents and credentials from Ukrainian organizations.",
-    "nl": "Met Rusland gelieerde hackers gebruiken eenvoudige malware om documenten en inloggegevens van Oekraïense organisaties te stelen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-03T15:13:34Z"
-  }
- },
- {
-  "id": "8b47d68efc35",
-  "url": "https://www.security.nl/posting/960224/Node-RED-servers+via+kritieke+kwetsbaarheid+ge%C3%AFnfecteerd+met+malware?channel=rss",
-  "title": "Node-RED-servers via kritieke kwetsbaarheid geïnfecteerd met malware",
-  "excerpt": "Aanvallers maken misbruik van een kritieke kwetsbaarheid in programmeertool Node-RED om servers met malware te infecteren. Dat ...",
-  "source_id": "securitynl",
-  "source": "Security.NL",
-  "lang": "nl",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-03T13:36:32Z",
-  "fetched": "2026-11-03T15:12:54Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 75,
-   "category": "threat",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Node-RED"
-   ],
-   "summary": {
-    "en": "Attackers exploit a critical vulnerability in Node-RED to infect servers with malware.",
-    "nl": "Aanvallers misbruiken een kritieke kwetsbaarheid in Node-RED om servers met malware te infecteren."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-03T15:13:34Z"
-  },
-  "title_en": "Node-RED servers infected with malware via critical vulnerability"
- },
- {
-  "id": "503dc8a978b4",
-  "url": "https://www.bleepingcomputer.com/news/security/police-seizes-over-100-servers-in-investment-scam-crackdown/",
-  "title": "Police seizes over 100 servers in investment scam crackdown",
-  "excerpt": "European law enforcement authorities arrested seven suspects and seized more than 100 servers in a joint action targeting an unnamed company suspected of providing fraudulent trading websites to criminal gangs. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-03T13:33:49Z",
-  "fetched": "2026-11-03T15:12:53Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 3,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "European police arrested seven suspects and seized over 100 servers linked to fraudulent trading websites.",
-    "nl": "Europese politie heeft zeven verdachten gearresteerd en meer dan 100 servers in beslag genomen die aan frauduleuze handelssites zijn gekoppeld."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-03T15:13:34Z"
-  }
- },
- {
-  "id": "3191d4ac134c",
-  "url": "https://industrialcyber.co/cisa/cisa-urges-critical-infrastructure-owners-to-prioritize-ot-security-operational-continuity-recovery-planning-in-2026-campaign/",
-  "title": "CISA urges critical infrastructure owners to prioritize OT security, operational continuity, recovery planning in 2026 campaign",
-  "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) launched on Monday its 2026 Critical Infrastructure Security and Resilience...",
-  "source_id": "industrialcyber",
-  "source": "Industrial Cyber",
-  "lang": "en",
-  "kind": "news",
-  "focus": "ot",
-  "published": "2026-11-03T13:09:58Z",
-  "fetched": "2026-11-03T21:03:41Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 60,
-   "category": "guidance",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [],
-   "summary": {
-    "en": "CISA launched its 2026 Critical Infrastructure Security and Resilience campaign, urging owners to prioritize OT security, operational continuity and recovery planning.",
-    "nl": "CISA is gestart met de campagne Critical Infrastructure Security and Resilience 2026 en roept eigenaren op om prioriteit te geven aan OT-beveiliging, operationele continuiteit en herstelplanning."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-03T21:04:02Z"
-  },
-  "title_nl": "CISA roept eigenaren van kritieke infrastructuur op OT-security, operationele continuïteit en herstelplanning te prioriteren in campagne 2026"
- },
- {
-  "id": "495a26aaee90",
-  "url": "https://industrialcyber.co/news/baserock-partners-with-radiflow-to-extend-iec-62443-advisory-services-with-continuous-ot-risk-monitoring/",
-  "title": "BaseRock partners with Radiflow to extend IEC 62443 advisory services with continuous OT risk monitoring",
-  "excerpt": "BaseRock IT Solutions, a UK specialist in industrial IT and manufacturing cybersecurity, recently announced a partnership with Radiflow,...",
-  "source_id": "industrialcyber",
-  "source": "Industrial Cyber",
-  "lang": "en",
-  "kind": "news",
-  "focus": "ot",
-  "published": "2026-11-03T13:07:01Z",
-  "fetched": "2026-11-03T21:03:41Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 15,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [
-    "Radiflow"
-   ],
-   "summary": {
-    "en": "BaseRock IT Solutions announced a partnership with Radiflow to extend IEC 62443 advisory services with continuous OT risk monitoring.",
-    "nl": "BaseRock IT Solutions heeft een partnerschap met Radiflow aangekondigd om IEC 62443-adviesdiensten uit te breiden met continue OT-risicomonitoring."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-03T21:04:02Z"
-  },
-  "title_nl": "BaseRock werkt samen met Radiflow om IEC 62443-adviesdiensten uit te breiden met continue OT-risicobewaking"
- },
- {
-  "id": "496abfff9d86",
-  "url": "https://industrialcyber.co/news/gdit-taps-appgate-zero-trust-technology-to-strengthen-federal-cyber-resilience-and-secure-interagency-access/",
-  "title": "GDIT taps AppGate zero trust technology to strengthen federal cyber resilience and secure interagency access",
-  "excerpt": "General Dynamics Information Technology (GDIT), a business unit of General Dynamics, announced that it has expanded its partnership...",
-  "source_id": "industrialcyber",
-  "source": "Industrial Cyber",
-  "lang": "en",
-  "kind": "news",
-  "focus": "ot",
-  "published": "2026-11-03T13:06:34Z",
-  "fetched": "2026-11-03T21:03:41Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 5,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "General Dynamics Information Technology expanded its partnership with AppGate to deliver zero trust access for federal agencies.",
-    "nl": "General Dynamics Information Technology heeft zijn partnerschap met AppGate uitgebreid om zero trust-toegang voor federale instanties te leveren."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-03T21:04:02Z"
-  },
-  "title_nl": "GDIT zet AppGate zero trust-technologie in om federale cyberveerkracht te versterken en interagency-toegang te beveiligen"
- },
- {
-  "id": "22d5c4ef9581",
-  "url": "https://industrialcyber.co/news/secomea-urges-stronger-ot-remote-access-controls-following-suspected-attacks-on-european-supermarkets/",
-  "title": "Secomea urges stronger OT remote access controls following suspected attacks on European supermarkets",
-  "excerpt": "Supermarket chains across Europe have reported a new wave of suspected cyberattacks affecting refrigeration systems, just weeks after...",
-  "source_id": "industrialcyber",
-  "source": "Industrial Cyber",
-  "lang": "en",
-  "kind": "news",
-  "focus": "ot",
-  "published": "2026-11-03T13:03:12Z",
-  "fetched": "2026-11-03T21:03:41Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 65,
-   "category": "guidance",
-   "sectors": [
-    "food"
-   ],
-   "vendors": [
-    "Secomea"
-   ],
-   "summary": {
-    "en": "Secomea urges stronger OT remote access controls after suspected cyberattacks disrupted refrigeration systems at European supermarket chains.",
-    "nl": "Secomea dringt aan op sterkere OT-toegangsbeheer op afstand na vermoedelijke cyberaanvallen op koelsystemen bij Europese supermarktketens."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-03T21:04:02Z"
-  },
-  "title_nl": "Secomea dringt aan op strengere OT-remote-toegangscontroles na vermoedelijke aanvallen op Europese supermarkten"
- },
- {
-  "id": "b5c802ecda9f",
-  "url": "https://www.helpnetsecurity.com/2026/11/03/node-red-cve-2026-58115-exploitation/",
-  "title": "Attackers exploit critical Node-RED flaw to deploy Linux bot and backdoors (CVE-2026-58115)",
-  "excerpt": "Attackers are exploiting an authentication flaw (CVE-2026-58115) in Node-RED, a programming tool built into some industrial control products, to install a Linux bot and backdoors on unprotected servers, VulnCheck has found. Node-RED is a flow-based programming tool built on Node.js that lets users wire together event-driven applications in a browser-based editor. It can run on small devices such as the Raspberry Pi or in the cloud, and it is used in manufacturing, healthcare, and home … More →",
-  "source_id": "helpnetsecurity",
-  "source": "Help Net Security",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-03T12:59:51Z",
-  "fetched": "2026-11-03T15:12:53Z",
-  "cves": [
-   "CVE-2026-58115"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 85,
-   "category": "threat",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Node-RED"
-   ],
-   "summary": {
-    "en": "Attackers exploit authentication flaw CVE-2026-58115 in Node-RED to install a Linux bot and backdoors on unprotected servers.",
-    "nl": "Aanvallers misbruiken authenticatiefout CVE-2026-58115 in Node-RED om een Linux-bot en backdoors te installeren op onbeschermde servers."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-03T15:13:34Z"
-  },
-  "title_nl": "Aanvallers misbruiken kritieke Node-RED-kwetsbaarheid om Linux-bot en backdoors te installeren (CVE-2026-58115)"
- },
- {
-  "id": "3c5e2179eb36",
-  "url": "https://www.security.nl/posting/960200/Kritiek+lek+in+Androidtelefoons+maakt+remote+code+execution+mogelijk?channel=rss",
-  "title": "Kritiek lek in Androidtelefoons maakt remote code execution mogelijk",
-  "excerpt": "Een kritieke kwetsbaarheid in Android maakt remote code execution op telefoons mogelijk, waarbij er geen interactie van ...",
-  "source_id": "securitynl",
-  "source": "Security.NL",
-  "lang": "nl",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-03T12:34:00Z",
-  "fetched": "2026-11-03T15:12:54Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "advisory",
-   "sectors": [],
-   "vendors": [
-    "Android"
-   ],
-   "summary": {
-    "en": "A critical Android vulnerability allows remote code execution on phones without user interaction.",
-    "nl": "Een kritieke Android-kwetsbaarheid maakt remote code execution op telefoons mogelijk zonder interactie van de gebruiker."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-03T15:13:34Z"
-  }
- },
- {
-  "id": "06e91a6fbd02",
-  "url": "https://www.helpnetsecurity.com/2026/11/03/ai-powered-cyberattacks-artex-cyberstrikeai/",
-  "title": "AI agents scale and speed up Chinese-linked attacks",
-  "excerpt": "A China-nexus espionage group used AI agents to attack more than 200 organizations in 11 days, CrowdStrike said last week. On Monday, Kaspersky published details of a separate campaign against educational institutions in Africa and Latin America, mounted by Chinese-speaking operators. Though the campaigns don’t appear to be connected, they are executed the same way: a human picks the targets and sets the goals, and a large language model (LLM) decides which commands to run … More →",
-  "source_id": "helpnetsecurity",
-  "source": "Help Net Security",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-03T12:31:59Z",
-  "fetched": "2026-11-03T15:12:53Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 15,
-   "category": "threat",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "A China-nexus group used AI agents to attack over 200 organizations in 11 days, while Kaspersky reported a separate campaign against educational institutions.",
-    "nl": "Een China-gelieerde groep heeft met AI-agents binnen 11 dagen meer dan 200 organisaties aangevallen, terwijl Kaspersky een aparte campagne tegen onderwijsinstellingen meldde."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-03T15:13:34Z"
-  }
- },
- {
-  "id": "f28dbdb8f403",
-  "url": "https://www.bleepingcomputer.com/news/google/google-adds-new-250-000-cloud-vrp-reward-for-root-in-cloud-bugs/",
-  "title": "Google adds new $250,000 Cloud VRP reward for Root-in-Cloud bugs",
-  "excerpt": "Google has expanded its Cloud Vulnerability Reward Program (VRP) with a new top-tier reward for high-impact architectural security flaws. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-03T12:05:52Z",
-  "fetched": "2026-11-03T15:12:53Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [
-    "Google"
-   ],
-   "summary": {
-    "en": "Google added a new top-tier reward of $250,000 to its Cloud Vulnerability Reward Program for Root-in-Cloud bugs.",
-    "nl": "Google voegt een nieuwe top-beloning van 250.000 dollar toe aan zijn Cloud VRP voor Root-in-Cloud-kwetsbaarheden."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-03T15:13:34Z"
-  }
- },
- {
-  "id": "7d1cb1ad8ed4",
-  "url": "https://www.security.nl/posting/960199/Microsoft+Edge+schakelt+automatisch+notificaties+uit+van+scamsites?channel=rss",
-  "title": "Microsoft Edge schakelt automatisch notificaties uit van scamsites",
-  "excerpt": "Microsoft heeft een aanpassing aan Edge doorgevoerd zodat de browser automatisch notificaties van scamsites blokkeert. Volgens ...",
-  "source_id": "securitynl",
-  "source": "Security.NL",
-  "lang": "nl",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-03T11:37:08Z",
-  "fetched": "2026-11-03T15:12:54Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [
-    "Microsoft"
-   ],
-   "summary": {
-    "en": "Microsoft Edge now automatically blocks notifications from scam sites.",
-    "nl": "Microsoft Edge blokkeert nu automatisch notificaties van scamsites."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-03T15:13:34Z"
-  }
- },
- {
-  "id": "77f64f32faf5",
-  "url": "https://thehackernews.com/2026/11/red-hat-patches-98-rated-linux-tcp-rce.html",
-  "title": "Red Hat Patches 9.8-Rated Linux TCP RCE Flaw While Ubuntu Releases Fixes for Testing",
-  "excerpt": "Fixed kernels for a use-after-free vulnerability in the Linux kernel's IPv4 TCP code are now available for Red Hat Enterprise Linux 8, 9, and 10, while Ubuntu's fixes for its three newest long-term-support releases remain in its opt-in testing channel with no date for a regular update. The flaw, tracked as CVE-2026-98432, can be reached by a remote, unauthenticated attacker and can",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-03T11:23:53Z",
-  "fetched": "2026-11-03T15:12:52Z",
-  "cves": [
-   "CVE-2026-98432"
-  ],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 15,
-   "category": "advisory",
-   "sectors": [],
-   "vendors": [
-    "Red Hat",
-    "Ubuntu"
-   ],
-   "summary": {
-    "en": "Red Hat released fixed kernels for CVE-2026-98432, a remotely exploitable Linux TCP flaw, while Ubuntu fixes remain in testing.",
-    "nl": "Red Hat heeft gepatchte kernels uitgebracht voor CVE-2026-98432, een op afstand misbruikbare Linux TCP-kwetsbaarheid, terwijl Ubuntu-fixes nog in testing zijn."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-03T15:13:34Z"
-  }
- },
- {
-  "id": "20c9c9965d29",
-  "url": "https://thehackernews.com/2026/11/the-4-elements-of-exposure.html",
-  "title": "The 4 Elements of Exposure Prioritization and How to Operationalize Them",
-  "excerpt": "Your team is remediating more vulnerabilities than ever, yet your breach risk has barely changed. You’re spending too much time and effort on exposures attackers may never exploit, while higher-risk exposures sit, waiting in the queue. Gartner®’s report on exposure prioritization states that fewer than 10% of vulnerabilities are exploited, yet most are treated as urgent. The report also argues",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-03T11:18:20Z",
-  "fetched": "2026-11-03T15:12:52Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [
-    "Gartner"
-   ],
-   "summary": {
-    "en": "A vendor article discusses how to prioritize exposures, citing Gartner that fewer than 10% of vulnerabilities are exploited.",
-    "nl": "Een leveranciersartikel bespreekt prioritering van blootstellingen en verwijst naar Gartner over het lage percentage uitgebuite kwetsbaarheden."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-03T15:13:34Z"
-  }
- },
- {
-  "id": "3ce297811edf",
-  "url": "https://thehackernews.com/2026/11/russia-aligned-gorbag-hackers-exploit.html",
-  "title": "Russia-Aligned Gorbag Hackers Exploit WinRAR Flaw to Deploy Data-Stealing Malware",
-  "excerpt": "A Russia-aligned threat actor known as Gorbag has been observed using simple information stealer malware in attacks targeting Ukrainian organizations. \"Active since at least February 2025, the group has focused exclusively on Ukrainian targets, with a clear preference for law enforcement and justice entities, local administrations near the front line, and the defense sector,\" ESET researcher",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-03T11:00:45Z",
-  "fetched": "2026-11-03T15:12:52Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "threat",
-   "sectors": [
-    "government"
-   ],
-   "vendors": [
-    "WinRAR"
-   ],
-   "summary": {
-    "en": "Russia-aligned Gorbag hackers exploit a WinRAR flaw to deploy information-stealing malware against Ukrainian organizations.",
-    "nl": "Met Rusland gelieerde Gorbag-hackers misbruiken een WinRAR-kwetsbaarheid om informatiestelende malware te verspreiden onder Oekraïense organisaties."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-03T15:13:34Z"
-  }
- },
- {
-  "id": "49d3fa00d3ef",
-  "url": "https://www.bleepingcomputer.com/news/security/harvard-university-data-breach-exposed-info-of-851-000-accounts/",
-  "title": "Harvard University data breach exposed info of 851,000 accounts",
-  "excerpt": "Hackers who breached Harvard University's Alumni Affairs and Development systems in November 2025 stole data linked to more than 850,000 unique email addresses, according to breach notification service Have I Been Pwned. [...]",
-  "source_id": "bleepingcomputer",
-  "source": "BleepingComputer",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-03T10:53:25Z",
-  "fetched": "2026-11-03T15:12:53Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Hackers breached Harvard University's Alumni Affairs and Development systems in November 2025, exposing data linked to over 850,000 email addresses.",
-    "nl": "Hackers braken in november 2025 in op de systemen voor alumnizaken en ontwikkeling van Harvard University, waarbij gegevens van meer dan 850.000 e-mailadressen zijn buitgemaakt."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-03T15:13:48Z"
-  }
- },
- {
-  "id": "bba7b15d8f6c",
-  "url": "https://www.security.nl/posting/960178/Linux-servers+met+securitysoftware+cPGuard+via+update+besmet+met+malware?channel=rss",
-  "title": "Linux-servers met securitysoftware cPGuard via update besmet met malware",
-  "excerpt": "Linux-servers die gebruikmaken van securitysoftware cPGuard zijn via een update besmet geraakt met malware, zo heeft ...",
-  "source_id": "securitynl",
-  "source": "Security.NL",
-  "lang": "nl",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-03T10:47:25Z",
-  "fetched": "2026-11-03T15:12:54Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 15,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Linux servers using the cPGuard security software were infected with malware through a compromised software update.",
-    "nl": "Linux-servers die cPGuard gebruiken zijn via een besmette softwareupdate met malware geinfecteerd."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-03T15:13:48Z"
-  }
- },
- {
-  "id": "7bfddf8a9c1a",
-  "url": "https://www.security.nl/posting/960167/RDI%3A+groeiende+afhankelijkheid+van+digitale+infrastructuur+groot+vraagstuk?channel=rss",
-  "title": "RDI: groeiende afhankelijkheid van digitale infrastructuur groot vraagstuk",
-  "excerpt": "Steeds meer systemen en apparaten zijn aangesloten op de digitale infrastructuur, zoals energie- en watervoorziening, ...",
-  "source_id": "securitynl",
-  "source": "Security.NL",
-  "lang": "nl",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-03T10:21:22Z",
-  "fetched": "2026-11-03T15:12:54Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 35,
-   "category": "industry",
-   "sectors": [
-    "energy",
-    "water",
-    "cross_sector"
-   ],
-   "vendors": [],
-   "summary": {
-    "en": "RDI warns that growing dependence on digital infrastructure, including energy and water supply, is a major issue as more systems get connected.",
-    "nl": "RDI waarschuwt dat de groeiende afhankelijkheid van digitale infrastructuur, waaronder energie- en watervoorziening, een groot vraagstuk is nu steeds meer systemen zijn aangesloten."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-03T15:13:48Z"
-  },
-  "title_en": "RDI: growing dependence on digital infrastructure a major issue"
- },
- {
-  "id": "580d890bd820",
-  "url": "https://www.helpnetsecurity.com/2026/11/03/gorbag-apt-group-malware/",
-  "title": "Gorbag APT group hits Ukrainian courts and city councils with self-deleting malware",
-  "excerpt": "ESET has been tracking a Russia-aligned group it calls Gorbag, which has been breaking into Ukrainian organizations since at least February 2025 using spearphishing attachments and a stealer that erases itself once the data is gone. Spearphishing email message from a compromised email sender (Source: ESET) Every target ESET identified sits in Ukraine. About a quarter are law enforcement and justice bodies, another quarter are local administrations, mostly city councils in areas close to the … More →",
-  "source_id": "helpnetsecurity",
-  "source": "Help Net Security",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-03T10:00:14Z",
-  "fetched": "2026-11-03T15:12:53Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 25,
-   "category": "threat",
-   "sectors": [
-    "government"
-   ],
-   "vendors": [],
-   "summary": {
-    "en": "ESET reports a Russia-aligned group called Gorbag has targeted Ukrainian courts and city councils since February 2025 using spearphishing and a self-deleting stealer.",
-    "nl": "ESET meldt dat een met Rusland gelieerde groep genaamd Gorbag sinds februari 2025 Oekraiense rechtbanken en gemeenten aanvalt met spearphishing en een zelfwissende stealer."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-03T15:13:48Z"
-  }
- },
- {
-  "id": "e07c6e4165b9",
-  "url": "https://certvde.com/en/advisories/VDE-2026-119/",
-  "title": "Welotec: Multiple vulnerabilities in TK routers",
-  "excerpt": "[VDE-2026-119] Multiple vulnerabilities in the web-based management functions of the affected Welotec routers, including VPN-related functions, may allow a remote attacker with high privileges to inject commands or trigger a buffer overflow. Successful exploitation may result in command execution with root privileges or a denial of service.",
-  "source_id": "certvde",
-  "source": "CERT@VDE Advisories",
-  "lang": "en",
-  "kind": "advisory",
-  "focus": "ot",
-  "published": "2026-11-03T10:00:00Z",
-  "fetched": "2026-11-03T15:12:53Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 75,
-   "category": "advisory",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [
-    "Welotec"
-   ],
-   "summary": {
-    "en": "CERT@VDE advisory VDE-2026-119 reports multiple vulnerabilities in Welotec TK routers that may allow command injection or buffer overflow by high-privileged remote attackers.",
-    "nl": "CERT@VDE-advisory VDE-2026-119 meldt meerdere kwetsbaarheden in Welotec TK-routers die command injection of een buffer overflow door aanvallers met hoge rechten mogelijk maken."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-03T15:13:48Z"
-  },
-  "title_nl": "Welotec: meerdere kwetsbaarheden in TK-routers"
- },
- {
-  "id": "4a96a7ae6267",
-  "url": "https://www.security.nl/posting/960150/VK+vreest+%27ongekende+toename%27+van+cyberaanvallen+in+komende+maanden?channel=rss",
-  "title": "VK vreest 'ongekende toename' van cyberaanvallen in komende maanden",
-  "excerpt": "Het Verenigd Koninkrijk kan de komende maanden met een 'ongekende toename' van het aantal cyberaanvallen te maken krijgen, zo ...",
-  "source_id": "securitynl",
-  "source": "Security.NL",
-  "lang": "nl",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-03T09:41:41Z",
-  "fetched": "2026-11-03T15:12:54Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 30,
-   "category": "threat",
-   "sectors": [
-    "government"
-   ],
-   "vendors": [],
-   "summary": {
-    "en": "The United Kingdom warns it may face an unprecedented increase in cyberattacks in the coming months.",
-    "nl": "Het Verenigd Koninkrijk waarschuwt dat het de komende maanden mogelijk te maken krijgt met een ongekende toename van cyberaanvallen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-03T15:13:48Z"
-  }
- },
- {
-  "id": "f36a05bf6a02",
-  "url": "https://www.helpnetsecurity.com/2026/11/03/llmjacking-stolen-ai-access-cloud-bills/",
-  "title": "Stolen AI access leaves companies with cloud bills of up to $1 million",
-  "excerpt": "Criminals who break into corporate cloud accounts are using the stolen access to run AI models at the victim’s expense, in some cases racking up more than $100,000 in charges in a single day, Google Threat Intelligence Group (GTIG) and Mandiant researchers have found. Usage chart showing LLMJacking generating a spike in API requests (Source: Google) In 2026, Mandiant responded to several of these LLMJacking incidents, recorded in attacks on the financial services, retail, technology … More →",
-  "source_id": "helpnetsecurity",
-  "source": "Help Net Security",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-03T09:39:05Z",
-  "fetched": "2026-11-03T15:12:53Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 15,
-   "category": "threat",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Google and Mandiant found criminals stealing cloud access to run AI models at victims' expense, sometimes causing charges above $100,000 in a day.",
-    "nl": "Google en Mandiant ontdekten dat criminelen gestolen cloudtoegang gebruiken om AI-modellen op kosten van slachtoffers te draaien, soms met kosten van meer dan 100.000 dollar per dag."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-03T15:13:48Z"
-  }
- },
- {
-  "id": "e115b7ff9d73",
-  "url": "https://www.security.nl/posting/960139/Aerdts%3A+Europese+digitale+ID+voor+online+leeftijdsverificatie+blijft+vrijwillig?channel=rss",
-  "title": "Aerdts: Europese digitale ID voor online leeftijdsverificatie blijft vrijwillig",
-  "excerpt": "Het gebruik van een Europese digitale identiteit als mogelijke vorm van online leeftijdsverificatie blijft vrijwillig, zo stelt ...",
-  "source_id": "securitynl",
-  "source": "Security.NL",
-  "lang": "nl",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-03T09:11:58Z",
-  "fetched": "2026-11-03T15:12:54Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "regulation",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "A Dutch official states that using the European digital identity for online age verification will remain voluntary.",
-    "nl": "Een Nederlandse bewindspersoon stelt dat het gebruik van de Europese digitale identiteit voor online leeftijdsverificatie vrijwillig blijft."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-03T15:13:48Z"
-  }
- },
- {
-  "id": "842188ad7cf4",
-  "url": "https://www.helpnetsecurity.com/2026/11/03/openai-bigger-bug-bounty-rewards/",
-  "title": "OpenAI raises top bug bounty payout to $172,000 with bonuses",
-  "excerpt": "OpenAI increased its security bug bounties to encourage independent researchers to find vulnerabilities in its software. The program now offers bonuses for high-quality reports. The program encourages researchers to disclose vulnerabilities responsibly and complements OpenAI’s Defense Factory, where engineers use the company’s models to find and reproduce vulnerabilities and test fixes. New bounty payouts and bonuses The midpoints of the reward ranges for medium, high, and critical findings more than quadrupled on average. Critical vulnerabilities … More →",
-  "source_id": "helpnetsecurity",
-  "source": "Help Net Security",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-03T08:58:59Z",
-  "fetched": "2026-11-03T15:12:53Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "OpenAI increased its bug bounty payouts and added bonuses for high-quality vulnerability reports.",
-    "nl": "OpenAI heeft de bug bounty-uitbetalingen verhoogd en bonussen toegevoegd voor kwalitatief goede kwetsbaarheidsmeldingen."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-03T15:13:48Z"
-  }
- },
- {
-  "id": "eb5ade18647e",
-  "url": "https://www.helpnetsecurity.com/2026/11/03/opal-security-agent-id-virtual-event/",
-  "title": "Opal’s agent.ID virtual event: Top security leaders on governing Al agents",
-  "excerpt": "Opal Security will host agent.ID, a free virtual event focused on adapting identity and access management (IAM) to AI agents, on November 5, 2026. The event will bring together CISOs and identity leaders from Elastic, Instacart, Notion, Databricks, Knostic and other organizations to discuss how agents can be governed through assigned ownership, defined permissions and accountability. Sessions will examine access reviews for non-human identities, the tradeoffs between standing and just-in-time access, and controls that operate … More →",
-  "source_id": "helpnetsecurity",
-  "source": "Help Net Security",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-03T08:55:07Z",
-  "fetched": "2026-11-03T15:12:53Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 5,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Opal Security announces a free virtual event on November 5, 2026 about identity and access management for AI agents.",
-    "nl": "Opal Security kondigt een gratis online evenement op 5 november 2026 aan over identity- en toegangsbeheer voor AI-agents."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-03T15:13:48Z"
-  }
- },
- {
-  "id": "0777020bcd04",
-  "url": "https://www.security.nl/posting/960132/Ubuntu+werkt+nog+aan+update+voor+kritiek+lek+in+TCP-code+Linux-kernel?channel=rss",
-  "title": "Ubuntu werkt nog aan update voor kritiek lek in TCP-code Linux-kernel",
-  "excerpt": "Ubuntu werkt nog aan een update voor een kritieke kwetsbaarheid in de TCP-code van de Linux-kernel, zo hebben de ontwikkelaars ...",
-  "source_id": "securitynl",
-  "source": "Security.NL",
-  "lang": "nl",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-03T08:39:46Z",
-  "fetched": "2026-11-03T15:12:54Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 25,
-   "category": "advisory",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Ubuntu is working on an update for a critical vulnerability in the TCP code of the Linux kernel.",
-    "nl": "Ubuntu werkt aan een update voor een kritieke kwetsbaarheid in de TCP-code van de Linux-kernel."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-03T15:13:48Z"
-  }
- },
- {
-  "id": "07d9937fab38",
-  "url": "https://thehackernews.com/2026/11/hackers-exploit-btcpay-server-flaw-to.html",
-  "title": "Hackers Exploit BTCPay Server Flaw to Steal Bitcoin and Litecoin From Hot Wallets",
-  "excerpt": "BTCPay Server, a self-hosted, open-source cryptocurrency payment processor, has urged users to install the latest version of its software in response to reports of Bitcoin and Litecoin being stolen from hot wallets on instances running older versions. \"Our investigation found that these attacks targeted servers running BTCPay Server 2.4.1 (released on 23 July 2026) or earlier,\" BTCPay Server",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-03T08:31:48Z",
-  "fetched": "2026-11-03T15:12:52Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 15,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "Attackers stole Bitcoin and Litecoin from hot wallets on BTCPay Server instances running version 2.4.1 or earlier, prompting an update call.",
-    "nl": "Aanvallers hebben bitcoin en litecoin gestolen uit hot wallets op BTCPay Server-instanties met versie 2.4.1 of ouder, waarop de ontwikkelaar een update adviseert."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-03T15:13:48Z"
-  }
- },
- {
-  "id": "d108c8cad61e",
-  "url": "https://thehackernews.com/2026/11/synology-nas-devices-targeted-in.html",
-  "title": "Synology NAS Devices Targeted in Ransomware Attacks Exploiting Patched DSM Flaw",
-  "excerpt": "Synology is urging customers to update the DiskStation Manager (DSM) software powering its Network Attached Storage (NAS) devices following ransomware attacks. The Taiwanese vendor said it observed threat actors exploiting a vulnerability patched in December 2024 to target devices running outdated versions of DSM. \"These attacks aim to encrypt data and extort ransom,\" it said in a statement",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-03T07:43:07Z",
-  "fetched": "2026-11-03T15:12:52Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 35,
-   "category": "incident",
-   "sectors": [],
-   "vendors": [
-    "Synology"
-   ],
-   "summary": {
-    "en": "Synology urges customers to update DSM after ransomware attacks exploited a DSM flaw patched in December 2024 on outdated NAS devices.",
-    "nl": "Synology roept klanten op DSM bij te werken na ransomware-aanvallen die een DSM-kwetsbaarheid uit december 2024 misbruiken op verouderde NAS-apparaten."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-03T15:13:48Z"
-  }
- },
- {
-  "id": "36d509a3e525",
-  "url": "https://thehackernews.com/2026/11/second-wave-of-cyberattacks-hits.html",
-  "title": "New Wave of Refrigeration Cyberattacks Hits Supermarkets Across Europe, Forcing Stores to Pull Food",
-  "excerpt": "Attackers remotely changed the settings on refrigeration controls at supermarkets in Belgium, Sweden, Estonia and other European countries overnight into Monday, November 2, warming fridges and freezers. No chain reported more than several dozen affected stores, and some had to throw away chilled and frozen food or take it off the shelf. Danfoss, a Danish maker of refrigeration controls,",
-  "source_id": "thehackernews",
-  "source": "The Hacker News",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-03T07:27:07Z",
-  "fetched": "2026-11-03T15:12:52Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 85,
-   "category": "incident",
-   "sectors": [
-    "food"
-   ],
-   "vendors": [
-    "Danfoss"
-   ],
-   "summary": {
-    "en": "Attackers remotely changed refrigeration control settings at supermarkets in Belgium, Sweden, Estonia and other European countries, warming fridges and freezers and forcing food removal.",
-    "nl": "Aanvallers hebben op afstand de instellingen van koelingsregelaars in supermarkten in België, Zweden, Estland en andere Europese landen gewijzigd, waardoor koelkasten en vriezers opwarmden en voedsel moest worden verwijderd."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-03T15:13:48Z"
-  },
-  "title_nl": "Nieuwe golf van koelingsaanvallen treft supermarkten in heel Europa, winkels moeten voedsel uit de schappen halen"
- },
- {
-  "id": "01cf60e8e006",
-  "url": "https://www.ncsc.gov.uk/news/cyber-chief-uk-facing-ai-powered-attacks-on-critical-infrastructure-in-two-years",
-  "title": "Cyber chief: UK facing AI-powered attacks on critical infrastructure within two years",
-  "excerpt": "The NCSC warns that ‘tech on the cheap’ has left UK organisations exposed to AI uncovering and exploiting longstanding cyber security weaknesses and calls for urgent investment in resilience.",
-  "source_id": "ncsc-uk",
-  "source": "NCSC-UK",
-  "lang": "en",
-  "kind": "guidance",
-  "focus": "broad",
-  "published": "2026-11-03T06:52:43Z",
-  "fetched": "2026-11-03T06:52:43Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": true,
-   "score": 65,
-   "category": "threat",
-   "sectors": [
-    "cross_sector"
-   ],
-   "vendors": [],
-   "summary": {
-    "en": "The NCSC warns that AI could let attackers find and exploit long-standing weaknesses in UK critical infrastructure within two years and urges investment in resilience.",
-    "nl": "De NCSC waarschuwt dat AI aanvallers binnen twee jaar in staat kan stellen oude zwakke plekken in Britse kritieke infrastructuur te vinden en uit te buiten, en pleit voor investeringen in weerbaarheid."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-03T06:53:01Z"
-  },
-  "title_nl": "Cyberchef: VK krijgt binnen twee jaar te maken met AI-gestuurde aanvallen op kritieke infrastructuur"
- },
- {
-  "id": "4bbf6760ef59",
-  "url": "https://www.ncsc.gov.uk/report/artificial-intelligence-and-cyber-intrusion",
-  "title": "Artificial intelligence and cyber intrusion",
-  "excerpt": "An NCSC assessment that examines current AI-enabled threat trends and projections of the threat landscape to 2028.",
-  "source_id": "ncsc-uk",
-  "source": "NCSC-UK",
-  "lang": "en",
-  "kind": "guidance",
-  "focus": "broad",
-  "published": "2026-11-03T06:52:43Z",
-  "fetched": "2026-11-03T06:52:43Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 30,
-   "category": "research",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "The NCSC assesses current AI-enabled cyber intrusion trends and projects the threat landscape to 2028.",
-    "nl": "De NCSC beoordeelt huidige AI-gestuurde trends in cyberinbraken en projecteert het dreigingslandschap tot 2028."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-03T06:53:01Z"
-  }
- },
- {
-  "id": "dd400a15f401",
-  "url": "https://www.helpnetsecurity.com/2026/11/03/kara-sprague-hackerone-ai-bug-bounty/",
-  "title": "What human hackers still do better than AI, according to HackerOne’s CEO",
-  "excerpt": "AI can find vulnerabilities in minutes, but people still hold the edge in judging what a flaw means for a business. In this Help Net Security interview, Kara Sprague, CEO of HackerOne, talks about business logic bugs, what AI does to the crowd model, and why routine medium-severity findings may pay less. She also covers the growing pile of AI-assisted submissions, how programs sort useful reports from spam, and which parts of a researcher’s work … More →",
-  "source_id": "helpnetsecurity",
-  "source": "Help Net Security",
-  "lang": "en",
-  "kind": "news",
-  "focus": "broad",
-  "published": "2026-11-03T06:30:36Z",
-  "fetched": "2026-11-03T06:52:43Z",
-  "cves": [],
-  "x_mentions": 0,
-  "cls": {
-   "relevant": false,
-   "score": 10,
-   "category": "industry",
-   "sectors": [],
-   "vendors": [],
-   "summary": {
-    "en": "HackerOne's CEO discusses how AI affects bug bounty programs, researcher work and the handling of vulnerability reports.",
-    "nl": "De CEO van HackerOne bespreekt hoe AI bug bounty-programma's, het werk van onderzoekers en de verwerking van kwetsbaarheidsmeldingen beïnvloedt."
-   },
-   "model": "claude-haiku-5-5",
-   "at": "2026-11-03T06:53:01Z"
   }
  }
 ]
